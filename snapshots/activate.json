@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:15:57.217Z",
+ "checkedAt": "2026-12-01T17:24:01.927Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -21,14 +21,14 @@
   "https://playactivate.com/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/corporate-events",
-   "title": "Corporate Events & Team Building | Activate Games",
-   "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
+   "title": "Access denied | playactivate.com used Cloudflare to restrict access | playactivate.com | Cloudflare",
+   "description": "",
    "prices": {},
    "offers": {},
    "headings": [
-    "It's game over for traditional workshops and retreats",
-    "Event planning without the extra work",
-    "Say goodbye to trust falls"
+    "Error 1015",
+    "You are being rate limited",
+    "What happened?"
    ]
   },
   "https://playactivate.com/birthday-parties": {
@@ -38,15 +38,7 @@
    "description": "Throw an unforgettable birthday party at Activate Games. Our team plans the games and party space — you bring the cake. Book online or host a large group.",
    "prices": {},
    "offers": {},
-   "headings": [
-    "Level-up your next birthday",
-    "Party planning alone? Not at Activate.",
-    "We’re the cheat code for birthday party fun.",
-    "What do we need?",
-    "Date & Time",
-    "Estimated Guests",
-    "Contact Information"
-   ]
+   "headings": []
   }
  },
  "social": {
@@ -169,7 +161,10 @@
    "what do we need",
    "date  time",
    "estimated guests",
-   "contact information"
+   "contact information",
+   "error 1015",
+   "you are being rate limited",
+   "what happened"
   ]
  }
 }

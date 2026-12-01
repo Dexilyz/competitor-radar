@@ -1,6 +1,6 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -19,7 +19,7 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://www.magicplanetmena.com",
   "reachable": false,
   "pagesWatched": 0,
@@ -49,7 +49,7 @@
   "shotAt": null
  },
  "kidzania": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -188,10 +188,10 @@
   "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
   "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
   "shot": "shots/kidzania.jpg",
-  "shotAt": "2026-12-01T17:11:28.490Z"
+  "shotAt": "2026-12-01T17:23:42.570Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -432,14 +432,14 @@
   "logo": "https://funcityarabia.com/images/fc-logo.svg",
   "icon": "https://funcityarabia.com/apple-touch-icon.png",
   "shot": "shots/funcity.jpg",
-  "shotAt": "2026-12-01T17:11:28.488Z"
+  "shotAt": "2026-12-01T17:23:42.568Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 9,
   "owner": null,
   "social": {},
   "pages": [],
@@ -454,7 +454,7 @@
   "shotAt": null
  },
  "bounce": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -630,12 +630,14 @@
    "20% OFF F&B for Parents"
   ],
   "headings": [
+   "BOUNCE, THE OG TRAMPOLINE PARK",
    "JUMPONTHESEOFFERS!",
    "2 HOURS + ICEE 🥤",
    "DOUBLE DEAL 🇦🇪",
    "HOLIDAY SPECIAL",
    "MULTI VISIT PASS",
    "BIG ENERGY... AND NON STOP MOVES!",
+   "EPIC PARTIES, FREESTYLE VIBES",
    "Jump In. Level Up. Repeat.",
    "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
    "HOLIDAY CAMP.... GOOD TIMES!",
@@ -663,13 +665,11 @@
    "2 HOURS COMBO 🇦🇪",
    "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
-   "PARTIES AND EVENTS WITH MORE VIBES",
-   "TEAM BUILDINGS THAT BRING IT",
-   "LADIES NIGHT VIBES",
    "WHY BOUNCE IS THE PERFECT EVENT VENUE",
    "BRING ON THE ENERGY",
    "WE HOST IT ALL",
-   "NO BORING BITS"
+   "NO BORING BITS",
+   "LET'S PLAN YOUR NEXT EVENT!"
   ],
   "images": [
    {
@@ -707,14 +707,14 @@
   "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
   "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
   "shot": "shots/bounce.jpg",
-  "shotAt": "2026-12-01T17:11:28.488Z"
+  "shotAt": "2026-12-01T17:23:42.568Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://olioli.ae",
   "reachable": true,
   "pagesWatched": 11,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "youtube": "https://youtube.com/@oliolichildrensmuseum3171",
@@ -1009,10 +1009,10 @@
   "logo": "https://olioli.ae/wp-content/uploads/2023/08/footer-logo.png",
   "icon": "https://olioli.ae/wp-content/uploads/2023/09/cropped-cropped-star-ylw-180x180.png",
   "shot": "shots/olioli.jpg",
-  "shotAt": "2026-12-01T17:11:28.491Z"
+  "shotAt": "2026-12-01T17:23:42.571Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://adventureisland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -1361,10 +1361,10 @@
   "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
   "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
   "shot": "shots/adventureisland.jpg",
-  "shotAt": "2026-12-01T17:11:28.486Z"
+  "shotAt": "2026-12-01T17:23:42.567Z"
  },
  "activate": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://playactivate.com",
   "reachable": true,
   "pagesWatched": 3,
@@ -1384,7 +1384,7 @@
    },
    {
     "url": "https://playactivate.com/corporate-events",
-    "title": "Corporate Events & Team Building | Activate Games",
+    "title": "Access denied | playactivate.com used Cloudflare to restrict access | playactivate.com | Cloudflare",
     "ok": true
    },
    {
@@ -1403,16 +1403,9 @@
    "Ways to Play",
    "Open Mode",
    "THE GAMES AWAIT",
-   "It's game over for traditional workshops and retreats",
-   "Event planning without the extra work",
-   "Say goodbye to trust falls",
-   "Level-up your next birthday",
-   "Party planning alone? Not at Activate.",
-   "We’re the cheat code for birthday party fun.",
-   "What do we need?",
-   "Date & Time",
-   "Estimated Guests",
-   "Contact Information"
+   "Error 1015",
+   "You are being rate limited",
+   "What happened?"
   ],
   "images": [
    {
@@ -1460,10 +1453,10 @@
   "logo": null,
   "icon": "https://playactivate.com/favicon.ico",
   "shot": "shots/activate.jpg",
-  "shotAt": "2026-12-01T17:11:28.486Z"
+  "shotAt": "2026-12-01T17:23:42.567Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://missionplay.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -1491,10 +1484,10 @@
   "logo": "https://missionplay.com/assets/logo.webp",
   "icon": null,
   "shot": "shots/missionplay.jpg",
-  "shotAt": "2026-12-01T17:11:28.491Z"
+  "shotAt": "2026-12-01T17:23:42.571Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://gogovillage.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -1915,23 +1908,10 @@
   "headings": [
    "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
    "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
-   "VILLAGERS ACCESS",
-   "KIDS BIRTHDAY PARTY",
-   "KIDS WORKSHOP",
-   "CAFE",
-   "TODDLERS ACCESS",
    "KIDS' BIRTHDAY PACKAGES",
    "UPCOMING EVENTS!",
    "WHY FAMILIES LOVE US!",
    "MORE THAN AN INDOOR PLAYGROUND",
-   "ICE SKATING EXPERIENCES",
-   "LAVA DANCE",
-   "PRIVATE HALL HIRE",
-   "MOMS MEETUPS(SOON)",
-   "GOGO FUN FESTIVAL",
-   "BARSHA PARK & RIPE MARKET",
-   "SCHOOL TRIPS & TIE-UPS",
-   "SUMMER CAMPS",
    "WHAT PARENTS SAY ABOUT US",
    "PLAN YOUR VISIT",
    "THE GOGO JOURNAL",
@@ -1952,14 +1932,22 @@
    "Daily Schedule (9 AM – 2 PM)",
    "Why Parents Choose Our Summer Camp IN DUBAI",
    "REAL-WORLD LEARNING EXPERIENCE",
-   "Book Your Summer Camp in Dubai Today"
+   "Book Your Summer Camp in Dubai Today",
+   "Frequently Asked Question (FAQs)",
+   "Our Address",
+   "Navigation",
+   "Connect With us",
+   "Kids Birthday Party in Dubai",
+   "How It Works",
+   "01 / Choose your date.",
+   "02 / Pick Your Birthday Party Package.",
+   "03 / Customize Your Celebration.",
+   "04 / Arrive & celebrate — we manage the flow",
+   "BIRTHDAY PARTY PACKAGES IN DUBAI",
+   "Add ons & T&C",
+   "WHY CHOOSE GOGO VILLAGE"
   ],
   "images": [
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
-    "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
-    "w": 1600
-   },
    {
     "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
     "alt": "Mommy Wellness at Gogo Village",
@@ -1981,29 +1969,24 @@
     "w": 1600
    },
    {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
-    "alt": "Villagers Access",
-    "w": 1278
+    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/light-birthday-cake-decorated-with-white-flowers-background-restaurant_11zon-scaled.webp",
+    "alt": "Gold and pink themed kids birthday party decoration in Dubai featuring elegant balloon setup and party backdrop.",
+    "w": 2560
    },
    {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/birthday-cake-with-party-accessories-confetti-blue-background_11zon-1536x1024.webp",
-    "alt": "Kids Birthday Party",
-    "w": 1280
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
-    "alt": "Kids Workshop",
-    "w": 1280
+    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/sweet-beautiful-cake-other-sweets-child-s-birthday_11zon-scaled.webp",
+    "alt": "beautiful-kids-birthday-party-decoration-dubai",
+    "w": 2560
    }
   ],
   "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
   "shot": "shots/gogovillage.jpg",
-  "shotAt": "2026-12-01T17:11:28.489Z"
+  "shotAt": "2026-12-01T17:23:42.569Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://www.blackbunny.ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -2088,18 +2071,27 @@
     "page": "Trampoline Park"
    },
    {
-    "label": "Wall Climbing",
+    "label": "Recharge",
     "prices": [
-     59
+     275,
+     4.97
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
    },
    {
-    "label": "Soft Play",
+    "label": "Price range: through 5",
     "prices": [
-     85,
-     160
+     275,
+     4.97
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Wall Climbing",
+    "prices": [
+     59
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
@@ -2123,8 +2115,8 @@
    "Related products",
    "Bowling",
    "Pool Table",
+   "Recharge",
    "Wall Climbing",
-   "Soft Play",
    "Join the Best Family Entertainment Events in Dubai",
    "Stay tuned for upcoming events!",
    "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
@@ -2178,10 +2170,10 @@
   "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
   "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
   "shot": "shots/blackbunny.jpg",
-  "shotAt": "2026-12-01T17:11:28.487Z"
+  "shotAt": "2026-12-01T17:23:42.567Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2200,7 +2192,7 @@
   "shotAt": null
  },
  "sparkys": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2219,11 +2211,11 @@
   "shotAt": null
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 6,
   "owner": null,
   "social": {},
   "pages": [],
@@ -2238,7 +2230,7 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -2875,7 +2867,7 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://airmaniax.com",
   "reachable": true,
   "pagesWatched": 11,
@@ -3028,10 +3020,10 @@
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
   "shot": "shots/airmaniax.jpg",
-  "shotAt": "2026-12-01T17:11:28.487Z"
+  "shotAt": "2026-12-01T17:23:42.567Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://fabyland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -3050,96 +3042,88 @@
   "shotAt": null
  },
  "zamania": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://zamania.ae",
   "reachable": true,
-  "pagesWatched": 4,
+  "pagesWatched": 3,
   "news": 8,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/zamania.ae",
-   "tiktok": "https://www.tiktok.com/@zamania.ae",
-   "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark"
+   "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark",
+   "tiktok": "https://www.tiktok.com/@zamania.ae"
   },
   "pages": [
    {
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "title": "Buy Zamania Ibn Battuta Mall Tickets",
-    "ok": true
-   },
-   {
-    "url": "https://booking.zamania.ae/book/zamania",
-    "title": "Zamania | Buy Tickets Online",
-    "ok": true
-   },
-   {
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall/date",
-    "title": "Buy Zamania Ibn Battuta Mall Tickets",
-    "ok": true
-   },
-   {
-    "url": "https://zamania.ae",
+    "url": "https://zamania.ae/",
     "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae/kids-park",
+    "title": "Ninja Course, Climbing Walls & Trampolines Dubai | Zamania",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae/bestparty",
+    "title": "Kids Birthday Party Packages Dubai from AED 2,340 | Zamania",
     "ok": true
    }
   ],
   "prices": [
    {
-    "label": "AGES 5–14",
+    "label": "Each additional adult needs a ticket:",
     "prices": [
-     149
+     35
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    },
    {
-    "label": "Full break (mon-fri)",
+    "label": "from",
     "prices": [
-     1890
+     850
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    },
    {
-    "label": "Flexible 10 days (mon-fri)",
+    "label": "from 1",
     "prices": [
-     1560
+     500
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    },
    {
-    "label": "Fixed week (mon-fri)",
+    "label": "(+1 kg candy)",
     "prices": [
-     780
+     450
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    },
    {
-    "label": "Single day (mon-fri)",
+    "label": "/ 10 kids",
     "prices": [
-     190
+     100
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    },
    {
-    "label": "Flexible 5 days (mon-fri)",
+    "label": "/ 1 hour",
     "prices": [
-     835
+     990
     ],
-    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
-    "page": "Buy Zamania Ibn Battuta Mall Tickets"
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
    }
   ],
   "offers": [
-   "unlimited day pass",
-   "SPECIAL OFFERS"
+   "UNLIMITED PARTY IDEAS"
   ],
   "headings": [
-   "Ibn Battuta Mall",
-   "PICK YOUR LOCATION",
    "FIRST INDOOR ADVENTURE AND SPORTAINMENT PARK IN DUBAI",
    "FIRST SPORTAINMENT PARK IN DUBAI",
    "KIDS' EVENTS",
@@ -3156,308 +3140,187 @@
    "Do you offer all-inclusive kids birthday party packages?",
    "Is Zamania an indoor playground in Dubai with a restaurant?",
    "Where is Zamania Kids Park & restaurant located?",
-   "CHINA COURT | IBN BATTUTA MALL"
+   "CHINA COURT | IBN BATTUTA MALL",
+   "ALL-IN-ONE BIRTHDAY PARTY PACKAGES",
+   "CHOOSE AN AGE GROUP",
+   "CHOOSE A BIRTHDAY PACKAGE",
+   "ADULTS",
+   "PARTY FOR ANY EVENT",
+   "ALL-DAY ACCESS",
+   "CUSTOMIZED CAKES",
+   "THEMED DECORATIONS",
+   "EDUCATION & WORKSHOPS",
+   "PROFESSIONAL ANIMATORS",
+   "SHOWS",
+   "BE THE FIRST TO KNOW"
   ],
   "images": [
    {
-    "src": "https://booking.zamania.ae/_next/static/media/mascot_zamania.3y_0rzra45bpl.webp",
+    "src": "https://zamania.ae/wp-content/uploads/2026/07/photo.png",
     "alt": "",
-    "w": 920
+    "w": 1920
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/11/1_screen_Zantaro@4x.png",
+    "alt": "Zantaro",
+    "w": 906
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_main_form.png",
+    "alt": "",
+    "w": 1920
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_photos.png",
+    "alt": "",
+    "w": 1921
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_main-frame.png",
+    "alt": "",
+    "w": 1920
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_spiderman.png",
+    "alt": "",
+    "w": 791
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_brand_pattern_full-scaled.png",
+    "alt": "",
+    "w": 2560
+   },
+   {
+    "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_main-frame.png",
+    "alt": "",
+    "w": 1922
    }
   ],
   "ogImage": null,
-  "logo": "https://booking.zamania.ae/_next/static/media/logo.3z_moig_7prbx.webp",
-  "icon": "https://booking.zamania.ae/icons/universal-icon.png",
+  "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
+  "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
   "shot": "shots/zamania.jpg",
-  "shotAt": "2026-12-01T17:11:28.493Z"
+  "shotAt": "2026-12-01T17:23:42.573Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://leoloona.ae",
   "reachable": true,
-  "pagesWatched": 10,
+  "pagesWatched": 5,
   "news": 4,
   "owner": null,
-  "social": {
-   "instagram": "https://www.instagram.com/leo.loona",
-   "facebook": "https://www.facebook.com/leo.loona.dubai",
-   "tiktok": "https://www.tiktok.com/@leoandloona",
-   "youtube": "https://www.youtube.com/@LeoLoona"
-  },
+  "social": {},
   "pages": [
    {
-    "url": "https://leoloona.ae/",
-    "title": "Best Indoor Kids Play Area in Dubai & Abu Dhabi | Leo&Loona",
+    "url": "https://booking.zamania.ae/book/leo-loona?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "title": "Leo & Loona | Buy Tickets Online",
     "ok": true
    },
    {
-    "url": "https://leoloona.ae/kids-birthday-party",
-    "title": "Kids Birthday Party in Dubai & Abu Dhabi | Leo&Loona",
+    "url": "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+    "title": "Buy Leo & Loona Dalma Mall Tickets",
     "ok": true
    },
    {
-    "url": "https://leoloona.ae/packages-dubai",
-    "title": "Birthday Party Packages Dubai | From 2500 AED | Leo&Loona",
+    "url": "https://booking.zamania.ae/book/leo-loona/festival-city-mall",
+    "title": "Buy Leo & Loona Festival City Mall Tickets",
     "ok": true
    },
    {
-    "url": "https://leoloona.ae/packages-yasmall",
-    "title": "Birthday Party Packages Abu Dhabi | From 1850 | Leo&Loona",
+    "url": "https://booking.zamania.ae/book/leo-loona/yas-mall",
+    "title": "Buy Leo & Loona Yas Mall Tickets",
     "ok": true
    },
    {
-    "url": "https://leoloona.ae/packages-dalma",
-    "title": "Birthday Party Packages - Dalma Mall | Leo&Loona Kids Park",
-    "ok": true
-   },
-   {
-    "url": "https://leoloona.ae/party",
-    "title": "Best Indoor Kids Birthday Party Venue in Dubai | Leo&Loona",
-    "ok": true
-   },
-   {
-    "url": "https://leoloona.ae/price-yasmall",
-    "title": "Tickets Abu Dhabi - Leo&Loona Kids Park",
-    "ok": true
-   },
-   {
-    "url": "https://leoloona.ae/price-dalma",
-    "title": "Dalma Price - Leo&Loona Kids Park",
-    "ok": true
-   },
-   {
-    "url": "https://leoloona.ae/price-dubai",
-    "title": "Admission Prices for Kids Park in Dubai - Leo&Loona",
-    "ok": true
-   },
-   {
-    "url": "https://leoloona.ae/parks",
-    "title": "Parks - Leo&Loona Kids Park",
+    "url": "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain",
+    "title": "Buy Leo & Loona Avenues Mall Bahrain Tickets",
     "ok": true
    }
   ],
   "prices": [
    {
-    "label": "per child",
-    "prices": [
-     250
-    ],
-    "url": "https://leoloona.ae/packages-dubai",
-    "page": "Birthday Party Packages Dubai"
-   },
-   {
-    "label": "From for 10 children",
-    "prices": [
-     2500
-    ],
-    "url": "https://leoloona.ae/packages-dubai",
-    "page": "Birthday Party Packages Dubai"
-   },
-   {
-    "label": "Weekdays: per child",
-    "prices": [
-     185
-    ],
-    "url": "https://leoloona.ae/packages-yasmall",
-    "page": "Birthday Party Packages Abu Dhabi"
-   },
-   {
-    "label": "Weekends: per child",
-    "prices": [
-     232
-    ],
-    "url": "https://leoloona.ae/packages-yasmall",
-    "page": "Birthday Party Packages Abu Dhabi"
-   },
-   {
-    "label": "Weekdays: per child",
-    "prices": [
-     159
-    ],
-    "url": "https://leoloona.ae/packages-dalma",
-    "page": "Birthday Party Packages"
-   },
-   {
-    "label": "Weekends: per child",
-    "prices": [
-     189
-    ],
-    "url": "https://leoloona.ae/packages-dalma",
-    "page": "Birthday Party Packages"
-   },
-   {
-    "label": "From for 10 children",
-    "prices": [
-     1590
-    ],
-    "url": "https://leoloona.ae/packages-dalma",
-    "page": "Birthday Party Packages"
-   },
-   {
-    "label": "UNLIMITED day:",
-    "prices": [
-     199
-    ],
-    "url": "https://leoloona.ae/price-yasmall",
-    "page": "Tickets Abu Dhabi"
-   },
-   {
-    "label": "Two Hours:",
-    "prices": [
-     159
-    ],
-    "url": "https://leoloona.ae/price-yasmall",
-    "page": "Tickets Abu Dhabi"
-   },
-   {
-    "label": "2-Hour to UNLIMITED -Day:",
-    "prices": [
-     50
-    ],
-    "url": "https://leoloona.ae/price-yasmall",
-    "page": "Tickets Abu Dhabi"
-   },
-   {
-    "label": "Unlimited Day:",
+    "label": "(mon-thu)",
     "prices": [
      129
     ],
-    "url": "https://leoloona.ae/price-dalma",
-    "page": "Dalma Price"
+    "url": "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+    "page": "Buy Leo & Loona Dalma Mall Tickets"
    },
    {
-    "label": "UNLIMITED day:",
-    "prices": [
-     179
-    ],
-    "url": "https://leoloona.ae/price-dubai",
-    "page": "Admission Prices for Kids Park in Dubai"
-   },
-   {
-    "label": "Two hours:",
+    "label": "(fri-sun, national holidays)",
     "prices": [
      149
     ],
-    "url": "https://leoloona.ae/price-dubai",
-    "page": "Admission Prices for Kids Park in Dubai"
+    "url": "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+    "page": "Buy Leo & Loona Dalma Mall Tickets"
    },
    {
-    "label": "2-Hour to UNLIMITED -Day:",
+    "label": "(mon-thu)",
     "prices": [
-     40
+     199
     ],
-    "url": "https://leoloona.ae/price-dubai",
-    "page": "Admission Prices for Kids Park in Dubai"
+    "url": "https://booking.zamania.ae/book/leo-loona/yas-mall",
+    "page": "Buy Leo & Loona Yas Mall Tickets"
+   },
+   {
+    "label": "(fri-sun, national holidays)",
+    "prices": [
+     249
+    ],
+    "url": "https://booking.zamania.ae/book/leo-loona/yas-mall",
+    "page": "Buy Leo & Loona Yas Mall Tickets"
    }
   ],
   "offers": [
-   "Unlimited park access for all kids",
-   "Membership program 1-3-6-12 Month with unlimited visits",
-   "UNLIMITED day: 199 AED",
-   "2-Hour to UNLIMITED -Day: AED 50",
-   "UNLIMITED Day: 249 AED",
-   "Discounts: * 50% off for kids below 1-year-old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass",
-   "Unlimited Day: 129 AED",
-   "Unlimited Day: 149 AED",
-   "* 50% off for kids below 1 year old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass",
-   "UNLIMITED day: 179 AED",
-   "2-Hour to UNLIMITED -Day: 40 AED",
-   "UNLIMITED day: 229 AED",
-   "2-Hour to UNLIMITED -Day: 70 AED",
-   "* 50% off for kids below 2 years old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass"
+   "unlimited day pass",
+   "SPECIAL OFFERS"
   ],
   "headings": [
-   "Arrange an unforgettable birthday party for your children at Leo&Loona",
-   "Leo&Loona Kids Park",
-   "Kids' Parties",
-   "Workshops",
-   "Restaurant",
-   "Want to book a birthday?",
-   "Birthday enquiry?",
-   "Our Yas Mall branch",
-   "Our Dubai Festival City Branch",
-   "Our Dalma Mall Branch",
-   "Our Bahrain Branch",
-   "What Parents Say About The Park",
-   "Contact Us",
-   "UAE. DUBAI",
-   "UAE. ABU DHABI",
-   "BAHRAIN. MANAMA",
-   "Frequently asked questions",
-   "Menu",
-   "Book your visit in 1 click",
-   "Make Every Kids Birthday Party a Happy Adventure at Leo&Loona",
-   "Why Parents Choose Leo&Loona for Kids Birthday Parties",
-   "FUN GAMES",
-   "DELICIOUS FOOD",
-   "NEXT-GEN ANIMATION",
-   "MULTIMEDIA EXPERIENCES",
-   "Inside a Leo&Loona Kids Birthday Party",
-   "Exciting Birthday Party Packages for Every Little Star!",
-   "Leo&Loona Dubai",
-   "Leo&Loona Yas Mall",
-   "Leo&Loona Dalma Mall",
-   "Leo&Loona Bahrain",
-   "Frequently Asked Questions",
-   "1. What makes Leo&Loona great for hosting a kids birthday party?",
-   "2. Why choose Leo&Loona for a kids birthday party?",
-   "3. Do you have affordable kids birthday party packages at Leo&Loona?",
-   "4. What kind of activities do kids enjoy at Leo&Loona birthday parties?",
-   "6. How do I book a kids birthday party at Leo&Loona?",
-   "Ready to Celebrate?",
-   "Parents & Kids Love Birthdays at Leo&Loona",
-   "Birthday Party Packages Dubai"
+   "PICK YOUR LOCATION",
+   "Dalma Mall",
+   "Yas Mall",
+   "Avenues Mall, Bahrain"
   ],
   "images": [
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2023/11/insta-1.svg",
+    "src": "https://booking.zamania.ae/_next/static/media/leoloona_left.2l5s-qya3w7xx.webp",
     "alt": "",
-    "w": 600
+    "w": 900
    },
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2024/12/fac.png",
+    "src": "https://booking.zamania.ae/_next/static/media/leoloona_right.1emnka1p4hqx4.webp",
     "alt": "",
-    "w": 600
+    "w": 900
    },
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2025/01/tik.png",
-    "alt": "",
-    "w": 600
+    "src": "https://booking.zamania.ae/_next/static/media/dalma.36b9zquo4poe0.webp",
+    "alt": "Dalma Mall",
+    "w": 1200
    },
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2025/01/youtube.png",
-    "alt": "",
-    "w": 600
+    "src": "https://booking.zamania.ae/_next/static/media/festival-city.3w_twh2_b_c8g.webp",
+    "alt": "Festival City Mall",
+    "w": 700
    },
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2024/12/qv.png",
-    "alt": "",
-    "w": 600
+    "src": "https://booking.zamania.ae/_next/static/media/generic.1j2x8y630or7z.webp",
+    "alt": "Yas Mall",
+    "w": 700
    },
    {
-    "src": "https://leoloona.ae/wp-content/uploads/2025/05/wathap2.png",
-    "alt": "",
-    "w": 600
-   },
-   {
-    "src": "https://leoloona.ae/wp-content/uploads/2023/11/headerphone.svg",
-    "alt": "",
-    "w": 1149
-   },
-   {
-    "src": "https://leoloona.ae/wp-content/uploads/2026/09/kidspark-1.png",
-    "alt": "",
-    "w": 1387
+    "src": "https://booking.zamania.ae/_next/static/media/avenues-bahrain.2c5z-afks8n1z.webp",
+    "alt": "Avenues Mall, Bahrain",
+    "w": 700
    }
   ],
   "ogImage": null,
-  "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
-  "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
+  "logo": "https://booking.zamania.ae/_next/static/media/logo.2sb_cv5mqyiq5.webp",
+  "icon": "https://booking.zamania.ae/icons/universal-icon.png",
   "shot": "shots/leoloona.jpg",
-  "shotAt": "2026-12-01T17:11:28.490Z"
+  "shotAt": "2026-12-01T17:23:42.570Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3476,7 +3339,7 @@
   "shotAt": null
  },
  "zeal": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3495,7 +3358,7 @@
   "shotAt": null
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3514,7 +3377,7 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://wahooo.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -3543,10 +3406,10 @@
   "logo": null,
   "icon": "data:,",
   "shot": "shots/wahooo.jpg",
-  "shotAt": "2026-12-01T17:11:28.492Z"
+  "shotAt": "2026-12-01T17:23:42.572Z"
  },
  "funscape": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3565,7 +3428,7 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3584,7 +3447,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3603,7 +3466,7 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3622,7 +3485,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -3644,10 +3507,10 @@
   "logo": null,
   "icon": null,
   "shot": "shots/yabeela.jpg",
-  "shotAt": "2026-12-01T17:11:28.492Z"
+  "shotAt": "2026-12-01T17:23:42.572Z"
  },
  "funworks": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -3706,7 +3569,7 @@
    },
    {
     "url": "https://funworks.ae/en-ae/attractions/play-area",
-    "title": "Application error: a client-side exception has occurred",
+    "title": "",
     "ok": true
    },
    {
@@ -3880,10 +3743,10 @@
   "logo": "https://funworks.ae/img/base/logo-fw-en.png",
   "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png",
   "shot": "shots/funworks.jpg",
-  "shotAt": "2026-12-01T17:11:28.488Z"
+  "shotAt": "2026-12-01T17:23:42.568Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 10,
@@ -4110,13 +3973,19 @@
    "ALL DAY PASS",
    "EXTRA MAGIC",
    "Birthdays at Boo Boo Laand",
-   "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
    "Frequently asked questions",
    "Because One Visit Is Never Enough !",
    "Simple Steps to More Fun",
+   "Choose Your Pass",
+   "Purchase Online",
+   "Book Your Time Slot",
+   "Play & Repeat!",
+   "Multi-Visit Passes",
    "5 Visits",
    "10 Visits",
    "20 Visits",
+   "Why Families Love the MVP",
+   "Frequently Asked Questions",
    "Multi-Visit Pass Terms",
    "1. Pass Entitlements",
    "2. Usage",
@@ -4124,13 +3993,7 @@
    "4. Exclusions",
    "5. Additional Terms",
    "Ready for More Magic?",
-   "Book Your Adventure Today!",
-   "Book Your Tickets Today!",
-   "UAE National Day Celebrations",
-   "Boo Boo Slime Co. Experience",
-   "2-Hour Pass",
-   "All Day Pass",
-   "Drop Off Service"
+   "Book Your Adventure Today!"
   ],
   "images": [
    {
@@ -4148,10 +4011,10 @@
   "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
   "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png",
   "shot": "shots/booboolaand.jpg",
-  "shotAt": "2026-12-01T17:11:28.487Z"
+  "shotAt": "2026-12-01T17:23:42.567Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://locobear.ae",
   "reachable": true,
   "pagesWatched": 8,
@@ -4343,10 +4206,10 @@
   "logo": "https://locobear.ae/wp-content/uploads/2026/01/logo-bw-600x173.png",
   "icon": "https://locobear.ae/wp-content/uploads/2026/06/Favicon_64.png",
   "shot": "shots/locobear.jpg",
-  "shotAt": "2026-12-01T17:11:28.491Z"
+  "shotAt": "2026-12-01T17:23:42.570Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -4546,10 +4409,10 @@
   "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
   "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
   "shot": "shots/abracadabra.jpg",
-  "shotAt": "2026-12-01T17:11:28.486Z"
+  "shotAt": "2026-12-01T17:23:42.566Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4568,7 +4431,7 @@
   "shotAt": null
  },
  "madcap": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4587,7 +4450,7 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -4595,7 +4458,7 @@
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
-   "youtube": "https://www.youtube.com/s/player/e7620c75/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://www.instagram.com/kidshquae"
   },
   "pages": [
@@ -4957,14 +4820,14 @@
   "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
   "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
   "shot": "shots/kidshq.jpg",
-  "shotAt": "2026-12-01T17:11:28.489Z"
+  "shotAt": "2026-12-01T17:23:42.569Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 25,
+  "news": 24,
   "owner": null,
   "social": {},
   "pages": [],
@@ -4979,11 +4842,11 @@
   "shotAt": null
  },
  "theblast": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
-  "news": 18,
+  "news": 53,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/theblast.bh",
@@ -5014,10 +4877,10 @@
   "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
   "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
   "shot": "shots/theblast.jpg",
-  "shotAt": "2026-12-01T17:11:28.492Z"
+  "shotAt": "2026-12-01T17:23:42.572Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5036,7 +4899,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5055,7 +4918,7 @@
   "shotAt": null
  },
  "kidszone": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -5590,10 +5453,10 @@
   "logo": "https://www.kidszone.ae/img/logo.webp",
   "icon": "https://www.kidszone.ae/favicon.png?v=2",
   "shot": "shots/kidszone.jpg",
-  "shotAt": "2026-12-01T17:11:28.489Z"
+  "shotAt": "2026-12-01T17:23:42.569Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 7,
@@ -5812,14 +5675,14 @@
   "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
   "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
   "shot": "shots/thehood.jpg",
-  "shotAt": "2026-12-01T17:11:28.492Z"
+  "shotAt": "2026-12-01T17:23:42.572Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-01T17:15:57.217Z",
+  "checkedAt": "2026-12-01T17:24:01.927Z",
   "site": "https://popinandplay.com",
   "reachable": true,
   "pagesWatched": 7,
-  "news": 9,
+  "news": 7,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",
@@ -6018,6 +5881,6 @@
   "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
   "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
   "shot": "shots/popinandplay.jpg",
-  "shotAt": "2026-12-01T17:11:28.491Z"
+  "shotAt": "2026-12-01T17:23:42.571Z"
  }
 }
