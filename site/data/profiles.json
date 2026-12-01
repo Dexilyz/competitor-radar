@@ -3617,7 +3617,7 @@
  },
  "wahooo": {
   "checkedAt": "2026-12-01T17:49:43.621Z",
-  "site": "https://wahooo.com",
+  "site": null,
   "reachable": true,
   "pagesWatched": 2,
   "sitemapPages": 1,
@@ -3645,8 +3645,8 @@
   "ogImage": null,
   "logo": null,
   "icon": "data:,",
-  "shot": "shots/wahooo.jpg",
-  "shotAt": "2026-12-01T17:49:24.113Z"
+  "shot": null,
+  "shotAt": null
  },
  "funscape": {
   "checkedAt": "2026-12-01T17:49:43.621Z",
@@ -3747,8 +3747,8 @@
   "ogImage": null,
   "logo": null,
   "icon": null,
-  "shot": "shots/yabeela.jpg",
-  "shotAt": "2026-12-01T17:49:24.113Z"
+  "shot": null,
+  "shotAt": null
  },
  "funworks": {
   "checkedAt": "2026-12-01T17:49:43.621Z",

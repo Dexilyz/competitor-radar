@@ -97,7 +97,7 @@
   const initials = n => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
   const host = u => { try { return new URL(u).host; } catch { return ''; } };
   const mono = c => {
-    const logo = c.site ? `<img src="https://www.google.com/s2/favicons?domain=${esc(host(c.site))}&sz=128" alt="" loading="lazy" onerror="this.remove()">` : '';
+    const logo = c.site ? `<img src="https://www.google.com/s2/favicons?domain=${esc(host(c.site))}&sz=128" alt="" loading="lazy" onload="if(this.naturalWidth<40)this.remove()" onerror="this.remove()">` : '';
     return `<span class="mono${logo ? ' logo' : ''}" style="background:${c.own ? '#5b4be0' : color(c.id)}">${esc(initials(c.name))}${logo}</span>`;
   };
   const cover = id => { const p = D.profiles[id] || {}; return p.shot || p.ogImage || p.images?.[0]?.src || ''; };
@@ -144,8 +144,8 @@
   const feedHtml = list => `<div class="feed">${list.length ? list.map(itemHtml).join('') : `<div class="empty">${t('nothing')}</div>`}</div>`;
 
   const priceRows = () => allComps().flatMap(c => [c, ...(c.extraPrices || []).map(x => ({ ...c, fromPrice: x.price, fromPriceNote: x.label, name: c.name + ' ' + x.label.split(',')[0] }))]).filter(c => c.fromPrice);
-  function priceBars() {
-    const list = priceRows().sort((a, b) => a.fromPrice - b.fromPrice);
+  function priceBars(n = 99) {
+    const list = priceRows().sort((a, b) => a.fromPrice - b.fromPrice).slice(0, n);
     const max = Math.max(...list.map(c => c.fromPrice), 1);
     return list.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between"><a href="#c/${c.id}">${esc(c.name)}</a><b>${c.fromPrice}</b></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('');
   }
@@ -174,16 +174,16 @@
         <div class="stat"><b>${pages}</b><span>${t('s_pages')}</span></div>
       </section>
       <div class="cols">
-        <div><h2 class="sec">${t('latest')} <a href="#feed">${t('see_all')} →</a></h2>${feedHtml(nonOwn.filter(e => e !== h).slice(0, 12))}</div>
+        <div><h2 class="sec">${t('latest')} <a href="#feed">${t('see_all')} →</a></h2>${feedHtml(nonOwn.filter(e => e !== h).slice(0, 30))}</div>
         <aside class="side">
           <h2 class="sec">&nbsp;</h2>
           ${top.length ? `<div class="box"><h3>${t('active')}</h3>${top.filter(([id]) => id !== '_market').map(([id, n]) => `<div class="mini"><a href="#c/${id}">${esc(comp(id)?.name || id)}</a><b>${n}</b></div>`).join('')}</div>` : ''}
           ${(D.cand || []).length ? `<div class="box"><h3>${t('cand')} · ${D.cand.length}</h3>${candMini(D.cand.slice(0, 7))}<a class="more" href="#competitors/cand">${t('see_map')} →</a></div>` : ''}
-          <div class="box"><h3>${t('cheapest')}</h3>${priceBars()}</div>
+          <div class="box"><h3>${t('cheapest')}</h3>${priceBars(10)}<a class="more" href="#prices">${t('see_all')} →</a></div>
         </aside>
       </div>
       <h2 class="sec">${t('wall')} <a href="#competitors">${t('see_all')} →</a></h2>
-      <div class="wall">${D.cfg.competitors.filter(c => cover(c.id)).map(c => `<a class="shot" href="#c/${c.id}">${img(cover(c.id))}<span>${mono(c)}${esc(c.name)}</span></a>`).join('')}</div>`;
+      <div class="wall">${D.cfg.competitors.filter(c => D.profiles[c.id]?.shot).map(c => `<a class="shot" href="#c/${c.id}">${img(cover(c.id))}<span>${mono(c)}${esc(c.name)}</span></a>`).join('')}</div>`;
   }
 
   function viewFeed() {
@@ -347,6 +347,17 @@
     rPoll = setTimeout(loadStatus, running() ? 8000 : 60000);
     paintRobot();
   }
+  // Home: trim the feed so the two columns end at about the same height (no big empty block).
+  function balanceHome() {
+    const cols = document.querySelector('#app .cols');
+    if (!cols || getComputedStyle(cols).gridTemplateColumns.split(' ').length < 2) return;
+    const feed = cols.querySelector('.feed'), side = cols.querySelector('.side');
+    if (!feed || !side) return;
+    const items = [...feed.children];
+    const run = () => { while (items.length > 6 && feed.getBoundingClientRect().bottom > side.lastElementChild.getBoundingClientRect().bottom + 40) items.pop().remove(); };
+    run();
+    cols.querySelectorAll('img').forEach(i => i.complete || i.addEventListener('load', run, { once: true }));
+  }
   function waitForData(tries = 0) {
     const before = D.meta.lastRun;
     get('meta.json').then(m => {
@@ -390,6 +401,7 @@
     document.documentElement.lang = lang;
     document.getElementById('lastRun').textContent = t('last_run', { t: D.meta.lastRun ? `${fullDate(D.meta.lastRun)} (${ago(D.meta.lastRun)})` : t('never') });
     bindFeed();
+    balanceHome();
     if (route === 'competitors' && arg === 'cand') setTimeout(() => document.getElementById('cand')?.scrollIntoView({ behavior: 'smooth' }), 50);
     paintRobot();
   }

@@ -641,25 +641,6 @@
   "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQIwvUWRuelmYCHJ84fhyzisABmfn3TSmSWjhmjj0349gm7LFdxWIMy1ji6y23YdR3Df54fJHXsNxg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXg2Fp1II2MXjaHwSoRMn-IU9_sPSUBadkMxYcm7SOSNA&oe=6B14DF81"
  },
  {
-  "id": "d829f2868e45",
-  "ts": "2026-12-01T17:15:57.217Z",
-  "competitor": "adventurehq",
-  "name": "Adventure HQ",
-  "own": false,
-  "type": "new_content",
-  "importance": 55,
-  "title": {
-   "en": "Adventure HQ added on Buy Mattresses and Hammocks Online at Adventure HQ: OZTRAIL Toilet Chair, OZTRAIL Halo TentLamp 100 Lumens",
-   "ru": "Adventure HQ добавил на «Buy Mattresses and Hammocks Online at Adventure HQ»: OZTRAIL Toilet Chair, OZTRAIL Halo TentLamp 100 Lumens"
-  },
-  "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
-  "key": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattressesOZTRAIL Toilet Chair,OZTRAIL Halo TentLamp 100 Lumens",
-  "items": [
-   "OZTRAIL Toilet Chair",
-   "OZTRAIL Halo TentLamp 100 Lumens"
-  ]
- },
- {
   "id": "7f015561a895",
   "ts": "2026-12-01T17:15:57.217Z",
   "competitor": "zamania",
@@ -965,47 +946,6 @@
    "WINTER CAMP DATES, TIMINGS & AGES",
    "Book Your Kid’s Winter Camp Today"
   ]
- },
- {
-  "id": "318f50b706d0",
-  "ts": "2026-12-01T15:20:30.052Z",
-  "competitor": "adventurehq",
-  "name": "Adventure HQ",
-  "own": false,
-  "type": "new_content",
-  "importance": 55,
-  "title": {
-   "en": "Adventure HQ added on Adventure HQ: EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
-   "ru": "Adventure HQ добавил на «Adventure HQ»: EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh"
-  },
-  "url": "https://adventurehq.ae/",
-  "key": "https://adventurehq.ae/EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
-  "items": [
-   "EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh"
-  ]
- },
- {
-  "id": "3a9489458cac",
-  "ts": "2026-12-01T15:20:30.052Z",
-  "competitor": "adventurehq",
-  "name": "Adventure HQ",
-  "own": false,
-  "type": "price_change",
-  "importance": 100,
-  "title": {
-   "en": "Adventure HQ cut ticket prices: Current price AED 399 → 319.20",
-   "ru": "Adventure HQ снизил цены на билеты: Current price 399 → 319.20 AED"
-  },
-  "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-  "key": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents[{\"label\":\"Current price\",\"from\":399,\"to\":319.2}]",
-  "changes": [
-   {
-    "label": "Current price",
-    "from": 399,
-    "to": 319.2
-   }
-  ],
-  "where": "Shop Family Tents in Dubai &amp; UAE"
  },
  {
   "id": "8304f1e4a9ee",
@@ -1429,24 +1369,6 @@
   },
   "url": "https://gogovillage.ae/category/events",
   "key": "https://gogovillage.ae/category/events"
- },
- {
-  "id": "a05bee76d8e8",
-  "ts": "2026-12-01T14:10:03.937Z",
-  "competitor": "adventurehq",
-  "name": "Adventure HQ",
-  "own": false,
-  "type": "new_content",
-  "importance": 55,
-  "title": {
-   "en": "Adventure HQ added on Adventure HQ: GIANT Talon 4/29 Mountain Bike",
-   "ru": "Adventure HQ добавил на «Adventure HQ»: GIANT Talon 4/29 Mountain Bike"
-  },
-  "url": "https://adventurehq.ae/",
-  "key": "https://adventurehq.ae/GIANT Talon 4/29 Mountain Bike",
-  "items": [
-   "GIANT Talon 4/29 Mountain Bike"
-  ]
  },
  {
   "id": "99e7d0179e95",

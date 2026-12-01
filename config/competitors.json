@@ -264,7 +264,7 @@
       ],
       "site": "https://adventurehq.ae",
       "pages": [
-        "https://adventurehq.ae"
+        "https://adventurehq.ae/pages/adventurezone"
       ],
       "social": {
         "instagram": "https://www.instagram.com/adventurehq/",
@@ -274,7 +274,8 @@
       },
       "news": "\"Adventure HQ\" UAE",
       "distinct": true,
-      "country": "UAE"
+      "country": "UAE",
+      "noCrawl": true
     },
     {
       "id": "activate",
@@ -519,8 +520,8 @@
       "id": "wahooo",
       "name": "Wahooo!",
       "category": {
-        "en": "Indoor/outdoor waterpark (Majid Al Futtaim)",
-        "ru": "Аквапарк (Majid Al Futtaim)"
+        "en": "Indoor/outdoor waterpark (status unclear, site offline)",
+        "ru": "Аквапарк (сайт не работает, возможно закрыт)"
       },
       "locations": [
         "City Centre Bahrain"
@@ -528,10 +529,7 @@
       "country": "Bahrain",
       "social": {},
       "news": "Wahooo Bahrain",
-      "site": "https://wahooo.com",
-      "pages": [
-        "https://wahooo.com"
-      ],
+      "pages": [],
       "operator": "Majid Al Futtaim",
       "match": [
         "Wahooo"

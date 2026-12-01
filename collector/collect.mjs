@@ -82,7 +82,9 @@ async function loadWithBrowser(url, opts = {}) {
           .map(i => ({ src: i.currentSrc || i.src, alt: (i.alt || '').trim().slice(0, 120), w: i.naturalWidth })),
       };
     });
-    if (opts.shot) {
+    // No picture of a captcha, a block page or a page that has not painted yet.
+    const badShot = (data.text || '').trim().length < 150 || /(captcha|verify you are human|are you a robot|access denied|just a moment|checking your browser|attention required)/i.test(data.title + ' ' + (data.text || '').slice(0, 600));
+    if (opts.shot && !badShot) {
       await page.evaluate(() => window.scrollTo(0, 0)).catch(() => {});
       await page.waitForTimeout(600);
       await fs.mkdir(path.dirname(opts.shot), { recursive: true });
@@ -443,7 +445,10 @@ async function main() {
       const home = await load(comp.site, { shot: shotAge > 20 * 3600e3 ? shotFile : null });
       status.reachable = !!home.ok;
       if (home.ok) {
-        const { picked, allPaths } = pickSubpages(home, home.finalUrl || comp.site);
+        const sub = pickSubpages(home, home.finalUrl || comp.site);
+        const allPaths = sub.allPaths;
+        // shops with a kids zone: watch only the pages we list, not the whole catalogue
+        const picked = comp.noCrawl ? [] : sub.picked;
         cur.allPaths = allPaths;
         cur.social = extractSocial(home.html);
         cur.owner = extractCopyright(home.text);
@@ -472,7 +477,7 @@ async function main() {
           if (!d.ok && prev.pages?.[t.url]?.ok) cur.pages[t.url] = prev.pages[t.url];
         }
         status.pagesWatched = Object.keys(cur.pages).length;
-        cur.sitemap = await readSitemap(home.finalUrl || comp.site) || prev.sitemap || null;
+        cur.sitemap = comp.noCrawl ? null : (await readSitemap(home.finalUrl || comp.site) || prev.sitemap || null);
         if (prev.sitemap) fresh.push(...diffSitemap(comp, prev.sitemap, cur.sitemap));
         status.sitemapPages = cur.sitemap ? Object.keys(cur.sitemap).length : 0;
         if (prev.checkedAt) fresh.push(...diffPages(comp, prev, cur));
