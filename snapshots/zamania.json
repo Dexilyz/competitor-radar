@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://zamania.ae/": {
    "ok": true,
@@ -7,6 +7,7 @@
    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
    "description": "Indoor adventure at Ibn Battuta Mall, Dubai: Ninja Warrior course, climbing walls, trampolines and a toddler zone. Tickets from AED 85. Book online.",
    "prices": {},
+   "offers": {},
    "headings": [
     "FIRST INDOOR ADVENTURE AND SPORTAINMENT PARK IN DUBAI",
     "FIRST SPORTAINMENT PARK IN DUBAI",
@@ -34,6 +35,7 @@
    "title": "Ninja Course, Climbing Walls & Trampolines Dubai | Zamania",
    "description": "Explore Zamania's indoor sportainment park in Dubai. Ninja Warrior course, climbing walls, trampolines & more. Built for kids 7+ and teens. Book now!",
    "prices": {},
+   "offers": {},
    "headings": [
     "",
     "BOOK RIGHT NOW!"
@@ -88,6 +90,9 @@
      ]
     }
    },
+   "offers": {
+    "unlimited party ideas": "UNLIMITED PARTY IDEAS"
+   },
    "headings": [
     "ALL-IN-ONE BIRTHDAY PARTY PACKAGES",
     "CHOOSE AN AGE GROUP",
@@ -100,7 +105,6 @@
     "EDUCATION & WORKSHOPS",
     "PROFESSIONAL ANIMATORS",
     "SHOWS",
-    "",
     "BE THE FIRST TO KNOW",
     "WHAT GUESTS SAY ABOUT THE PARK",
     "BOOK RIGHT NOW!"
@@ -120,5 +124,71 @@
   "https://zamania.ae/restaurant",
   "https://zamania.ae/workshops"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://zamania.ae/",
+ "images": [
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/07/photo.png",
+   "alt": "",
+   "w": 1920
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/11/1_screen_Zantaro@4x.png",
+   "alt": "Zantaro",
+   "w": 906
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_main_form.png",
+   "alt": "",
+   "w": 1920
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_photos.png",
+   "alt": "",
+   "w": 1921
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_main-frame.png",
+   "alt": "",
+   "w": 1920
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_spiderman.png",
+   "alt": "",
+   "w": 791
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_brand_pattern_full-scaled.png",
+   "alt": "",
+   "w": 2560
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_main-frame.png",
+   "alt": "",
+   "w": 1922
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/5_screen_book_frame.png.png",
+   "alt": "",
+   "w": 635
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/6_screen_main-frame.png",
+   "alt": "",
+   "w": 1924
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/7_screen_main-frame.png",
+   "alt": "",
+   "w": 1921
+  },
+  {
+   "src": "https://zamania.ae/wp-content/uploads/2026/04/7_screen_branded-pattern_full-scaled.png",
+   "alt": "",
+   "w": 2560
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
+ "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png"
 }

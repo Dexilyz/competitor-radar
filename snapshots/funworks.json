@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -58,6 +58,9 @@
      ]
     }
    },
+   "offers": {
+    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
+   },
    "headings": [
     "Redemption & Novelty games",
     "Best Sellers",
@@ -81,6 +84,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Attractions",
     "Ride, Play, & Win!",
@@ -110,6 +114,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Air Park",
     "Explore",
@@ -125,6 +130,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Pay Less, Play more",
     "Active Promotions",
@@ -149,6 +155,9 @@
       99
      ]
     }
+   },
+   "offers": {
+    "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
    },
    "headings": [
     "Celebrate birthday Party with us",
@@ -175,6 +184,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Redemption & Novelty games",
     "Explore",
@@ -190,6 +200,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Video Games",
     "Explore",
@@ -205,8 +216,54 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Kiddie Rides",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/attractions/play-area": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/play-area",
+   "title": "Application error: a client-side exception has occurred",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Application error: a client-side exception has occurred (see the browser console for more information).",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/attractions/big-rides": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/big-rides",
+   "title": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Big Rides",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/attractions/balls-and-walls": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/balls-and-walls",
+   "title": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Balls & Walls",
     "Explore",
     "Play",
     "Help",
@@ -240,5 +297,51 @@
   "https://funworks.ae/en-ae/promotions",
   "https://funworks.ae/en-ae/storelocator"
  ],
- "owner": "Landmark Leisure LLC"
+ "owner": "Landmark Leisure LLC",
+ "home": "https://funworks.ae/en-ae",
+ "images": [
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_fw_web-banner_shukran_sept-2026_en_pwPWMYUi23.jpg?tr=h-600%2Cw-1600",
+   "alt": "",
+   "w": 1600
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_fw_mob-banner_shukran_sept-2026_en_PMRsx8rAE.jpg?tr=h-800%2Cw-800%3Aq-10%2Cbl-6",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_web_banners_nov-2026_en_V_n9zSVdo.jpg?tr=h-600%2Cw-1600",
+   "alt": "",
+   "w": 1600
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_mob_banners_nov-2026_en__3__2jLCTJEyT.jpg?tr=h-800%2Cw-800%3Aq-10%2Cbl-6",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_web_banners_nov-2026_en_V_n9zSVdo.jpg?tr=h-600%2Cw-1600%3Aq-10%2Cbl-6",
+   "alt": "",
+   "w": 1600
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_fw_web-banner_shukran_sept-2026_en_pwPWMYUi23.jpg?tr=h-600%2Cw-1600%3Aq-10%2Cbl-6",
+   "alt": "",
+   "w": 1600
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300%3Aq-20%2Cbl-6",
+   "alt": "Play Membership - Renewal",
+   "w": 586
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/birthday-image_QIKUk2r-U.webp?tr=w-800,fo-auto",
+   "alt": "",
+   "w": 800
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://funworks.ae/img/base/logo-fw-en.png",
+ "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png"
 }

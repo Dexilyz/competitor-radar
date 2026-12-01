@@ -43,8 +43,8 @@
    "pages": [
     "https://dubai.kidzania.com/en-ae"
    ],
-   "fromPrice": 100,
-   "fromPriceNote": "kids 2-16 (Gulf News, Jun 2026)",
+   "fromPrice": 195,
+   "fromPriceNote": "Economy ticket, kids 4-16 (2026)",
    "social": {
     "instagram": "https://www.instagram.com/kidzaniaAE",
     "facebook": "https://www.facebook.com/KidZaniaAE/",
@@ -74,7 +74,9 @@
    "social": {},
    "news": "\"Magic Planet\" UAE",
    "distinct": true,
-   "country": "UAE, Bahrain"
+   "country": "UAE, Bahrain",
+   "fromPrice": 35,
+   "fromPriceNote": "Soft play 1 hour, Bahrain BHD 3.6"
   },
   {
    "id": "explorers",
@@ -378,7 +380,9 @@
    "social": {},
    "news": "\"House of Hype\" Dubai",
    "distinct": true,
-   "country": "UAE"
+   "country": "UAE",
+   "fromPrice": 149,
+   "fromPriceNote": "Electric Carnival ticket (summer 2026)"
   },
   {
    "id": "sparkys",
@@ -412,7 +416,9 @@
    ],
    "social": {},
    "news": "\"Cheeky Monkeys\" UAE",
-   "country": "UAE"
+   "country": "UAE",
+   "fromPrice": 70,
+   "fromPriceNote": "Arabian Ranches (Kidzapp)"
   },
   {
    "id": "funworks",
@@ -616,6 +622,246 @@
    "match": [
     "Yellow Submarine"
    ]
+  },
+  {
+   "id": "locobear",
+   "name": "Loco Bear",
+   "category": {
+    "en": "Soft play and kids arcade",
+    "ru": "Мягкая игровая и детская аркада"
+   },
+   "locations": [
+    "Al Quoz, Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Loco Bear\" Dubai",
+   "distinct": true,
+   "site": "https://locobear.ae",
+   "pages": [
+    "https://locobear.ae"
+   ],
+   "fromPrice": 99,
+   "fromPriceNote": "60 min soft play (site, Jan 2026)"
+  },
+  {
+   "id": "kidszone",
+   "name": "Kids Zone",
+   "category": {
+    "en": "Indoor playground near Dubai Mall",
+    "ru": "Крытая игровая у Dubai Mall"
+   },
+   "locations": [
+    "Downtown Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Kids Zone\" Dubai",
+   "distinct": false,
+   "site": "https://www.kidszone.ae",
+   "pages": [
+    "https://www.kidszone.ae"
+   ],
+   "fromPrice": 100,
+   "fromPriceNote": "per hour, 3 zones (site)"
+  },
+  {
+   "id": "kidshq",
+   "name": "Kids HQ",
+   "category": {
+    "en": "Indoor play and parties",
+    "ru": "Крытая игровая и праздники"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Kids HQ\" Dubai",
+   "distinct": true,
+   "site": "https://kidshq.ae",
+   "pages": [
+    "https://kidshq.ae"
+   ]
+  },
+  {
+   "id": "thehood",
+   "name": "The Hood",
+   "category": {
+    "en": "Supervised indoor play",
+    "ru": "Игровая с присмотром"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"The Hood\" Dubai kids",
+   "distinct": false,
+   "site": "https://thehood.ae",
+   "pages": [
+    "https://thehood.ae"
+   ]
+  },
+  {
+   "id": "abracadabra",
+   "name": "Abracadabra",
+   "category": {
+    "en": "Soft play park",
+    "ru": "Мягкий игровой парк"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "Abracadabra Dubai play",
+   "distinct": true,
+   "site": "https://www.abracadabra.ae",
+   "pages": [
+    "https://www.abracadabra.ae"
+   ],
+   "fromPrice": 199,
+   "fromPriceNote": "2-hour pass (Time Out, 2026)"
+  },
+  {
+   "id": "orangewheels",
+   "name": "Orange Wheels",
+   "category": {
+    "en": "Creative play and edutainment",
+    "ru": "Творческая игровая"
+   },
+   "locations": [
+    "Town Centre Jumeirah, Dubai",
+    "Al Wahda Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Orange Wheels\" Dubai OR \"Orange Wheels\" Abu Dhabi",
+   "distinct": true,
+   "match": [
+    "Orange Wheels"
+   ]
+  },
+  {
+   "id": "madcap",
+   "name": "Madcap",
+   "category": {
+    "en": "Active play park",
+    "ru": "Активный игровой парк"
+   },
+   "locations": [
+    "Yas Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "Madcap \"Yas Mall\" OR Madcap \"Abu Dhabi\"",
+   "distinct": true,
+   "fromPrice": 68,
+   "fromPriceNote": "90-min play pass (listing, 2026)",
+   "match": [
+    "Madcap"
+   ]
+  },
+  {
+   "id": "popinandplay",
+   "name": "Pop In and Play",
+   "category": {
+    "en": "Mall play areas",
+    "ru": "Игровые в торговых центрах"
+   },
+   "locations": [
+    "Abu Dhabi malls"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Pop In and Play\"",
+   "distinct": true,
+   "site": "https://popinandplay.com",
+   "pages": [
+    "https://popinandplay.com"
+   ],
+   "fromPrice": 69,
+   "fromPriceNote": "first hour (site)"
+  },
+  {
+   "id": "snowad",
+   "name": "Snow Abu Dhabi",
+   "category": {
+    "en": "Indoor snow park",
+    "ru": "Крытый снежный парк"
+   },
+   "locations": [
+    "Reem Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Snow Abu Dhabi\"",
+   "distinct": true,
+   "fromPrice": 165,
+   "fromPriceNote": "kids Snow Park pass (2025 guide)",
+   "operator": "Majid Al Futtaim"
+  },
+  {
+   "id": "theblast",
+   "name": "The Blast",
+   "category": {
+    "en": "Trampoline, maze and toddler park",
+    "ru": "Батуты, лабиринт и малышам"
+   },
+   "locations": [
+    "City Centre Bahrain, Seef"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "\"The Blast\" Bahrain",
+   "distinct": false,
+   "site": "https://theblastbh.com",
+   "pages": [
+    "https://theblastbh.com"
+   ],
+   "fromPrice": 64,
+   "fromPriceNote": "BHD 6.6 for 30 min",
+   "match": [
+    "The Blast"
+   ]
+  },
+  {
+   "id": "madpark",
+   "name": "Madpark",
+   "category": {
+    "en": "Kids adventure park",
+    "ru": "Детский парк приключений"
+   },
+   "locations": [
+    "Al Aali Mall, Seef"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "Madpark Bahrain",
+   "distinct": true,
+   "fromPrice": 96,
+   "fromPriceNote": "BHD 9.9 per kid (Time Out Bahrain)"
+  },
+  {
+   "id": "play360",
+   "name": "360 Play",
+   "category": {
+    "en": "Indoor play centre",
+    "ru": "Крытый игровой центр"
+   },
+   "locations": [
+    "The Avenues, Bahrain"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "\"360 Play\" Bahrain",
+   "distinct": true,
+   "fromPrice": 54,
+   "fromPriceNote": "BHD 5.5 (listing ended Jun 2026)",
+   "match": [
+    "360 Play"
+   ]
   }
  ],
  "own": [
@@ -645,7 +891,13 @@
     "Leo and Loona",
     "Leo&Loona"
    ],
-   "country": "UAE, Bahrain"
+   "country": "UAE, Bahrain",
+   "extraPrices": [
+    {
+     "label": "Bahrain, 2 hours (BHD 14)",
+     "price": 136
+    }
+   ]
   },
   {
    "id": "zamania",

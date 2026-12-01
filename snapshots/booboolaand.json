@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://www.booboolaand.com/": {
    "ok": true,
@@ -7,6 +7,7 @@
    "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
    "description": "Boo Boo Laand is designed with families in mind, offering a safe and secure environment for children to play and explore.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Welcome to our magical world of laughter and play!",
     "Luxury Indoor Play Area for kids in Dubai",
@@ -22,6 +23,7 @@
    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
    "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Explore Boo Boo Laand!",
     "Explore Our Zones",
@@ -64,6 +66,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Explore Boo Boo Laand!",
     "Ticket Prices",
@@ -78,16 +81,9 @@
    "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
    "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Birthdays at Boo Boo Laand",
-    "Your Perfect Party Starts Here",
-    "Celebrate with Favorite Characters",
-    "Live Shows to make memories",
-    "Party Packages Options",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
     "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
     "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
     "Frequently asked questions"
@@ -129,6 +125,9 @@
       1.4
      ]
     }
+   },
+   "offers": {
+    "get your multivisit pass today and treat your little ones to unlimited adventures at dubai": "Get your Multi-Visit Pass today and treat your little ones to unlimited adventures at Dubai's most enchanting play haven."
    },
    "headings": [
     "Because One Visit Is Never Enough !",
@@ -215,6 +214,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Book Your Adventure Today!",
     "Book Your Tickets Today!",
@@ -235,6 +235,7 @@
    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
    "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Explore Boo Boo Laand!",
     "Explore Our Zones",
@@ -252,6 +253,7 @@
    "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
    "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Birthdays at Boo Boo Laand",
     "Your Perfect Party Starts Here",
@@ -273,6 +275,7 @@
    "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
    "description": "Boo Boo Laand is designed with families in mind, offering a safe and secure environment for children to play and explore.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Welcome to our magical world of laughter and play!",
     "Luxury Indoor Play Area for kids in Dubai",
@@ -280,6 +283,19 @@
     "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
     "Discover Boo Boo Laand",
     "Plan Your Visit Today!"
+   ]
+  },
+  "https://booboolaand.com/events": {
+   "ok": true,
+   "url": "https://booboolaand.com/events",
+   "title": "Events - BooBoo Laand",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Press & Media for Boo Boo Laand",
+    "Events",
+    "Frequently asked questions"
    ]
   }
  },
@@ -314,5 +330,16 @@
   "https://www.booboolaand.com/school-trips",
   "https://www.booboolaand.com/tickets"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://www.booboolaand.com/",
+ "images": [
+  {
+   "src": "https://www.booboolaand.com/wp-content/uploads/2024/07/shape-bg-2-1357x1536.png",
+   "alt": "",
+   "w": 1280
+  }
+ ],
+ "ogImage": "https://www.booboolaand.com/wp-content/uploads/2026/01/kids-play-area.jpeg",
+ "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
+ "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png"
 }

@@ -13,7 +13,7 @@ const SNAP = path.join(ROOT, 'snapshots');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const NOW = new Date().toISOString();
 const MAX_EVENTS = 1500;
-const MAX_SUBPAGES = 8;
+const MAX_SUBPAGES = 12;
 const NEWS_FIRST_RUN_DAYS = 60;
 
 const SUBPAGE_RE = /(price|pricing|ticket|book|package|pass|offer|promo|deal|membership|location|branch|park|venue|attraction|ride|zone|birthday|party|news|blog|event|opening|camp|whats-on|what-s-on)/i;
@@ -50,13 +50,14 @@ function getBrowser() {
   return browserP;
 }
 
-async function loadWithBrowser(url) {
+async function loadWithBrowser(url, opts = {}) {
   const b = await getBrowser();
   if (!b) return null;
-  const ctx = await b.newContext({ userAgent: UA, locale: 'en-US', viewport: { width: 1366, height: 900 } });
+  const ctx = await b.newContext({ userAgent: UA, locale: 'en-US', viewport: { width: 1280, height: 800 } });
   const page = await ctx.newPage();
   try {
     const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await page.addStyleTag({ content: '*{animation-duration:0s!important;transition:none!important}' }).catch(() => {});
     await page.waitForTimeout(2500);
     // Scroll once so lazy blocks render.
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
@@ -70,8 +71,20 @@ async function loadWithBrowser(url) {
         html: document.documentElement.outerHTML,
         headings: q('h1,h2,h3').map(h => h.innerText).filter(Boolean),
         links: q('a[href]').map(a => ({ href: a.href, text: a.innerText })),
+        ogImage: document.querySelector('meta[property="og:image"]')?.content || '',
+        icon: (document.querySelector('link[rel="apple-touch-icon"]') || document.querySelector('link[rel~="icon"]'))?.href || '',
+        logo: (q('header img, img').find(i => /logo/i.test((i.src || '') + ' ' + (i.alt || '') + ' ' + (i.className || '') + ' ' + (i.parentElement?.className || '')))?.currentSrc) || '',
+        images: q('img').filter(i => i.naturalWidth >= 500 && i.naturalHeight >= 250 && /^https?:/.test(i.currentSrc || i.src) && !/logo|icon|sprite|pixel/i.test(i.currentSrc || i.src))
+          .map(i => ({ src: i.currentSrc || i.src, alt: (i.alt || '').trim().slice(0, 120), w: i.naturalWidth })),
       };
     });
+    if (opts.shot) {
+      await page.evaluate(() => window.scrollTo(0, 0)).catch(() => {});
+      await page.waitForTimeout(600);
+      await fs.mkdir(path.dirname(opts.shot), { recursive: true });
+      await page.screenshot({ path: opts.shot, type: 'jpeg', quality: 55 }).catch(e => console.warn('  shot failed', e.message));
+      data.shotTaken = true;
+    }
     return { ok: true, status: resp ? resp.status() : 0, finalUrl: page.url(), ...data };
   } finally {
     await ctx.close();
@@ -97,9 +110,9 @@ async function loadWithFetch(url) {
   };
 }
 
-async function load(url) {
+async function load(url, opts) {
   try {
-    const r = await loadWithBrowser(url);
+    const r = await loadWithBrowser(url, opts);
     if (r && r.text && r.text.length > 200) return r;
   } catch (e) {
     console.warn('  browser failed', url, e.message.split('\n')[0]);
@@ -127,6 +140,18 @@ function extractPrices(text) {
     const key = norm(label);
     if (!key || out[key]) continue;
     out[key] = { label, prices: [...new Set(found)].slice(0, 4) };
+  }
+  return out;
+}
+
+const OFFER_RE = /(\d{1,2}\s?% off|% discount|buy one get one|bogo|1\s?\+\s?1|free entry|kids go free|special offer|limited time|promo code|flash sale|happy hour|annual pass|season pass|summer pass|unlimited)/i;
+function extractOffers(text) {
+  const out = {};
+  for (const line of text.split('\n').map(clean)) {
+    if (line.length < 8 || line.length > 220 || !OFFER_RE.test(line)) continue;
+    const k = norm(line);
+    if (k && !out[k]) out[k] = line;
+    if (Object.keys(out).length >= 25) break;
   }
   return out;
 }
@@ -180,12 +205,16 @@ const fmt = n => (Number.isInteger(n) ? String(n) : n.toFixed(2));
 const pageName = p => clean(p.title || '').split(/[|\-–]/)[0].trim() || new URL(p.url).pathname;
 
 function diffPages(comp, prev, cur) {
+  const seenTitles = new Set();
   const events = [];
   for (const [url, page] of Object.entries(cur.pages)) {
     const old = prev.pages?.[url];
     if (!page.ok) continue;
     if (!old) {
-      if (prev.pages && Object.keys(prev.pages).length) {
+      const known = new Set((prev.allPaths || []).map(u => u.replace(/^http:/, "https:")));
+      const ttl = pageName(page);
+      if (known.size && !known.has(url) && !/error|not found|404/i.test(ttl) && !seenTitles.has(ttl)) {
+        seenTitles.add(ttl);
         events.push(ev(comp, 'new_page', 60,
           `${comp.name} added a new page: ${pageName(page)}`,
           `${comp.name} добавил новую страницу: ${pageName(page)}`, { url, key: url }));
@@ -226,6 +255,17 @@ function diffPages(comp, prev, cur) {
         `${comp.name} убрал цену: ${first.label}${removed.length > 1 ? ` (ещё ${removed.length - 1})` : ''}`,
         { url, key: url + 'rm' + removed.join(), items: removed.map(k => old.prices[k]), where }));
     }
+    // Promotions
+    if (old.offers) {
+      const nOff = Object.keys(page.offers || {}).filter(k => !old.offers[k]);
+      if (nOff.length && nOff.length <= 8) {
+        const first = page.offers[nOff[0]];
+        events.push(ev(comp, 'promo', 75,
+          `${comp.name} started a promotion: ${first}`,
+          `${comp.name} запустил акцию: ${first}`,
+          { url, key: url + 'promo' + nOff.join(), items: nOff.map(k => page.offers[k]), where }));
+      }
+    }
     // Headings = new attractions, zones, promos
     const oldH = new Set(old.headings.map(norm));
     const JUNK = /^(leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us)$/i;
@@ -239,6 +279,18 @@ function diffPages(comp, prev, cur) {
         `${comp.name} added on ${where}: ${newH.slice(0, 3).join(', ')}`,
         `${comp.name} добавил на «${where}»: ${newH.slice(0, 3).join(', ')}`,
         { url, key: url + newH.join(), items: newH }));
+    }
+  }
+  // New banners / photos on the home page
+  if (prev.images?.length && cur.images?.length) {
+    const before = new Set(prev.images.map(i => i.src.split('?')[0]));
+    const nImg = cur.images.filter(i => !before.has(i.src.split('?')[0]));
+    if (nImg.length && nImg.length <= 4) {
+      const alt = nImg.find(i => i.alt)?.alt;
+      events.push(ev(comp, 'new_banner', 45,
+        `${comp.name} put up a new banner${alt ? ': ' + alt : ''}`,
+        `${comp.name} повесил новый баннер${alt ? ': ' + alt : ''}`,
+        { url: cur.home, key: 'img' + nImg.map(i => i.src).join(), image: nImg[0].src }));
     }
   }
   // New site sections (new park / location pages show up as new links)
@@ -260,7 +312,7 @@ function decode(s) {
   return (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 }
 async function fetchNews(query) {
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query + ' when:60d')}&hl=en-AE&gl=AE&ceid=AE:en`;
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query + ' when:1y')}&hl=en-AE&gl=AE&ceid=AE:en`;
   const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
   const xml = await r.text();
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
@@ -307,21 +359,29 @@ async function main() {
     const cur = { checkedAt: NOW, pages: {}, social: {}, allPaths: [] };
     const status = { checkedAt: NOW, site: comp.site || null, reachable: null, pagesWatched: 0 };
 
+    const shotFile = path.join(ROOT, 'site', 'shots', comp.id + '.jpg');
+    let shotAge = Infinity;
+    try { shotAge = Date.now() - (await fs.stat(shotFile)).mtimeMs; } catch {}
     if (comp.site) {
-      const home = await load(comp.site);
+      const home = await load(comp.site, { shot: shotAge > 20 * 3600e3 ? shotFile : null });
       status.reachable = !!home.ok;
       if (home.ok) {
         const { picked, allPaths } = pickSubpages(home, home.finalUrl || comp.site);
         cur.allPaths = allPaths;
         cur.social = extractSocial(home.html);
         cur.owner = extractCopyright(home.text);
+        cur.home = home.finalUrl || comp.site;
+        cur.images = (home.images || []).filter((x, i, a) => a.findIndex(y => y.src === x.src) === i).slice(0, 12);
+        cur.ogImage = home.ogImage || prev.ogImage || '';
+        cur.logo = home.logo || prev.logo || '';
+        cur.icon = home.icon || prev.icon || '';
         const targets = [{ url: home.finalUrl || comp.site, data: home }, ...picked.map(p => ({ url: p.url }))];
         for (const extra of comp.pages || []) if (!targets.find(t => t.url.replace(/\/$/, '') === extra.replace(/\/$/, ''))) targets.push({ url: extra });
         for (const t of targets) {
           const d = t.data || await load(t.url);
           cur.pages[t.url] = d.ok ? {
             ok: true, url: t.url, title: clean(d.title), description: clean(d.description),
-            prices: extractPrices(d.text || ''), headings: [...new Set((d.headings || []).map(clean))].slice(0, 120),
+            prices: extractPrices(d.text || ''), offers: extractOffers(d.text || ''), headings: [...new Set((d.headings || []).map(clean))].slice(0, 120),
           } : { ok: false, url: t.url, status: d.status, error: d.error || null };
           // keep the last good copy when a page fails, so a hiccup is not a "change"
           if (!d.ok && prev.pages?.[t.url]?.ok) cur.pages[t.url] = prev.pages[t.url];
@@ -332,6 +392,7 @@ async function main() {
         cur.pages = prev.pages || {};
         cur.allPaths = prev.allPaths || [];
         cur.social = prev.social || {};
+        for (const k of ['images', 'ogImage', 'logo', 'icon', 'home']) cur[k] = prev[k];
       }
     }
 
@@ -339,13 +400,11 @@ async function main() {
     if (comp.news) {
       try {
         const items = await fetchNews(comp.news);
-        const cutoff = Date.now() - NEWS_FIRST_RUN_DAYS * 864e5;
         for (const n of items) {
           const id = sha(n.link);
           if (newsSeen[id]) continue;
           if (!relevant(comp, n)) continue;
           newsSeen[id] = NOW;
-          if (firstNews && new Date(n.date).getTime() < cutoff) continue;
           const [type, imp] = classifyNews(n.title);
           const e = ev(comp, type, imp, n.title, n.title, { url: n.link, key: n.link, source: n.source });
           e.ts = n.date;
@@ -367,6 +426,14 @@ async function main() {
       social: { ...(cur.social || {}), ...(comp.social || {}) },
       pages: Object.values(cur.pages).map(p => ({ url: p.url, title: p.title || '', ok: p.ok })),
       prices: prices.slice(0, 80),
+      offers: [...new Set(Object.values(cur.pages).filter(p => p.ok).flatMap(p => Object.values(p.offers || {})))].slice(0, 20),
+      headings: [...new Set(Object.values(cur.pages).filter(p => p.ok).flatMap(p => p.headings || []))].filter(h => h.length > 3 && h.length < 80).slice(0, 40),
+      images: (cur.images || []).slice(0, 8),
+      ogImage: cur.ogImage || null,
+      logo: cur.logo || null,
+      icon: cur.icon || null,
+      shot: (await fs.stat(shotFile).catch(() => null)) ? `shots/${comp.id}.jpg` : null,
+      shotAt: (await fs.stat(shotFile).catch(() => null))?.mtime?.toISOString() || null,
     };
     console.log('  done', comp.name, status.pagesWatched, 'pages');
   }

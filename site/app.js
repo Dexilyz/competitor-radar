@@ -18,6 +18,10 @@
       ty_price_change: 'Price change', ty_new_offer: 'New price', ty_offer_removed: 'Price removed', ty_new_content: 'New on site',
       ty_new_page: 'New page', ty_new_location: 'New location', ty_redesign: 'Redesign', ty_social: 'Social', ty_news: 'News',
       ty_news_price: 'News: prices', ty_news_opening: 'News: opening', c_UAE: 'United Arab Emirates', c_Bahrain: 'Bahrain',
+      ty_promo: 'Promotion', ty_new_banner: 'New banner', wall: 'Their websites right now', offers: 'Promotions on their site now',
+      on_site: 'What they show on the site', gallery: 'Photos from their site', shot_at: 'screenshot {t}',
+      site_prices: 'Prices found on their websites', site_prices_note: 'Read automatically from each website every 2 hours; click a park to see everything.',
+      no_offers: 'No promotions spotted on the site right now.',
     },
     ru: {
       nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
@@ -37,6 +41,10 @@
       ty_price_change: 'Цены', ty_new_offer: 'Новая цена', ty_offer_removed: 'Цену убрали', ty_new_content: 'Новое на сайте',
       ty_new_page: 'Новая страница', ty_new_location: 'Новое место', ty_redesign: 'Редизайн', ty_social: 'Соцсети', ty_news: 'Новость',
       ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие', c_UAE: 'ОАЭ', c_Bahrain: 'Бахрейн',
+      ty_promo: 'Акция', ty_new_banner: 'Новый баннер', wall: 'Их сайты прямо сейчас', offers: 'Акции на их сайте сейчас',
+      on_site: 'Что сейчас на их сайте', gallery: 'Фото с их сайта', shot_at: 'снимок {t}',
+      site_prices: 'Цены с их сайтов', site_prices_note: 'Робот читает сайты каждые 2 часа; нажми на парк, чтобы увидеть всё.',
+      no_offers: 'Акций на сайте сейчас не видно.',
     },
   };
   const ICONS = {
@@ -53,7 +61,7 @@
     youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3z"/></svg>',
     x: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.2L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>',
   };
-  const TYPE_ICON = { price_change: 'price', new_offer: 'price', offer_removed: 'price', news_price: 'price', new_location: 'pin', news_opening: 'pin', news: 'news', social: 'social' };
+  const TYPE_ICON = { promo: 'price', new_banner: 'page', price_change: 'price', new_offer: 'price', offer_removed: 'price', news_price: 'price', new_location: 'pin', news_opening: 'pin', news: 'news', social: 'social' };
   const PALETTE = ['#ff5a36', '#2a6df4', '#13804a', '#a43ad6', '#d98a00', '#0e8f9a', '#c2185b', '#5d4037', '#3949ab', '#00897b'];
 
   let lang = localStorage.getItem('radar-lang') || 'en';
@@ -66,7 +74,13 @@
   const comp = id => allComps().find(c => c.id === id);
   const color = id => PALETTE[[...id].reduce((a, c) => a + c.charCodeAt(0), 0) % PALETTE.length];
   const initials = n => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
-  const mono = c => `<span class="mono" style="background:${c.own ? '#5b4be0' : color(c.id)}">${esc(initials(c.name))}</span>`;
+  const host = u => { try { return new URL(u).host; } catch { return ''; } };
+  const mono = c => {
+    const logo = c.site ? `<img src="https://www.google.com/s2/favicons?domain=${esc(host(c.site))}&sz=128" alt="" loading="lazy" onerror="this.remove()">` : '';
+    return `<span class="mono${logo ? ' logo' : ''}" style="background:${c.own ? '#5b4be0' : color(c.id)}">${esc(initials(c.name))}${logo}</span>`;
+  };
+  const cover = id => { const p = D.profiles[id] || {}; return p.shot || p.ogImage || p.images?.[0]?.src || ''; };
+  const img = (src, cls = '') => src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
   const evTitle = e => {
     let s = (e.title && (e.title[lang] || e.title.en)) || '';
     if (e.source && s.endsWith(' - ' + e.source)) s = s.slice(0, -(e.source.length + 3));
@@ -99,17 +113,18 @@
     if (e.where) det.push(esc(e.where));
     if (e.source) det.push(esc(e.source));
     return `<div class="item t-${e.type}">
-      <div class="ico">${icon}</div>
+      <div class="ico">${c.site ? mono(c) : icon}</div>
       <div>
         <div class="who"><a href="#c/${esc(c.id)}"><b>${esc(c.name)}</b></a>${e.own ? `<span class="tag own">${t('ours')}</span>` : ''}<span class="tag">${t('ty_' + e.type)}</span><span title="${esc(fullDate(e.ts))}">${ago(e.ts)}</span></div>
         <div class="ttl">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(evTitle(e))}</a>` : esc(evTitle(e))}</div>
         ${det.length ? `<div class="det">${det.join(' — ')}</div>` : ''}
-      </div></div>`;
+      </div>${e.image ? img(e.image, 'thumb') : ''}</div>`;
   }
   const feedHtml = list => `<div class="feed">${list.length ? list.map(itemHtml).join('') : `<div class="empty">${t('nothing')}</div>`}</div>`;
 
+  const priceRows = () => allComps().flatMap(c => [c, ...(c.extraPrices || []).map(x => ({ ...c, fromPrice: x.price, fromPriceNote: x.label, name: c.name + ' ' + x.label.split(',')[0] }))]).filter(c => c.fromPrice);
   function priceBars() {
-    const list = allComps().filter(c => c.fromPrice).sort((a, b) => a.fromPrice - b.fromPrice);
+    const list = priceRows().sort((a, b) => a.fromPrice - b.fromPrice);
     const max = Math.max(...list.map(c => c.fromPrice), 1);
     return list.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between"><a href="#c/${c.id}">${esc(c.name)}</a><b>${c.fromPrice}</b></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('');
   }
@@ -123,12 +138,13 @@
     nonOwn.filter(e => new Date(e.ts) > week).forEach(e => { activity[e.competitor] = (activity[e.competitor] || 0) + 1; });
     const top = Object.entries(activity).sort((a, b) => b[1] - a[1]).slice(0, 6);
     const hero = h ? `
-      <section class="hero">
-        <span class="kicker"><span class="dot"></span>${t('top_story')} · ${esc(t('ty_' + h.type))} · ${ago(h.ts)}</span>
+      <section class="hero ${cover(h.competitor) || h.image ? 'with-img' : ''}">
+        ${img(h.image || cover(h.competitor), 'hero-img')}
+        <div class="hero-txt"><span class="kicker"><span class="dot"></span>${t('top_story')} · ${esc(t('ty_' + h.type))} · ${ago(h.ts)}</span>
         <h1>${esc(evTitle(h))}</h1>
         ${h.changes ? `<div class="changes">${h.changes.slice(0, 6).map(x => `<span class="chg">${esc(x.label)}: ${x.from} → <b>${x.to}</b> AED</span>`).join('')}</div>` : ''}
         <div class="meta"><a href="#c/${esc(h.competitor)}">${esc(h.name)}</a>${h.where ? `<span>${esc(h.where)}</span>` : ''}${h.source ? `<span>${esc(h.source)}</span>` : ''}${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>` : ''}</div>
-      </section>` : `<section class="hero"><span class="kicker"><span class="dot"></span>${t('top_story')}</span><h1>${esc(t('quiet', { n: D.cfg.competitors.length }))}</h1></section>`;
+      </div></section>` : `<section class="hero"><span class="kicker"><span class="dot"></span>${t('top_story')}</span><h1>${esc(t('quiet', { n: D.cfg.competitors.length }))}</h1></section>`;
     return `${hero}
       <section class="stats">
         <div class="stat"><b>${D.cfg.competitors.length}</b><span>${t('s_comp')}</span></div>
@@ -143,7 +159,9 @@
           ${top.length ? `<div class="box"><h3>${t('active')}</h3>${top.map(([id, n]) => `<div class="mini"><a href="#c/${id}">${esc(comp(id)?.name || id)}</a><b>${n}</b></div>`).join('')}</div>` : ''}
           <div class="box"><h3>${t('cheapest')}</h3>${priceBars()}</div>
         </aside>
-      </div>`;
+      </div>
+      <h2 class="sec">${t('wall')} <a href="#competitors">${t('see_all')} →</a></h2>
+      <div class="wall">${D.cfg.competitors.filter(c => cover(c.id)).map(c => `<a class="shot" href="#c/${c.id}">${img(cover(c.id))}<span>${mono(c)}${esc(c.name)}</span></a>`).join('')}</div>`;
   }
 
   function viewFeed() {
@@ -171,7 +189,7 @@
     const week = Date.now() - 7 * 864e5;
     const card = c => {
       const n = D.events.filter(e => e.competitor === c.id && new Date(e.ts) > week).length;
-      return `<a class="card" href="#c/${c.id}"><h3>${mono(c)}${esc(c.name)}</h3><div class="cat">${esc(c.category?.[lang] || '')}</div><div class="cat">${esc((c.locations || []).slice(0, 3).join(' · '))}</div>
+      return `<a class="card" href="#c/${c.id}">${cover(c.id) ? `<div class="cover">${img(cover(c.id))}</div>` : `<div class="cover empty" style="--c:${c.own ? '#5b4be0' : color(c.id)}"><span>${esc(c.name)}</span></div>`}<h3>${mono(c)}${esc(c.name)}</h3><div class="cat">${esc(c.category?.[lang] || '')}</div><div class="cat">${esc((c.locations || []).slice(0, 3).join(' · '))}</div>
         <div class="row">${statusHtml(c)}<span>${n} / 7d</span></div></a>`;
     };
     const groups = {};
@@ -205,20 +223,30 @@
         ${c.fromPrice ? `<div class="fact"><span>${t('from_price')}</span><b>AED ${c.fromPrice}</b><div class="note">${esc(c.fromPriceNote || '')}</div></div>` : ''}
         <div class="fact"><span>${t('pages')}</span>${p.pagesWatched || 0}${p.checkedAt ? `<div class="note">${ago(p.checkedAt)}</div>` : ''}</div>
       </div>
+      ${p.shot ? `<a class="bigshot" href="${esc(c.site)}" target="_blank" rel="noopener">${img(p.shot)}<span>${esc(t('shot_at', { t: p.shotAt ? ago(p.shotAt) : '' }))}</span></a>` : ''}
+      ${c.site ? `<h2 class="sec">${t('offers')}</h2>${(p.offers || []).length ? `<ul class="offers">${p.offers.map(o => `<li>${ICONS.price}<span>${esc(o)}</span></li>`).join('')}</ul>` : `<p class="note">${t('no_offers')}</p>`}` : ''}
+      ${(p.images || []).length ? `<h2 class="sec">${t('gallery')}</h2><div class="gallery">${p.images.map(i => `<a href="${esc(i.src)}" target="_blank" rel="noopener" title="${esc(i.alt)}">${img(i.src)}</a>`).join('')}</div>` : ''}
       <h2 class="sec">${t('history')}</h2>${feedHtml(evs.slice(0, 100))}
+      ${(p.headings || []).length ? `<h2 class="sec">${t('on_site')}</h2><div class="chips">${p.headings.map(h => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
       <h2 class="sec">${t('detected')}</h2>
       ${prices.length ? `<table class="prices"><thead><tr><th>${t('item')}</th><th>${t('page')}</th><th style="text-align:right">${t('price')}</th></tr></thead><tbody>
         ${prices.map(x => `<tr><td>${esc(x.label)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.page)}</a></td><td class="n">${x.prices.join(' / ')}</td></tr>`).join('')}</tbody></table>`
         : `<p class="note">${t('no_prices')}</p>`}`;
   }
 
+  const okPrice = x => x.prices[0] >= 15 && x.prices[0] <= 3000 && x.label && x.label.length < 90;
   function viewPrices() {
-    const rows = allComps().filter(c => c.fromPrice).sort((a, b) => a.fromPrice - b.fromPrice);
+    const rows = priceRows().sort((a, b) => a.fromPrice - b.fromPrice);
     const max = Math.max(...rows.map(c => c.fromPrice));
-    const changes = D.events.filter(e => e.type === 'price_change' || e.type === 'news_price' || e.type === 'new_offer');
+    const changes = D.events.filter(e => ['price_change', 'news_price', 'new_offer', 'promo'].includes(e.type));
     return `<h2 class="sec">${t('compare')}</h2>
       <div class="side"><div class="box">${rows.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><a href="#c/${c.id}">${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</a><span><b>AED ${c.fromPrice}</b> <span class="note">${esc(c.fromPriceNote || '')}</span></span></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('')}</div></div>
       <p class="note">${t('compare_note')}</p>
+      <h2 class="sec">${t('site_prices')}</h2><p class="note">${t('site_prices_note')}</p>
+      <div class="pgrid">${allComps().filter(c => (D.profiles[c.id]?.prices || []).some(okPrice)).map(c => {
+        const list = D.profiles[c.id].prices.filter(okPrice).slice(0, 8);
+        return `<a class="pcard" href="#c/${c.id}"><h3>${mono(c)}${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</h3>${list.map(x => `<div class="pl"><span>${esc(x.label)}</span><b>${x.prices[0]}</b></div>`).join('')}</a>`;
+      }).join('')}</div>
       <h2 class="sec">${t('history')}</h2>${feedHtml(changes.slice(0, 150))}`;
   }
 

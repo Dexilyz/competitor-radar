@@ -1,5 +1,166 @@
 [
  {
+  "id": "29f89c303bfd",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on BOUNCE: JUMPONTHESEOFFERS!",
+   "ru": "Bounce добавил на «BOUNCE»: JUMPONTHESEOFFERS!"
+  },
+  "url": "https://bounce.ae/",
+  "key": "https://bounce.ae/JUMPONTHESEOFFERS!",
+  "items": [
+   "JUMPONTHESEOFFERS!"
+  ]
+ },
+ {
+  "id": "702432f1f961",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: HOW A BOUNCE BIRTHDAY RUNS?, BIRTHDAY PARTY VENUES ACROSS THE UAE",
+   "ru": "Bounce добавил на «Birthday Party Packages»: HOW A BOUNCE BIRTHDAY RUNS?, BIRTHDAY PARTY VENUES ACROSS THE UAE"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesHOW A BOUNCE BIRTHDAY RUNS?,BIRTHDAY PARTY VENUES ACROSS THE UAE",
+  "items": [
+   "HOW A BOUNCE BIRTHDAY RUNS?",
+   "BIRTHDAY PARTY VENUES ACROSS THE UAE"
+  ]
+ },
+ {
+  "id": "1b1198d03ace",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Team Building Activities in the UAE: FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR, LET'S MAKE IT HAPPEN!, WORK HARD, BOUNCE HARDER",
+   "ru": "Bounce добавил на «Team Building Activities in the UAE»: FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR, LET'S MAKE IT HAPPEN!, WORK HARD, BOUNCE HARDER"
+  },
+  "url": "https://bounce.ae/parties-events/team-building",
+  "key": "https://bounce.ae/parties-events/team-buildingFINALLY! A TEAM BUILDING WORTH SHOWING UP FOR,LET'S MAKE IT HAPPEN!,WORK HARD, BOUNCE HARDER",
+  "items": [
+   "FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR",
+   "LET'S MAKE IT HAPPEN!",
+   "WORK HARD, BOUNCE HARDER"
+  ]
+ },
+ {
+  "id": "17672d4becbc",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Adventure Island removed a price: Catering (Pizza + juice) (+1 more)",
+   "ru": "Adventure Island убрал цену: Catering (Pizza + juice) (ещё 1)"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiesrmcatering pizza  juice,adventure island gift choose tshirt or water bottle",
+  "items": [
+   {
+    "label": "Catering (Pizza + juice)",
+    "prices": [
+     149
+    ]
+   },
+   {
+    "label": "Adventure Island gift (Choose T-shirt or Water Bottle)",
+    "prices": [
+     179
+    ]
+   }
+  ],
+  "where": "Birthday Party Venue In Dubai"
+ },
+ {
+  "id": "42cc84189615",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Wall Climbing AED 59",
+   "ru": "Black Bunny: новая цена — Wall Climbing 59 AED"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinewall climbing",
+  "items": [
+   {
+    "label": "Wall Climbing",
+    "prices": [
+     59
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "d08fad453af5",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Recharge (+1 more)",
+   "ru": "Black Bunny убрал цену: Recharge (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermrecharge,price range through 5",
+  "items": [
+   {
+    "label": "Recharge",
+    "prices": [
+     275,
+     4.97
+    ]
+   },
+   {
+    "label": "Price range: through 5",
+    "prices": [
+     275,
+     4.97
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "9446f723acf4",
+  "ts": "2026-12-01T08:06:07.172Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Wall Climbing",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Wall Climbing"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineWall Climbing",
+  "items": [
+   "Wall Climbing"
+  ]
+ },
+ {
   "id": "2694973e1e1b",
   "ts": "2026-12-01T04:06:05.188Z",
   "competitor": "airmaniax",
@@ -205,6 +366,601 @@
   },
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckx0SHRLSThXeFBGRVFZQ19TYmxYSnZIS2REQVlnQmdyR0Z3bUMzTVExemlCYVZUZ2NxVkJNdjJqXzJveWdIVGZFOGlXMmpWSG04di1xOHBIRXlRaGxoOEducUdwaDVlUjRaS1htT0NpUWhheWRNc2xndm9XNGlZRUwwODE0YnFWWHdXUzNqT1VIanpHS3c0ZzNxZ01uSGVkR2p2dWt1T1M1bGJaZUZKVVY2S0htdw?oc=5",
   "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckx0SHRLSThXeFBGRVFZQ19TYmxYSnZIS2REQVlnQmdyR0Z3bUMzTVExemlCYVZUZ2NxVkJNdjJqXzJveWdIVGZFOGlXMmpWSG04di1xOHBIRXlRaGxoOEducUdwaDVlUjRaS1htT0NpUWhheWRNc2xndm9XNGlZRUwwODE0YnFWWHdXUzNqT1VIanpHS3c0ZzNxZ01uSGVkR2p2dWt1T1M1bGJaZUZKVVY2S0htdw?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "2915fd30b971",
+  "ts": "2026-10-14T07:00:00.000Z",
+  "competitor": "madcap",
+  "name": "Madcap",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "'Chaos' Ahmad fakes cramp in madcap Test match-saver - Wisden",
+   "ru": "'Chaos' Ahmad fakes cramp in madcap Test match-saver - Wisden"
+  },
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWo3T2VKWDdrak5RVHJ5SVNyV1daSnA3X1NrWFdpV29BZ2xDOVEyMno5ZGh0VE5EVWRxTFVOY3BLdnBLS2tpUVVQc3VoMEVXOG1ETmZRRlBsU1B2MzNmNGxnaW5XaF9kMURhNVRhMTFIaUhEWFEtekhUSlpUazhGU1UtbHNMT3poQVExRHNmTnc3LVJzb1E?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWo3T2VKWDdrak5RVHJ5SVNyV1daSnA3X1NrWFdpV29BZ2xDOVEyMno5ZGh0VE5EVWRxTFVOY3BLdnBLS2tpUVVQc3VoMEVXOG1ETmZRRlBsU1B2MzNmNGxnaW5XaF9kMURhNVRhMTFIaUhEWFEtekhUSlpUazhGU1UtbHNMT3poQVExRHNmTnc3LVJzb1E?oc=5",
+  "source": "Wisden",
+  "lang": "en"
+ },
+ {
+  "id": "64b52dc33d4f",
+  "ts": "2026-10-09T07:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "House of Hype is getting a Halloween makeover this October - Time Out Dubai",
+   "ru": "House of Hype is getting a Halloween makeover this October - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXllOFFubUZEcDg1bEtZT1VMSm1jOGI3a3hlTlJxTUYxMEJfaEU0MEUyR01Za2xHV1hUU2R6aTZCS1JZNmhZMk5iVkV6a25oa3VUV2tkQVRKVVl3NEtPYVlhS2twUTRZOE5ocVhvYXdaN0ZKNGUySVRRSEktQzVpc2lHekJvVlRJdVRLVHQ0ZW5wdExmTTJB?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXllOFFubUZEcDg1bEtZT1VMSm1jOGI3a3hlTlJxTUYxMEJfaEU0MEUyR01Za2xHV1hUU2R6aTZCS1JZNmhZMk5iVkV6a25oa3VUV2tkQVRKVVl3NEtPYVlhS2twUTRZOE5ocVhvYXdaN0ZKNGUySVRRSEktQzVpc2lHekJvVlRJdVRLVHQ0ZW5wdExmTTJB?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "b3543e707462",
+  "ts": "2026-10-09T07:00:00.000Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Yes, there's snow in Abu Dhabi: What to do at Snow Abu Dhabi and its new autumn camp - Gulf News",
+   "ru": "Yes, there's snow in Abu Dhabi: What to do at Snow Abu Dhabi and its new autumn camp - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUxqbjBGS0FVQkpfQ1J6czNiWWNTZjkzQ25NaDlxZXhPVVVXbDhMSVlNQlFqcFVacHBoUzVxU1l6dDJSUnVmNXZSUnhzLXR4WS1mOHJmdVRHcVJ5dXhRNEpqQTd2c3I4ZG0wS25SbGl3Y05qTTJURDdiOVdDclRFWEtQYnJfVXRaaXpqZ2xjajh3N3o3ZUhDY1F4Y002OS1PdUVQVjlwLW1DWVk2blQyZDdRNDRSbDRjUFdfZTdDU2RDZ9IB0gFBVV95cUxNTFhUek9kYkdXaTlNSUxwRTY4aVNfWjVHUURhQWRObF9zX0w4ZVJSUzExbGxaSFl0azdLZUluOGxaVlc2SWt4S0NsSTNtRU5aLVI3VUZ3czg0bnRVcVg3UHRVV00zTUF1NjVlZ1BUV193a1J6b3JSNTlseG9YckpOSnZCYU9aaWtHV05PRmJncVg0anNZQ1FwclNSMDRDQWR4S295V3UzWVgxYTRKWk9hdXloRUlTcjVMcWE3UDFrYV9GZDZnNTBkZGI4QU84TnFPakE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONUxqbjBGS0FVQkpfQ1J6czNiWWNTZjkzQ25NaDlxZXhPVVVXbDhMSVlNQlFqcFVacHBoUzVxU1l6dDJSUnVmNXZSUnhzLXR4WS1mOHJmdVRHcVJ5dXhRNEpqQTd2c3I4ZG0wS25SbGl3Y05qTTJURDdiOVdDclRFWEtQYnJfVXRaaXpqZ2xjajh3N3o3ZUhDY1F4Y002OS1PdUVQVjlwLW1DWVk2blQyZDdRNDRSbDRjUFdfZTdDU2RDZ9IB0gFBVV95cUxNTFhUek9kYkdXaTlNSUxwRTY4aVNfWjVHUURhQWRObF9zX0w4ZVJSUzExbGxaSFl0azdLZUluOGxaVlc2SWt4S0NsSTNtRU5aLVI3VUZ3czg0bnRVcVg3UHRVV00zTUF1NjVlZ1BUV193a1J6b3JSNTlseG9YckpOSnZCYU9aaWtHV05PRmJncVg0anNZQ1FwclNSMDRDQWR4S295V3UzWVgxYTRKWk9hdXloRUlTcjVMcWE3UDFrYV9GZDZnNTBkZGI4QU84TnFPakE?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "b5c3883bc0bb",
+  "ts": "2026-10-07T07:00:00.000Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "6 seriously fun birthday party themes to try at OliOli® Dubai - Time Out Dubai",
+   "ru": "6 seriously fun birthday party themes to try at OliOli® Dubai - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZHY21OUkNtV29pQXBjNEZIV1lCTjMyM0w0ejhEbG1Nb2U1UEZHSUdyekM2QU5OZk1DUXF0a1lRakhJLXV6QThReW15bXNWV3hnVTQtMjhWUWlJUmRzQnUtNmd4NU5GMW1sQnRBTkxCc2h3YUhsbjh4SW8zcUhONnRJdTFvODZvWDFwY3JHamxvcUlrSnRNOGVB?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZHY21OUkNtV29pQXBjNEZIV1lCTjMyM0w0ejhEbG1Nb2U1UEZHSUdyekM2QU5OZk1DUXF0a1lRakhJLXV6QThReW15bXNWV3hnVTQtMjhWUWlJUmRzQnUtNmd4NU5GMW1sQnRBTkxCc2h3YUhsbjh4SW8zcUhONnRJdTFvODZvWDFwY3JHamxvcUlrSnRNOGVB?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "be50ab553e29",
+  "ts": "2026-10-01T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand Is Coming To This Popular Destination In Riyadh With 60 Attractions! - Curly Tales",
+   "ru": "Boo Boo Laand Is Coming To This Popular Destination In Riyadh With 60 Attractions! - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcU9jRlh4ai1BN1pLdjRXeTR4YmhxeWNjdGViN2FBQmdqamstdGdxZkpPT2dkUjExTWpWaER6cUQyWmRGc0x4TnB3TGwzTm1BOVJLdDEwd2lKUER0TjYxWFVlUVFVMjBtTVBrWnR6S0gxUVFWY3lNa2Z6QnpYTFJuUVhiZlJPS24yaU9aR0x4MHZUTE9vU3RWUGlMYnl3Nm1Nb0lBeGl5dU1XTE1ZY2R4NXJLUDc1X09wOEZtby1SQjRMWjZTenVEd9IBzgFBVV95cUxQMmVFV3NaR0o1MWFIM3ZYZjMyeWhhWmxzS0V3cEJ4OHE1OFRlVE5vS0hsUUJQOVhCN1ZGR3ZPb1g4alpTZmlvdzdEMHJKV3otV2RoRGkxMHFlcko4WDhpOHRBaHVqbUhySmtlN3RZbWNaS2w0ZEEwXzB6S2RTZHBveURkOGlUMG5JSTI0QjZCbmNHS2h3d2dYRWFjblRiN3B5RDd2WkFfWUo4dy1OdDVRay0xcUxlaFVMU3dZWXZlNUVVZGtLLTdGY2s5bHgzQQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcU9jRlh4ai1BN1pLdjRXeTR4YmhxeWNjdGViN2FBQmdqamstdGdxZkpPT2dkUjExTWpWaER6cUQyWmRGc0x4TnB3TGwzTm1BOVJLdDEwd2lKUER0TjYxWFVlUVFVMjBtTVBrWnR6S0gxUVFWY3lNa2Z6QnpYTFJuUVhiZlJPS24yaU9aR0x4MHZUTE9vU3RWUGlMYnl3Nm1Nb0lBeGl5dU1XTE1ZY2R4NXJLUDc1X09wOEZtby1SQjRMWjZTenVEd9IBzgFBVV95cUxQMmVFV3NaR0o1MWFIM3ZYZjMyeWhhWmxzS0V3cEJ4OHE1OFRlVE5vS0hsUUJQOVhCN1ZGR3ZPb1g4alpTZmlvdzdEMHJKV3otV2RoRGkxMHFlcko4WDhpOHRBaHVqbUhySmtlN3RZbWNaS2w0ZEEwXzB6S2RTZHBveURkOGlUMG5JSTI0QjZCbmNHS2h3d2dYRWFjblRiN3B5RDd2WkFfWUo4dy1OdDVRay0xcUxlaFVMU3dZWXZlNUVVZGtLLTdGY2s5bHgzQQ?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
+  "id": "6f41d194ba91",
+  "ts": "2026-09-30T07:00:00.000Z",
+  "competitor": "madcap",
+  "name": "Madcap",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Nayyi Navelli trailer out! Yami Gautam brings a madcap family and a whole lot of dhamaal; Watch - Urban Asian",
+   "ru": "Nayyi Navelli trailer out! Yami Gautam brings a madcap family and a whole lot of dhamaal; Watch - Urban Asian"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHNTQ1YtSnJMRmdwb3Jielh3XzBRZ2FmQmYwZi05TVlSOUZJcEFCMDQtV2wzT01JTzFlSlZiSThQaFNlY1ppU09Kb29UakNMQVNpUUs4SldoYVJONFJkbzRKc05PSzdKand2ZF9pQXhTUnItbU1nNkJZS2p3bENvWk9BeGxaOExabTVmalNUcXR4dFc3LW9rR1FXTVpCYUpOMEhnOUxreXpSOHN6U29uWkFONGhyMVYxaGZUVHZheWZGbjFqVVBSSmlkb0wtaDY0QlNFSmJNVGctVGxnS3o0Y3dtMA?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVHNTQ1YtSnJMRmdwb3Jielh3XzBRZ2FmQmYwZi05TVlSOUZJcEFCMDQtV2wzT01JTzFlSlZiSThQaFNlY1ppU09Kb29UakNMQVNpUUs4SldoYVJONFJkbzRKc05PSzdKand2ZF9pQXhTUnItbU1nNkJZS2p3bENvWk9BeGxaOExabTVmalNUcXR4dFc3LW9rR1FXTVpCYUpOMEhnOUxreXpSOHN6U29uWkFONGhyMVYxaGZUVHZheWZGbjFqVVBSSmlkb0wtaDY0QlNFSmJNVGctVGxnS3o0Y3dtMA?oc=5",
+  "source": "Urban Asian",
+  "lang": "en"
+ },
+ {
+  "id": "0e49f813690f",
+  "ts": "2026-09-29T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand Riyadh is set to open in November - Tbreak UAE",
+   "ru": "Boo Boo Laand Riyadh is set to open in November - Tbreak UAE"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWkFzNDRsSUU0cFg4TGk5UjgtNmZNclVNNkpOU2FnazVHUC1GdFpVZDN2X2EteDFSeWwyeVJEX1NReFdKWmZqOThlRWNXb1kxQTFOdVhRR1huMkxxMVd2MHZjNkw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWkFzNDRsSUU0cFg4TGk5UjgtNmZNclVNNkpOU2FnazVHUC1GdFpVZDN2X2EteDFSeWwyeVJEX1NReFdKWmZqOThlRWNXb1kxQTFOdVhRR1huMkxxMVd2MHZjNkw?oc=5",
+  "source": "Tbreak UAE",
+  "lang": "en"
+ },
+ {
+  "id": "b59e5a66c771",
+  "ts": "2026-09-29T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Dubai's favourite indoor play area, Boo Boo Laand is headed to Riyadh - What's On Saudi Arabia",
+   "ru": "Dubai's favourite indoor play area, Boo Boo Laand is headed to Riyadh - What's On Saudi Arabia"
+  },
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QMU1NSkJiQW12WS16Z0R5NDd6NlFWOV9rSmdRa2tkdTZlaHQyeGV3N1ZkVU5RTFFuTkpUR3RsZDhMZU11Rk1rNHp5dW95N1dMaTA3UlhOVFBCZ0Y1T282M0NoRUtfLXZaOFJWdQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QMU1NSkJiQW12WS16Z0R5NDd6NlFWOV9rSmdRa2tkdTZlaHQyeGV3N1ZkVU5RTFFuTkpUR3RsZDhMZU11Rk1rNHp5dW95N1dMaTA3UlhOVFBCZ0Y1T282M0NoRUtfLXZaOFJWdQ?oc=5",
+  "source": "What's On Saudi Arabia",
+  "lang": "en"
+ },
+ {
+  "id": "72d8af8e8c12",
+  "ts": "2026-09-28T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Boo Boo Laand brings luxury family entertainment to Saudi Arabia - Construction Week Online",
+   "ru": "Boo Boo Laand brings luxury family entertainment to Saudi Arabia - Construction Week Online"
+  },
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa05xRGVXYzNXYmduY3RRZERoZGJWOHVlM3pOZVl3SmRyTkJLcmxnaTNKVUNzZUNvdGtMcm5LckxrNDNYNERqRHV6emhudnlmcHBOWUIwUVdKVXhVNnhRUF9QYUF5d045VWs0Q2MzWTBqSWtkSFp3UnlxZklac280eA?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa05xRGVXYzNXYmduY3RRZERoZGJWOHVlM3pOZVl3SmRyTkJLcmxnaTNKVUNzZUNvdGtMcm5LckxrNDNYNERqRHV6emhudnlmcHBOWUIwUVdKVXhVNnhRUF9QYUF5d045VWs0Q2MzWTBqSWtkSFp3UnlxZklac280eA?oc=5",
+  "source": "Construction Week Online",
+  "lang": "en"
+ },
+ {
+  "id": "a8c2ce8fa1ae",
+  "ts": "2026-09-25T07:00:00.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Melodica brings the experience of music and dance to KidZania at Dubai Mall - Gulf News",
+   "ru": "Melodica brings the experience of music and dance to KidZania at Dubai Mall - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX0d1V1BRR0dtT1hkZU84a0RqN25ZYkNVLVQ2OFVpeG1PZG9WM1ZjNUNLdHVwUTNISDQ1akVEUjI0aHhKRDRCNVY3ek1hV01qWG55ckZocDg2eXVRbk91YVJRZFVpTTI2ZUFqajhxUGJhR0NLZXc2ckswQnhIMGlwNnJaNlNiUnA0Vll0MmpINXBRSjEwYlROTGdhS0FISk5hV05JaDNYXy0zSkxxNjFCXzNHbTRiR1NSZEpLbWMzUkhKVUhLYWZzSk41MVTSAd8BQVVfeXFMUHJsTzhzejhYSVBTWHZES1Vkb0dweG1KWGxJYUdMVzFPZ3dhRllaU2liLURGY0NNUGw5SGF0THJ0cGJ5c1FqYjlzX3N1NW5zNXRXOFRoNjF4NzdQNHVvX3FucEhWTFYyTmRfUHJ1bFdwLUtmd3owcHRlTjlhQnNlcmRXQkdkdmNtVWFUNFpPN1JQeW1sQXZQamJKWU1OeDNSYWhkSFNSZ2s5NWc4alp0UnhzLURMam8xdnBfUzh2UmtjTzQxTVR1YnZTSEZ3S1VTQkFHSkdJbHVKM2taSGRhOA?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX0d1V1BRR0dtT1hkZU84a0RqN25ZYkNVLVQ2OFVpeG1PZG9WM1ZjNUNLdHVwUTNISDQ1akVEUjI0aHhKRDRCNVY3ek1hV01qWG55ckZocDg2eXVRbk91YVJRZFVpTTI2ZUFqajhxUGJhR0NLZXc2ckswQnhIMGlwNnJaNlNiUnA0Vll0MmpINXBRSjEwYlROTGdhS0FISk5hV05JaDNYXy0zSkxxNjFCXzNHbTRiR1NSZEpLbWMzUkhKVUhLYWZzSk41MVTSAd8BQVVfeXFMUHJsTzhzejhYSVBTWHZES1Vkb0dweG1KWGxJYUdMVzFPZ3dhRllaU2liLURGY0NNUGw5SGF0THJ0cGJ5c1FqYjlzX3N1NW5zNXRXOFRoNjF4NzdQNHVvX3FucEhWTFYyTmRfUHJ1bFdwLUtmd3owcHRlTjlhQnNlcmRXQkdkdmNtVWFUNFpPN1JQeW1sQXZQamJKWU1OeDNSYWhkSFNSZ2s5NWc4alp0UnhzLURMam8xdnBfUzh2UmtjTzQxTVR1YnZTSEZ3S1VTQkFHSkdJbHVKM2taSGRhOA?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "efde65cfcbc4",
+  "ts": "2026-09-23T07:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "This is your sign to visit House of Hype Dubai - Time Out Dubai",
+   "ru": "This is your sign to visit House of Hype Dubai - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXJTQzNLZ19XUlI2WDZ1NUY3WW9TdzV5am9MckRVZkludWhIdFZ3SU9jSll3V3pNSUpBa2tjZEVYSC1sLUtfSS1WejR3MGJWOC1Bb09ralpIMWZ2cjF4eTFkR29kMEdMd2FSbmtGMTNleHBtTEowYkNBY3R3N1BJT2dndl9uU05GZXRZZGVkdFg2Zw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXJTQzNLZ19XUlI2WDZ1NUY3WW9TdzV5am9MckRVZkludWhIdFZ3SU9jSll3V3pNSUpBa2tjZEVYSC1sLUtfSS1WejR3MGJWOC1Bb09ralpIMWZ2cjF4eTFkR29kMEdMd2FSbmtGMTNleHBtTEowYkNBY3R3N1BJT2dndl9uU05GZXRZZGVkdFg2Zw?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "c850aecb7c5c",
+  "ts": "2026-09-11T07:00:00.000Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "UAE aviation sector experiencing 'trampoline bounce' in growth despite disruption, says airport chief - The National",
+   "ru": "UAE aviation sector experiencing 'trampoline bounce' in growth despite disruption, says airport chief - The National"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQk1GbHZVVGNDVzgyTWNkdk5OZ2Y1S3ByT2ZQS185MUcwV3R2WnJ2ampwQnJMaG5PR1hzVzhPbmZpQ2dwdU0xcWdTQ3lHSlZ0NFFMbHV4dThDQWR4a19ualJDYUN5cFVsZDQ5MkQ1VDh4aWRtSjFXZ2x1TEF5VzFNRThrZXFqY1VyTXZfVWloamtxQkFna0NIa3VqN24?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQk1GbHZVVGNDVzgyTWNkdk5OZ2Y1S3ByT2ZQS185MUcwV3R2WnJ2ampwQnJMaG5PR1hzVzhPbmZpQ2dwdU0xcWdTQ3lHSlZ0NFFMbHV4dThDQWR4a19ualJDYUN5cFVsZDQ5MkQ1VDh4aWRtSjFXZ2x1TEF5VzFNRThrZXFqY1VyTXZfVWloamtxQkFna0NIa3VqN24?oc=5",
+  "source": "The National",
+  "lang": "en"
+ },
+ {
+  "id": "8328a303636b",
+  "ts": "2026-09-11T07:00:00.000Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Dubai Airports is ready for a ‘trampoline’ bounce - Gulf News",
+   "ru": "Dubai Airports is ready for a ‘trampoline’ bounce - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDZCTDF6TGpwbnZWcWNrMGF5dnpfZ3FfZXZUMVdLMDNCY2ppdHU1WXlxclo3VGwxMmNvdmJIZUR3QVRSSDBzeEsxSFNORkpFb3czc0Fza0pnZ0FZV0I5RUVOVEZTdmVnTGhpUldHd0VvRDJuYTg4NEthcktRVEJFVHhZODRsNlNYTkx2RU8xaU1td9IBogFBVV95cUxQbkVwai1GWHpPa29BVmxST0tsdF90eXBPTWZrbGxpcXc4Wk5DNHpIQmQxTEp4NUNMN2ZHMm1ZbE83ZDJrS2FaOUdJMTc1eE9OaGhsWEs4S1dOdmJaT0prNm1ubV91NzN6d0F2Tk1ySFhRTkpnbzF5a2lqQkNhdmFJQnJvVFZGU3h6Um5FU0pYeExMZm4xTGUtcGFCc2V5djFiTnc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDZCTDF6TGpwbnZWcWNrMGF5dnpfZ3FfZXZUMVdLMDNCY2ppdHU1WXlxclo3VGwxMmNvdmJIZUR3QVRSSDBzeEsxSFNORkpFb3czc0Fza0pnZ0FZV0I5RUVOVEZTdmVnTGhpUldHd0VvRDJuYTg4NEthcktRVEJFVHhZODRsNlNYTkx2RU8xaU1td9IBogFBVV95cUxQbkVwai1GWHpPa29BVmxST0tsdF90eXBPTWZrbGxpcXc4Wk5DNHpIQmQxTEp4NUNMN2ZHMm1ZbE83ZDJrS2FaOUdJMTc1eE9OaGhsWEs4S1dOdmJaT0prNm1ubV91NzN6d0F2Tk1ySFhRTkpnbzF5a2lqQkNhdmFJQnJvVFZGU3h6Um5FU0pYeExMZm4xTGUtcGFCc2V5djFiTnc?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "fdf8b0f9691c",
+  "ts": "2026-07-30T07:00:00.000Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Cool off this summer with Snow Abu Dhabi’s Dhs99 Summer Pass - Time Out Abu Dhabi",
+   "ru": "Cool off this summer with Snow Abu Dhabi’s Dhs99 Summer Pass - Time Out Abu Dhabi"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVRZVEpOMmQyY1BGSkgzem9yVHY4b2U2Rk51eDl2V0JnRGdJV3ZhSmJMSmg0d1U5VE94Rko4ZTFYX2tQTmhlaXRDYjd3UjJ6OVppVUhlNEtHTFpuZ0l6VEpXeGZLZVI5R2tCbHgtMkR5bGtIbEJqbEt0bTd3SXdiSEVndmVoY3ZyelktNTNDTXQteS0xNmdUc3RIejg?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVRZVEpOMmQyY1BGSkgzem9yVHY4b2U2Rk51eDl2V0JnRGdJV3ZhSmJMSmg0d1U5VE94Rko4ZTFYX2tQTmhlaXRDYjd3UjJ6OVppVUhlNEtHTFpuZ0l6VEpXeGZLZVI5R2tCbHgtMkR5bGtIbEJqbEt0bTd3SXdiSEVndmVoY3ZyelktNTNDTXQteS0xNmdUc3RIejg?oc=5",
+  "source": "Time Out Abu Dhabi",
+  "lang": "en"
+ },
+ {
+  "id": "646129b3f8c5",
+  "ts": "2026-07-18T07:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Don’t get FOMO: House of Hype is launching an Electric Carnival takeover – and here’s why you need to go - Time Out Dubai",
+   "ru": "Don’t get FOMO: House of Hype is launching an Electric Carnival takeover – and here’s why you need to go - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb29uMG1ZRWZPVEg3bm5MbXIwdmxIc3pvN0tCV0NucUdBTmlOU2pIMjFLXzJ1dm5STDl3dVFGMnBCQlhNU3RzQmo5TWdaMmRpQ2RIeV9qOC1lRm5jVko3U3BvakljZjF4SHZ3aDFNX0hHaFRTcnpXTmlmeUE3Q2hsZWs5TGZRYW44dXNnYXlWNWQxQ2ZSdHZJUHlhMVZ4ZWdudV9Ca0R3a2U0YXdXOF90UDc5YlpKcFhLU0xlQ1BlMHJDb1gtSExhdkNGcldfWV9OSnZ3V3Awdk8?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb29uMG1ZRWZPVEg3bm5MbXIwdmxIc3pvN0tCV0NucUdBTmlOU2pIMjFLXzJ1dm5STDl3dVFGMnBCQlhNU3RzQmo5TWdaMmRpQ2RIeV9qOC1lRm5jVko3U3BvakljZjF4SHZ3aDFNX0hHaFRTcnpXTmlmeUE3Q2hsZWs5TGZRYW44dXNnYXlWNWQxQ2ZSdHZJUHlhMVZ4ZWdudV9Ca0R3a2U0YXdXOF90UDc5YlpKcFhLU0xlQ1BlMHJDb1gtSExhdkNGcldfWV9OSnZ3V3Awdk8?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "cabe5b00154d",
+  "ts": "2026-07-15T07:00:00.000Z",
+  "competitor": "explorers",
+  "name": "Explorers",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Majid Al Futtaim opens new Explorers play experience in Dubai - blooloop",
+   "ru": "Majid Al Futtaim opens new Explorers play experience in Dubai - blooloop"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UOVliUVFuYVE0RGVNN0haaUVsRk1JWWM0Y3EtNW1qaFZ5N0xMR3VoM0ZyaW5yUlVUSmJYbFJMeHNYejk0WUFZZC1YT1ZJaUpRMlcteXJwbGdNOTFteEgzc2NselFZbFE4N3c?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UOVliUVFuYVE0RGVNN0haaUVsRk1JWWM0Y3EtNW1qaFZ5N0xMR3VoM0ZyaW5yUlVUSmJYbFJMeHNYejk0WUFZZC1YT1ZJaUpRMlcteXJwbGdNOTFteEgzc2NselFZbFE4N3c?oc=5",
+  "source": "blooloop",
+  "lang": "en"
+ },
+ {
+  "id": "c463cd72f045",
+  "ts": "2026-07-15T07:00:00.000Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "UAE Business: Zamania by Leo & Loona opens at Ibn Battuta Mall - Gulf Daily News (Bahrain)",
+   "ru": "UAE Business: Zamania by Leo & Loona opens at Ibn Battuta Mall - Gulf Daily News (Bahrain)"
+  },
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelplVzhkaTVoTUxkMFhnMVNTLXhUV0V0djJsdnBhbnVRTXVfRUlpZU1BZHN2ckl3X2tSdl9oVFN3X25NbFRsS1FtVFJka1NrMmZKQzM1cEJNLXdDTUdKeVo1Y3ozZWJ0V2ZTVnJNcE9EQ3lUUDctd04zbGxmYmI4bVRPS0RXYWpZdkVqclBKalJvQTQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelplVzhkaTVoTUxkMFhnMVNTLXhUV0V0djJsdnBhbnVRTXVfRUlpZU1BZHN2ckl3X2tSdl9oVFN3X25NbFRsS1FtVFJka1NrMmZKQzM1cEJNLXdDTUdKeVo1Y3ozZWJ0V2ZTVnJNcE9EQ3lUUDctd04zbGxmYmI4bVRPS0RXYWpZdkVqclBKalJvQTQ?oc=5",
+  "source": "Gulf Daily News (Bahrain)",
+  "lang": "en"
+ },
+ {
+  "id": "09c60a9814d4",
+  "ts": "2026-07-14T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand Abu Dhabi Opens at The Galleria in August - Tbreak UAE",
+   "ru": "Boo Boo Laand Abu Dhabi Opens at The Galleria in August - Tbreak UAE"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BdlY0NnR3bVJPTnpLS2dRLURKS2M2SDV5YnN0aEJLa3lVbGJBeGxrY0c2MlFQYl9Xd0JQdWFuWWZzdThWSFhHLUFjT3M4UVdpSzRrakhfTTNmRWtXRmlGVW5R?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BdlY0NnR3bVJPTnpLS2dRLURKS2M2SDV5YnN0aEJLa3lVbGJBeGxrY0c2MlFQYl9Xd0JQdWFuWWZzdThWSFhHLUFjT3M4UVdpSzRrakhfTTNmRWtXRmlGVW5R?oc=5",
+  "source": "Tbreak UAE",
+  "lang": "en"
+ },
+ {
+  "id": "018dd6618d75",
+  "ts": "2026-07-10T07:00:00.000Z",
+  "competitor": "explorers",
+  "name": "Explorers",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Dubai Has A New Indoor Spot For Kids, ‘Explorers’, With Free-Play Adventure Zones, Workshops & More - Curly Tales",
+   "ru": "Dubai Has A New Indoor Spot For Kids, ‘Explorers’, With Free-Play Adventure Zones, Workshops & More - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnpaQnhuWnBUTnJROTlBdTFNZmhwdXcxVXd0cTFiMnlTZE51QnVVYUtRaXhxZDNkUFA2NlNheTA3akFNMW1NWXBUT053S0R6TEZ3STJYWDljYWFtY29VVlZxcXkzd0stRXZGNDVFcHduY1pMNFdGaDdUQ1BKRnEwVDdacmVaZjQ3ZVVRT2RKWE9tV3U5dG1BeEY1SXFXbTNKcnRPeE5SWnNNa3Ywa2lNbnhnNnBBLW0tM0JOM2pkMXI0cHl1MzlSeHBvb2dOQnZSMUZvbmpBSdIB3AFBVV95cUxPMVR5OGtPN050UDF3MlB6MnVTN3hEbjVlSjdDVzhQYU1hN2VON3JJVmFhaTBmeG5jWWlGbWYzeHFxaURRMFB1cDQ3aTlFNjRCSFVvTVFnR1pSelJzV0ZTbFJSYkhUZ0xaZ21uZ1diT1hyeTBXcmNwQjlTWHBNOTB1SUgyaEcwMkVEdGFBZEJtdFJmMEFYVVMtTmc0ZWRRUXpKQUdIR2x0RVRRNlRqbzFnNUUxaEtaS2pVVVMyVDlOb2pUbmhvOTNBSWpUNHVzdTlPOWtjS3RqWERyM3dG?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnpaQnhuWnBUTnJROTlBdTFNZmhwdXcxVXd0cTFiMnlTZE51QnVVYUtRaXhxZDNkUFA2NlNheTA3akFNMW1NWXBUT053S0R6TEZ3STJYWDljYWFtY29VVlZxcXkzd0stRXZGNDVFcHduY1pMNFdGaDdUQ1BKRnEwVDdacmVaZjQ3ZVVRT2RKWE9tV3U5dG1BeEY1SXFXbTNKcnRPeE5SWnNNa3Ywa2lNbnhnNnBBLW0tM0JOM2pkMXI0cHl1MzlSeHBvb2dOQnZSMUZvbmpBSdIB3AFBVV95cUxPMVR5OGtPN050UDF3MlB6MnVTN3hEbjVlSjdDVzhQYU1hN2VON3JJVmFhaTBmeG5jWWlGbWYzeHFxaURRMFB1cDQ3aTlFNjRCSFVvTVFnR1pSelJzV0ZTbFJSYkhUZ0xaZ21uZ1diT1hyeTBXcmNwQjlTWHBNOTB1SUgyaEcwMkVEdGFBZEJtdFJmMEFYVVMtTmc0ZWRRUXpKQUdIR2x0RVRRNlRqbzFnNUUxaEtaS2pVVVMyVDlOb2pUbmhvOTNBSWpUNHVzdTlPOWtjS3RqWERyM3dG?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
+  "id": "223608f01ed2",
+  "ts": "2026-06-24T07:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand is opening its doors in Abu Dhabi this August - What's On",
+   "ru": "Boo Boo Laand is opening its doors in Abu Dhabi this August - What's On"
+  },
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMWNXREdSaHlDQlhEenp2dHBmbW1jUHllam8wZEN6WEZlbXlXOHlRWHU5WkhZOXh3bUJhVFhpS0RVVWswU1lxNFkwY2R0LWE1SGh0anA0RHpCM1dxb0drNUhnbXlTamZlb3ZqaXdqeko?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMWNXREdSaHlDQlhEenp2dHBmbW1jUHllam8wZEN6WEZlbXlXOHlRWHU5WkhZOXh3bUJhVFhpS0RVVWswU1lxNFkwY2R0LWE1SGh0anA0RHpCM1dxb0drNUhnbXlTamZlb3ZqaXdqeko?oc=5",
+  "source": "What's On",
+  "lang": "en"
+ },
+ {
+  "id": "477938f18282",
+  "ts": "2026-05-20T07:00:00.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Dubai kids can now train as cyber detectives at Kaspersky's Cybersecurity Centre in KidZania - Time Out Dubai",
+   "ru": "Dubai kids can now train as cyber detectives at Kaspersky's Cybersecurity Centre in KidZania - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzZBdjRrRjNrWHpTNUxHT0VHVzlsTkpGa1hKT0lYQTZORzBxQURWdXJ6bEJTNV9JOXJjUldGV2tiVnUzclViMFFsdFhEZW9Xekx4MmpIeXYxbmZpYUVjY0lkTUNUbkhES3NEbDRvOXl5OXpGbm9SbE1RdUR0Y2ZnU0ZRNUF0VlRsLVZZejZrVDY4QWYyLUtr?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzZBdjRrRjNrWHpTNUxHT0VHVzlsTkpGa1hKT0lYQTZORzBxQURWdXJ6bEJTNV9JOXJjUldGV2tiVnUzclViMFFsdFhEZW9Xekx4MmpIeXYxbmZpYUVjY0lkTUNUbkhES3NEbDRvOXl5OXpGbm9SbE1RdUR0Y2ZnU0ZRNUF0VlRsLVZZejZrVDY4QWYyLUtr?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "b1853112c00c",
+  "ts": "2026-05-14T07:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Win the ultimate Eid day out at House of Hype - Time Out Dubai",
+   "ru": "Win the ultimate Eid day out at House of Hype - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdV9LNlZrWEpzaEZMQmtlZmROX080ZV9EQmNfVUpYNXAxUG9NMDdvMnpOaGpxRFJJNmNYSmYyX1NveHZUTnFQSm5wQ3dwLVVFR0xUZmxsUTlEdjNkN2lmeTFTbmxYR0JfalVLSFM0dllyR21GY0RXOVQtbTdYdlhZbkI5SDJTSHRmTGg2VmRyQS1ycVZ6T0dZWWFNaVk?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdV9LNlZrWEpzaEZMQmtlZmROX080ZV9EQmNfVUpYNXAxUG9NMDdvMnpOaGpxRFJJNmNYSmYyX1NveHZUTnFQSm5wQ3dwLVVFR0xUZmxsUTlEdjNkN2lmeTFTbmxYR0JfalVLSFM0dllyR21GY0RXOVQtbTdYdlhZbkI5SDJTSHRmTGg2VmRyQS1ycVZ6T0dZWWFNaVk?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "d4e6352c0e77",
+  "ts": "2026-05-14T07:00:00.000Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "New indoor destination Leo & Loona Kids Park opens in Bahrain - TradeArabia",
+   "ru": "New indoor destination Leo & Loona Kids Park opens in Bahrain - TradeArabia"
+  },
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNjJkaWN0anpDNG1CMGFJcFBHeGVVX0Y1bm9FajBVWDdZdk90My1WYWd2ZzJiSkFKS3M3RDREYkFlY2F0YnVHUlR5eXNpczhzUDJEcjNqUXpERHE0NzQ3UWJFUXFrQWFuTTd4ckx4Wldaa0p4NmFFVDh3Q09MVVFMU3RVWldRN2FkTFJKOS12bnVhWV9Xb0lBQV8tMlV6YTA5aUlKMjVR?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNjJkaWN0anpDNG1CMGFJcFBHeGVVX0Y1bm9FajBVWDdZdk90My1WYWd2ZzJiSkFKS3M3RDREYkFlY2F0YnVHUlR5eXNpczhzUDJEcjNqUXpERHE0NzQ3UWJFUXFrQWFuTTd4ckx4Wldaa0p4NmFFVDh3Q09MVVFMU3RVWldRN2FkTFJKOS12bnVhWV9Xb0lBQV8tMlV6YTA5aUlKMjVR?oc=5",
+  "source": "TradeArabia",
+  "lang": "en"
+ },
+ {
+  "id": "1bb255541ce5",
+  "ts": "2026-05-13T07:00:00.000Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "New Spot for Active Fun: Air Maniax brings family fun to Dubai’s Motor City - Gulf News",
+   "ru": "New Spot for Active Fun: Air Maniax brings family fun to Dubai’s Motor City - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFJPNWFza3pRUl9jc1d6OGxVaTZPMGZKcWFzWXBzZjdPaHE1LW1qTXVSSEJJSlNLb0hnWXU5SndHdGVjODl4Y2JENXBHUmc3S0FtZ192aEVqdjZZOWo5emppSlcxUjVBUlVObDd4TGx1d1I1SWxjeTNyT2RaTkhSdkVnRGtXbEd5WklodjFlUWk2QVBIaG1FM3M3V2lrWDFGdVJPQjRXcy1INjFzSEk3cE5YQVFBaTNCVnM3czBTanhma2JHajVJckh30gHcAUFVX3lxTE1LVmtZRjNYLUF6bVFQc2NyQmlRQXRzVktqb2MyV2h1M2M3S0xMWW5ndzJUeXpfWVBaZ245X09EdEJBbV80TGd0NEhFNHptVS1xRmJWeHVKVkc4a2JIQy16dm40RGFnQWpCSmtCR0R1ak1zOTVkQUtxV24zVDlWTXZJc05RSTQ2LWVaZ0VDYlpaVXAzUXhCRG8xT2xVclVYcmxLcWJQdHpUbG9qM0dvWEdPckZ6UFhxaEJEU3kyV01VYnVHeldSVEVES20xN0dDMVBQMmFpdERMYzZfQWw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFJPNWFza3pRUl9jc1d6OGxVaTZPMGZKcWFzWXBzZjdPaHE1LW1qTXVSSEJJSlNLb0hnWXU5SndHdGVjODl4Y2JENXBHUmc3S0FtZ192aEVqdjZZOWo5emppSlcxUjVBUlVObDd4TGx1d1I1SWxjeTNyT2RaTkhSdkVnRGtXbEd5WklodjFlUWk2QVBIaG1FM3M3V2lrWDFGdVJPQjRXcy1INjFzSEk3cE5YQVFBaTNCVnM3czBTanhma2JHajVJckh30gHcAUFVX3lxTE1LVmtZRjNYLUF6bVFQc2NyQmlRQXRzVktqb2MyV2h1M2M3S0xMWW5ndzJUeXpfWVBaZ245X09EdEJBbV80TGd0NEhFNHptVS1xRmJWeHVKVkc4a2JIQy16dm40RGFnQWpCSmtCR0R1ak1zOTVkQUtxV24zVDlWTXZJc05RSTQ2LWVaZ0VDYlpaVXAzUXhCRG8xT2xVclVYcmxLcWJQdHpUbG9qM0dvWEdPckZ6UFhxaEJEU3kyV01VYnVHeldSVEVES20xN0dDMVBQMmFpdERMYzZfQWw?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "f0f57bde4ef7",
+  "ts": "2026-05-08T07:00:00.000Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Air Maniax opens new indoor adventure Park at First Avenue Mall in Motor City - Gulf News",
+   "ru": "Air Maniax opens new indoor adventure Park at First Avenue Mall in Motor City - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnZIWGpqUVpOWHVXa1hkNU5lTFk2YmlVaG5XLTYwd0RiMEI3RDBCNUxoTEg1dWxXektjanVnYTRKazRNd0ZBaExCZC1UOEpjSWhsNHBoN05rdjhlQkNsMUZsYVh1MEpsc3VMb0JoZnFKeC00ck5HZmt5MENsbGpLTmQxQkJud0FfTTcxcXpjRzc1LXE0ZkVPRG9QUHplZnR1TU5saThDOGN6R0ZsYnhoRGstZ3BMV2000gHIAUFVX3lxTFA0MlR5c2JjWGVLQzQwYXIzbTVxc3N4V00zSnBVT2hsMWt0Vk5pbjdfVEVjWDVyY25rSXVyTTNvbWs4WTM2T1R6NVFVODd2VHczU3h1aWF2bWJpWDhOcnhsNXhoMUhoOXFRZDJINE9JeGJrWmlnV015MF92TkZZb0taZ09GSjJWRE9yNS1RQklsbkJ2bTdKc2xldS1FbDJPaXItei1kOG9aNTk3XzlqTnpIS0pndFpCYkk4dEQ2NU5fWW5fa3RrR2RM?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnZIWGpqUVpOWHVXa1hkNU5lTFk2YmlVaG5XLTYwd0RiMEI3RDBCNUxoTEg1dWxXektjanVnYTRKazRNd0ZBaExCZC1UOEpjSWhsNHBoN05rdjhlQkNsMUZsYVh1MEpsc3VMb0JoZnFKeC00ck5HZmt5MENsbGpLTmQxQkJud0FfTTcxcXpjRzc1LXE0ZkVPRG9QUHplZnR1TU5saThDOGN6R0ZsYnhoRGstZ3BMV2000gHIAUFVX3lxTFA0MlR5c2JjWGVLQzQwYXIzbTVxc3N4V00zSnBVT2hsMWt0Vk5pbjdfVEVjWDVyY25rSXVyTTNvbWs4WTM2T1R6NVFVODd2VHczU3h1aWF2bWJpWDhOcnhsNXhoMUhoOXFRZDJINE9JeGJrWmlnV015MF92TkZZb0taZ09GSjJWRE9yNS1RQklsbkJ2bTdKc2xldS1FbDJPaXItei1kOG9aNTk3XzlqTnpIS0pndFpCYkk4dEQ2NU5fWW5fa3RrR2RM?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "0f02b36b5905",
+  "ts": "2026-05-08T07:00:00.000Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Black Bunny combines gaming, adventure and family entertainment in Dubai - Khaleej Times",
+   "ru": "Black Bunny combines gaming, adventure and family entertainment in Dubai - Khaleej Times"
+  },
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWFKU1lrZmhGaDlZRUtJMVVEOXdIMi1lLW9HUmNXeUVJNGJLWTN1c0ZJUjc0X0pWMTR0TTc0eGhVT0w1akJUd3p4VXpuRzhqdlNmS1E3d3lXMkZ1Vm5xTzR5LTJ5TDRQRzY4S0dmS3JsQ3pvcVBIWE9uZ1g5TFVoTlRUdXU5SFF3QWQ4NWpNbDlZQWNZSFpYdDlJSHpsRXhwaTRZbkEwMTFFcmJPMnpWNtIBuAFBVV95cUxQSU5BODl1TlJDUVZmS1lHY2pPcnpmTFdhTmFMRVpRQTFyMnFDbWpMUGtOdU1rcWJMLVFsa0ZYNEcxQjVHemRyaWlhRlhjUHc0blp4QWNLMU5oNFM1MTdaN25MdFRZQU5aVkZheDAzZkZjZ05GNW8xemZzMmVQc2JwSlJGQ2NlUzd5d0N4cnVSZ3BjWW0tR29XSUJWaWF3WjFXRDN0Tk82cVpsbXFEdDV0SURGYS01Q20t?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWFKU1lrZmhGaDlZRUtJMVVEOXdIMi1lLW9HUmNXeUVJNGJLWTN1c0ZJUjc0X0pWMTR0TTc0eGhVT0w1akJUd3p4VXpuRzhqdlNmS1E3d3lXMkZ1Vm5xTzR5LTJ5TDRQRzY4S0dmS3JsQ3pvcVBIWE9uZ1g5TFVoTlRUdXU5SFF3QWQ4NWpNbDlZQWNZSFpYdDlJSHpsRXhwaTRZbkEwMTFFcmJPMnpWNtIBuAFBVV95cUxQSU5BODl1TlJDUVZmS1lHY2pPcnpmTFdhTmFMRVpRQTFyMnFDbWpMUGtOdU1rcWJMLVFsa0ZYNEcxQjVHemRyaWlhRlhjUHc0blp4QWNLMU5oNFM1MTdaN25MdFRZQU5aVkZheDAzZkZjZ05GNW8xemZzMmVQc2JwSlJGQ2NlUzd5d0N4cnVSZ3BjWW0tR29XSUJWaWF3WjFXRDN0Tk82cVpsbXFEdDV0SURGYS01Q20t?oc=5",
+  "source": "Khaleej Times",
+  "lang": "en"
+ },
+ {
+  "id": "3539e15d1f46",
+  "ts": "2026-04-15T07:00:00.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "DOMS Celebrates World Art Day with Immersive Experiences Across KidZania in Mumbai, Delhi and Dubai - Adgully",
+   "ru": "DOMS Celebrates World Art Day with Immersive Experiences Across KidZania in Mumbai, Delhi and Dubai - Adgully"
+  },
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnY0eWFSUW9iRUw4MXlCUEV3d1VZWGlCMnc2YTcxb2Z2ZTQxOXlUVjlVUkU1VFJnOHUtaWllZkRXdnQxX2lDeHZlYUZmczZfeXR1QmhCeGNCdGJsTTZXaGY2WjE4X2FmNWlDM0daUmNmYkZETDJCeGdUOGh4WmlrNmdyZEhETmRuWTFtdnZWMnJiUVFERkxpM2RHZ1F2M09Ud3RHSC1LWG5QRnpma01BV21DQTRDcVVFSEI1NW1uMW5XdTU2SkdPY2tHdEtwUQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdnY0eWFSUW9iRUw4MXlCUEV3d1VZWGlCMnc2YTcxb2Z2ZTQxOXlUVjlVUkU1VFJnOHUtaWllZkRXdnQxX2lDeHZlYUZmczZfeXR1QmhCeGNCdGJsTTZXaGY2WjE4X2FmNWlDM0daUmNmYkZETDJCeGdUOGh4WmlrNmdyZEhETmRuWTFtdnZWMnJiUVFERkxpM2RHZ1F2M09Ud3RHSC1LWG5QRnpma01BV21DQTRDcVVFSEI1NW1uMW5XdTU2SkdPY2tHdEtwUQ?oc=5",
+  "source": "Adgully",
+  "lang": "en"
+ },
+ {
+  "id": "0c5acea3b53c",
+  "ts": "2026-04-15T07:00:00.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "DOMS Celebrates World Art Day with Immersive Experiences Across KidZania in Mumbai, Delhi and Dubai - EventFAQs",
+   "ru": "DOMS Celebrates World Art Day with Immersive Experiences Across KidZania in Mumbai, Delhi and Dubai - EventFAQs"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlBLendfckExTnc3cFd4RUJMVDBaVTVCZFA2Sk1NRXc2Y3AtM3ZLOEIyS1NsVTFKVEVSTVZFRzVvbllwUGRQenJ5RFZrV1ljYTJkVmE1dFRMOVZJWk54UXhUbUNxelR4NjFXZXNqNnROcThveHlpbDQ1Q0ZjcXdqbGItYWJlLTFQTHI5d2RndTZoUHFWWEZHYVFPNk13alVoOHhjQUJZamNjVjRGWEVxRWJBVlhpYXN5aTVTWTNZdk5fdXFac1dzODBvb2JreEpG?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlBLendfckExTnc3cFd4RUJMVDBaVTVCZFA2Sk1NRXc2Y3AtM3ZLOEIyS1NsVTFKVEVSTVZFRzVvbllwUGRQenJ5RFZrV1ljYTJkVmE1dFRMOVZJWk54UXhUbUNxelR4NjFXZXNqNnROcThveHlpbDQ1Q0ZjcXdqbGItYWJlLTFQTHI5d2RndTZoUHFWWEZHYVFPNk13alVoOHhjQUJZamNjVjRGWEVxRWJBVlhpYXN5aTVTWTNZdk5fdXFac1dzODBvb2JreEpG?oc=5",
+  "source": "EventFAQs",
+  "lang": "en"
+ },
+ {
+  "id": "2035ff5dfcaa",
+  "ts": "2026-03-27T07:00:00.000Z",
+  "competitor": "madcap",
+  "name": "Madcap",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "What my madcap journey across the Middle East and to NYC taught me about the war - The Times of Israel",
+   "ru": "What my madcap journey across the Middle East and to NYC taught me about the war - The Times of Israel"
+  },
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHFnSDVhTmpOU3lmVGV1YlFaWEV6d2ZCWXFITElIOHVYejFQcGlwVzRpSGpMd05xeEVkNzItSE9nX3VBVllhcC1fb0txQWpsdEEyMDBKS1p2VmpJTDJObW1YR3lWdmJHbG9wOWF2S3BEaFAtbUFXdGhzdjZGZkI0Sko4WGVGaEJSZVlnSHA3djhEdUhuV2RoOGxKZFNtVDVpN0VrRldQRmk0MUZVeXhEeNIBtgFBVV95cUxPS1QzRVFoRjFWUlhGa1cxWUo3bk00aWluWTMwaUpjbVZOU05GWlBBOHJ2SFJXbnZaVy1vZGQ1M3NIWWxiZHhOc29LNFQ3QkJZdWlLTlF1NHZ5WTg5RnBHN3A5YzA3UkJ0QmJsdU5HQWZnbS1iQVB1ajlWaXRsNmt4MnNoVXAzR2lUYWVWaEFHU1FmZDNzZ3VvT2lNZlRYY0RlaWlIdm5IRjdIVVRZeTdqUlBQb3l5dw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHFnSDVhTmpOU3lmVGV1YlFaWEV6d2ZCWXFITElIOHVYejFQcGlwVzRpSGpMd05xeEVkNzItSE9nX3VBVllhcC1fb0txQWpsdEEyMDBKS1p2VmpJTDJObW1YR3lWdmJHbG9wOWF2S3BEaFAtbUFXdGhzdjZGZkI0Sko4WGVGaEJSZVlnSHA3djhEdUhuV2RoOGxKZFNtVDVpN0VrRldQRmk0MUZVeXhEeNIBtgFBVV95cUxPS1QzRVFoRjFWUlhGa1cxWUo3bk00aWluWTMwaUpjbVZOU05GWlBBOHJ2SFJXbnZaVy1vZGQ1M3NIWWxiZHhOc29LNFQ3QkJZdWlLTlF1NHZ5WTg5RnBHN3A5YzA3UkJ0QmJsdU5HQWZnbS1iQVB1ajlWaXRsNmt4MnNoVXAzR2lUYWVWaEFHU1FmZDNzZ3VvT2lNZlRYY0RlaWlIdm5IRjdIVVRZeTdqUlBQb3l5dw?oc=5",
+  "source": "The Times of Israel",
+  "lang": "en"
+ },
+ {
+  "id": "b43e9e04fd40",
+  "ts": "2026-02-28T08:00:00.000Z",
+  "competitor": "theblast",
+  "name": "The Blast",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Video verified by The Post shows dark black smoke billowing from a U.S. naval base in Bahrain. The blast tears through a spherical structure that appears to be a radar dome, which is flanked by other U.S. naval support buildings. Watch the video here: - Facebook",
+   "ru": "Video verified by The Post shows dark black smoke billowing from a U.S. naval base in Bahrain. The blast tears through a spherical structure that appears to be a radar dome, which is flanked by other U.S. naval support buildings. Watch the video here: - Facebook"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3JLd2RXdlNXZWVxelhVMUFyc2RUeGhrQWZhd013eVVzZWppODZuc2YycmVxaTV4cUdCUEk3N1VXRXdCbGd6b1ZUalJEdThLcnI5YllYbnlDa1RCTC02bUo2OURzbEE2R1NPdVd2TDBfMnhpSDVBSV9PUVZHUEN2YkV4bGtxVW5EZTJZMFFWNl9PVnBSQlQ2bG8zcU1tbEZpcGhCaGVHZmZFV0dIR09weWlaa1JWX3RUX2FlRkItTGFTX2dVbnhwMnVWVUxrQnZNNTFFTndEQUxsaE1q?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3JLd2RXdlNXZWVxelhVMUFyc2RUeGhrQWZhd013eVVzZWppODZuc2YycmVxaTV4cUdCUEk3N1VXRXdCbGd6b1ZUalJEdThLcnI5YllYbnlDa1RCTC02bUo2OURzbEE2R1NPdVd2TDBfMnhpSDVBSV9PUVZHUEN2YkV4bGtxVW5EZTJZMFFWNl9PVnBSQlQ2bG8zcU1tbEZpcGhCaGVHZmZFV0dIR09weWlaa1JWX3RUX2FlRkItTGFTX2dVbnhwMnVWVUxrQnZNNTFFTndEQUxsaE1q?oc=5",
+  "source": "Facebook",
+  "lang": "en"
+ },
+ {
+  "id": "8101dccbc21d",
+  "ts": "2026-02-09T08:00:00.000Z",
+  "competitor": "adventurehub",
+  "name": "Adventure Hub",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "AREA 254 Launches 40,000-square-foot indoor adventure hub for all ages - The Killeen Daily Herald",
+   "ru": "AREA 254 Launches 40,000-square-foot indoor adventure hub for all ages - The Killeen Daily Herald"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQWFCVWNkM0R1NGNBRHZxU0h2YTQ1c1dMTEhHRTFVQWVqOGN5RVpXRjM2TE9xeUVfeUpFU2lLaDNySnFWMmFleWtxWFptSXB6TFV4SUdKSjUwU1lTZ0ZfdUMxS3owVUk2eHRwemxkX0JKMUptaHNUQXFUY21EdzdUMUpudnFORUttcDBjM0M4Rm9XSDBJZm9rRTRKampkV1dGTzE2RlEyYXpfRjZIcUJSclBhdWpTVmJIclFDX3g0VjUtaE1SWldVLUF0Y253TVNmUkZYUFMtMTk3WmktNjc3YW40UQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQWFCVWNkM0R1NGNBRHZxU0h2YTQ1c1dMTEhHRTFVQWVqOGN5RVpXRjM2TE9xeUVfeUpFU2lLaDNySnFWMmFleWtxWFptSXB6TFV4SUdKSjUwU1lTZ0ZfdUMxS3owVUk2eHRwemxkX0JKMUptaHNUQXFUY21EdzdUMUpudnFORUttcDBjM0M4Rm9XSDBJZm9rRTRKampkV1dGTzE2RlEyYXpfRjZIcUJSclBhdWpTVmJIclFDX3g0VjUtaE1SWldVLUF0Y253TVNmUkZYUFMtMTk3WmktNjc3YW40UQ?oc=5",
+  "source": "The Killeen Daily Herald",
+  "lang": "en"
+ },
+ {
+  "id": "a8e5f86bc2ac",
+  "ts": "2026-01-30T08:00:00.000Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Pop In and Play: Baby and toddler group welcomes families in Ponthir - Cwmbranlife",
+   "ru": "Pop In and Play: Baby and toddler group welcomes families in Ponthir - Cwmbranlife"
+  },
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FHVmNwcFJXczlvRUsxOWpYQmp5U3UyVUhycVhIR0dCbV80TEd3aTk3MlRTMl8wX1R4cXNNdHpld0xkZDZLVF9wYU92YlJ0Qk1SWlFsMm95UTRRWVF6RUJZNXlwWWxXcm9zRjNhUHp1T3BoX1hxT1lyZlB6ZHhhcUhuTEhEaDJyYnBva21FSTltTjM3WDVYQ3dicWZZQQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2FHVmNwcFJXczlvRUsxOWpYQmp5U3UyVUhycVhIR0dCbV80TEd3aTk3MlRTMl8wX1R4cXNNdHpld0xkZDZLVF9wYU92YlJ0Qk1SWlFsMm95UTRRWVF6RUJZNXlwWWxXcm9zRjNhUHp1T3BoX1hxT1lyZlB6ZHhhcUhuTEhEaDJyYnBva21FSTltTjM3WDVYQ3dicWZZQQ?oc=5",
+  "source": "Cwmbranlife",
+  "lang": "en"
+ },
+ {
+  "id": "dfbb84ee9444",
+  "ts": "2026-01-19T08:00:00.000Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "JUMEIRAH BEACH HOTEL ANNOUNCES RE-LAUNCH OF KIDS CLUB, DESIGNED BY OLIOLI - Hotel & Catering",
+   "ru": "JUMEIRAH BEACH HOTEL ANNOUNCES RE-LAUNCH OF KIDS CLUB, DESIGNED BY OLIOLI - Hotel & Catering"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR2MyaG1lZFRlYUkyME5zbE5uTTFDby1tRVlWYXlSNFhpUVQzTWVydHh3RmpSZ0ZwVEU1dDhPZHNla1ZHcFB2Ti1RYUlodGpSUm9EQURVUTV4ZUw0MlBRVFRnUjM0R2R2UlRaeElrdVlySERtemJSa2QzbmF0V09KVlJDVzhROWlxTVdHbFA4QnJ3eWpmSUZGa3hub1NINDg0TEFsc0twbkNQZw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR2MyaG1lZFRlYUkyME5zbE5uTTFDby1tRVlWYXlSNFhpUVQzTWVydHh3RmpSZ0ZwVEU1dDhPZHNla1ZHcFB2Ti1RYUlodGpSUm9EQURVUTV4ZUw0MlBRVFRnUjM0R2R2UlRaeElrdVlySERtemJSa2QzbmF0V09KVlJDVzhROWlxTVdHbFA4QnJ3eWpmSUZGa3hub1NINDg0TEFsc0twbkNQZw?oc=5",
+  "source": "Hotel & Catering",
+  "lang": "en"
+ },
+ {
+  "id": "03515eddf9e4",
+  "ts": "2026-01-13T08:00:00.000Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "news_price",
+  "importance": 85,
+  "title": {
+   "en": "Air Maniax marks seven years of fun with new parks and a special offer - Gulf News",
+   "ru": "Air Maniax marks seven years of fun with new parks and a special offer - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZU5yOFA1VU5GLUlHMzl1R0ZVZzF2SXFhUGNKT0RISnhGSmZ6cEhpbm5IbUdzRElGdnA5Q2FuNW03Ymtsekp3Mm80Q1U2dlBDang4UHBGLXp0WVpyWVlxM05JUWFBUDdraS14NVBLYjVFMkRvaFFfS09xQ0NMM240TVk1RUVwLXNSY0VaUnpfaWNXVWoyTDl1Skd2Y09PYVpyVzdZMGd5Z2ZJc1nSAbsBQVVfeXFMTzRzenQzOTdjQ3RTVGpHalUzSFEzUURQaWZUcUF6eThOa29BUU52WERnaHBGdTFuV1lVWGZ1SlNHcWo5VlpnbWdGS2JnZ0FqeFVXMXFURjE4cmdtZndUNWN5dnNVT2huVnhFY1BCQmRtOFloMjRoOEtURVdjemRpNHdVTk5ybVM5OC1BLUZMak01ZGxhVExMMUQ2Q3VJQjNjMXdCRS1HQkw1blVya3NEN1NGanR3Nk5PTnVDOA?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZU5yOFA1VU5GLUlHMzl1R0ZVZzF2SXFhUGNKT0RISnhGSmZ6cEhpbm5IbUdzRElGdnA5Q2FuNW03Ymtsekp3Mm80Q1U2dlBDang4UHBGLXp0WVpyWVlxM05JUWFBUDdraS14NVBLYjVFMkRvaFFfS09xQ0NMM240TVk1RUVwLXNSY0VaUnpfaWNXVWoyTDl1Skd2Y09PYVpyVzdZMGd5Z2ZJc1nSAbsBQVVfeXFMTzRzenQzOTdjQ3RTVGpHalUzSFEzUURQaWZUcUF6eThOa29BUU52WERnaHBGdTFuV1lVWGZ1SlNHcWo5VlpnbWdGS2JnZ0FqeFVXMXFURjE4cmdtZndUNWN5dnNVT2huVnhFY1BCQmRtOFloMjRoOEtURVdjemRpNHdVTk5ybVM5OC1BLUZMak01ZGxhVExMMUQ2Q3VJQjNjMXdCRS1HQkw1blVya3NEN1NGanR3Nk5PTnVDOA?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "df4030ef0065",
+  "ts": "2025-12-04T08:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news_price",
+  "importance": 85,
+  "title": {
+   "en": "A Winter Wonderverse experience is coming to House of Hype – get early bird tickets now - Time Out Dubai",
+   "ru": "A Winter Wonderverse experience is coming to House of Hype – get early bird tickets now - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG9mUEtnQ3BqOVduT2pyNW1BOEZmRW82a2lFVDVsTHRrX19HRHJIUnJCY0ZGODlzcDgzcVF0T2V5NDBuMkd5Z3ZDcmNvaVpIRkxoZXYtWWtoTERTcW5xdnA1cTFUMGc1MFVhb21HN1NGdTBvRFdpMkxJbjhPdlhvQmxHTXRXNzlodlQzT3Z5UG1FUXk4X1pONktRbWt6NFhnYlJXU0NXVFpWaUljc3lWMFNOVy1rb3ptTENvZWU0cTEtSnAxaDhmaWVFaFNIcGs?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG9mUEtnQ3BqOVduT2pyNW1BOEZmRW82a2lFVDVsTHRrX19HRHJIUnJCY0ZGODlzcDgzcVF0T2V5NDBuMkd5Z3ZDcmNvaVpIRkxoZXYtWWtoTERTcW5xdnA1cTFUMGc1MFVhb21HN1NGdTBvRFdpMkxJbjhPdlhvQmxHTXRXNzlodlQzT3Z5UG1FUXk4X1pONktRbWt6NFhnYlJXU0NXVFpWaUljc3lWMFNOVy1rb3ptTENvZWU0cTEtSnAxaDhmaWVFaFNIcGs?oc=5",
   "source": "Time Out Dubai",
   "lang": "en"
  }
