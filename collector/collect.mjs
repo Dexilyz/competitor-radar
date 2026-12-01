@@ -13,7 +13,7 @@ const SNAP = path.join(ROOT, 'snapshots');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const NOW = new Date().toISOString();
 const MAX_EVENTS = 1500;
-const MAX_SUBPAGES = 12;
+const MAX_SUBPAGES = 10;
 const NEWS_FIRST_RUN_DAYS = 60;
 
 const SUBPAGE_RE = /(price|pricing|ticket|book|package|pass|offer|promo|deal|membership|location|branch|park|venue|attraction|ride|zone|birthday|party|news|blog|event|opening|camp|whats-on|what-s-on)/i;
@@ -22,7 +22,8 @@ const SOCIAL_RE = /https?:\/\/(?:www\.)?(instagram\.com|linkedin\.com|facebook\.
 const PRICE_RE = /(?:AED|Dhs?\.?|Dirhams?|د\.إ)\s?(\d{1,5}(?:[.,]\d{1,2})?)|(\d{1,5}(?:[.,]\d{1,2})?)\s?(?:AED|Dhs?\b|Dirhams?|د\.إ)/gi;
 
 const sha = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 12);
-const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"', ndash: '-', mdash: '-' };
+const clean = s => (s || '').replace(/&(#\d+|[a-z]+);/gi, (m, x) => x[0] === '#' ? String.fromCharCode(+x.slice(1)) : (ENT[x.toLowerCase()] ?? m)).replace(/\s+/g, ' ').trim();
 const norm = s => clean(s).toLowerCase().replace(/[^\p{L}\p{N} ]/gu, '').slice(0, 90);
 
 async function readJson(file, fallback) {
@@ -55,13 +56,15 @@ async function loadWithBrowser(url, opts = {}) {
   if (!b) return null;
   const ctx = await b.newContext({ userAgent: UA, locale: 'en-US', viewport: { width: 1280, height: 800 } });
   const page = await ctx.newPage();
+  // Sub-pages only need text: skip pictures, video and fonts so they load fast.
+  if (opts.light) await page.route('**/*', r => (['image', 'media', 'font'].includes(r.request().resourceType()) ? r.abort() : r.continue()));
   try {
-    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 35000 });
+    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: opts.light ? 25000 : 35000 });
     await page.addStyleTag({ content: '*{animation-duration:0s!important;transition:none!important}' }).catch(() => {});
-    await page.waitForTimeout(2500);
+    await page.waitForTimeout(opts.light ? 1200 : 2200);
     // Scroll once so lazy blocks render.
     await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
-    await page.waitForTimeout(800);
+    await page.waitForTimeout(opts.light ? 300 : 700);
     const data = await page.evaluate(() => {
       const q = s => Array.from(document.querySelectorAll(s));
       return {
@@ -138,7 +141,7 @@ function extractPrices(text) {
     if (!label) continue;
     if (label.length > 110) label = label.slice(0, 110) + '…';
     const key = norm(label);
-    if (!key || out[key]) continue;
+    if (!key || out[key] || label.length > 80) continue;
     out[key] = { label, prices: [...new Set(found)].slice(0, 4) };
   }
   return out;
@@ -205,6 +208,13 @@ const fmt = n => (Number.isInteger(n) ? String(n) : n.toFixed(2));
 const pageName = p => clean(p.title || '').split(/[|\-–]/)[0].trim() || new URL(p.url).pathname;
 
 function diffPages(comp, prev, cur) {
+  // Everything ever seen on this site, so content that flickers between runs is not "new" twice.
+  const mem = { prices: new Set(prev.seen?.prices || []), offers: new Set(prev.seen?.offers || []), headings: new Set(prev.seen?.headings || []) };
+  for (const p of Object.values(prev.pages || {})) if (p.ok) {
+    Object.keys(p.prices || {}).forEach(k => mem.prices.add(k));
+    Object.keys(p.offers || {}).forEach(k => mem.offers.add(k));
+    (p.headings || []).forEach(h => mem.headings.add(norm(h)));
+  }
   const seenTitles = new Set();
   const events = [];
   for (const [url, page] of Object.entries(cur.pages)) {
@@ -228,7 +238,7 @@ function diffPages(comp, prev, cur) {
       const o = old.prices[k];
       if (o && o.prices[0] !== p.prices[0]) changes.push({ label: p.label, from: o.prices[0], to: p.prices[0] });
     }
-    const added = Object.keys(page.prices).filter(k => !old.prices[k]);
+    const added = Object.keys(page.prices).filter(k => !old.prices[k] && !mem.prices.has(k));
     const removed = Object.keys(old.prices).filter(k => !page.prices[k]);
     const where = pageName(page);
     if (changes.length) {
@@ -248,7 +258,7 @@ function diffPages(comp, prev, cur) {
         `${comp.name}: новая цена — ${first.label} ${fmt(first.prices[0])} AED${added.length > 1 ? ` (ещё ${added.length - 1})` : ''}`,
         { url, key: url + added.join(), items: added.map(k => page.prices[k]), where }));
     }
-    if (removed.length && removed.length <= 12) {
+    if (false && removed.length) { // removals are mostly page hiccups — not reported
       const first = old.prices[removed[0]];
       events.push(ev(comp, 'offer_removed', 40,
         `${comp.name} removed a price: ${first.label}${removed.length > 1 ? ` (+${removed.length - 1} more)` : ''}`,
@@ -257,7 +267,7 @@ function diffPages(comp, prev, cur) {
     }
     // Promotions
     if (old.offers) {
-      const nOff = Object.keys(page.offers || {}).filter(k => !old.offers[k]);
+      const nOff = Object.keys(page.offers || {}).filter(k => !old.offers[k] && !mem.offers.has(k));
       if (nOff.length && nOff.length <= 8) {
         const first = page.offers[nOff[0]];
         events.push(ev(comp, 'promo', 75,
@@ -267,8 +277,8 @@ function diffPages(comp, prev, cur) {
       }
     }
     // Headings = new attractions, zones, promos
-    const oldH = new Set(old.headings.map(norm));
-    const JUNK = /^(leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us)$/i;
+    const oldH = new Set([...old.headings.map(norm), ...mem.headings]);
+    const JUNK = /^(leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us|contact us|get in touch|connect with us|get a call back)/i;
     const newH = page.headings.filter(h => h.length > 3 && h.length < 120 && !JUNK.test(h.trim()) && !oldH.has(norm(h)));
     if (newH.length > 15) {
       events.push(ev(comp, 'redesign', 50,
@@ -304,7 +314,16 @@ function diffPages(comp, prev, cur) {
         { url: fresh[0], key: fresh.join() }));
     }
   }
-  return events;
+  for (const p of Object.values(cur.pages)) if (p.ok) {
+    Object.keys(p.prices || {}).forEach(k => mem.prices.add(k));
+    Object.keys(p.offers || {}).forEach(k => mem.offers.add(k));
+    (p.headings || []).forEach(h => mem.headings.add(norm(h)));
+  }
+  const cap = set => [...set].slice(-3000);
+  cur.seen = { prices: cap(mem.prices), offers: cap(mem.offers), headings: cap(mem.headings) };
+  // One event per text: the same form on five URLs is one change.
+  const uniq = new Set();
+  return events.filter(e => !uniq.has(e.title.en) && uniq.add(e.title.en));
 }
 
 // ---------- news ----------
@@ -349,11 +368,14 @@ async function main() {
   const profiles = {};
   const fresh = [];
   const only = process.argv[2];
+  const report = {};
+  const started = Date.now();
 
   const queue = all.filter(c => !only || c.id === only);
   async function work(comp) {
     const log = [];
     console.log('>', comp.name);
+    const t0 = Date.now();
     const snapFile = path.join(SNAP, comp.id + '.json');
     const prev = await readJson(snapFile, {});
     const cur = { checkedAt: NOW, pages: {}, social: {}, allPaths: [] };
@@ -377,8 +399,14 @@ async function main() {
         cur.icon = home.icon || prev.icon || '';
         const targets = [{ url: home.finalUrl || comp.site, data: home }, ...picked.map(p => ({ url: p.url }))];
         for (const extra of comp.pages || []) if (!targets.find(t => t.url.replace(/\/$/, '') === extra.replace(/\/$/, ''))) targets.push({ url: extra });
+        // Sub-pages three at a time.
+        const loaded = new Map();
+        const rest = targets.filter(t => !t.data);
+        await Promise.all(Array.from({ length: 3 }, async () => {
+          while (rest.length) { const t = rest.shift(); loaded.set(t.url, await load(t.url, { light: true })); }
+        }));
         for (const t of targets) {
-          const d = t.data || await load(t.url);
+          const d = t.data || loaded.get(t.url);
           cur.pages[t.url] = d.ok ? {
             ok: true, url: t.url, title: clean(d.title), description: clean(d.description),
             prices: extractPrices(d.text || ''), offers: extractOffers(d.text || ''), headings: [...new Set((d.headings || []).map(clean))].slice(0, 120),
@@ -388,6 +416,7 @@ async function main() {
         }
         status.pagesWatched = Object.keys(cur.pages).length;
         if (prev.checkedAt) fresh.push(...diffPages(comp, prev, cur));
+        else diffPages(comp, {}, cur);
       } else {
         cur.pages = prev.pages || {};
         cur.allPaths = prev.allPaths || [];
@@ -435,9 +464,14 @@ async function main() {
       shot: (await fs.stat(shotFile).catch(() => null)) ? `shots/${comp.id}.jpg` : null,
       shotAt: (await fs.stat(shotFile).catch(() => null))?.mtime?.toISOString() || null,
     };
+    report[comp.id] = {
+      ms: Date.now() - t0, site: !!comp.site, reachable: status.reachable, pages: status.pagesWatched,
+      prices: prices.length, offers: profiles[comp.id].offers.length, news: status.news || 0,
+      shot: !!(cur.home && shotAge > 20 * 3600e3),
+    };
     console.log('  done', comp.name, status.pagesWatched, 'pages');
   }
-  const workers = Array.from({ length: 4 }, async () => { while (queue.length) await work(queue.shift()); });
+  const workers = Array.from({ length: Number(process.env.WORKERS || 6) }, async () => { while (queue.length) await work(queue.shift()); });
   await Promise.all(workers);
 
   if (browser) await browser.close();
@@ -448,7 +482,10 @@ async function main() {
   await writeJson(eventsFile, merged);
   await writeJson(path.join(DATA, 'profiles.json'), { ...oldProfiles, ...profiles });
   await writeJson(path.join(DATA, 'competitors.json'), cfg);
-  await writeJson(path.join(DATA, 'meta.json'), { lastRun: NOW, newEvents: added.length, totalEvents: merged.length });
+  await writeJson(path.join(DATA, 'meta.json'), {
+    lastRun: NOW, newEvents: added.length, totalEvents: merged.length, durationSec: Math.round((Date.now() - started) / 1000),
+    report: Object.fromEntries(Object.entries(report).map(([id, r]) => [id, { ...r, newEvents: added.filter(e => e.competitor === id).length }])),
+  });
   await writeJson(path.join(SNAP, '_news_seen.json'), newsSeen);
   console.log(`Done: ${added.length} new events, ${merged.length} total.`);
 }

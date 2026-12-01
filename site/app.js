@@ -2,7 +2,7 @@
   const T = {
     en: {
       nav_home: 'Today', nav_feed: 'All changes', nav_comp: 'Competitors', nav_prices: 'Prices',
-      foot_note: 'Checked automatically every 4 hours from public websites and Google News.',
+      foot_note: 'Checked automatically every 2 hours from public websites and Google News.',
       top_story: 'Top story', latest: 'Latest changes', see_all: 'See all',
       s_comp: 'competitors watched', s_day: 'changes in 24 h', s_week: 'changes in 7 days', s_pages: 'pages checked',
       quiet: 'Radar is watching {n} competitors. Nothing big has happened yet — the first price change will appear here.',
@@ -20,12 +20,20 @@
       ty_news_price: 'News: prices', ty_news_opening: 'News: opening', c_UAE: 'United Arab Emirates', c_Bahrain: 'Bahrain',
       ty_promo: 'Promotion', ty_new_banner: 'New banner', wall: 'Their websites right now', offers: 'Promotions on their site now',
       on_site: 'What they show on the site', gallery: 'Photos from their site', shot_at: 'screenshot {t}',
-      site_prices: 'Prices found on their websites', site_prices_note: 'Read automatically from each website every 4 hours; click a park to see everything.',
+      site_prices: 'Prices found on their websites', site_prices_note: 'Read automatically from each website every 2 hours; click a park to see everything.',
       no_offers: 'No promotions spotted on the site right now.',
+      nav_robot: 'Robot', check_now: 'Check now', r_idle: 'Robot is resting', r_running: 'Robot is working now',
+      r_last: 'Last check {t}, took {d} min', r_next: 'next automatic check at {t}', r_elapsed: '{m} min {s} s so far, usually about {d} min',
+      r_started: 'Started. The robot is waking up…', r_busy: 'The robot is already working.', r_cool: 'Just checked. Try again in {n} min.',
+      r_err: 'Could not start the robot.', r_nokey: 'The button needs a GitHub key on the server — see the Robot page.', r_publish: 'Done — publishing to the site, about a minute…',
+      r_fresh: 'New data loaded.', r_what: 'What the robot does', r_report: 'Last check, park by park',
+      r_steps: ['Starts a free computer on GitHub', 'Takes the previous snapshot of every site', 'Opens every competitor website in a real browser (main page + up to 10 pages: prices, tickets, offers, parties, locations)', 'Reads prices in AED/BHD, promotions, headings, photos; takes a screenshot of the main page once a day', 'Compares with the previous check: new or changed prices, new promotions, new pages and locations, new banners', 'Searches Google News for every brand (UAE and Bahrain)', 'Saves everything; the site updates by itself about a minute later'],
+      r_cols: ['Park', 'Pages', 'Prices', 'Promos', 'News', 'New', 'Time'], r_offline: 'site down', r_newsonly: 'news only',
+      st_setup: 'Starting the computer', st_checkout: 'Loading previous data', st_tools: 'Preparing tools', st_browser: 'Preparing the browser', st_collect: 'Checking websites and news', st_save: 'Saving results', st_finish: 'Finishing',
     },
     ru: {
       nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
-      foot_note: 'Проверка каждые 4 часа: открытые сайты и Google News.',
+      foot_note: 'Проверка каждые 2 часа: открытые сайты и Google News.',
       top_story: 'Главное', latest: 'Последние изменения', see_all: 'Все',
       s_comp: 'конкурентов под наблюдением', s_day: 'изменений за сутки', s_week: 'изменений за неделю', s_pages: 'страниц проверяется',
       quiet: 'Радар следит за {n} конкурентами. Пока ничего крупного — первое изменение цен появится здесь.',
@@ -43,8 +51,16 @@
       ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие', c_UAE: 'ОАЭ', c_Bahrain: 'Бахрейн',
       ty_promo: 'Акция', ty_new_banner: 'Новый баннер', wall: 'Их сайты прямо сейчас', offers: 'Акции на их сайте сейчас',
       on_site: 'Что сейчас на их сайте', gallery: 'Фото с их сайта', shot_at: 'снимок {t}',
-      site_prices: 'Цены с их сайтов', site_prices_note: 'Робот читает сайты каждые 4 часа; нажми на парк, чтобы увидеть всё.',
+      site_prices: 'Цены с их сайтов', site_prices_note: 'Робот читает сайты каждые 2 часа; нажми на парк, чтобы увидеть всё.',
       no_offers: 'Акций на сайте сейчас не видно.',
+      nav_robot: 'Робот', check_now: 'Проверить сейчас', r_idle: 'Робот отдыхает', r_running: 'Робот сейчас работает',
+      r_last: 'Последняя проверка {t}, заняла {d} мин', r_next: 'следующая сама в {t}', r_elapsed: 'идёт {m} мин {s} с, обычно около {d} мин',
+      r_started: 'Запустил. Робот просыпается…', r_busy: 'Робот уже работает.', r_cool: 'Только что проверял. Можно снова через {n} мин.',
+      r_err: 'Не получилось запустить робота.', r_nokey: 'Кнопке нужен ключ GitHub на сервере — см. страницу «Робот».', r_publish: 'Готово — выкладываю на сайт, около минуты…',
+      r_fresh: 'Новые данные загружены.', r_what: 'Что делает робот', r_report: 'Последняя проверка по каждому парку',
+      r_steps: ['Включает бесплатный компьютер на GitHub', 'Берёт прошлый снимок каждого сайта', 'Открывает сайт каждого конкурента в настоящем браузере (главная + до 10 страниц: цены, билеты, акции, праздники, адреса)', 'Читает цены в AED/BHD, акции, заголовки, фото; раз в сутки делает снимок главной страницы', 'Сравнивает с прошлой проверкой: новые и изменённые цены, новые акции, новые страницы и адреса, новые баннеры', 'Ищет каждый бренд в Google News (ОАЭ и Бахрейн)', 'Сохраняет всё; сайт обновляется сам примерно через минуту'],
+      r_cols: ['Парк', 'Страниц', 'Цен', 'Акций', 'Новостей', 'Нового', 'Время'], r_offline: 'сайт лежит', r_newsonly: 'только новости',
+      st_setup: 'Включаю компьютер', st_checkout: 'Загружаю прошлые данные', st_tools: 'Готовлю инструменты', st_browser: 'Готовлю браузер', st_collect: 'Проверяю сайты и новости', st_save: 'Сохраняю результаты', st_finish: 'Заканчиваю',
     },
   };
   const ICONS = {
@@ -61,6 +77,7 @@
     youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3z"/></svg>',
     x: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.2L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>',
   };
+  ICONS.refresh = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg>';
   const TYPE_ICON = { promo: 'price', new_banner: 'page', price_change: 'price', new_offer: 'price', offer_removed: 'price', news_price: 'price', new_location: 'pin', news_opening: 'pin', news: 'news', social: 'social' };
   const PALETTE = ['#ff5a36', '#2a6df4', '#13804a', '#a43ad6', '#d98a00', '#0e8f9a', '#c2185b', '#5d4037', '#3949ab', '#00897b'];
 
@@ -145,7 +162,7 @@
         ${h.changes ? `<div class="changes">${h.changes.slice(0, 6).map(x => `<span class="chg">${esc(x.label)}: ${x.from} → <b>${x.to}</b> AED</span>`).join('')}</div>` : ''}
         <div class="meta"><a href="#c/${esc(h.competitor)}">${esc(h.name)}</a>${h.where ? `<span>${esc(h.where)}</span>` : ''}${h.source ? `<span>${esc(h.source)}</span>` : ''}${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>` : ''}</div>
       </div></section>` : `<section class="hero"><span class="kicker"><span class="dot"></span>${t('top_story')}</span><h1>${esc(t('quiet', { n: D.cfg.competitors.length }))}</h1></section>`;
-    return `${hero}
+    return `<div data-robot>${robotLine()}</div>${hero}
       <section class="stats">
         <div class="stat"><b>${D.cfg.competitors.length}</b><span>${t('s_comp')}</span></div>
         <div class="stat"><b>${nonOwn.filter(e => new Date(e.ts) > day).length}</b><span>${t('s_day')}</span></div>
@@ -250,6 +267,76 @@
       <h2 class="sec">${t('history')}</h2>${feedHtml(changes.slice(0, 150))}`;
   }
 
+  // ---------- robot ----------
+  let R = null;          // last /api/status answer
+  let rPoll = null;
+  let note = '';
+  const stepKey = n => /set up/i.test(n) ? 'st_setup' : /checkout/i.test(n) ? 'st_checkout' : /setup-node|npm/i.test(n) ? 'st_tools'
+    : /browser|playwright/i.test(n) ? 'st_browser' : /collect/i.test(n) ? 'st_collect' : /save/i.test(n) ? 'st_save' : 'st_finish';
+  const nextCron = () => { const d = new Date(); d.setUTCMinutes(7, 0, 0); while (d <= new Date() || d.getUTCHours() % 2) d.setUTCHours(d.getUTCHours() + 1); return d; };
+  const hhmm = d => d.toLocaleTimeString(lang === 'ru' ? 'ru-RU' : 'en-GB', { hour: '2-digit', minute: '2-digit' });
+  const usualMin = () => Math.max(1, Math.round(((R && R.lastDurationSec) || (D.meta.durationSec || 240) + 60) / 60));
+
+  function robotLine() {
+    if (R && R.state === 'running') {
+      const sec = Math.max(0, Math.round((Date.now() - new Date(R.startedAt)) / 1000));
+      const cur = (R.steps || []).find(x => x.status === 'in_progress') || (R.steps || []).filter(x => x.status === 'completed').pop();
+      const pct = Math.min(96, Math.round(sec / (usualMin() * 60) * 100));
+      return `<a class="robot on" href="#robot"><span class="pulse"></span><b>${t('r_running')}</b><span>${cur ? esc(t(stepKey(cur.name))) : ''}</span><span class="muted">${t('r_elapsed', { m: Math.floor(sec / 60), s: sec % 60, d: usualMin() })}</span><i class="prog"><i style="width:${pct}%"></i></i></a>`;
+    }
+    const d = D.meta.durationSec ? Math.max(1, Math.round(D.meta.durationSec / 60)) : '?';
+    return `<a class="robot" href="#robot"><span class="pulse idle"></span><b>${t('r_idle')}</b><span class="muted">${D.meta.lastRun ? t('r_last', { t: ago(D.meta.lastRun), d }) : ''} · ${t('r_next', { t: hhmm(nextCron()) })}</span>${note ? `<span class="rnote">${esc(note)}</span>` : ''}</a>`;
+  }
+
+  function viewRobot() {
+    const rep = D.meta.report || {};
+    const rows = allComps().filter(c => rep[c.id]).sort((a, b) => (rep[b.id].newEvents - rep[a.id].newEvents) || a.name.localeCompare(b.name));
+    const steps = R && R.state === 'running' && (R.steps || []).length
+      ? `<ol class="rsteps">${R.steps.filter(x => !/^Post /.test(x.name)).map(x => `<li class="${x.status}">${esc(t(stepKey(x.name)))}<span>${x.status === 'completed' && x.startedAt && x.completedAt ? Math.round((new Date(x.completedAt) - new Date(x.startedAt)) / 1000) + ' s' : x.status === 'in_progress' ? '…' : ''}</span></li>`).join('')}</ol>` : '';
+    return `<h2 class="sec">${t('nav_robot')}</h2>
+      ${robotLine()}
+      <div class="rbtn-row"><button class="rbtn big" data-refresh>${ICONS.refresh}${t('check_now')}</button>${R && R.url ? `<a class="note" href="${esc(R.url)}" target="_blank" rel="noopener">GitHub ↗</a>` : ''}</div>
+      ${R && R.state === 'unknown' ? `<p class="note warn">${t('r_nokey')}</p>` : ''}
+      ${steps}
+      <h2 class="sec">${t('r_what')}</h2>
+      <ol class="rwhat">${T[lang].r_steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+      <h2 class="sec">${t('r_report')}${D.meta.lastRun ? ` <span class="note">${esc(fullDate(D.meta.lastRun))}</span>` : ''}</h2>
+      <table class="prices rtable"><thead><tr>${T[lang].r_cols.map((h, i) => `<th${i ? ' style="text-align:right"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>
+      ${rows.map(c => { const r = rep[c.id]; return `<tr><td><a href="#c/${c.id}">${esc(c.name)}</a>${!r.site ? ` <span class="note">${t('r_newsonly')}</span>` : r.reachable === false ? ` <span class="note warn">${t('r_offline')}</span>` : ''}</td><td class="n">${r.pages}</td><td class="n">${r.prices}</td><td class="n">${r.offers}</td><td class="n">${r.news}</td><td class="n">${r.newEvents ? `<b class="hot">${r.newEvents}</b>` : 0}</td><td class="n">${Math.round(r.ms / 1000)} s</td></tr>`; }).join('')}
+      </tbody></table>`;
+  }
+
+  async function loadStatus() {
+    const wasRunning = R && R.state === 'running';
+    try { R = await fetch('api/status', { cache: 'no-store' }).then(r => r.json()); } catch { R = { state: 'unknown' }; }
+    if (wasRunning && R.state !== 'running') { note = t('r_publish'); waitForData(); }
+    clearTimeout(rPoll);
+    rPoll = setTimeout(loadStatus, R.state === 'running' ? 8000 : 60000);
+    paintRobot();
+  }
+  function paintRobot() {
+    document.querySelectorAll('[data-robot]').forEach(el => { el.innerHTML = robotLine(); });
+    if (location.hash === '#robot') render();
+  }
+  function waitForData(tries = 0) {
+    const before = D.meta.lastRun;
+    get('meta.json').then(m => {
+      if (m && m.lastRun !== before) {
+        Promise.all([get('events.json'), get('profiles.json')]).then(([e, p]) => { D.meta = m; if (e) D.events = e; if (p) D.profiles = p; note = t('r_fresh'); render(); });
+      } else if (tries < 20) setTimeout(() => waitForData(tries + 1), 15000);
+    });
+  }
+  async function checkNow(btn) {
+    btn.disabled = true;
+    let a;
+    try { a = await fetch('api/refresh', { method: 'POST' }).then(r => r.json()); } catch { a = { ok: false, reason: 'error' }; }
+    note = a.ok ? t('r_started') : a.reason === 'running' ? t('r_busy') : a.reason === 'cooldown' ? t('r_cool', { n: a.waitMin }) : /401|Bad credentials|GH_TOKEN|undefined/i.test(a.error || '') ? t('r_nokey') : t('r_err');
+    paintRobot();
+    btn.disabled = false;
+    setTimeout(loadStatus, a.ok ? 4000 : 0);
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-refresh]'); if (b) checkNow(b); });
+
   function render() {
     const hash = location.hash.slice(1);
     const [route, arg] = hash.split('/');
@@ -258,10 +345,12 @@
     else if (route === 'competitors') { html = viewCompetitors(); nav = 'competitors'; }
     else if (route === 'prices') { html = viewPrices(); nav = 'prices'; }
     else if (route === 'c' && arg) { html = viewProfile(arg); nav = 'competitors'; }
+    else if (route === 'robot') { html = viewRobot(); nav = 'robot'; }
     else html = viewHome();
     document.getElementById('app').innerHTML = html;
     document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav));
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); el.setAttribute('aria-label', el.title); });
     document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
     document.documentElement.lang = lang;
     document.getElementById('lastRun').textContent = t('last_run', { t: D.meta.lastRun ? `${fullDate(D.meta.lastRun)} (${ago(D.meta.lastRun)})` : t('never') });
@@ -296,6 +385,7 @@
   Promise.all([get('events.json'), get('profiles.json'), get('competitors.json'), get('meta.json')]).then(([e, p, c, m]) => {
     D = { events: e || [], profiles: p || {}, cfg: c || D.cfg, meta: m || {} };
     render();
+    loadStatus();
   });
   // Refresh data every 10 minutes while the page is open.
   setInterval(() => Promise.all([get('events.json'), get('profiles.json'), get('meta.json')]).then(([e, p, m]) => {
