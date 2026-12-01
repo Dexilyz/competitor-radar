@@ -1,17 +1,17 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 4,
+  "news": 0,
   "owner": null,
   "social": {},
   "pages": [],
   "prices": []
  },
  "magicplanet": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://www.magicplanetmena.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -33,7 +33,7 @@
   "prices": []
  },
  "kidzania": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -134,12 +134,12 @@
   ]
  },
  "funcity": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 9,
   "news": 3,
-  "owner": "© Landmark Leisure LLC",
+  "owner": "Landmark Leisure LLC",
   "social": {
    "facebook": "https://www.facebook.com/funcitycomeplay",
    "instagram": "https://www.instagram.com/funcitycomeplay",
@@ -324,7 +324,7 @@
   ]
  },
  "woohoo": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -335,11 +335,11 @@
   "prices": []
  },
  "bounce": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 9,
-  "news": 3,
+  "news": 0,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/bouncemideast/",
@@ -495,7 +495,7 @@
   ]
  },
  "olioli": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://olioli.ae",
   "reachable": true,
   "pagesWatched": 9,
@@ -686,7 +686,7 @@
   ]
  },
  "adventureisland": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://adventureisland.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -953,7 +953,7 @@
   ]
  },
  "activate": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://playactivate.com",
   "reachable": true,
   "pagesWatched": 3,
@@ -985,7 +985,7 @@
   "prices": []
  },
  "missionplay": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://missionplay.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -1002,7 +1002,7 @@
   "prices": []
  },
  "gogovillage": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://gogovillage.ae",
   "reachable": true,
   "pagesWatched": 9,
@@ -1427,12 +1427,12 @@
   ]
  },
  "blackbunny": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://www.blackbunny.ae",
   "reachable": true,
   "pagesWatched": 4,
   "news": 7,
-  "owner": "©  WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C",
+  "owner": "WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C",
   "social": {
    "facebook": "https://www.facebook.com/blackbunny.in",
    "instagram": "https://www.instagram.com/blackbunny.dxb",
@@ -1504,18 +1504,28 @@
     "page": "Trampoline Park"
    },
    {
-    "label": "Bowling",
+    "label": "Soft Play",
     "prices": [
-     65
+     85,
+     160
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
    },
    {
-    "label": "Soft Play",
+    "label": "Recharge",
     "prices": [
-     85,
-     160
+     275,
+     4.97
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Price range: through 5",
+    "prices": [
+     275,
+     4.97
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
@@ -1531,7 +1541,7 @@
   ]
  },
  "houseofhype": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -1542,7 +1552,7 @@
   "prices": []
  },
  "sparkys": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -1553,7 +1563,7 @@
   "prices": []
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -1564,7 +1574,7 @@
   "prices": []
  },
  "adventurehq": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 9,
@@ -1609,8 +1619,8 @@
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "title": "",
-    "ok": false
+    "title": "Shop Family Tents in Dubai &amp; UAE | Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
@@ -1711,11 +1721,43 @@
     ],
     "url": "https://adventurehq.ae/pages/adventurezone",
     "page": "adventurezone — Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+    "page": "Shop Family Tents in Dubai &amp; UAE"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     399
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+    "page": "Shop Family Tents in Dubai &amp; UAE"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     399
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+    "page": "Shop Family Tents in Dubai &amp; UAE"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+    "page": "Shop Family Tents in Dubai &amp; UAE"
    }
   ]
  },
  "airmaniax": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://airmaniax.com",
   "reachable": true,
   "pagesWatched": 9,
@@ -1734,7 +1776,7 @@
    },
    {
     "url": "https://airmaniax.com/abu-dhabi-party",
-    "title": "Kids birthday venue &amp; packages in Abu Dhabi|Air Maniax",
+    "title": "Kids birthday venue & packages in Abu Dhabi|Air Maniax",
     "ok": true
    },
    {
@@ -1775,22 +1817,6 @@
   ],
   "prices": [
    {
-    "label": "From",
-    "prices": [
-     231
-    ],
-    "url": "https://airmaniax.com/abu-dhabi-party",
-    "page": "Kids birthday venue &amp; packages in Abu Dhabi"
-   },
-   {
-    "label": "Weekends",
-    "prices": [
-     209
-    ],
-    "url": "https://airmaniax.com/abu-dhabi-party",
-    "page": "Kids birthday venue &amp; packages in Abu Dhabi"
-   },
-   {
     "label": "NOW ONLY",
     "prices": [
      2999
@@ -1809,7 +1835,7 @@
   ]
  },
  "fabyland": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://fabyland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -1820,7 +1846,7 @@
   "prices": []
  },
  "zamania": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://zamania.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -1908,7 +1934,7 @@
   ]
  },
  "leoloona": {
-  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "checkedAt": "2026-12-01T04:06:05.188Z",
   "site": "https://leoloona.ae",
   "reachable": true,
   "pagesWatched": 9,
@@ -2079,6 +2105,467 @@
     ],
     "url": "https://leoloona.ae/price-dubai",
     "page": "Admission Prices for Kids Park in Dubai"
+   }
+  ]
+ },
+ "kidoos": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "zeal": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "kidzfactory": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "wahooo": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": "https://wahooo.com",
+  "reachable": true,
+  "pagesWatched": 2,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [
+   {
+    "url": "https://wahooo.com/lander",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://wahooo.com",
+    "title": "",
+    "ok": true
+   }
+  ],
+  "prices": []
+ },
+ "funscape": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "adventurehub": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "hawa": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "yellowsubmarine": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "yabeela": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": "https://yabeela.com",
+  "reachable": true,
+  "pagesWatched": 1,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [
+   {
+    "url": "https://yabeela.com/",
+    "title": "",
+    "ok": true
+   }
+  ],
+  "prices": []
+ },
+ "funworks": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": "https://funworks.ae/en-ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 0,
+  "owner": "Landmark Leisure LLC",
+  "social": {
+   "facebook": "https://www.facebook.com/funcitycomeplay",
+   "instagram": "https://www.instagram.com/funcitycomeplay",
+   "youtube": "https://www.youtube.com/c/FuncityAeComeplay"
+  },
+  "pages": [
+   {
+    "url": "https://funworks.ae/en-ae",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/attractions",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/packages",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://funworks.ae/en-ae/attractions/air-park",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/promotions",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/birthdays",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/attractions/redemption-and-novelty",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/attractions/video-games",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
+    "title": "",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Play Membership - Renewal",
+    "prices": [
+     175
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "More joy in every tap: 40 plays for",
+    "prices": [
+     288
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "Winter Special!",
+    "prices": [
+     360,
+     288
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "+ 150",
+    "prices": [
+     300
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
+    "prices": [
+     1,
+     300
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "Add to Cart",
+    "prices": [
+     300
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "Double Deal!",
+    "prices": [
+     360
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "Level up the fun: 26 plays for",
+    "prices": [
+     204
+    ],
+    "url": "https://funworks.ae/en-ae",
+    "page": "/en-ae"
+   },
+   {
+    "label": "See Available Stores",
+    "prices": [
+     99
+    ],
+    "url": "https://funworks.ae/en-ae/birthdays",
+    "page": "/en-ae/birthdays"
+   }
+  ]
+ },
+ "booboolaand": {
+  "checkedAt": "2026-12-01T04:06:05.188Z",
+  "site": "https://www.booboolaand.com",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 7,
+  "owner": null,
+  "social": {
+   "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
+   "instagram": "https://www.instagram.com/booboolaand",
+   "tiktok": "https://www.tiktok.com/@booboolaand",
+   "youtube": "https://www.youtube.com/@BooBooLaandDubai"
+  },
+  "pages": [
+   {
+    "url": "https://www.booboolaand.com/",
+    "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/explore-our-zones",
+    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/tickets",
+    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/celebrations",
+    "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "title": "Multi Visit Pass - BooBoo Laand",
+    "ok": true
+   },
+   {
+    "url": "https://booboolaand.com/buy-tickets",
+    "title": "Buy Tickets - BooBoo Laand",
+    "ok": true
+   },
+   {
+    "url": "https://booboolaand.com/explore-our-zones",
+    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+    "ok": true
+   },
+   {
+    "url": "https://booboolaand.com/Celebrations",
+    "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
+    "ok": true
+   },
+   {
+    "url": "https://booboolaand.com/summer-camp",
+    "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "2 HOURS",
+    "prices": [
+     210
+    ],
+    "url": "https://www.booboolaand.com/tickets",
+    "page": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play"
+   },
+   {
+    "label": "ALL DAY",
+    "prices": [
+     320
+    ],
+    "url": "https://www.booboolaand.com/tickets",
+    "page": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play"
+   },
+   {
+    "label": "1 HOUR",
+    "prices": [
+     90
+    ],
+    "url": "https://www.booboolaand.com/tickets",
+    "page": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play"
+   },
+   {
+    "label": "One Adult Ticket is FREE with every Child and Toddler ticket! Additional Adult -",
+    "prices": [
+     70
+    ],
+    "url": "https://www.booboolaand.com/tickets",
+    "page": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play"
+   },
+   {
+    "label": "Valid for 90 Days",
+    "prices": [
+     1050
+    ],
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "page": "Multi Visit Pass"
+   },
+   {
+    "label": "Save",
+    "prices": [
+     50
+    ],
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "page": "Multi Visit Pass"
+   },
+   {
+    "label": "Valid for 180 Days",
+    "prices": [
+     2100
+    ],
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "page": "Multi Visit Pass"
+   },
+   {
+    "label": "Valid for 365 Days",
+    "prices": [
+     4200
+    ],
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "page": "Multi Visit Pass"
+   },
+   {
+    "label": "Save 0",
+    "prices": [
+     1.4
+    ],
+    "url": "https://www.booboolaand.com/multi-visit-pass",
+    "page": "Multi Visit Pass"
+   },
+   {
+    "label": "Child Ticket (3-15years)",
+    "prices": [
+     249
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "Toddler Ticket (1-2years)",
+    "prices": [
+     189
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "each",
+    "prices": [
+     60
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "1 Child – 2 Hours",
+    "prices": [
+     510
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "2 Children – 2 Hours",
+    "prices": [
+     820
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "3 Children – 2 Hours",
+    "prices": [
+     1130
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "5 Visits – Valid for 90 Days",
+    "prices": [
+     700,
+     1
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "0 | 0",
+    "prices": [
+     1.3,
+     1.7
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
+   },
+   {
+    "label": "Share the magic by purchasing a Gift card for a loved one. Our gift cards allow you to choose your value allow…",
+    "prices": [
+     150
+    ],
+    "url": "https://booboolaand.com/buy-tickets",
+    "page": "Buy Tickets"
    }
   ]
  }

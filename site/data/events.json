@@ -1,5 +1,180 @@
 [
  {
+  "id": "2694973e1e1b",
+  "ts": "2026-12-01T04:06:05.188Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Air Maniax removed a price: From (+1 more)",
+   "ru": "Air Maniax убрал цену: From (ещё 1)"
+  },
+  "url": "https://airmaniax.com/abu-dhabi-party",
+  "key": "https://airmaniax.com/abu-dhabi-partyrmfrom,weekends",
+  "items": [
+   {
+    "label": "From",
+    "prices": [
+     231
+    ]
+   },
+   {
+    "label": "Weekends",
+    "prices": [
+     209
+    ]
+   }
+  ],
+  "where": "Kids birthday venue & packages in Abu Dhabi"
+ },
+ {
+  "id": "4f76e010df11",
+  "ts": "2026-12-01T04:06:05.188Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure Island added on Adventure Island Summer Camp Dubai: Team Challenges, Creative Corner, Mini Minds Time",
+   "ru": "Adventure Island добавил на «Adventure Island Summer Camp Dubai»: Team Challenges, Creative Corner, Mini Minds Time"
+  },
+  "url": "https://adventureisland.ae/summer-camp",
+  "key": "https://adventureisland.ae/summer-campTeam Challenges,Creative Corner,Mini Minds Time",
+  "items": [
+   "Team Challenges",
+   "Creative Corner",
+   "Mini Minds Time"
+  ]
+ },
+ {
+  "id": "c9d9b3f90283",
+  "ts": "2026-12-01T04:06:05.188Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Recharge AED 275 (+1 more)",
+   "ru": "Black Bunny: новая цена — Recharge 275 AED (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinerecharge,price range through 5",
+  "items": [
+   {
+    "label": "Recharge",
+    "prices": [
+     275,
+     4.97
+    ]
+   },
+   {
+    "label": "Price range: through 5",
+    "prices": [
+     275,
+     4.97
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "5e7dd4cc9658",
+  "ts": "2026-12-01T04:06:05.188Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Bowling",
+   "ru": "Black Bunny убрал цену: Bowling"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermbowling",
+  "items": [
+   {
+    "label": "Bowling",
+    "prices": [
+     65
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "490e82565cbf",
+  "ts": "2026-12-01T04:06:05.188Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Recharge",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Recharge"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineRecharge",
+  "items": [
+   "Recharge"
+  ]
+ },
+ {
+  "id": "d1ae20fb0c8c",
+  "ts": "2026-11-16T06:03:06.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Brunch & Cake to launch family café concept with Boo Boo Laand - Caterer Middle East",
+   "ru": "Brunch & Cake to launch family café concept with Boo Boo Laand - Caterer Middle East"
+  },
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2doVDZjRFZpTHhteEFhYzdvbHZNZ2U1SHFNSC1qdllSeVVqWUI5eGQ1WENVeVM4bHJ3VUZzN1dDX241VlhZdzJ4TFRXNzZFYURLVjE2ZHBySnd0Y1RQSGcxY0E3VF9paWhCYUhKY29DbU44SEY2OGIwMXA1cjg4d2Rmd3lrVGRSdTRBR09MR2hGWndnLWRsQmQ5NUFpRksy?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2doVDZjRFZpTHhteEFhYzdvbHZNZ2U1SHFNSC1qdllSeVVqWUI5eGQ1WENVeVM4bHJ3VUZzN1dDX241VlhZdzJ4TFRXNzZFYURLVjE2ZHBySnd0Y1RQSGcxY0E3VF9paWhCYUhKY29DbU44SEY2OGIwMXA1cjg4d2Rmd3lrVGRSdTRBR09MR2hGWndnLWRsQmQ5NUFpRksy?oc=5",
+  "source": "Caterer Middle East",
+  "lang": "en"
+ },
+ {
+  "id": "a12ac45d8e62",
+  "ts": "2026-11-11T08:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand brings Santa, elves and a New Year’s disco to Dubai Mall - Tbreak UAE",
+   "ru": "Boo Boo Laand brings Santa, elves and a New Year’s disco to Dubai Mall - Tbreak UAE"
+  },
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9keDVBQXVaZVlDYy1YOXAxZ2hGOXZJckNLd0ZpejhiMXJXQjdVOXhMVlBwZ2wzLTg1UnU3NGJpWG92ejlzSFhvX3BjZHVqbnNfOWpJRHllWHp3V29OTVcwSXZLLXY4bVdoMXlpc19fb0lqSjBYa2c?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9keDVBQXVaZVlDYy1YOXAxZ2hGOXZJckNLd0ZpejhiMXJXQjdVOXhMVlBwZ2wzLTg1UnU3NGJpWG92ejlzSFhvX3BjZHVqbnNfOWpJRHllWHp3V29OTVcwSXZLLXY4bVdoMXlpc19fb0lqSjBYa2c?oc=5",
+  "source": "Tbreak UAE",
+  "lang": "en"
+ },
+ {
+  "id": "59b3d3c190bd",
+  "ts": "2026-11-04T08:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Brunch & Cake Petit To Open Inside Riyadh’s Upcoming Boo Boo Laand At Solitaire Mall - Curly Tales",
+   "ru": "Brunch & Cake Petit To Open Inside Riyadh’s Upcoming Boo Boo Laand At Solitaire Mall - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFZxakNyQk9hRTNobWVMU2tocWxBZUxtMkptTnJmY0F5OE02b3h5bDN6T1poTGpoQ2VjNGdNYVB2MURjVTlDaWRWMUhUTk9uT0U2cmtqVjFOWUxLZkVYMzdCZXQwM2sxRjNZRmJiUWJHNk94czJnY1g4V1ZGQXQzX0Q4aXkwZFhDaUkxTDJlMUV3RldydTRsSTVOV1JGR3I2dnYyNzRhZmxqN25rTTZRTDZ1VVZmS3E5Zkl5TDFvUdIBxAFBVV95cUxOdlBDNTNfdFdGSzM4ZVozNjJ2Mm5acERVWXhqRkpQQ0ZzWENYNW9LZGxJMERWOGRXSlRESDlEZlJfMlZ0aVJ3R1lUbnVIZEpwbHdPQ0hyR1l0VGJYTDUwWWpPX196a3pBaGo4OFotbWlkSVhzM0JoZWFyT3ZHMTEyQkpvVWRTUndoZDRYVnNHcXozT3NVakdZUVdLVF93ek12QmNkNU5aX3NDX183YlU4THBndmlCQWY4MVdfVDZPbHVzTUpt?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFZxakNyQk9hRTNobWVMU2tocWxBZUxtMkptTnJmY0F5OE02b3h5bDN6T1poTGpoQ2VjNGdNYVB2MURjVTlDaWRWMUhUTk9uT0U2cmtqVjFOWUxLZkVYMzdCZXQwM2sxRjNZRmJiUWJHNk94czJnY1g4V1ZGQXQzX0Q4aXkwZFhDaUkxTDJlMUV3RldydTRsSTVOV1JGR3I2dnYyNzRhZmxqN25rTTZRTDZ1VVZmS3E5Zkl5TDFvUdIBxAFBVV95cUxOdlBDNTNfdFdGSzM4ZVozNjJ2Mm5acERVWXhqRkpQQ0ZzWENYNW9LZGxJMERWOGRXSlRESDlEZlJfMlZ0aVJ3R1lUbnVIZEpwbHdPQ0hyR1l0VGJYTDUwWWpPX196a3pBaGo4OFotbWlkSVhzM0JoZWFyT3ZHMTEyQkpvVWRTUndoZDRYVnNHcXozT3NVakdZUVdLVF93ek12QmNkNU5aX3NDX183YlU4THBndmlCQWY4MVdfVDZPbHVzTUpt?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
   "id": "0c984fbd56ef",
   "ts": "2026-10-21T07:00:00.000Z",
   "competitor": "houseofhype",

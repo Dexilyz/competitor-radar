@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T03:02:23.844Z",
+ "checkedAt": "2026-12-01T04:06:05.188Z",
  "pages": {
   "https://www.blackbunny.ae/": {
    "ok": true,
@@ -55,17 +55,25 @@
       49
      ]
     },
-    "bowling": {
-     "label": "Bowling",
-     "prices": [
-      65
-     ]
-    },
     "soft play": {
      "label": "Soft Play",
      "prices": [
       85,
       160
+     ]
+    },
+    "recharge": {
+     "label": "Recharge",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "price range through 5": {
+     "label": "Price range: through 5",
+     "prices": [
+      275,
+      4.97
      ]
     },
     "go kart": {
@@ -86,8 +94,8 @@
     "Can adults join kids on trampolines?",
     "Related products",
     "Pool Table",
-    "Bowling",
     "Soft Play",
+    "Recharge",
     "Go Kart"
    ]
   },
@@ -160,5 +168,5 @@
   "https://www.blackbunny.ae/who-we-are",
   "https://www.blackbunny.ae/wonder-season"
  ],
- "owner": "©  WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C"
+ "owner": "WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C"
 }

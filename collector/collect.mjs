@@ -228,7 +228,8 @@ function diffPages(comp, prev, cur) {
     }
     // Headings = new attractions, zones, promos
     const oldH = new Set(old.headings.map(norm));
-    const newH = page.headings.filter(h => h.length > 3 && h.length < 120 && !oldH.has(norm(h)));
+    const JUNK = /^(leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us)$/i;
+    const newH = page.headings.filter(h => h.length > 3 && h.length < 120 && !JUNK.test(h.trim()) && !oldH.has(norm(h)));
     if (newH.length > 15) {
       events.push(ev(comp, 'redesign', 50,
         `${comp.name} redesigned ${where}`,
@@ -249,12 +250,6 @@ function diffPages(comp, prev, cur) {
         `${comp.name} may be opening somewhere new: ${fresh.map(u => new URL(u).pathname).join(', ')}`,
         `${comp.name}, похоже, открывает новое место: ${fresh.map(u => new URL(u).pathname).join(', ')}`,
         { url: fresh[0], key: fresh.join() }));
-    }
-  }
-  // Socials
-  for (const [k, v] of Object.entries(cur.social || {})) {
-    if (prev.social && prev.social[k] !== undefined && prev.social[k] !== v) {
-      events.push(ev(comp, 'social', 35, `${comp.name} changed its ${k} link`, `${comp.name} сменил ссылку ${k}`, { url: v, key: k + v }));
     }
   }
   return events;

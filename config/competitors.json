@@ -24,7 +24,8 @@
         "youtube": "https://youtube.com/@oliolichildrensmuseum3171"
       },
       "news": "\"OliOli\" Dubai",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     },
     {
       "id": "kidzania",
@@ -50,7 +51,8 @@
         "youtube": "https://www.youtube.com/c/EmaarEntertainmentDXB"
       },
       "news": "KidZania Dubai OR \"KidZania Abu Dhabi\"",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     },
     {
       "id": "magicplanet",
@@ -61,7 +63,9 @@
         "ru": "Аркады и аттракционы в ТЦ"
       },
       "locations": [
-        "City Centre malls across the UAE"
+        "City Centre malls across the UAE",
+        "The Avenues, Bahrain",
+        "City Centre Bahrain"
       ],
       "site": "https://www.magicplanetmena.com",
       "pages": [
@@ -69,7 +73,8 @@
       ],
       "social": {},
       "news": "\"Magic Planet\" UAE",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE, Bahrain"
     },
     {
       "id": "explorers",
@@ -86,7 +91,8 @@
       "news": "\"Explorers\" \"City Centre Mirdif\"",
       "match": [
         "Explorers"
-      ]
+      ],
+      "country": "UAE"
     },
     {
       "id": "funcity",
@@ -104,7 +110,8 @@
         "https://funcityarabia.com/en-ae"
       ],
       "social": {},
-      "news": "\"Fun City\" mall UAE"
+      "news": "\"Fun City\" mall UAE",
+      "country": "UAE"
     },
     {
       "id": "bounce",
@@ -130,7 +137,8 @@
         "tiktok": "https://www.tiktok.com/@bouncemideast",
         "youtube": "https://www.youtube.com/@bounceme"
       },
-      "news": "\"Bounce\" trampoline Dubai OR \"Bounce Middle East\""
+      "news": "\"Bounce\" trampoline Dubai OR \"Bounce Middle East\"",
+      "country": "UAE"
     },
     {
       "id": "airmaniax",
@@ -165,7 +173,8 @@
       "match": [
         "Air Maniax",
         "AirManiax"
-      ]
+      ],
+      "country": "UAE"
     },
     {
       "id": "woohoo",
@@ -186,7 +195,8 @@
         "Woo-Hoo",
         "WooHoo",
         "Woo Hoo"
-      ]
+      ],
+      "country": "UAE"
     },
     {
       "id": "gogovillage",
@@ -212,7 +222,8 @@
         "youtube": "https://www.youtube.com/@gogovillage"
       },
       "news": "\"Gogo Village\"",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     },
     {
       "id": "adventureisland",
@@ -235,7 +246,8 @@
         "instagram": "https://www.instagram.com/adventure.island.ae/",
         "tiktok": "https://www.tiktok.com/@adventure.island.ae"
       },
-      "news": "\"Adventure Island\" Dubai"
+      "news": "\"Adventure Island\" Dubai",
+      "country": "UAE"
     },
     {
       "id": "adventurehq",
@@ -259,7 +271,8 @@
         "youtube": "https://www.youtube.com/user/AdventureHQ"
       },
       "news": "\"Adventure HQ\" UAE",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     },
     {
       "id": "activate",
@@ -281,7 +294,8 @@
         "facebook": "https://facebook.com/activategames",
         "tiktok": "https://tiktok.com/@activategames"
       },
-      "news": "\"Activate\" games Dubai"
+      "news": "\"Activate\" games Dubai",
+      "country": "UAE"
     },
     {
       "id": "missionplay",
@@ -303,7 +317,8 @@
       "match": [
         "Mission: Play",
         "Mission Play"
-      ]
+      ],
+      "country": "UAE"
     },
     {
       "id": "blackbunny",
@@ -324,7 +339,8 @@
         "facebook": "https://www.facebook.com/blackbunny.in",
         "youtube": "https://youtube.com/@blackbunnydubai"
       },
-      "news": "\"Black Bunny\" Dubai"
+      "news": "\"Black Bunny\" Dubai",
+      "country": "UAE"
     },
     {
       "id": "fabyland",
@@ -336,7 +352,8 @@
       "locations": [
         "Nakheel Mall, Palm Jumeirah",
         "Sharjah Central Mall",
-        "Silicon Central Mall"
+        "Silicon Central Mall",
+        "Dana Mall, Bahrain"
       ],
       "site": "https://fabyland.ae",
       "pages": [
@@ -344,7 +361,9 @@
       ],
       "social": {},
       "news": "Fabyland",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE, Bahrain",
+      "operator": "Fun World International"
     },
     {
       "id": "houseofhype",
@@ -358,7 +377,8 @@
       ],
       "social": {},
       "news": "\"House of Hype\" Dubai",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     },
     {
       "id": "sparkys",
@@ -375,7 +395,8 @@
       "match": [
         "Sparky's",
         "Sparkys"
-      ]
+      ],
+      "country": "UAE"
     },
     {
       "id": "cheekymonkeys",
@@ -390,7 +411,211 @@
         "Khalifa City, Abu Dhabi"
       ],
       "social": {},
-      "news": "\"Cheeky Monkeys\" UAE"
+      "news": "\"Cheeky Monkeys\" UAE",
+      "country": "UAE"
+    },
+    {
+      "id": "funworks",
+      "name": "Fun Works",
+      "category": {
+        "en": "Foam play park and tech lab",
+        "ru": "Поролоновый парк и техно-лаборатория"
+      },
+      "locations": [
+        "Yas Mall, Abu Dhabi"
+      ],
+      "country": "UAE",
+      "social": {},
+      "news": "\"Fun Works\" Yas Mall",
+      "site": "https://funworks.ae/en-ae",
+      "pages": [
+        "https://funworks.ae/en-ae"
+      ],
+      "match": [
+        "Fun Works",
+        "Funworks"
+      ],
+      "distinct": true
+    },
+    {
+      "id": "booboolaand",
+      "name": "Boo Boo Laand",
+      "category": {
+        "en": "Themed indoor play",
+        "ru": "Тематическая крытая игровая"
+      },
+      "locations": [
+        "The Dubai Mall"
+      ],
+      "country": "UAE",
+      "social": {},
+      "news": "\"Boo Boo Laand\"",
+      "site": "https://www.booboolaand.com",
+      "pages": [
+        "https://www.booboolaand.com"
+      ],
+      "match": [
+        "Boo Boo Laand",
+        "BooBoo Laand"
+      ],
+      "distinct": true
+    },
+    {
+      "id": "kidoos",
+      "name": "Kidoos",
+      "category": {
+        "en": "Interactive playground",
+        "ru": "Интерактивная игровая"
+      },
+      "locations": [
+        "Abu Dhabi Mall",
+        "Deerfields Mall",
+        "Dalma Mall"
+      ],
+      "country": "UAE",
+      "social": {},
+      "news": "Kidoos Abu Dhabi",
+      "distinct": true
+    },
+    {
+      "id": "zeal",
+      "name": "Zeal Entertainment",
+      "category": {
+        "en": "Bowling, VR and games",
+        "ru": "Боулинг, VR и игры"
+      },
+      "locations": [
+        "Dalma Mall, Abu Dhabi"
+      ],
+      "country": "UAE",
+      "social": {},
+      "news": "\"Zeal Entertainment\"",
+      "match": [
+        "Zeal"
+      ]
+    },
+    {
+      "id": "kidzfactory",
+      "name": "Kidz Factory",
+      "category": {
+        "en": "Art and hobby play area",
+        "ru": "Игровая для творчества"
+      },
+      "locations": [
+        "Dalma Mall, Abu Dhabi"
+      ],
+      "country": "UAE",
+      "social": {},
+      "news": "\"Kidz Factory\" Abu Dhabi",
+      "distinct": true
+    },
+    {
+      "id": "wahooo",
+      "name": "Wahooo!",
+      "category": {
+        "en": "Indoor/outdoor waterpark (Majid Al Futtaim)",
+        "ru": "Аквапарк (Majid Al Futtaim)"
+      },
+      "locations": [
+        "City Centre Bahrain"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "Wahooo Bahrain",
+      "site": "https://wahooo.com",
+      "pages": [
+        "https://wahooo.com"
+      ],
+      "operator": "Majid Al Futtaim",
+      "match": [
+        "Wahooo"
+      ],
+      "distinct": true
+    },
+    {
+      "id": "yabeela",
+      "name": "Yabeela",
+      "category": {
+        "en": "Largest indoor FEC in Bahrain",
+        "ru": "Самый большой крытый центр Бахрейна"
+      },
+      "locations": [
+        "Al Liwan, Hamala"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "Yabeela Bahrain",
+      "site": "https://yabeela.com",
+      "pages": [
+        "https://yabeela.com"
+      ],
+      "distinct": true
+    },
+    {
+      "id": "funscape",
+      "name": "Funscape",
+      "category": {
+        "en": "Family entertainment world",
+        "ru": "Семейный развлекательный центр"
+      },
+      "locations": [
+        "Mall of Dilmunia"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "Funscape Bahrain",
+      "distinct": true
+    },
+    {
+      "id": "adventurehub",
+      "name": "Adventure Hub",
+      "category": {
+        "en": "Active entertainment centre",
+        "ru": "Центр активных развлечений"
+      },
+      "locations": [
+        "Galleria Mall"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "\"Adventure Hub\" Bahrain",
+      "distinct": true
+    },
+    {
+      "id": "hawa",
+      "name": "Hawa (Seef Entertainment)",
+      "category": {
+        "en": "Soft play centre",
+        "ru": "Мягкая игровая"
+      },
+      "locations": [
+        "Seef Mall"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "Hawa \"Seef Entertainment\"",
+      "match": [
+        "Hawa",
+        "Seef Entertainment"
+      ],
+      "distinct": true
+    },
+    {
+      "id": "yellowsubmarine",
+      "name": "Yellow Submarine",
+      "category": {
+        "en": "Kids play centre",
+        "ru": "Детская игровая"
+      },
+      "locations": [
+        "Wadi Al Sail Mall"
+      ],
+      "country": "Bahrain",
+      "social": {},
+      "news": "\"Yellow Submarine\" Bahrain kids",
+      "match": [
+        "Yellow Submarine"
+      ]
     }
   ],
   "own": [
@@ -419,7 +644,8 @@
         "Leo & Loona",
         "Leo and Loona",
         "Leo&Loona"
-      ]
+      ],
+      "country": "UAE, Bahrain"
     },
     {
       "id": "zamania",
@@ -442,7 +668,8 @@
         "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark"
       },
       "news": "Zamania Dubai",
-      "distinct": true
+      "distinct": true,
+      "country": "UAE"
     }
   ]
 }

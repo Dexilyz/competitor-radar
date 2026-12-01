@@ -17,7 +17,7 @@
       back: '← All competitors', ours: 'ours', source: 'Source', open: 'Open',
       ty_price_change: 'Price change', ty_new_offer: 'New price', ty_offer_removed: 'Price removed', ty_new_content: 'New on site',
       ty_new_page: 'New page', ty_new_location: 'New location', ty_redesign: 'Redesign', ty_social: 'Social', ty_news: 'News',
-      ty_news_price: 'News: prices', ty_news_opening: 'News: opening',
+      ty_news_price: 'News: prices', ty_news_opening: 'News: opening', c_UAE: 'United Arab Emirates', c_Bahrain: 'Bahrain',
     },
     ru: {
       nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
@@ -36,7 +36,7 @@
       back: '← Все конкуренты', ours: 'наш', source: 'Источник', open: 'Открыть',
       ty_price_change: 'Цены', ty_new_offer: 'Новая цена', ty_offer_removed: 'Цену убрали', ty_new_content: 'Новое на сайте',
       ty_new_page: 'Новая страница', ty_new_location: 'Новое место', ty_redesign: 'Редизайн', ty_social: 'Соцсети', ty_news: 'Новость',
-      ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие',
+      ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие', c_UAE: 'ОАЭ', c_Bahrain: 'Бахрейн',
     },
   };
   const ICONS = {
@@ -174,7 +174,9 @@
       return `<a class="card" href="#c/${c.id}"><h3>${mono(c)}${esc(c.name)}</h3><div class="cat">${esc(c.category?.[lang] || '')}</div><div class="cat">${esc((c.locations || []).slice(0, 3).join(' · '))}</div>
         <div class="row">${statusHtml(c)}<span>${n} / 7d</span></div></a>`;
     };
-    return `<h2 class="sec">${t('nav_comp')}</h2><div class="grid">${D.cfg.competitors.map(card).join('')}</div>
+    const groups = {};
+    D.cfg.competitors.forEach(c => { const k = (c.country || 'UAE').split(',')[0].trim(); (groups[k] = groups[k] || []).push(c); });
+    return `<h2 class="sec">${t('nav_comp')} · ${D.cfg.competitors.length}</h2>${Object.entries(groups).map(([k, list]) => `<div class="country">${esc(t('c_' + k))} · ${list.length}</div><div class="grid">${list.map(card).join('')}</div>`).join('')}
       <h2 class="sec">Leo &amp; Loona · Zamania</h2><div class="grid">${D.cfg.own.map(card).join('')}</div>`;
   }
 
@@ -246,6 +248,16 @@
     document.getElementById('fc').onchange = e => { st.comp = e.target.value; render(); };
     document.getElementById('fo').onclick = () => { st.own = !st.own; render(); };
   }
+
+  const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+  const themeBtn = document.getElementById('themeBtn');
+  const paintTheme = () => { themeBtn.innerHTML = document.documentElement.dataset.theme === 'dark' ? SUN : MOON; };
+  themeBtn.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next; localStorage.setItem('radar-theme', next); paintTheme();
+  });
+  paintTheme();
 
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
     lang = b.dataset.lang; localStorage.setItem('radar-lang', lang); render();

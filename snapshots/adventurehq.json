@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T03:02:23.844Z",
+ "checkedAt": "2026-12-01T04:06:05.188Z",
  "pages": {
   "https://adventurehq.ae/": {
    "ok": true,
@@ -252,10 +252,49 @@
    "error": null
   },
   "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-   "status": 429,
-   "error": null
+   "title": "Shop Family Tents in Dubai &amp; UAE | Adventure HQ",
+   "description": "Buy spacious, weatherproof family tents for group camping trips. Roomy shelters from leading brands, available at Adventure HQ with free delivery over AED 1000.",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      399
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      399
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "headings": [
+    "Added To Cart",
+    "",
+    "Family Tents",
+    "Filters",
+    "Price",
+    "OZTRAIL Pop Up Pod Tent 2 Person",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses": {
    "ok": false,

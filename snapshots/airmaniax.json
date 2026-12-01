@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T03:02:23.844Z",
+ "checkedAt": "2026-12-01T04:06:05.188Z",
  "pages": {
   "https://airmaniax.com/": {
    "ok": true,
@@ -37,35 +37,19 @@
   "https://airmaniax.com/abu-dhabi-party": {
    "ok": true,
    "url": "https://airmaniax.com/abu-dhabi-party",
-   "title": "Kids birthday venue &amp; packages in Abu Dhabi|Air Maniax",
-   "description": "Find kids birthday venue &amp; packages in Abu Dhabi with safe indoor fun &amp; ready setups for unforgettable celebrations. Book now at Air Maniax!",
-   "prices": {
-    "from": {
-     "label": "From",
-     "prices": [
-      231
-     ]
-    },
-    "weekends": {
-     "label": "Weekends",
-     "prices": [
-      209
-     ]
-    }
-   },
+   "title": "Kids birthday venue & packages in Abu Dhabi|Air Maniax",
+   "description": "Find kids birthday venue & packages in Abu Dhabi with safe indoor fun & ready setups for unforgettable celebrations. Book now at Air Maniax!",
+   "prices": {},
    "headings": [
     "Abu Dhabi",
-    "",
-    "From AED 231",
-    "General Inquiries",
-    "How does the annual pass work?",
+    "GENERAL INQUIRIES",
+    "HOW DOES THE ANNUAL PASS WORK?",
     "IS AIR MANIAX SAFE?",
     "DO I NEED TO BOOK IN ADVANCE?",
     "DO I NEED TO WEAR AIR MANIAX SOCKS?",
     "CAN A CARER GO FREE WITH A CHILD?",
-    "Get in touch",
-    "Contact Us",
-    "Visit us"
+    "Get In Touch",
+    "Visit Us"
    ]
   },
   "https://airmaniax.com/blog": {

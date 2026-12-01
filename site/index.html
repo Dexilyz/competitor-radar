@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+<script>document.documentElement.dataset.theme=localStorage.getItem("radar-theme")||"dark"</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,6 +25,7 @@
       <a href="#competitors" data-nav="competitors" data-i18n="nav_comp">Competitors</a>
       <a href="#prices" data-nav="prices" data-i18n="nav_prices">Prices</a>
     </nav>
+    <button class="theme" id="themeBtn" aria-label="Theme"></button>
     <div class="lang" role="group" aria-label="Language">
       <button data-lang="en">EN</button><button data-lang="ru">RU</button>
     </div>
