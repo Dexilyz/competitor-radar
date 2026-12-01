@@ -1,5 +1,282 @@
 [
  {
+  "id": "d7e5673b3571",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Epic Parties, Big Fun & Nonstop Play for All: EPIC PARTIES MADE MINI, TEAM BUILDINGS THAT BRING IT",
+   "ru": "Bounce добавил на «Epic Parties, Big Fun & Nonstop Play for All»: EPIC PARTIES MADE MINI, TEAM BUILDINGS THAT BRING IT"
+  },
+  "url": "https://bounce.ae/parties-events",
+  "key": "https://bounce.ae/parties-eventsEPIC PARTIES MADE MINI,TEAM BUILDINGS THAT BRING IT",
+  "items": [
+   "EPIC PARTIES MADE MINI",
+   "TEAM BUILDINGS THAT BRING IT"
+  ]
+ },
+ {
+  "id": "5577dbebea9e",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: WHY BOUNCE BIRTHDAYS HIT DIFFERENT?, GET A CALL BACK",
+   "ru": "Bounce добавил на «Birthday Party Packages»: WHY BOUNCE BIRTHDAYS HIT DIFFERENT?, GET A CALL BACK"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesWHY BOUNCE BIRTHDAYS HIT DIFFERENT?,GET A CALL BACK",
+  "items": [
+   "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
+   "GET A CALL BACK"
+  ]
+ },
+ {
+  "id": "d42fec8e7243",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Jump with the Olympians!: MEET THE WORLD-CLASS GYMNASTS",
+   "ru": "Bounce добавил на «Jump with the Olympians!»: MEET THE WORLD-CLASS GYMNASTS"
+  },
+  "url": "https://bounce.ae/parties-events/olympians",
+  "key": "https://bounce.ae/parties-events/olympiansMEET THE WORLD-CLASS GYMNASTS",
+  "items": [
+   "MEET THE WORLD-CLASS GYMNASTS"
+  ]
+ },
+ {
+  "id": "669a58784405",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Show your moves at Trick Night Every Friday!: TRICK NIGHT UNFILTERED",
+   "ru": "Bounce добавил на «Show your moves at Trick Night Every Friday!»: TRICK NIGHT UNFILTERED"
+  },
+  "url": "https://bounce.ae/parties-events/trick-night",
+  "key": "https://bounce.ae/parties-events/trick-nightTRICK NIGHT UNFILTERED",
+  "items": [
+   "TRICK NIGHT UNFILTERED"
+  ]
+ },
+ {
+  "id": "444d98bc0374",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Holiday Camp in Dubai, Abu Dhabi & Sharjah: CHOOSE YOUR CAMP, WINTER CAMP, WHY OUR CAMPS ARE LEGENDARY",
+   "ru": "Bounce добавил на «Holiday Camp in Dubai, Abu Dhabi & Sharjah»: CHOOSE YOUR CAMP, WINTER CAMP, WHY OUR CAMPS ARE LEGENDARY"
+  },
+  "url": "https://bounce.ae/programs-activities/holiday-camp",
+  "key": "https://bounce.ae/programs-activities/holiday-campCHOOSE YOUR CAMP,WINTER CAMP,WHY OUR CAMPS ARE LEGENDARY,EPIC CAMP HIGHLIGHTS",
+  "items": [
+   "CHOOSE YOUR CAMP",
+   "WINTER CAMP",
+   "WHY OUR CAMPS ARE LEGENDARY",
+   "EPIC CAMP HIGHLIGHTS"
+  ]
+ },
+ {
+  "id": "c8f8683d743f",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on miniBOUNCE Holiday Camp for Little Jumpers!: WHY PARENTS LOVE HOLIDAY CAMP",
+   "ru": "Bounce добавил на «miniBOUNCE Holiday Camp for Little Jumpers!»: WHY PARENTS LOVE HOLIDAY CAMP"
+  },
+  "url": "https://bounce.ae/minibounce/holiday-camp",
+  "key": "https://bounce.ae/minibounce/holiday-campWHY PARENTS LOVE HOLIDAY CAMP",
+  "items": [
+   "WHY PARENTS LOVE HOLIDAY CAMP"
+  ]
+ },
+ {
+  "id": "ba87c16754ef",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Adventure Island listed a new price: Catering (Pizza + juice) AED 149 (+1 more)",
+   "ru": "Adventure Island: новая цена — Catering (Pizza + juice) 149 AED (ещё 1)"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiescatering pizza  juice,adventure island gift choose tshirt or water bottle",
+  "items": [
+   {
+    "label": "Catering (Pizza + juice)",
+    "prices": [
+     149
+    ]
+   },
+   {
+    "label": "Adventure Island gift (Choose T-shirt or Water Bottle)",
+    "prices": [
+     179
+    ]
+   }
+  ],
+  "where": "Birthday Party Venue In Dubai"
+ },
+ {
+  "id": "eb0e4b7010f4",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure Island added on Birthday Party Venue In Dubai: NEON PACKAGES, JUST FUN",
+   "ru": "Adventure Island добавил на «Birthday Party Venue In Dubai»: NEON PACKAGES, JUST FUN"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiesNEON PACKAGES,JUST FUN",
+  "items": [
+   "NEON PACKAGES",
+   "JUST FUN"
+  ]
+ },
+ {
+  "id": "2a8f4a9ad5c9",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Go Kart",
+   "ru": "Black Bunny убрал цену: Go Kart"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermgo kart",
+  "items": [
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "e6a92dea946e",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Adventure HQ listed a new price: 6.00 AED 1.95 (+1 more)",
+   "ru": "Adventure HQ: новая цена — 6.00 1.95 AED (ещё 1)"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/600,910",
+  "items": [
+   {
+    "label": "6.00",
+    "prices": [
+     1.95
+    ]
+   },
+   {
+    "label": "9.10",
+    "prices": [
+     2.96
+    ]
+   }
+  ],
+  "where": "Adventure HQ"
+ },
+ {
+  "id": "74ae0b90dc31",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Loco Bear added on Indoor Entertainment & Adventure Park in Dubai: GO LOCO WINTER CAMP 2026",
+   "ru": "Loco Bear добавил на «Indoor Entertainment & Adventure Park in Dubai»: GO LOCO WINTER CAMP 2026"
+  },
+  "url": "https://locobear.ae/",
+  "key": "https://locobear.ae/GO LOCO WINTER CAMP 2026",
+  "items": [
+   "GO LOCO WINTER CAMP 2026"
+  ]
+ },
+ {
+  "id": "509e28a222d6",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Loco Bear added on Loco Bear Offers & Deals: THE MORE, THE MERRIER",
+   "ru": "Loco Bear добавил на «Loco Bear Offers & Deals»: THE MORE, THE MERRIER"
+  },
+  "url": "https://locobear.ae/offers",
+  "key": "https://locobear.ae/offersTHE MORE, THE MERRIER",
+  "items": [
+   "THE MORE, THE MERRIER"
+  ]
+ },
+ {
+  "id": "da20f5b52547",
+  "ts": "2026-12-01T10:10:04.485Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Boo Boo Laand added on Dubai's Best Kids Birthday Party Packages: Your Perfect Party Starts Here, Celebrate with Favorite Characters, Live Shows to make memories",
+   "ru": "Boo Boo Laand добавил на «Dubai's Best Kids Birthday Party Packages»: Your Perfect Party Starts Here, Celebrate with Favorite Characters, Live Shows to make memories"
+  },
+  "url": "https://www.booboolaand.com/celebrations",
+  "key": "https://www.booboolaand.com/celebrationsYour Perfect Party Starts Here,Celebrate with Favorite Characters,Live Shows to make memories,Party Packages Options,Whimsical Celebration,Legendary Celebration,Build Your Own Celebration,The Lil’ Royal’s Celebration",
+  "items": [
+   "Your Perfect Party Starts Here",
+   "Celebrate with Favorite Characters",
+   "Live Shows to make memories",
+   "Party Packages Options",
+   "Whimsical Celebration",
+   "Legendary Celebration",
+   "Build Your Own Celebration",
+   "The Lil’ Royal’s Celebration"
+  ]
+ },
+ {
   "id": "29f89c303bfd",
   "ts": "2026-12-01T08:06:07.172Z",
   "competitor": "bounce",

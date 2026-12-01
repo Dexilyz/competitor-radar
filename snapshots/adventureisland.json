@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T08:06:07.172Z",
+ "checkedAt": "2026-12-01T10:10:04.485Z",
  "pages": {
   "https://adventureisland.ae/": {
    "ok": true,
@@ -62,6 +62,18 @@
      "label": "Experience 3 sessions of Laser Island, Pixel, and/or Beamz",
      "prices": [
       149
+     ]
+    },
+    "catering pizza  juice": {
+     "label": "Catering (Pizza + juice)",
+     "prices": [
+      149
+     ]
+    },
+    "adventure island gift choose tshirt or water bottle": {
+     "label": "Adventure Island gift (Choose T-shirt or Water Bottle)",
+     "prices": [
+      179
      ]
     },
     "1 free adult per child": {
@@ -190,14 +202,13 @@
     "149 AED",
     "Ultimate Fun Package",
     "179 AED",
+    "ULTIMATE FUN",
+    "NEON PACKAGES",
     "NEON JUST FUN",
     "NEON ULTIMATE FUN",
-    "ULTIMATE FUN",
-    "LITTLE ISLAND",
+    "JUST FUN",
     "Little Island Package",
     "129 AED",
-    "JBR ADD-ONS",
-    "ADD-ONS",
     "Party Area Decoration Customised",
     "Custom Cupcakes",
     "Party Service Fee",
