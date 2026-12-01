@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -32,6 +32,9 @@
      ]
     }
    },
+   "offers": {
+    "choose a day ticket or an annual pass to save money on multiple visits": "Choose a day ticket or an annual pass to save money on multiple visits."
+   },
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -57,6 +60,7 @@
    "title": "Birthday parties | KidZania Dubai",
    "description": "Make birthday memories at KidZania with a private party for your child and their friends. Our party package includes everything you need to celebrate.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -97,6 +101,12 @@
      ]
     }
    },
+   "offers": {
+    "enjoy the best kids day out ever or buy an annual pass for yearround fun": "Enjoy the best kids’ day out ever, or buy an annual pass for year-round fun",
+    "annual pass": "Annual Pass",
+    "annual pass price aed 1999": "Annual Pass Price AED 1999",
+    "15 discount on dubai ice rink tickets day session": "15% discount on Dubai Ice Rink tickets (day session)"
+   },
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -117,6 +127,7 @@
    "title": "",
    "description": "",
    "prices": {},
+   "offers": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -152,5 +163,10 @@
   "https://dubai.kidzania.com/en-ae/partners",
   "https://dubai.kidzania.com/en-ae/privacy"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://dubai.kidzania.com/en-ae",
+ "images": [],
+ "ogImage": "https://d1eilicilqktnj.cloudfront.net/franchises/logo_franchises/28/original/kz-logo-color-full.png?1539208425",
+ "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
+ "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png"
 }

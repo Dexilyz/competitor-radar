@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -7,6 +7,7 @@
    "title": "Activate Games | The World's Best Live-Action Games",
    "description": "The World's Best Live-Action Games! Games at Activate live in our custom-built game rooms. Every room is different. Every game unique.",
    "prices": {},
+   "offers": {},
    "headings": [
     "LIVE-ACTION GAMES",
     "Plan your first visit",
@@ -23,6 +24,7 @@
    "title": "Corporate Events & Team Building | Activate Games",
    "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
    "prices": {},
+   "offers": {},
    "headings": [
     "It's game over for traditional workshops and retreats",
     "Event planning without the extra work",
@@ -35,6 +37,7 @@
    "title": "Birthday Parties | Activate Games",
    "description": "Throw an unforgettable birthday party at Activate Games. Our team plans the games and party space — you bring the cake. Book online or host a large group.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Level-up your next birthday",
     "Party planning alone? Not at Activate.",
@@ -79,5 +82,71 @@
   "https://playactivate.com/waiver",
   "https://playactivate.com/what-is-activate"
  ],
- "owner": "Activate Games"
+ "owner": "Activate Games",
+ "home": "https://playactivate.com/",
+ "images": [
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1920,c_limit/v1785506926/2026_02_11-12_Activate_LOBBY_4920_WebsiteNew_size_1_ieon4y.jpg",
+   "alt": "Guests at the Activate front desk beneath the lobby's branded screen.",
+   "w": 1280
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1920,c_limit/v1785506926/2026_02_11-12_Activate_CONTROL_4133_WebsiteNew_size_1_av1ajw.jpg",
+   "alt": "Players cheer with arms raised in front of the Control room's glowing green screen.",
+   "w": 1280
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1786053485/Grid_1_gsfvyu.webp",
+   "alt": "Players celebrate with raised fists on the illuminated Grid floor.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1785506924/2026_02_11-12_Activate_LASER_4346_WebsiteNew_size_1_linoik.jpg",
+   "alt": "Two players smile as they navigate through green laser beams.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1786567573/control_vertical.jpg",
+   "alt": "Players at the control panel in front of the Control room's pixel screen.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1786567116/strike_vertical.webp",
+   "alt": "A player throws a ball at a glowing brick wall in the Strike room.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1786566316/press_vertical.webp",
+   "alt": "Two players stand in front of the Press room's wall of coloured lights.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1785506944/2026_02_11-12_Activate_BR_PRESS_3179_WebsiteNew_size_1_keszk0.jpg",
+   "alt": "Two players smile as they reach for lights on the Press wall.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1785506913/2026_02_11-12_Activate_BR_HOOPS_3022_WebsiteNew_size_1_ghbzki.jpg",
+   "alt": "Players compete to shoot glowing basketballs into the lit hoops.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1785506947/2026_02_11-12_Activate_MEGAGRID_0111_WebsiteNew_size_1_wml6wn.png",
+   "alt": "A player sprints across the Mega Grid's illuminated floor.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_640,c_limit/v1785506923/2026_02_11-12_Activate_MEGA-LASER_3738_WebsiteNew_size_1_n8zfbe.jpg",
+   "alt": "A group holds glowing symbol panels in the Mega Laser room.",
+   "w": 640
+  },
+  {
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1280,c_limit/v1787111950/mega_gride_wide.jpg",
+   "alt": "A player shouts with excitement on the illuminated floor grid.",
+   "w": 1280
+  }
+ ],
+ "ogImage": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1280,c_limit/v1787231461/2026_02_11-12_Activate_MEGAGRID_0212_WebsiteNew_size_1_vmlmz4.jpg",
+ "logo": "",
+ "icon": "https://playactivate.com/favicon.ico"
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://adventurehq.ae/": {
    "ok": true,
@@ -67,6 +67,9 @@
       150
      ]
     }
+   },
+   "offers": {
+    "garmin payday sale  upto 40 off": "Garmin Payday Sale - Upto 40% Off"
    },
    "headings": [
     "Added To Cart",
@@ -204,6 +207,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Added To Cart",
     "",
@@ -305,6 +309,30 @@
   "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows": {
    "ok": false,
    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+   "status": 429,
+   "error": null
+  },
+  "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks": {
+   "ok": false,
+   "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+   "status": 429,
+   "error": null
+  },
+  "https://adventurehq.ae/collections/camping-outdoor-cooling-storage": {
+   "ok": false,
+   "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+   "status": 429,
+   "error": null
+  },
+  "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers": {
+   "ok": false,
+   "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
+   "status": 429,
+   "error": null
+  },
+  "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories": {
+   "ok": false,
+   "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
    "status": 429,
    "error": null
   }
@@ -822,5 +850,10 @@
   "https://adventurehq.ae/products/xtm-womens-adventure-170-ladies-boyleg",
   "https://adventurehq.ae/products/xtm-womens-wanderer-ii-ladies-jacket"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://adventurehq.ae/",
+ "images": [],
+ "ogImage": "",
+ "logo": "",
+ "icon": ""
 }

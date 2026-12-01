@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -20,9 +20,12 @@
      ]
     }
    },
+   "offers": {
+    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
+   },
    "headings": [
     "BOUNCE, THE OG TRAMPOLINE PARK",
-    "JUMP ON THESE OFFERS!",
+    "JUMPONTHESEOFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
@@ -43,6 +46,7 @@
    "title": "Find & Book Your Nearest BOUNCE Venues | Bounce",
    "description": "Find your nearest BOUNCE or miniBOUNCE location across UAE. Book sessions online and get ready for nonstop flipping, flying, and family-friendly action.",
    "prices": {},
+   "offers": {},
    "headings": [
     "FIND YOUR NEAREST SOCIAL",
     "FESTIVAL CITY MALL, DUBAI",
@@ -113,6 +117,9 @@
      ]
     }
    },
+   "offers": {
+    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
+   },
    "headings": [
     "OFFERS AND PRICING",
     "JUMP ON THESE OFFERS!",
@@ -137,11 +144,10 @@
    "title": "Epic Parties, Big Fun & Nonstop Play for All | Bounce",
    "description": "Unleash the ultimate party vibes at BOUNCE! Nonstop jumping, laughter, and games in a high-energy space made for epic birthdays and unforgettable memories.",
    "prices": {},
+   "offers": {},
    "headings": [
     "PARTIES AND EVENTS WITH MORE VIBES",
     "UNFORGETTABLE BIRTHDAY PARTIES",
-    "EPIC PARTIES MADE MINI",
-    "TEAM BUILDINGS THAT BRING IT",
     "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
@@ -169,19 +175,22 @@
      ]
     }
    },
+   "offers": {
+    "10 off fb for parents": "10% OFF F&B for Parents",
+    "20 off fb for parents": "20% OFF F&B for Parents"
+   },
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
     "WHY CELEBRATE AT BOUNCE?",
-    "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
+    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
-    "GET A CALL BACK",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
@@ -193,6 +202,7 @@
    "title": "Ladies Fun Night | Games For Ladies Night | Bounce",
    "description": "It’s bounce o’clock, ladies! Join our monthly girls-only night of fun, flips, music, games and laughter in a trampoline-packed space built for fierce fun.",
    "prices": {},
+   "offers": {},
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
     "GIRL TAKE OVER",
@@ -211,10 +221,10 @@
    "title": "Jump with the Olympians! | Bounce UAE",
    "description": "Join the Olympians from 14-29 November! Don't miss this once-in-a-lifetime opportunity to learn from the best Olympic athletes.",
    "prices": {},
+   "offers": {},
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
     "14TH - 29TH NOVEMBER",
-    "MEET THE WORLD-CLASS GYMNASTS",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -238,12 +248,16 @@
    "title": "Team Building Activities in the UAE | Build Real Team | BOUNCE",
    "description": "Bring your team together with active challenges designed to spark connection, boost morale, and create shared wins, available across Dubai, Abu Dhabi, and Sharjah",
    "prices": {},
+   "offers": {},
    "headings": [
+    "FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR",
     "EARN BROWNIE POINTS WITH YOUR TEAM",
     "HIGH ENERGY BONDING",
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
+    "LET'S MAKE IT HAPPEN!",
+    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -254,15 +268,156 @@
    "title": "Show your moves at Trick Night Every Friday! | Bounce",
    "description": "Join us every Friday for Trick Night at BOUNCE - an epic freestyle session packed with flips, tricks, music and high-energy vibes. Perfect for teens, freestylers and first-timers.",
    "prices": {},
+   "offers": {},
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
-    "TRICK NIGHT UNFILTERED",
     "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
     "OWN THE NIGHT",
     "WHAT THE FREESTYLERS HAVE TO SAY"
+   ]
+  },
+  "https://bounce.ae/programs-activities/holiday-camp": {
+   "ok": true,
+   "url": "https://bounce.ae/programs-activities/holiday-camp",
+   "title": "Holiday Camp in Dubai, Abu Dhabi & Sharjah | BOUNCE",
+   "description": "School's out? BOUNCE holiday camp for every break. Summer, winter and mid-term. Active, social days for kids across Dubai, Abu Dhabi & Sharjah",
+   "prices": {
+    "half day full day": {
+     "label": "Half Day: Full Day:",
+     "prices": [
+      210,
+      300
+     ]
+    },
+    "half day full day ": {
+     "label": "Half Day: Full Day: .",
+     "prices": [
+      840,
+      1100
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "HOLIDAY CAMPS IN DUBAI, ABU DHABI & SHARJAH",
+    "WINTER CAMP DATES",
+    "TIMINGS",
+    "PRICING",
+    "THE BEST HOLIDAY CAMP IN THE UAE",
+    "SUMMER CAMP",
+    "MID-TERM CAMPS",
+    "MINIBOUNCE HOLIDAY CAMP",
+    "STAY SOCIAL",
+    "PROGRESS & DEVELOP",
+    "COMPETITIVE FUN",
+    "WHAT'S INCLUDED",
+    "CAMP CALENDAR",
+    "LET'S FIND YOUR CLOSEST VENUE!​",
+    "FESTIVAL CITY MALL, DUBAI",
+    "AL QUOZ, DUBAI",
+    "MINIBOUNCE SPRINGS SOUK, DUBAI",
+    "KHALIFA CITY, ABU DHABI",
+    "MINIBOUNCE MOTOR CITY, DUBAI",
+    "MINIBOUNCE ARABIAN CENTER, DUBAI",
+    "MARINA MALL, ABU DHABI",
+    "MINIBOUNCE DALMA MALL, ABU DHABI",
+    "MINIBOUNCE REEM MALL, ABU DHABI",
+    "ALJADA, SHARJAH",
+    "SCHOOL'S OUT. CAMP'S IN.",
+    "EXHAUSTED CAMPERS, HAPPY PARENTS",
+    "HAVE MORE QUESTIONS?"
+   ]
+  },
+  "https://bounce.ae/book-now": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now",
+   "title": "Book Your Bounce Session at Any UAE Location | Bounce",
+   "description": "Book your BOUNCE adventure today! Choose from exciting UAE locations for gravity-defying fun, perfect for birthdays, school breaks, or just pure adrenaline.",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "GET THE GRIP SOCKS READY! LET'S BOOK.",
+    "AL QUOZ, DUBAI",
+    "FESTIVAL CITY MALL, DUBAI",
+    "ALJADA, SHARJAH",
+    "KHALIFA CITY, ABU DHABI",
+    "MARINA MALL, ABU DHABI",
+    "ARABIAN CENTER, DUBAI",
+    "MOTOR CITY, DUBAI",
+    "SPRINGS SOUK, DUBAI",
+    "DALMA MALL, ABU DHABI",
+    "REEM MALL, ABU DHABI",
+    "HAVE A QUESTION? | GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/minibounce/holiday-camp": {
+   "ok": true,
+   "url": "https://bounce.ae/minibounce/holiday-camp",
+   "title": "miniBOUNCE Holiday Camp for Little Jumpers! | Bounce UAE",
+   "description": "Let your kids jump, learn, and grow with miniBOUNCE Holiday Camps. Tailored activities, safe play zones, and energetic coaches make every day exciting.",
+   "prices": {
+    "half day full day": {
+     "label": "Half Day: Full Day:",
+     "prices": [
+      190,
+      270
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "HOLIDAY CAMP FOR TINY JUMPERS",
+    "HOLIDAY CAMP DATES",
+    "TIMINGS",
+    "PRICING",
+    "BUILT TO BURN ENERGY",
+    "BIG FUN, NEW SKILLS",
+    "SAFE, SUPERVISED & EPIC",
+    "ACTIVITY SCHEDULE",
+    "CAMP HIGHLIGHTS",
+    "LET THE ADVENTURE BEGIN!",
+    "EXHAUSTED CAMPERS, HAPPY PARENTS",
+    "HAVE MORE QUESTIONS?"
+   ]
+  },
+  "https://bounce.ae/locations/festival-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/locations/festival-city-dubai",
+   "title": "BOUNCE X at Dubai Festival City Built for Action | Bounce",
+   "description": "BOUNCE X is Dubai’s next-gen indoor adventure hub! From freestyle zones to adrenaline-pumping runs, jump into action at Festival City today.",
+   "prices": {
+    "enjoy 2 hours of jump time  cool down with an icee slushy for ": {
+     "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
+     "prices": [
+      150
+     ]
+    },
+    "national day offer 2 people get 2 hours of jump time for  limited time only": {
+     "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
+     "prices": [
+      250
+     ]
+    }
+   },
+   "offers": {
+    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
+   },
+   "headings": [
+    "BOUNCE X DUBAI FESTIVAL CITY MALL",
+    "BUILT FOR MORE ACTION",
+    "LOCATION AND TIMINGS",
+    "MORE TO DO",
+    "RULE LADIES NIGHT AT BOUNCE!",
+    "REFUEL AT THE BOUNCE CAFE",
+    "JUMP ON THESE OFFERS!",
+    "2 HOURS + ICEE 🥤",
+    "DOUBLE DEAL 🇦🇪",
+    "HOLIDAY SPECIAL",
+    "MULTI VISIT PASS",
+    "READY FOR MORE|| AT BOUNCE X?"
    ]
   }
  },
@@ -325,5 +480,41 @@
   "https://bounce.ae/trampoline-benefits",
   "https://bounce.ae/unfiltered"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://bounce.ae/",
+ "images": [
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2026/05/HOMEPAGE-Custom-banner.jpg",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_2HOURSICEE.jpg",
+   "alt": "Woman jumping in bounce trampoline holding ICEE slushy",
+   "w": 1000
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/07/NATIONAL-DAY_OFFER-PAGE_BANNER.jpg",
+   "alt": "",
+   "w": 1000
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/07/Offers-and-pricing-multi-visit-pass-rev1-1536x590.jpg",
+   "alt": "Bounce Multi Visit Pass",
+   "w": 1280
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/06/build-confidence.jpg",
+   "alt": "Bounce Freestyle Academy",
+   "w": 826
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/07/epic-holiday-camp.jpg",
+   "alt": "Bounce Holiday Camp",
+   "w": 816
+  }
+ ],
+ "ogImage": "https://bounce.ae/wp-content/uploads/2025/06/jump-into-fun-4.jpg",
+ "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
+ "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png"
 }

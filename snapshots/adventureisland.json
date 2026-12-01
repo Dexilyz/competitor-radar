@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://adventureisland.ae/": {
    "ok": true,
@@ -7,6 +7,7 @@
    "title": "Adventure Island | Indoor Adventure Park In JBR & Deira City Centre",
    "description": "Escape the heat with the ultimate indoor adventure at Adventure Island! Enjoy thrilling laser tag battles, immersive games & more in JBR & Deira City Centre, Dubai.",
    "prices": {},
+   "offers": {},
    "headings": [
     "BIRTHDAY PARTIES",
     "CORPORATE TEAM-BUILDING",
@@ -61,18 +62,6 @@
      "label": "Experience 3 sessions of Laser Island, Pixel, and/or Beamz",
      "prices": [
       149
-     ]
-    },
-    "catering pizza  juice": {
-     "label": "Catering (Pizza + juice)",
-     "prices": [
-      149
-     ]
-    },
-    "adventure island gift choose tshirt or water bottle": {
-     "label": "Adventure Island gift (Choose T-shirt or Water Bottle)",
-     "prices": [
-      179
      ]
     },
     "1 free adult per child": {
@@ -184,6 +173,10 @@
      ]
     }
    },
+   "offers": {
+    "unlimited water": "Unlimited Water",
+    "add unlimited bottled waters for your guests": "Add unlimited bottled waters for your guests"
+   },
    "headings": [
     "BIRTHDAY PARTIES",
     "CORPORATE TEAM-BUILDING",
@@ -197,11 +190,9 @@
     "149 AED",
     "Ultimate Fun Package",
     "179 AED",
-    "ULTIMATE FUN",
-    "NEON PACKAGES",
     "NEON JUST FUN",
     "NEON ULTIMATE FUN",
-    "JUST FUN",
+    "ULTIMATE FUN",
     "LITTLE ISLAND",
     "Little Island Package",
     "129 AED",
@@ -265,6 +256,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "BIRTHDAY PARTIES",
     "CORPORATE TEAM-BUILDING",
@@ -301,6 +293,7 @@
    "title": "Book Your Adventure Now | Adventure Island JBR & DCC, Dubai",
    "description": "Secure your spot at Adventure Island! Book now for thrilling experiences at our Indoor Adventure Parks in JBR & Deira City Center. Book Your Adventure Now!",
    "prices": {},
+   "offers": {},
    "headings": [
     "BIRTHDAY PARTIES",
     "CORPORATE TEAM-BUILDING",
@@ -321,6 +314,7 @@
    "title": "Dubai’s Adventure Blog | Travel Tips & Adventure Island Highlights",
    "description": "Explore the Adventure Island Blog for travel tips, family fun ideas, and thrilling updates from Adventure Island, the top adventure park in the UAE.",
    "prices": {},
+   "offers": {},
    "headings": [
     "BIRTHDAY PARTIES",
     "CORPORATE TEAM-BUILDING",
@@ -364,5 +358,51 @@
   "https://adventureisland.ae/summer-camp",
   "https://adventureisland.ae/terms-conditions"
  ],
- "owner": ""
+ "owner": "",
+ "home": "https://adventureisland.ae/",
+ "images": [
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Screenshot-2024-12-16-at-12.25.21.webp",
+   "alt": "",
+   "w": 666
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Screenshot-2024-12-16-at-12.18.23@2x-1364x2048.webp",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Image-8@2x-1381x1536.webp",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Screenshot-2024-12-16-at-14.29.40.webp",
+   "alt": "",
+   "w": 666
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Mask-Group-85.webp",
+   "alt": "",
+   "w": 619
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Image-1.webp",
+   "alt": "",
+   "w": 619
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/02/07.-Tangle-Drop-Slide-Cimb-1.webp",
+   "alt": "",
+   "w": 619
+  },
+  {
+   "src": "https://adventureisland.ae/wp-content/uploads/2025/05/DSC02556.webp",
+   "alt": "",
+   "w": 872
+  }
+ ],
+ "ogImage": "https://adventureisland.ae/wp-content/uploads/2025/02/Adventure-Island.webp",
+ "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
+ "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png"
 }

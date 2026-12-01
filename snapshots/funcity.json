@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -19,6 +19,9 @@
       288
      ]
     }
+   },
+   "offers": {
+    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
    },
    "headings": [
     "Your Shopping Cart",
@@ -81,6 +84,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Exclusive Online Packages For You",
@@ -113,6 +117,7 @@
    "title": "Kids Attractions, Rides & Games in UAE | Fun City",
    "description": "Discover exciting kids' attractions at Fun City UAE, from indoor play areas and thrilling rides to video games and fun challenges. Visit us today for endless family fun!",
    "prices": {},
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Play, Explore, Laugh, Repeat!",
@@ -150,6 +155,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Save Big, Play Bigger.",
@@ -209,6 +215,9 @@
      ]
     }
    },
+   "offers": {
+    "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
+   },
    "headings": [
     "Your Shopping Cart",
     "Make Every Birthday Special With Us!",
@@ -231,6 +240,7 @@
    "title": "Fun City: The Ultimate Game Zone for Kids",
    "description": "Funcity",
    "prices": {},
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Play Area",
@@ -250,6 +260,7 @@
    "title": "Fun City: The Ultimate Game Zone for Kids",
    "description": "Funcity",
    "prices": {},
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Redemption & Novelty games",
@@ -269,6 +280,7 @@
    "title": "Fun City: The Ultimate Game Zone for Kids",
    "description": "Funcity",
    "prices": {},
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Balls & Walls",
@@ -295,11 +307,132 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Kiddie Rides",
     "Big Fun for Little Ones at Fun City!",
     "Kiddie Rides Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/attractions/big-rides": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/attractions/big-rides",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "with funday tuesday enjoy big rides for just each": {
+     "label": "With Funday Tuesday, enjoy big rides for just each!",
+     "prices": [
+      1
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Big Rides",
+    "Take your seat, buckle up, and get ready for nonstop fun with Big Rides at Fun City!",
+    "Big Rides Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/attractions/video-games": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/attractions/video-games",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "every visit is a chance to play explore and create unforgettable gaming memories that your": {
+     "label": "Every visit is a chance to play, explore, and create unforgettable gaming memories that your family will cheri…",
+     "prices": [
+      1
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Video Games",
+    "Turn That Game Mode On!",
+    "Video Games Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/play-membership": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "get your fun city play area membership for just month and enjoy unlimited access to our hu": {
+     "label": "Get your Fun City Play Area Membership for just /month and enjoy unlimited access to our huge indoor soft play…",
+     "prices": [
+      175
+     ]
+    },
+    "gripped socks need to be purchased at each": {
+     "label": "Gripped socks need to be purchased at each.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {
+    "get your fun city play area membership for just aed 175month and enjoy unlimited access to": "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun.",
+    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Play Membership",
+    "Explore Our Play Membership Packages",
+    "175.00",
+    "Play Membership - Renewal",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/double-deal": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "a replacement fee of applies if your powercard is lost or damaged": {
+     "label": "A replacement fee of applies if your Powercard is lost or damaged.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Double Deal",
+    "Explore Our Double Deal Packages",
+    "360.00",
+    "Double Deal!",
+    "450.00",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -338,5 +471,71 @@
   "https://funcityarabia.com/en-ae/storelocator",
   "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy"
  ],
- "owner": "Landmark Leisure LLC"
+ "owner": "Landmark Leisure LLC",
+ "home": "https://funcityarabia.com/en-ae",
+ "images": [
+  {
+   "src": "https://funcityarabia.com/images/flag-ae.jpg",
+   "alt": "UAE Flag",
+   "w": 612
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fc_triple-deal-launch_web_banners_nov-2026_en_d3yny7_8R.jpg?tr=w-1200,fo-auto",
+   "alt": "",
+   "w": 1200
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fc_triple-deal-launch_mob_banners_nov-2026_en_HIQuXaSVl.jpg?tr=w-600,fo-auto",
+   "alt": "mobile image",
+   "w": 600
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/fc_attraction_page_desktop_1700x870_jHOYKxQW-Z.jpg",
+   "alt": "",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/play_area_2_web_9_21L-Ht6.jpg",
+   "alt": "",
+   "w": 1700
+  },
+  {
+   "src": "https://funcityarabia.com/images/bg-curve.png",
+   "alt": "",
+   "w": 1440
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_redemption_kko8fYq3xF.jpg",
+   "alt": "Redemption & Novelty games",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_balls___walls_MthX5X5xe.jpg",
+   "alt": "Balls & Walls",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
+   "alt": "Kiddie Rides",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_big_rides_GiNZ5GixAy.jpg",
+   "alt": "Big Rides",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
+   "alt": "Video Games",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/birthday_party_web__1buQeS_r.jpg",
+   "alt": "",
+   "w": 1700
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://funcityarabia.com/images/fc-logo.svg",
+ "icon": "https://funcityarabia.com/apple-touch-icon.png"
 }

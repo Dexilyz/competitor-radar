@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T04:06:05.188Z",
+ "checkedAt": "2026-12-01T08:06:07.172Z",
  "pages": {
   "https://www.blackbunny.ae/": {
    "ok": true,
@@ -7,6 +7,7 @@
    "title": "Amusement Park in Dubai | Black Bunny Dubai",
    "description": "Ultimate indoor family entertainment in Dubai. Explore arcade games, VR rides, trampolines, bowling, soft play, go-karting & more at Black Bunny Dubai.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Ongoing Offers",
     "Our Rates",
@@ -55,6 +56,12 @@
       49
      ]
     },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
     "soft play": {
      "label": "Soft Play",
      "prices": [
@@ -62,27 +69,14 @@
       160
      ]
     },
-    "recharge": {
-     "label": "Recharge",
+    "wall climbing": {
+     "label": "Wall Climbing",
      "prices": [
-      275,
-      4.97
-     ]
-    },
-    "price range through 5": {
-     "label": "Price range: through 5",
-     "prices": [
-      275,
-      4.97
-     ]
-    },
-    "go kart": {
-     "label": "Go Kart",
-     "prices": [
-      49
+      59
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Trampoline Park – Jump Into the Fun!",
     "What are the height and weight requirements?",
@@ -94,9 +88,9 @@
     "Can adults join kids on trampolines?",
     "Related products",
     "Pool Table",
+    "Go Kart",
     "Soft Play",
-    "Recharge",
-    "Go Kart"
+    "Wall Climbing"
    ]
   },
   "https://www.blackbunny.ae/events": {
@@ -105,6 +99,7 @@
    "title": "Event space in Dubai | Black Bunny",
    "description": "Discover a versatile indoor event space in Dubai for parties, celebrations, school events, and group gatherings with games and entertainment included. Book your event today.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun.",
     "Join the Best Family Entertainment Events in Dubai",
@@ -117,6 +112,7 @@
    "title": "Birthday party in Dubai | Black Bunny",
    "description": "Host an unforgettable birthday party in Dubai with fun-filled games, exciting themes, indoor activities, and joyful moments for kids of all ages. Celebrate with us today.",
    "prices": {},
+   "offers": {},
    "headings": [
     "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
     "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
@@ -168,5 +164,71 @@
   "https://www.blackbunny.ae/who-we-are",
   "https://www.blackbunny.ae/wonder-season"
  ],
- "owner": "WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C"
+ "owner": "WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C",
+ "home": "https://www.blackbunny.ae/",
+ "images": [
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/left_fix.png",
+   "alt": "",
+   "w": 985
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/right_fix.png",
+   "alt": "",
+   "w": 687
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/happy-hour-bowling-2_3-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/ad-power-play-pass-3.jpg-1.jpeg",
+   "alt": "",
+   "w": 769
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-3-2-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-2-2-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/dxb_SPOOKY-FAMILY-PASS-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/THE-BLACKBUNNY-HALLOWEEN-PASSPORT-web.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/dxb_Halloween-fun-Pass-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-1-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/home_offers/4_gokart.jpg",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/home_offers/5_soft.jpg",
+   "alt": "",
+   "w": 800
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
+ "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png"
 }
