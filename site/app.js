@@ -2,7 +2,7 @@
   const T = {
     en: {
       nav_home: 'Today', nav_feed: 'All changes', nav_comp: 'Competitors', nav_prices: 'Prices',
-      foot_note: 'Checked automatically every 2 hours from public websites and Google News.',
+      foot_note: 'Checked automatically every 3 hours from public websites and Google News.',
       top_story: 'Top story', latest: 'Latest changes', see_all: 'See all',
       s_comp: 'competitors watched', s_day: 'changes in 24 h', s_week: 'changes in 7 days', s_pages: 'pages checked',
       quiet: 'Radar is watching {n} competitors. Nothing big has happened yet — the first price change will appear here.',
@@ -20,12 +20,12 @@
       ty_news_price: 'News: prices', ty_news_opening: 'News: opening', c_UAE: 'United Arab Emirates', c_Bahrain: 'Bahrain',
       ty_promo: 'Promotion', ty_new_banner: 'New banner', wall: 'Their websites right now', offers: 'Promotions on their site now',
       on_site: 'What they show on the site', gallery: 'Photos from their site', shot_at: 'screenshot {t}',
-      site_prices: 'Prices found on their websites', site_prices_note: 'Read automatically from each website every 2 hours; click a park to see everything.',
+      site_prices: 'Prices found on their websites', site_prices_note: 'Read automatically from each website every 3 hours; click a park to see everything.',
       no_offers: 'No promotions spotted on the site right now.',
     },
     ru: {
       nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
-      foot_note: 'Проверка каждые 2 часа: открытые сайты и Google News.',
+      foot_note: 'Проверка каждые 3 часа: открытые сайты и Google News.',
       top_story: 'Главное', latest: 'Последние изменения', see_all: 'Все',
       s_comp: 'конкурентов под наблюдением', s_day: 'изменений за сутки', s_week: 'изменений за неделю', s_pages: 'страниц проверяется',
       quiet: 'Радар следит за {n} конкурентами. Пока ничего крупного — первое изменение цен появится здесь.',
@@ -43,7 +43,7 @@
       ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие', c_UAE: 'ОАЭ', c_Bahrain: 'Бахрейн',
       ty_promo: 'Акция', ty_new_banner: 'Новый баннер', wall: 'Их сайты прямо сейчас', offers: 'Акции на их сайте сейчас',
       on_site: 'Что сейчас на их сайте', gallery: 'Фото с их сайта', shot_at: 'снимок {t}',
-      site_prices: 'Цены с их сайтов', site_prices_note: 'Робот читает сайты каждые 2 часа; нажми на парк, чтобы увидеть всё.',
+      site_prices: 'Цены с их сайтов', site_prices_note: 'Робот читает сайты каждые 3 часа; нажми на парк, чтобы увидеть всё.',
       no_offers: 'Акций на сайте сейчас не видно.',
     },
   };
