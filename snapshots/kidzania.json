@@ -1,0 +1,156 @@
+{
+ "checkedAt": "2026-12-01T03:02:23.844Z",
+ "pages": {
+  "https://dubai.kidzania.com/en-ae": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae",
+   "title": "KidZania Dubai",
+   "description": "Immerse your children in an activity-packed indoor city where learning and play collide for a day out they’ll never forget. One of Dubai’s best family experiences.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Learning and fun rolled into one",
+    "Activities",
+    "Promotions & Events",
+    "Birthday Parties",
+    "Standard Price",
+    "Operational Hours",
+    "Book Your Visit",
+    "Industry Partners",
+    "KidZania Around the World",
+    "Contact",
+    "Follow us on Social Media",
+    "Zank-U for contacting us!",
+    "Find your KidZania"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/birthday-parties": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
+   "title": "Birthday parties | KidZania Dubai",
+   "description": "Make birthday memories at KidZania with a private party for your child and their friends. Our party package includes everything you need to celebrate.",
+   "prices": {},
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "A party they’ll remember forever",
+    "Zank-U for contacting us!",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/ticket-prices": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+   "title": "Ticket Prices | KidZania Dubai",
+   "description": "Ticket prices for babies, toddlers, children between 4-16, adults and senior citizens. Plus First Fun Nursery prices and KidZania gift vouchers.",
+   "prices": {
+    "standard ticket price": {
+     "label": "Standard Ticket Price",
+     "prices": [
+      195
+     ]
+    },
+    "1  food  beverage voucher": {
+     "label": "1 × Food & beverage voucher*",
+     "prices": [
+      20
+     ]
+    },
+    "1  kidzania retail shop voucher": {
+     "label": "1 × KidZania retail shop voucher*",
+     "prices": [
+      20
+     ]
+    },
+    "annual pass price": {
+     "label": "Annual Pass Price",
+     "prices": [
+      1999
+     ]
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Economy",
+    "Premium",
+    "Toddler",
+    "Baby",
+    "FREE",
+    "Adult",
+    "Annual Pass",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
+   "title": "",
+   "description": "",
+   "prices": {},
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Promotions & Events",
+    "KidZania Titans",
+    "Become a KidZania CitiZen today!",
+    "Follow us on Social Media"
+   ]
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/kidzaniaAE",
+  "facebook": "https://www.facebook.com/KidZaniaAE",
+  "youtube": "https://www.youtube.com/c/EmaarEntertainmentDXB"
+ },
+ "allPaths": [
+  "https://dubai.kidzania.com/ar-ae",
+  "https://dubai.kidzania.com/en-ae/coming-soon/index",
+  "https://dubai.kidzania.com/en-ae/faq",
+  "https://dubai.kidzania.com/en-ae/pages/activities",
+  "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
+  "https://dubai.kidzania.com/en-ae/pages/bkidzanian",
+  "https://dubai.kidzania.com/en-ae/pages/drop-shop",
+  "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
+  "https://dubai.kidzania.com/en-ae/pages/kidzcongrezz",
+  "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
+  "https://dubai.kidzania.com/en-ae/pages/school-visits",
+  "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+  "https://dubai.kidzania.com/en-ae/pages/we-care-contact-us",
+  "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
+  "https://dubai.kidzania.com/en-ae/pages/winter_village",
+  "https://dubai.kidzania.com/en-ae/partners",
+  "https://dubai.kidzania.com/en-ae/privacy"
+ ],
+ "owner": ""
+}

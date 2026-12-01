@@ -1,0 +1,264 @@
+(() => {
+  const T = {
+    en: {
+      nav_home: 'Today', nav_feed: 'All changes', nav_comp: 'Competitors', nav_prices: 'Prices',
+      foot_note: 'Checked automatically every 2 hours from public websites and Google News.',
+      top_story: 'Top story', latest: 'Latest changes', see_all: 'See all',
+      s_comp: 'competitors watched', s_day: 'changes in 24 h', s_week: 'changes in 7 days', s_pages: 'pages checked',
+      quiet: 'Radar is watching {n} competitors. Nothing big has happened yet — the first price change will appear here.',
+      nothing: 'Nothing here yet.', active: 'Most active this week', cheapest: 'Entry price, AED',
+      all_types: 'All types', all_comp: 'All competitors', search: 'Search…', with_own: 'Show our parks',
+      last_run: 'Last check: {t}', never: 'not run yet', ago_m: '{n} min ago', ago_h: '{n} h ago', ago_d: '{n} d ago', now: 'just now',
+      website: 'Website', founder: 'Founder on LinkedIn', news: 'Google News', locations: 'Locations', operator: 'Operator',
+      from_price: 'Entry price', detected: 'Prices found on their site', page: 'Page', item: 'Item', price: 'AED',
+      history: 'History', reachable: 'site online', unreachable: 'site not reachable', nosite: 'news only', pages: 'pages watched',
+      no_prices: 'No prices found on the site yet. Some sites show prices only after choosing a date — those are covered by news and page changes.',
+      compare: 'Entry ticket comparison', compare_note: 'Lowest advertised entry price. Purple bars are our parks.',
+      back: '← All competitors', ours: 'ours', source: 'Source', open: 'Open',
+      ty_price_change: 'Price change', ty_new_offer: 'New price', ty_offer_removed: 'Price removed', ty_new_content: 'New on site',
+      ty_new_page: 'New page', ty_new_location: 'New location', ty_redesign: 'Redesign', ty_social: 'Social', ty_news: 'News',
+      ty_news_price: 'News: prices', ty_news_opening: 'News: opening',
+    },
+    ru: {
+      nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
+      foot_note: 'Проверка каждые 2 часа: открытые сайты и Google News.',
+      top_story: 'Главное', latest: 'Последние изменения', see_all: 'Все',
+      s_comp: 'конкурентов под наблюдением', s_day: 'изменений за сутки', s_week: 'изменений за неделю', s_pages: 'страниц проверяется',
+      quiet: 'Радар следит за {n} конкурентами. Пока ничего крупного — первое изменение цен появится здесь.',
+      nothing: 'Пока пусто.', active: 'Самые активные за неделю', cheapest: 'Цена входа, AED',
+      all_types: 'Все типы', all_comp: 'Все конкуренты', search: 'Поиск…', with_own: 'Показывать наши парки',
+      last_run: 'Последняя проверка: {t}', never: 'ещё не было', ago_m: '{n} мин назад', ago_h: '{n} ч назад', ago_d: '{n} дн назад', now: 'только что',
+      website: 'Сайт', founder: 'Основатель в LinkedIn', news: 'Google News', locations: 'Где находятся', operator: 'Владелец',
+      from_price: 'Цена входа', detected: 'Цены с их сайта', page: 'Страница', item: 'Что', price: 'AED',
+      history: 'История', reachable: 'сайт работает', unreachable: 'сайт недоступен', nosite: 'только новости', pages: 'страниц под наблюдением',
+      no_prices: 'Цен на сайте пока не нашлось. Некоторые сайты показывают цены только после выбора даты — за ними следим по новостям и изменениям страниц.',
+      compare: 'Сравнение входных билетов', compare_note: 'Самая низкая объявленная цена входа. Фиолетовые — наши парки.',
+      back: '← Все конкуренты', ours: 'наш', source: 'Источник', open: 'Открыть',
+      ty_price_change: 'Цены', ty_new_offer: 'Новая цена', ty_offer_removed: 'Цену убрали', ty_new_content: 'Новое на сайте',
+      ty_new_page: 'Новая страница', ty_new_location: 'Новое место', ty_redesign: 'Редизайн', ty_social: 'Соцсети', ty_news: 'Новость',
+      ty_news_price: 'Новость: цены', ty_news_opening: 'Новость: открытие',
+    },
+  };
+  const ICONS = {
+    price: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>',
+    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+    news: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v16H6a2 2 0 0 1-2-2Z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg>',
+    page: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6v18h12V7Z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></svg>',
+    social: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+    globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.2c0-.8.2-1.2 1.4-1.2H17V2h-2.6C11.3 2 10 3.5 10 6v2H8v3h2v11h4V11h2.7l.3-3z"/></svg>',
+    tiktok: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.2V8.6a8 8 0 0 0 4.4 1.3V6.6a4.5 4.5 0 0 1-4.4-4.6z"/></svg>',
+    youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3z"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.2L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg>',
+  };
+  const TYPE_ICON = { price_change: 'price', new_offer: 'price', offer_removed: 'price', news_price: 'price', new_location: 'pin', news_opening: 'pin', news: 'news', social: 'social' };
+  const PALETTE = ['#ff5a36', '#2a6df4', '#13804a', '#a43ad6', '#d98a00', '#0e8f9a', '#c2185b', '#5d4037', '#3949ab', '#00897b'];
+
+  let lang = localStorage.getItem('radar-lang') || 'en';
+  let D = { events: [], profiles: {}, cfg: { competitors: [], own: [] }, meta: {} };
+  const st = { type: '', comp: '', q: '', own: false };
+
+  const t = (k, v = {}) => (T[lang][k] || T.en[k] || k).replace(/\{(\w+)\}/g, (_, x) => v[x]);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const allComps = () => [...D.cfg.competitors, ...D.cfg.own];
+  const comp = id => allComps().find(c => c.id === id);
+  const color = id => PALETTE[[...id].reduce((a, c) => a + c.charCodeAt(0), 0) % PALETTE.length];
+  const initials = n => n.replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+  const mono = c => `<span class="mono" style="background:${c.own ? '#5b4be0' : color(c.id)}">${esc(initials(c.name))}</span>`;
+  const evTitle = e => {
+    let s = (e.title && (e.title[lang] || e.title.en)) || '';
+    if (e.source && s.endsWith(' - ' + e.source)) s = s.slice(0, -(e.source.length + 3));
+    return s;
+  };
+
+  function ago(iso) {
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 2) return t('now');
+    if (m < 60) return t('ago_m', { n: m });
+    if (m < 60 * 36) return t('ago_h', { n: Math.round(m / 60) });
+    return t('ago_d', { n: Math.round(m / 1440) });
+  }
+  const fullDate = iso => new Date(iso).toLocaleString(lang === 'ru' ? 'ru-RU' : 'en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+
+  function pickHeadline() {
+    const ev = D.events.filter(e => !e.own);
+    const week = Date.now() - 7 * 864e5;
+    const recent = ev.filter(e => new Date(e.ts) > week);
+    const pool = recent.length ? recent : ev;
+    if (!pool.length) return null;
+    return [...pool].sort((a, b) => (b.importance - a.importance) || b.ts.localeCompare(a.ts))[0];
+  }
+
+  function itemHtml(e) {
+    const c = comp(e.competitor) || { name: e.name, id: e.competitor };
+    const icon = ICONS[TYPE_ICON[e.type] || 'page'];
+    const det = [];
+    if (e.changes) det.push(e.changes.slice(0, 4).map(x => `${esc(x.label)}: ${x.from} → <b style="color:${x.to > x.from ? 'var(--up)' : 'var(--down)'}">${x.to}</b>`).join(' · '));
+    if (e.where) det.push(esc(e.where));
+    if (e.source) det.push(esc(e.source));
+    return `<div class="item t-${e.type}">
+      <div class="ico">${icon}</div>
+      <div>
+        <div class="who"><a href="#c/${esc(c.id)}"><b>${esc(c.name)}</b></a>${e.own ? `<span class="tag own">${t('ours')}</span>` : ''}<span class="tag">${t('ty_' + e.type)}</span><span title="${esc(fullDate(e.ts))}">${ago(e.ts)}</span></div>
+        <div class="ttl">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(evTitle(e))}</a>` : esc(evTitle(e))}</div>
+        ${det.length ? `<div class="det">${det.join(' — ')}</div>` : ''}
+      </div></div>`;
+  }
+  const feedHtml = list => `<div class="feed">${list.length ? list.map(itemHtml).join('') : `<div class="empty">${t('nothing')}</div>`}</div>`;
+
+  function priceBars() {
+    const list = allComps().filter(c => c.fromPrice).sort((a, b) => a.fromPrice - b.fromPrice);
+    const max = Math.max(...list.map(c => c.fromPrice), 1);
+    return list.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between"><a href="#c/${c.id}">${esc(c.name)}</a><b>${c.fromPrice}</b></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('');
+  }
+
+  function viewHome() {
+    const h = pickHeadline();
+    const day = Date.now() - 864e5, week = Date.now() - 7 * 864e5;
+    const nonOwn = D.events.filter(e => !e.own);
+    const pages = Object.values(D.profiles).reduce((a, p) => a + (p.pagesWatched || 0), 0);
+    const activity = {};
+    nonOwn.filter(e => new Date(e.ts) > week).forEach(e => { activity[e.competitor] = (activity[e.competitor] || 0) + 1; });
+    const top = Object.entries(activity).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const hero = h ? `
+      <section class="hero">
+        <span class="kicker"><span class="dot"></span>${t('top_story')} · ${esc(t('ty_' + h.type))} · ${ago(h.ts)}</span>
+        <h1>${esc(evTitle(h))}</h1>
+        ${h.changes ? `<div class="changes">${h.changes.slice(0, 6).map(x => `<span class="chg">${esc(x.label)}: ${x.from} → <b>${x.to}</b> AED</span>`).join('')}</div>` : ''}
+        <div class="meta"><a href="#c/${esc(h.competitor)}">${esc(h.name)}</a>${h.where ? `<span>${esc(h.where)}</span>` : ''}${h.source ? `<span>${esc(h.source)}</span>` : ''}${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>` : ''}</div>
+      </section>` : `<section class="hero"><span class="kicker"><span class="dot"></span>${t('top_story')}</span><h1>${esc(t('quiet', { n: D.cfg.competitors.length }))}</h1></section>`;
+    return `${hero}
+      <section class="stats">
+        <div class="stat"><b>${D.cfg.competitors.length}</b><span>${t('s_comp')}</span></div>
+        <div class="stat"><b>${nonOwn.filter(e => new Date(e.ts) > day).length}</b><span>${t('s_day')}</span></div>
+        <div class="stat"><b>${nonOwn.filter(e => new Date(e.ts) > week).length}</b><span>${t('s_week')}</span></div>
+        <div class="stat"><b>${pages}</b><span>${t('s_pages')}</span></div>
+      </section>
+      <div class="cols">
+        <div><h2 class="sec">${t('latest')} <a href="#feed">${t('see_all')} →</a></h2>${feedHtml(nonOwn.filter(e => e !== h).slice(0, 12))}</div>
+        <aside class="side">
+          <h2 class="sec">&nbsp;</h2>
+          ${top.length ? `<div class="box"><h3>${t('active')}</h3>${top.map(([id, n]) => `<div class="mini"><a href="#c/${id}">${esc(comp(id)?.name || id)}</a><b>${n}</b></div>`).join('')}</div>` : ''}
+          <div class="box"><h3>${t('cheapest')}</h3>${priceBars()}</div>
+        </aside>
+      </div>`;
+  }
+
+  function viewFeed() {
+    const types = [...new Set(D.events.map(e => e.type))];
+    let list = D.events.filter(e => (st.own || !e.own) && (!st.type || e.type === st.type) && (!st.comp || e.competitor === st.comp));
+    if (st.q) { const q = st.q.toLowerCase(); list = list.filter(e => (evTitle(e) + ' ' + e.name).toLowerCase().includes(q)); }
+    return `<h2 class="sec">${t('nav_feed')}</h2>
+      <div class="filters">
+        <input id="fq" placeholder="${t('search')}" value="${esc(st.q)}">
+        <select id="ft"><option value="">${t('all_types')}</option>${types.map(x => `<option value="${x}" ${st.type === x ? 'selected' : ''}>${t('ty_' + x)}</option>`).join('')}</select>
+        <select id="fc"><option value="">${t('all_comp')}</option>${allComps().map(c => `<option value="${c.id}" ${st.comp === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
+        <button class="pill ${st.own ? 'on' : ''}" id="fo">${t('with_own')}</button>
+      </div>${feedHtml(list.slice(0, 300))}`;
+  }
+
+  function statusHtml(c) {
+    const p = D.profiles[c.id] || {};
+    if (!c.site) return `<span class="status"><i></i>${t('nosite')}</span>`;
+    if (p.reachable === false) return `<span class="status bad"><i></i>${t('unreachable')}</span>`;
+    if (p.reachable) return `<span class="status ok"><i></i>${t('reachable')}</span>`;
+    return `<span class="status"><i></i>—</span>`;
+  }
+
+  function viewCompetitors() {
+    const week = Date.now() - 7 * 864e5;
+    const card = c => {
+      const n = D.events.filter(e => e.competitor === c.id && new Date(e.ts) > week).length;
+      return `<a class="card" href="#c/${c.id}"><h3>${mono(c)}${esc(c.name)}</h3><div class="cat">${esc(c.category?.[lang] || '')}</div><div class="cat">${esc((c.locations || []).slice(0, 3).join(' · '))}</div>
+        <div class="row">${statusHtml(c)}<span>${n} / 7d</span></div></a>`;
+    };
+    return `<h2 class="sec">${t('nav_comp')}</h2><div class="grid">${D.cfg.competitors.map(card).join('')}</div>
+      <h2 class="sec">Leo &amp; Loona · Zamania</h2><div class="grid">${D.cfg.own.map(card).join('')}</div>`;
+  }
+
+  function viewProfile(id) {
+    const c = comp(id);
+    if (!c) return `<p class="empty">${t('nothing')}</p>`;
+    const p = D.profiles[id] || {};
+    const social = { ...(p.social || {}), ...(c.social || {}) };
+    const order = ['instagram', 'linkedin', 'tiktok', 'facebook', 'youtube', 'x'];
+    const label = { instagram: 'Instagram', linkedin: 'LinkedIn', tiktok: 'TikTok', facebook: 'Facebook', youtube: 'YouTube', x: 'X' };
+    const links = [];
+    if (c.site) links.push(`<a class="lnk" href="${esc(c.site)}" target="_blank" rel="noopener">${ICONS.globe}${t('website')}</a>`);
+    order.forEach(k => social[k] && links.push(`<a class="lnk" href="${esc(social[k])}" target="_blank" rel="noopener">${ICONS[k]}${label[k]}</a>`));
+    if (!social.instagram) links.push(`<a class="lnk search" href="https://www.google.com/search?q=${encodeURIComponent(c.name + ' UAE instagram')}" target="_blank" rel="noopener">${ICONS.instagram}Instagram?</a>`);
+    links.push(`<a class="lnk search" href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent('founder ' + c.name)}" target="_blank" rel="noopener">${ICONS.linkedin}${t('founder')}</a>`);
+    links.push(`<a class="lnk search" href="https://news.google.com/search?q=${encodeURIComponent(c.news || c.name)}&hl=en-AE&gl=AE&ceid=AE:en" target="_blank" rel="noopener">${ICONS.news}${t('news')}</a>`);
+    const owner = c.operator || p.owner;
+    const prices = p.prices || [];
+    const evs = D.events.filter(e => e.competitor === id);
+    return `<a class="back" href="#competitors">${t('back')}</a>
+      <div class="prof-head">${mono(c)}<div><h1>${esc(c.name)}</h1><p>${esc(c.category?.[lang] || '')} · ${statusHtml(c)}</p></div></div>
+      <div class="links">${links.join('')}</div>
+      <div class="facts">
+        <div class="fact"><span>${t('locations')}</span>${esc((c.locations || []).join(', ') || '—')}</div>
+        ${owner ? `<div class="fact"><span>${t('operator')}</span>${esc(owner)}</div>` : ''}
+        ${c.fromPrice ? `<div class="fact"><span>${t('from_price')}</span><b>AED ${c.fromPrice}</b><div class="note">${esc(c.fromPriceNote || '')}</div></div>` : ''}
+        <div class="fact"><span>${t('pages')}</span>${p.pagesWatched || 0}${p.checkedAt ? `<div class="note">${ago(p.checkedAt)}</div>` : ''}</div>
+      </div>
+      <h2 class="sec">${t('history')}</h2>${feedHtml(evs.slice(0, 100))}
+      <h2 class="sec">${t('detected')}</h2>
+      ${prices.length ? `<table class="prices"><thead><tr><th>${t('item')}</th><th>${t('page')}</th><th style="text-align:right">${t('price')}</th></tr></thead><tbody>
+        ${prices.map(x => `<tr><td>${esc(x.label)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.page)}</a></td><td class="n">${x.prices.join(' / ')}</td></tr>`).join('')}</tbody></table>`
+        : `<p class="note">${t('no_prices')}</p>`}`;
+  }
+
+  function viewPrices() {
+    const rows = allComps().filter(c => c.fromPrice).sort((a, b) => a.fromPrice - b.fromPrice);
+    const max = Math.max(...rows.map(c => c.fromPrice));
+    const changes = D.events.filter(e => e.type === 'price_change' || e.type === 'news_price' || e.type === 'new_offer');
+    return `<h2 class="sec">${t('compare')}</h2>
+      <div class="side"><div class="box">${rows.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><a href="#c/${c.id}">${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</a><span><b>AED ${c.fromPrice}</b> <span class="note">${esc(c.fromPriceNote || '')}</span></span></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('')}</div></div>
+      <p class="note">${t('compare_note')}</p>
+      <h2 class="sec">${t('history')}</h2>${feedHtml(changes.slice(0, 150))}`;
+  }
+
+  function render() {
+    const hash = location.hash.slice(1);
+    const [route, arg] = hash.split('/');
+    let html, nav = 'home';
+    if (route === 'feed') { html = viewFeed(); nav = 'feed'; }
+    else if (route === 'competitors') { html = viewCompetitors(); nav = 'competitors'; }
+    else if (route === 'prices') { html = viewPrices(); nav = 'prices'; }
+    else if (route === 'c' && arg) { html = viewProfile(arg); nav = 'competitors'; }
+    else html = viewHome();
+    document.getElementById('app').innerHTML = html;
+    document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === nav));
+    document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+    document.documentElement.lang = lang;
+    document.getElementById('lastRun').textContent = t('last_run', { t: D.meta.lastRun ? `${fullDate(D.meta.lastRun)} (${ago(D.meta.lastRun)})` : t('never') });
+    bindFeed();
+  }
+
+  function bindFeed() {
+    const q = document.getElementById('fq');
+    if (!q) return;
+    q.oninput = () => { st.q = q.value; const pos = q.selectionStart; render(); const n = document.getElementById('fq'); n.focus(); n.setSelectionRange(pos, pos); };
+    document.getElementById('ft').onchange = e => { st.type = e.target.value; render(); };
+    document.getElementById('fc').onchange = e => { st.comp = e.target.value; render(); };
+    document.getElementById('fo').onclick = () => { st.own = !st.own; render(); };
+  }
+
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
+    lang = b.dataset.lang; localStorage.setItem('radar-lang', lang); render();
+  }));
+  window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+
+  const get = f => fetch(`data/${f}?v=${Date.now()}`).then(r => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all([get('events.json'), get('profiles.json'), get('competitors.json'), get('meta.json')]).then(([e, p, c, m]) => {
+    D = { events: e || [], profiles: p || {}, cfg: c || D.cfg, meta: m || {} };
+    render();
+  });
+  // Refresh data every 10 minutes while the page is open.
+  setInterval(() => Promise.all([get('events.json'), get('profiles.json'), get('meta.json')]).then(([e, p, m]) => {
+    if (e) D.events = e; if (p) D.profiles = p; if (m) D.meta = m; render();
+  }), 600000);
+})();

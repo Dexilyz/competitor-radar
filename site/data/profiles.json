@@ -1,0 +1,2085 @@
+{
+ "explorers": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 4,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "magicplanet": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://www.magicplanetmena.com",
+  "reachable": true,
+  "pagesWatched": 2,
+  "news": 3,
+  "owner": null,
+  "social": {},
+  "pages": [
+   {
+    "url": "https://www.magicplanetmena.com/regions",
+    "title": "Magic Planet UAE - Games, Indoor Rides, Attractions",
+    "ok": true
+   },
+   {
+    "url": "https://www.magicplanetmena.com",
+    "title": "Magic Planet UAE - Games, Indoor Rides, Attractions",
+    "ok": true
+   }
+  ],
+  "prices": []
+ },
+ "kidzania": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://dubai.kidzania.com/en-ae",
+  "reachable": true,
+  "pagesWatched": 4,
+  "news": 3,
+  "owner": null,
+  "social": {
+   "instagram": "https://www.instagram.com/kidzaniaAE",
+   "facebook": "https://www.facebook.com/KidZaniaAE/",
+   "youtube": "https://www.youtube.com/c/EmaarEntertainmentDXB"
+  },
+  "pages": [
+   {
+    "url": "https://dubai.kidzania.com/en-ae",
+    "title": "KidZania Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
+    "title": "Birthday parties | KidZania Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+    "title": "Ticket Prices | KidZania Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
+    "title": "",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Economy: 4 - 16 yrs",
+    "prices": [
+     195
+    ],
+    "url": "https://dubai.kidzania.com/en-ae",
+    "page": "KidZania Dubai"
+   },
+   {
+    "label": "Premium: 4 - 16 yrs",
+    "prices": [
+     260
+    ],
+    "url": "https://dubai.kidzania.com/en-ae",
+    "page": "KidZania Dubai"
+   },
+   {
+    "label": "Adult: 17 yrs and above",
+    "prices": [
+     90
+    ],
+    "url": "https://dubai.kidzania.com/en-ae",
+    "page": "KidZania Dubai"
+   },
+   {
+    "label": "Toddler: 2 - 3 yrs",
+    "prices": [
+     130
+    ],
+    "url": "https://dubai.kidzania.com/en-ae",
+    "page": "KidZania Dubai"
+   },
+   {
+    "label": "Standard Ticket Price",
+    "prices": [
+     195
+    ],
+    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+    "page": "Ticket Prices"
+   },
+   {
+    "label": "1 × Food & beverage voucher*",
+    "prices": [
+     20
+    ],
+    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+    "page": "Ticket Prices"
+   },
+   {
+    "label": "1 × KidZania retail shop voucher*",
+    "prices": [
+     20
+    ],
+    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+    "page": "Ticket Prices"
+   },
+   {
+    "label": "Annual Pass Price",
+    "prices": [
+     1999
+    ],
+    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+    "page": "Ticket Prices"
+   }
+  ]
+ },
+ "funcity": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://funcityarabia.com/en-ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 3,
+  "owner": "© Landmark Leisure LLC",
+  "social": {
+   "facebook": "https://www.facebook.com/funcitycomeplay",
+   "instagram": "https://www.instagram.com/funcitycomeplay",
+   "youtube": "https://www.youtube.com/c/FuncityAeComeplay"
+  },
+  "pages": [
+   {
+    "url": "https://funcityarabia.com/en-ae",
+    "title": "Fun City | Indoor Play Area in UAE | Dubai | Abu Dhabi",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "title": "Kids Play Packages & Deals in UAE | Fun City",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/attractions",
+    "title": "Kids Attractions, Rides & Games in UAE | Fun City",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/promotions",
+    "title": "Fun City Promotions & Offers in UAE | Exclusive Deals",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "title": "Kids Birthday Party Packages in UAE | Fun City",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/attractions/play-area",
+    "title": "Fun City: The Ultimate Game Zone for Kids",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
+    "title": "Fun City: The Ultimate Game Zone for Kids",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
+    "title": "Fun City: The Ultimate Game Zone for Kids",
+    "ok": true
+   },
+   {
+    "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
+    "title": "Fun City: The Ultimate Game Zone for Kids",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "More joy in every tap: 26 plays for .",
+    "prices": [
+     204
+    ],
+    "url": "https://funcityarabia.com/en-ae",
+    "page": "Fun City"
+   },
+   {
+    "label": "Ultimate fun boost: 40 plays for",
+    "prices": [
+     288
+    ],
+    "url": "https://funcityarabia.com/en-ae",
+    "page": "Fun City"
+   },
+   {
+    "label": "Fun made easy: 12 plays at .",
+    "prices": [
+     120
+    ],
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "page": "Kids Play Packages & Deals in UAE"
+   },
+   {
+    "label": "Level up the fun: 19 plays for just .",
+    "prices": [
+     163
+    ],
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "page": "Kids Play Packages & Deals in UAE"
+   },
+   {
+    "label": "More joy in every tap: 26 plays for .",
+    "prices": [
+     204
+    ],
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "page": "Kids Play Packages & Deals in UAE"
+   },
+   {
+    "label": "Ultimate fun boost: 40 plays for",
+    "prices": [
+     288
+    ],
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "page": "Kids Play Packages & Deals in UAE"
+   },
+   {
+    "label": "will be charged for replacement of lost or damaged card.",
+    "prices": [
+     5
+    ],
+    "url": "https://funcityarabia.com/en-ae/packages",
+    "page": "Kids Play Packages & Deals in UAE"
+   },
+   {
+    "label": "Reimagine your Tuesdays by indulging your kids in fun for just !",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions",
+    "page": "Fun City Promotions & Offers in UAE"
+   },
+   {
+    "label": "Turn every day into play day! Keep your kids entertained all month long for just .",
+    "prices": [
+     175
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions",
+    "page": "Fun City Promotions & Offers in UAE"
+   },
+   {
+    "label": "(Mon - Thur)",
+    "prices": [
+     55
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "with Food",
+    "prices": [
+     65
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "(Fri - Sun)",
+    "prices": [
+     65
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "Fun Party Package",
+    "prices": [
+     99
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "Wow Party Packages",
+    "prices": [
+     149
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "Epic Party Packages",
+    "prices": [
+     199
+    ],
+    "url": "https://funcityarabia.com/en-ae/birthdays",
+    "page": "Kids Birthday Party Packages in UAE"
+   },
+   {
+    "label": "With Funday Tuesday, enjoy kiddie rides for just each!",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   }
+  ]
+ },
+ "woohoo": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 4,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "bounce": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://bounce.ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 3,
+  "owner": null,
+  "social": {
+   "facebook": "https://www.facebook.com/bouncemideast/",
+   "instagram": "https://www.instagram.com/bouncemideast/",
+   "youtube": "https://www.youtube.com/@bounceme",
+   "tiktok": "https://www.tiktok.com/@bouncemideast",
+   "linkedin": "https://www.linkedin.com/company/bounce-middleeast"
+  },
+  "pages": [
+   {
+    "url": "https://bounce.ae/",
+    "title": "BOUNCE | UAE's favorite Trampoline Park | Freestyle Fun",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/locations",
+    "title": "Find & Book Your Nearest BOUNCE Venues | Bounce",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/offers-and-pricing",
+    "title": "Trampoline Price & Offers - Multi-pass, Dubai, Abu Dhabi | Bounce",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events",
+    "title": "Epic Parties, Big Fun & Nonstop Play for All | Bounce",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events/parties",
+    "title": "Birthday Party Packages | Fully hosted, Zero Stress | BOUNCE",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events/ladies-night",
+    "title": "Ladies Fun Night | Games For Ladies Night | Bounce",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events/olympians",
+    "title": "Jump with the Olympians! | Bounce UAE",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events/team-building",
+    "title": "Team Building Activities in the UAE | Build Real Team | BOUNCE",
+    "ok": true
+   },
+   {
+    "url": "https://bounce.ae/parties-events/trick-night",
+    "title": "Show your moves at Trick Night Every Friday! | Bounce",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
+    "prices": [
+     150
+    ],
+    "url": "https://bounce.ae/",
+    "page": "BOUNCE"
+   },
+   {
+    "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
+    "prices": [
+     250
+    ],
+    "url": "https://bounce.ae/",
+    "page": "BOUNCE"
+   },
+   {
+    "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
+    "prices": [
+     150
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
+    "prices": [
+     250
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "PASS",
+    "prices": [
+     90
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "1 HOUR PASS - MINIBOUNCE ZONE",
+    "prices": [
+     80
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "Starting from",
+    "prices": [
+     765
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "This November, move, climb and explore, then enjoy a well-earned treat! Every 1-HOUR pass comes with popcorn f…",
+    "prices": [
+     85
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for . Valid until 13th Dec",
+    "prices": [
+     120
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "1 HOUR PASS",
+    "prices": [
+     80
+    ],
+    "url": "https://bounce.ae/offers-and-pricing",
+    "page": "Trampoline Price & Offers"
+   },
+   {
+    "label": "Prices shown are per kid",
+    "prices": [
+     115
+    ],
+    "url": "https://bounce.ae/parties-events/parties",
+    "page": "Birthday Party Packages"
+   },
+   {
+    "label": "Minimum spend of 0 per booking.",
+    "prices": [
+     1.15
+    ],
+    "url": "https://bounce.ae/parties-events/parties",
+    "page": "Birthday Party Packages"
+   }
+  ]
+ },
+ "olioli": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://olioli.ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 3,
+  "owner": null,
+  "social": {
+   "youtube": "https://youtube.com/@oliolichildrensmuseum3171",
+   "facebook": "https://www.facebook.com/olioliuae",
+   "instagram": "https://www.instagram.com/olioliuae",
+   "linkedin": "https://www.linkedin.com/company/olioliuae"
+  },
+  "pages": [
+   {
+    "url": "https://olioli.ae/",
+    "title": "OliOli® | An Experiential Children's Play Museum In Dubai | UAE",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/corporate",
+    "title": "Team Building & Corporate Workshops At OliOli® | Venue Rental Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/memberships",
+    "title": "OliOli® 3 Month Memberships For Unlimited Fun! | Dubai, UAE",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/winter-camps",
+    "title": "OliOli® Winter Camps 2026 | Winter Camps For Kids In Dubai, UAE",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/birthdays",
+    "title": "OliOli® Kids Birthday Party Packages In Dubai | Indoor Birthday Venue In Al Quoz",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/book-tickets",
+    "title": "Book Tickets | Children's Play Area Dubai | Official OliOli® Website",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/olioli-general-admission",
+    "title": "OliOli® Buy Tickets | OliOli® Ticket Prices | Dubai, UAE",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/multi-visit-pass",
+    "title": "OliOli® Multi Visit Passes | OliOli® Tickets | Dubai, UAE",
+    "ok": true
+   },
+   {
+    "url": "https://olioli.ae/galleries/future-park",
+    "title": "Future Park Gallery | Interactive Indoor Activities In Dubai, UAE",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "● Save over across your next 3 visits",
+    "prices": [
+     100
+    ],
+    "url": "https://olioli.ae/",
+    "page": "OliOli®"
+   },
+   {
+    "label": "MEMBERSHIP",
+    "prices": [
+     1189
+    ],
+    "url": "https://olioli.ae/memberships",
+    "page": "OliOli® 3 Month Memberships For Unlimited Fun!"
+   },
+   {
+    "label": "14th – 18th December",
+    "prices": [
+     1190
+    ],
+    "url": "https://olioli.ae/winter-camps",
+    "page": "OliOli® Winter Camps 2026"
+   },
+   {
+    "label": "21st – 25th December",
+    "prices": [
+     1190
+    ],
+    "url": "https://olioli.ae/winter-camps",
+    "page": "OliOli® Winter Camps 2026"
+   },
+   {
+    "label": "Per Adult",
+    "prices": [
+     45
+    ],
+    "url": "https://olioli.ae/birthdays",
+    "page": "OliOli® Kids Birthday Party Packages In Dubai"
+   },
+   {
+    "label": "Per Child",
+    "prices": [
+     179
+    ],
+    "url": "https://olioli.ae/birthdays",
+    "page": "OliOli® Kids Birthday Party Packages In Dubai"
+   },
+   {
+    "label": "Child (2-16 years):",
+    "prices": [
+     189
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Toddler (12-23 months):",
+    "prices": [
+     94
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Starting from",
+    "prices": [
+     179
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Child (2-16 years): 139",
+    "prices": [
+     149
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Toddler (12-23 months): 69",
+    "prices": [
+     74
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Save over * on your next 3 visits",
+    "prices": [
+     100
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "*T&Cs Apply",
+    "prices": [
+     299
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "All Week Membership:",
+    "prices": [
+     1189
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "Weekday Membership:",
+    "prices": [
+     889
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   },
+   {
+    "label": "From",
+    "prices": [
+     889
+    ],
+    "url": "https://olioli.ae/book-tickets",
+    "page": "Book Tickets"
+   }
+  ]
+ },
+ "adventureisland": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://adventureisland.ae",
+  "reachable": true,
+  "pagesWatched": 5,
+  "news": 4,
+  "owner": null,
+  "social": {
+   "facebook": "https://www.facebook.com/people/Adventure-Island-JBR/61558174073404",
+   "instagram": "https://www.instagram.com/adventure.island.ae/",
+   "tiktok": "https://www.tiktok.com/@adventure.island.ae"
+  },
+  "pages": [
+   {
+    "url": "https://adventureisland.ae/",
+    "title": "Adventure Island | Indoor Adventure Park In JBR & Deira City Centre",
+    "ok": true
+   },
+   {
+    "url": "https://adventureisland.ae/birthday-parties",
+    "title": "Birthday Party Venue In Dubai | Adventure Island – DCC & JBR Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://adventureisland.ae/summer-camp",
+    "title": "Adventure Island Summer Camp Dubai | Fun For Ages 3–12",
+    "ok": true
+   },
+   {
+    "url": "https://adventureisland.ae/book-now",
+    "title": "Book Your Adventure Now | Adventure Island JBR & DCC, Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://adventureisland.ae/blog",
+    "title": "Dubai’s Adventure Blog | Travel Tips & Adventure Island Highlights",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "150-",
+    "prices": [
+     300
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "250-",
+    "prices": [
+     500
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "1 Adult free for every 5 kids (for Birthday with kids 8-11 years old)",
+    "prices": [
+     149
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "1 Adult free for every 5 kids (for Birthday with kdis ages 8-11 years old)",
+    "prices": [
+     179
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Experience 3 sessions of Laser Island, Pixel, and/or Beamz",
+    "prices": [
+     149
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Catering (Pizza + juice)",
+    "prices": [
+     149
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Adventure Island gift (Choose T-shirt or Water Bottle)",
+    "prices": [
+     179
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "1 free adult per child",
+    "prices": [
+     129
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "PER PERSON - Weekday",
+    "prices": [
+     149
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "30 –",
+    "prices": [
+     39
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "per person",
+    "prices": [
+     10
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "per hour",
+    "prices": [
+     500
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "General : Wall Balloons and Banner.",
+    "prices": [
+     150
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Premium : Balloon towers, wall balloons, banners etc.",
+    "prices": [
+     250
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "20- pp - TBD based on theme & design",
+    "prices": [
+     25
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "service fee to bring your own cake - includes",
+    "prices": [
+     50
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Unlimited Water",
+    "prices": [
+     10
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "per hour (based on availability)",
+    "prices": [
+     500
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "PP (25 mins)",
+    "prices": [
+     65
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Party service fee",
+    "prices": [
+     200
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "per player/ hour",
+    "prices": [
+     69
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "General Wall Balloons & Banner",
+    "prices": [
+     300
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "Premium Balloon towers, wall balloons, banners",
+    "prices": [
+     500
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "20- pp (TBD based on theme & design)",
+    "prices": [
+     25
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "* A Party Service Fee applies. This covers plates, cutlery, napkins, candles, cake cutting and serving by your…",
+    "prices": [
+     200
+    ],
+    "url": "https://adventureisland.ae/birthday-parties",
+    "page": "Birthday Party Venue In Dubai"
+   },
+   {
+    "label": "HALF DAY",
+    "prices": [
+     99
+    ],
+    "url": "https://adventureisland.ae/summer-camp",
+    "page": "Adventure Island Summer Camp Dubai"
+   },
+   {
+    "label": "FULL DAY",
+    "prices": [
+     159
+    ],
+    "url": "https://adventureisland.ae/summer-camp",
+    "page": "Adventure Island Summer Camp Dubai"
+   },
+   {
+    "label": "Extend pick up until 4pm for just daily or weekly.",
+    "prices": [
+     50,
+     200
+    ],
+    "url": "https://adventureisland.ae/summer-camp",
+    "page": "Adventure Island Summer Camp Dubai"
+   }
+  ]
+ },
+ "activate": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://playactivate.com",
+  "reachable": true,
+  "pagesWatched": 3,
+  "news": 8,
+  "owner": "Activate Games",
+  "social": {
+   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+   "instagram": "https://instagram.com/activategames",
+   "tiktok": "https://tiktok.com/@activategames",
+   "facebook": "https://facebook.com/activategames"
+  },
+  "pages": [
+   {
+    "url": "https://playactivate.com/",
+    "title": "Activate Games | The World's Best Live-Action Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/corporate-events",
+    "title": "Corporate Events & Team Building | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/birthday-parties",
+    "title": "Birthday Parties | Activate Games",
+    "ok": true
+   }
+  ],
+  "prices": []
+ },
+ "missionplay": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://missionplay.com",
+  "reachable": true,
+  "pagesWatched": 1,
+  "news": 0,
+  "owner": "Mission Play Holding Company, Inc",
+  "social": {},
+  "pages": [
+   {
+    "url": "https://missionplay.com/",
+    "title": "Mission Play — Coaching for Human Performance",
+    "ok": true
+   }
+  ],
+  "prices": []
+ },
+ "gogovillage": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://gogovillage.ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 2,
+  "owner": null,
+  "social": {
+   "instagram": "https://www.instagram.com/gogovillage/",
+   "facebook": "https://www.facebook.com/gogovillage",
+   "tiktok": "https://www.tiktok.com/@gogovillageuae",
+   "x": "https://x.com/gogovillage",
+   "linkedin": "http://linkedin.com/company/gogo-village/",
+   "youtube": "https://www.youtube.com/@gogovillage"
+  },
+  "pages": [
+   {
+    "url": "https://gogovillage.ae/",
+    "title": "Play. Learn. Celebrate. | Indoor Playground & Soft Play Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/summer-camp",
+    "title": "Kids Summer Camp in Dubai | Themed Activities & Workshops",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "title": "Kids Indoor Birthday Party Venues in Dubai | Gogo Village",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "title": "Kids Outdoor Birthday Party Packages in Dubai | Gogo Village",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/events",
+    "title": "Upcoming Kids & Family Events in Dubai | Gogo Village",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/blog",
+    "title": "Kids Activities in Dubai | Parenting & Play Ideas – Gogo Journal",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/kids-halloween-party-at-gogo-village",
+    "title": "Kids Halloween Party at Gogo Village for Kids -",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/category/events",
+    "title": "Events -",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village",
+    "title": "Toddlers Halloween Party 2026 at Gogo Village -",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Weekday",
+    "prices": [
+     100
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Weekend",
+    "prices": [
+     120
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Extra kids meal: .",
+    "prices": [
+     50
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "non-refundable deposit required.",
+    "prices": [
+     750
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Grip socks required ( if purchased).",
+    "prices": [
+     10
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Face Painting (15 kids)",
+    "prices": [
+     400
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Extra Face Painting (per kid)",
+    "prices": [
+     25
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Starts at",
+    "prices": [
+     30
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Customised Piñata",
+    "prices": [
+     200
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Clown Show",
+    "prices": [
+     700
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Magic Show",
+    "prices": [
+     700
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Mini Science Experiment",
+    "prices": [
+     700
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Welcome Board",
+    "prices": [
+     250
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Popcorn Machine (1 hr)",
+    "prices": [
+     400
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Cotton Candy Machine",
+    "prices": [
+     400
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Character Appearance",
+    "prices": [
+     300
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Snow / Bubble Machine",
+    "prices": [
+     350
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Cut-out Character",
+    "prices": [
+     300
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Welcome Board + Balloons",
+    "prices": [
+     500
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Photography (1 hour)",
+    "prices": [
+     350
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Corkage Fee",
+    "prices": [
+     100
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Weekdays: Mon–Thu • Weekends: Fri–Sun • Setup inclusion: 25 kids • Additional kid: varies by package • VAT: 5%…",
+    "prices": [
+     300
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "WEEKDAYS",
+    "prices": [
+     1.9
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "WEEKENDS",
+    "prices": [
+     2.1
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Additional kid:",
+    "prices": [
+     50
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Clown show (20 minutes)",
+    "prices": [
+     600
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Magic show (30 minutes)",
+    "prices": [
+     700
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Science experiment (30 minutes)",
+    "prices": [
+     700
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Messy Play corner (3 trays)",
+    "prices": [
+     600
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Snow / Bubble Machine",
+    "prices": [
+     600
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Disco light / smoke machine",
+    "prices": [
+     300
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Bouncy castle (Ball pit)",
+    "prices": [
+     400
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Bouncy castle (Water) 0",
+    "prices": [
+     1.6
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Bubble House (2 hours) 0",
+    "prices": [
+     1.6
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Football soap pitch (2 hours) 0",
+    "prices": [
+     1.2
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Electric light car (1 hour) 0",
+    "prices": [
+     1
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Photography (1 hour)",
+    "prices": [
+     600
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Additional kids attendant (per hour)",
+    "prices": [
+     600
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Additional decoration",
+    "prices": [
+     80
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Character appearance (20 minutes)",
+    "prices": [
+     500
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Goodie Bags (starts from) +",
+    "prices": [
+     40
+    ],
+    "url": "https://gogovillage.ae/outdoor-birthday-party",
+    "page": "Kids Outdoor Birthday Party Packages in Dubai"
+   },
+   {
+    "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
+    "prices": [
+     130
+    ],
+    "url": "https://gogovillage.ae/category/events",
+    "page": "Events"
+   },
+   {
+    "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
+    "prices": [
+     130
+    ],
+    "url": "https://gogovillage.ae/category/events",
+    "page": "Events"
+   },
+   {
+    "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
+    "prices": [
+     130
+    ],
+    "url": "https://gogovillage.ae/category/events",
+    "page": "Events"
+   },
+   {
+    "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
+    "prices": [
+     130
+    ],
+    "url": "https://gogovillage.ae/category/events",
+    "page": "Events"
+   }
+  ]
+ },
+ "blackbunny": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://www.blackbunny.ae",
+  "reachable": true,
+  "pagesWatched": 4,
+  "news": 7,
+  "owner": "©  WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C",
+  "social": {
+   "facebook": "https://www.facebook.com/blackbunny.in",
+   "instagram": "https://www.instagram.com/blackbunny.dxb",
+   "youtube": "https://youtube.com/@blackbunnydubai"
+  },
+  "pages": [
+   {
+    "url": "https://www.blackbunny.ae/",
+    "title": "Amusement Park in Dubai | Black Bunny Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "title": "Trampoline Park - Black Bunny",
+    "ok": true
+   },
+   {
+    "url": "https://www.blackbunny.ae/events",
+    "title": "Event space in Dubai | Black Bunny",
+    "ok": true
+   },
+   {
+    "url": "https://www.blackbunny.ae/birthday-party-packages",
+    "title": "Birthday party in Dubai | Black Bunny",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Trampoline Park – Jump Into the Fun!",
+    "prices": [
+     99,
+     189
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Price range: through",
+    "prices": [
+     99,
+     189
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Trampoline (1 Hour)",
+    "prices": [
+     99
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Trampoline (Full Day)",
+    "prices": [
+     189
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Pool Table",
+    "prices": [
+     49
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Bowling",
+    "prices": [
+     65
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Soft Play",
+    "prices": [
+     85,
+     160
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   }
+  ]
+ },
+ "houseofhype": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 9,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "sparkys": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "cheekymonkeys": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": null,
+  "reachable": null,
+  "pagesWatched": 0,
+  "news": 1,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "adventurehq": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://adventurehq.ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 0,
+  "owner": null,
+  "social": {
+   "facebook": "https://www.facebook.com/AdventureHQme/",
+   "instagram": "https://www.instagram.com/adventurehq/",
+   "tiktok": "https://www.tiktok.com/@adventurehqae",
+   "youtube": "https://www.youtube.com/user/AdventureHQ"
+  },
+  "pages": [
+   {
+    "url": "https://adventurehq.ae/",
+    "title": "Adventure HQ - Outdoor Gear, Equipment, and Experiences",
+    "ok": true
+   },
+   {
+    "url": "https://adventurehq.ae/pages/adventurezone",
+    "title": "adventurezone — Adventure HQ",
+    "ok": true
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "title": "",
+    "ok": false
+   }
+  ],
+  "prices": [
+   {
+    "label": "5.00",
+    "prices": [
+     2.44
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "7.20",
+    "prices": [
+     10.88
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "9.00",
+    "prices": [
+     4.88
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "9.20",
+    "prices": [
+     3.19
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "9.50",
+    "prices": [
+     1.04
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     449
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     290
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "0.00",
+    "prices": [
+     1.89
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/",
+    "page": "Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/pages/adventurezone",
+    "page": "adventurezone — Adventure HQ"
+   }
+  ]
+ },
+ "airmaniax": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://airmaniax.com",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 2,
+  "owner": null,
+  "social": {
+   "facebook": "https://www.facebook.com/airmaniax/",
+   "youtube": "https://www.youtube.com/@airmaniaxUAE",
+   "instagram": "https://www.instagram.com/airmaniax/"
+  },
+  "pages": [
+   {
+    "url": "https://airmaniax.com/",
+    "title": "Indoor Amusement Park Dubai | Air Maniax",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/abu-dhabi-party",
+    "title": "Kids birthday venue &amp; packages in Abu Dhabi|Air Maniax",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/blog",
+    "title": "Air Maniax Blog | Family Fun, Birthday Parties & Activities",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/camps",
+    "title": "Camps - Air Maniax",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/special-offers",
+    "title": "Special Offers - Air Maniax",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/arabian-center-dubai/birthday-form",
+    "title": "Birthday Form - Arabian Center Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/al-quoz-dubai/birthday-form",
+    "title": "Birthday Form - Al Quoz Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/yas-mall-abu-dhabi/birthday-form",
+    "title": "Birthday Form - Yas Mall Abu Dhabi",
+    "ok": true
+   },
+   {
+    "url": "https://airmaniax.com/mercato-mall-dubai/birthday-form",
+    "title": "Birthday Form - Mercato Mall Dubai",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "From",
+    "prices": [
+     231
+    ],
+    "url": "https://airmaniax.com/abu-dhabi-party",
+    "page": "Kids birthday venue &amp; packages in Abu Dhabi"
+   },
+   {
+    "label": "Weekends",
+    "prices": [
+     209
+    ],
+    "url": "https://airmaniax.com/abu-dhabi-party",
+    "page": "Kids birthday venue &amp; packages in Abu Dhabi"
+   },
+   {
+    "label": "NOW ONLY",
+    "prices": [
+     2999
+    ],
+    "url": "https://airmaniax.com/special-offers",
+    "page": "Special Offers"
+   },
+   {
+    "label": "PLUS 20% OFF Premium Activity or get 6 months for only",
+    "prices": [
+     1799
+    ],
+    "url": "https://airmaniax.com/special-offers",
+    "page": "Special Offers"
+   }
+  ]
+ },
+ "fabyland": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://fabyland.ae",
+  "reachable": false,
+  "pagesWatched": 0,
+  "news": 0,
+  "owner": null,
+  "social": {},
+  "pages": [],
+  "prices": []
+ },
+ "zamania": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://zamania.ae",
+  "reachable": true,
+  "pagesWatched": 3,
+  "news": 5,
+  "owner": null,
+  "social": {
+   "instagram": "https://www.instagram.com/zamania.ae",
+   "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark",
+   "tiktok": "https://www.tiktok.com/@zamania.ae"
+  },
+  "pages": [
+   {
+    "url": "https://zamania.ae/",
+    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae/kids-park",
+    "title": "Ninja Course, Climbing Walls & Trampolines Dubai | Zamania",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae/bestparty",
+    "title": "Kids Birthday Party Packages Dubai from AED 2,340 | Zamania",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "Give your little warrior a birthday to remember at Zamania. Our all-in-one kids birthday party packages bring …",
+    "prices": [
+     2.34
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "Each additional adult needs a ticket:",
+    "prices": [
+     35
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "from",
+    "prices": [
+     850
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "from 1",
+    "prices": [
+     500
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "(+1 kg candy)",
+    "prices": [
+     450
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "/ 10 kids",
+    "prices": [
+     100
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   },
+   {
+    "label": "/ 1 hour",
+    "prices": [
+     990
+    ],
+    "url": "https://zamania.ae/bestparty",
+    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+   }
+  ]
+ },
+ "leoloona": {
+  "checkedAt": "2026-12-01T03:02:23.844Z",
+  "site": "https://leoloona.ae",
+  "reachable": true,
+  "pagesWatched": 9,
+  "news": 2,
+  "owner": null,
+  "social": {
+   "instagram": "https://www.instagram.com/leo.loona",
+   "facebook": "https://www.facebook.com/leo.loona.dubai",
+   "tiktok": "https://www.tiktok.com/@leoandloona",
+   "youtube": "https://www.youtube.com/@LeoLoona"
+  },
+  "pages": [
+   {
+    "url": "https://leoloona.ae/",
+    "title": "Best Indoor Kids Play Area in Dubai & Abu Dhabi | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/kids-birthday-party",
+    "title": "Kids Birthday Party in Dubai & Abu Dhabi | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/packages-dubai",
+    "title": "Birthday Party Packages Dubai | From 2500 AED | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/packages-yasmall",
+    "title": "Birthday Party Packages Abu Dhabi | From 1850 | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/packages-dalma",
+    "title": "Birthday Party Packages - Dalma Mall | Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/party",
+    "title": "Best Indoor Kids Birthday Party Venue in Dubai | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/price-yasmall",
+    "title": "Tickets Abu Dhabi - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/price-dalma",
+    "title": "Dalma Price - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/price-dubai",
+    "title": "Admission Prices for Kids Park in Dubai - Leo&Loona",
+    "ok": true
+   }
+  ],
+  "prices": [
+   {
+    "label": "per child",
+    "prices": [
+     250
+    ],
+    "url": "https://leoloona.ae/packages-dubai",
+    "page": "Birthday Party Packages Dubai"
+   },
+   {
+    "label": "From for 10 children",
+    "prices": [
+     2500
+    ],
+    "url": "https://leoloona.ae/packages-dubai",
+    "page": "Birthday Party Packages Dubai"
+   },
+   {
+    "label": "Weekdays: per child",
+    "prices": [
+     185
+    ],
+    "url": "https://leoloona.ae/packages-yasmall",
+    "page": "Birthday Party Packages Abu Dhabi"
+   },
+   {
+    "label": "Weekends: per child",
+    "prices": [
+     232
+    ],
+    "url": "https://leoloona.ae/packages-yasmall",
+    "page": "Birthday Party Packages Abu Dhabi"
+   },
+   {
+    "label": "Weekdays: per child",
+    "prices": [
+     159
+    ],
+    "url": "https://leoloona.ae/packages-dalma",
+    "page": "Birthday Party Packages"
+   },
+   {
+    "label": "Weekends: per child",
+    "prices": [
+     189
+    ],
+    "url": "https://leoloona.ae/packages-dalma",
+    "page": "Birthday Party Packages"
+   },
+   {
+    "label": "From for 10 children",
+    "prices": [
+     1590
+    ],
+    "url": "https://leoloona.ae/packages-dalma",
+    "page": "Birthday Party Packages"
+   },
+   {
+    "label": "UNLIMITED day:",
+    "prices": [
+     199
+    ],
+    "url": "https://leoloona.ae/price-yasmall",
+    "page": "Tickets Abu Dhabi"
+   },
+   {
+    "label": "Two Hours:",
+    "prices": [
+     159
+    ],
+    "url": "https://leoloona.ae/price-yasmall",
+    "page": "Tickets Abu Dhabi"
+   },
+   {
+    "label": "2-Hour to UNLIMITED -Day:",
+    "prices": [
+     50
+    ],
+    "url": "https://leoloona.ae/price-yasmall",
+    "page": "Tickets Abu Dhabi"
+   },
+   {
+    "label": "Unlimited Day:",
+    "prices": [
+     129
+    ],
+    "url": "https://leoloona.ae/price-dalma",
+    "page": "Dalma Price"
+   },
+   {
+    "label": "UNLIMITED day:",
+    "prices": [
+     179
+    ],
+    "url": "https://leoloona.ae/price-dubai",
+    "page": "Admission Prices for Kids Park in Dubai"
+   },
+   {
+    "label": "Two hours:",
+    "prices": [
+     149
+    ],
+    "url": "https://leoloona.ae/price-dubai",
+    "page": "Admission Prices for Kids Park in Dubai"
+   },
+   {
+    "label": "2-Hour to UNLIMITED -Day:",
+    "prices": [
+     40
+    ],
+    "url": "https://leoloona.ae/price-dubai",
+    "page": "Admission Prices for Kids Park in Dubai"
+   }
+  ]
+ }
+}

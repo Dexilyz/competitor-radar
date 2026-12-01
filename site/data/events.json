@@ -1,0 +1,36 @@
+[
+ {
+  "id": "0c984fbd56ef",
+  "ts": "2026-10-21T07:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "House of Hype Is Bringing Back The Twilight Spectacle With 25 Immersive Worlds, Trick-or-Treating & Live Entertainment - Gulfbuzz",
+   "ru": "House of Hype Is Bringing Back The Twilight Spectacle With 25 Immersive Worlds, Trick-or-Treating & Live Entertainment - Gulfbuzz"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1dfdEUxVm53U0ZYdk9Kak1pSWZDZWNJNXBsVTdpWHRfWVRrcThoT294ZVJqbmdJcXRwYkVDS2NZcnYyRjRvV293Vnp5cDFYanE2dzlIR3p3RmhheEJrVHdaa2xSN1M0UnlvWUZERXRya3NkeklaTEQ4TjltRXBmMkdKYXl0NUdObnowdlNLWlNVdmFsVXZWN3o4cEdiU0E?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR1dfdEUxVm53U0ZYdk9Kak1pSWZDZWNJNXBsVTdpWHRfWVRrcThoT294ZVJqbmdJcXRwYkVDS2NZcnYyRjRvV293Vnp5cDFYanE2dzlIR3p3RmhheEJrVHdaa2xSN1M0UnlvWUZERXRya3NkeklaTEQ4TjltRXBmMkdKYXl0NUdObnowdlNLWlNVdmFsVXZWN3o4cEdiU0E?oc=5",
+  "source": "Gulfbuzz",
+  "lang": "en"
+ },
+ {
+  "id": "b82db131fbd4",
+  "ts": "2026-10-19T07:00:00.000Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "news_price",
+  "importance": 85,
+  "title": {
+   "en": "OliOli has launched a new family festival with activities included in your ticket - Time Out Dubai",
+   "ru": "OliOli has launched a new family festival with activities included in your ticket - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckx0SHRLSThXeFBGRVFZQ19TYmxYSnZIS2REQVlnQmdyR0Z3bUMzTVExemlCYVZUZ2NxVkJNdjJqXzJveWdIVGZFOGlXMmpWSG04di1xOHBIRXlRaGxoOEducUdwaDVlUjRaS1htT0NpUWhheWRNc2xndm9XNGlZRUwwODE0YnFWWHdXUzNqT1VIanpHS3c0ZzNxZ01uSGVkR2p2dWt1T1M1bGJaZUZKVVY2S0htdw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckx0SHRLSThXeFBGRVFZQ19TYmxYSnZIS2REQVlnQmdyR0Z3bUMzTVExemlCYVZUZ2NxVkJNdjJqXzJveWdIVGZFOGlXMmpWSG04di1xOHBIRXlRaGxoOEducUdwaDVlUjRaS1htT0NpUWhheWRNc2xndm9XNGlZRUwwODE0YnFWWHdXUzNqT1VIanpHS3c0ZzNxZ01uSGVkR2p2dWt1T1M1bGJaZUZKVVY2S0htdw?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "checkedAt": "2026-12-01T03:02:23.844Z",
+ "pages": {
+  "https://playactivate.com/": {
+   "ok": true,
+   "url": "https://playactivate.com/",
+   "title": "Activate Games | The World's Best Live-Action Games",
+   "description": "The World's Best Live-Action Games! Games at Activate live in our custom-built game rooms. Every room is different. Every game unique.",
+   "prices": {},
+   "headings": [
+    "LIVE-ACTION GAMES",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Explore Game Rooms",
+    "Ways to Play",
+    "Open Mode",
+    "THE GAMES AWAIT"
+   ]
+  },
+  "https://playactivate.com/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/corporate-events",
+   "title": "Corporate Events & Team Building | Activate Games",
+   "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
+   "prices": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to trust falls"
+   ]
+  },
+  "https://playactivate.com/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/birthday-parties",
+   "title": "Birthday Parties | Activate Games",
+   "description": "Throw an unforgettable birthday party at Activate Games. Our team plans the games and party space — you bring the cake. Book online or host a large group.",
+   "prices": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information"
+   ]
+  }
+ },
+ "social": {
+  "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+  "instagram": "https://instagram.com/activategames",
+  "tiktok": "https://tiktok.com/@activategames",
+  "facebook": "https://facebook.com/activategames"
+ },
+ "allPaths": [
+  "https://playactivate.com/birthday-parties",
+  "https://playactivate.com/careers",
+  "https://playactivate.com/contact",
+  "https://playactivate.com/corporate-events",
+  "https://playactivate.com/faq",
+  "https://playactivate.com/franchising",
+  "https://playactivate.com/gift-cards",
+  "https://playactivate.com/groups-parties",
+  "https://playactivate.com/know-before-you-go",
+  "https://playactivate.com/leagues/leaderboard",
+  "https://playactivate.com/leagues/schedule",
+  "https://playactivate.com/leagues/season-info",
+  "https://playactivate.com/media",
+  "https://playactivate.com/open-mode",
+  "https://playactivate.com/patents",
+  "https://playactivate.com/privacy-policy",
+  "https://playactivate.com/room/grid",
+  "https://playactivate.com/rooms",
+  "https://playactivate.com/school-groups",
+  "https://playactivate.com/scores",
+  "https://playactivate.com/team-mode",
+  "https://playactivate.com/terms-conditions",
+  "https://playactivate.com/tournament-of-champions",
+  "https://playactivate.com/waiver",
+  "https://playactivate.com/what-is-activate"
+ ],
+ "owner": "Activate Games"
+}

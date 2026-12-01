@@ -1,0 +1,522 @@
+{
+ "checkedAt": "2026-12-01T03:02:23.844Z",
+ "pages": {
+  "https://gogovillage.ae/": {
+   "ok": true,
+   "url": "https://gogovillage.ae/",
+   "title": "Play. Learn. Celebrate. | Indoor Playground & Soft Play Dubai",
+   "description": "Experience a fun and safe indoor playground in Dubai with soft play, kids activities, workshops, exciting birthday parties and kids events throughout the month",
+   "prices": {},
+   "headings": [
+    "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
+    "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
+    "VILLAGERS ACCESS",
+    "KIDS BIRTHDAY PARTY",
+    "KIDS WORKSHOP",
+    "CAFE",
+    "TODDLERS ACCESS",
+    "KIDS' BIRTHDAY PACKAGES",
+    "UPCOMING EVENTS!",
+    "WHY FAMILIES LOVE US!",
+    "MORE THAN AN INDOOR PLAYGROUND",
+    "ICE SKATING EXPERIENCES",
+    "LAVA DANCE",
+    "PRIVATE HALL HIRE",
+    "MOMS MEETUPS(SOON)",
+    "GOGO FUN FESTIVAL",
+    "BARSHA PARK & RIPE MARKET",
+    "SCHOOL TRIPS & TIE-UPS",
+    "SUMMER CAMPS",
+    "WHAT PARENTS SAY ABOUT US",
+    "PLAN YOUR VISIT",
+    "THE GOGO JOURNAL",
+    "FREQUENTLY ASKED QUESTION (FAQS)",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/summer-camp": {
+   "ok": true,
+   "url": "https://gogovillage.ae/summer-camp",
+   "title": "Kids Summer Camp in Dubai | Themed Activities & Workshops",
+   "description": "Looking for the best summer camp in Dubai for kids? Enjoy themed activities, creative workshops, group games, and indoor fun at Gogo Village in a safe environment",
+   "prices": {},
+   "headings": [
+    "Summer Camp",
+    "SUMMER CAMP IN DUBAI",
+    "(AGES 3–9)",
+    "8 WEEKS OF THEMED SUMMER CAMP ACTIVITIES",
+    "Weekly Themes",
+    "Workshops & Learning Sessions",
+    "Group Games & Social Play",
+    "Hands-on Activities",
+    "Creative Sessions",
+    "Structured Play",
+    "Daily Schedule (9 AM – 2 PM)",
+    "WHY PARENTS CHOOSE OUR SUMMER CAMP IN DUBAI",
+    "REAL-WORLD LEARNING EXPERIENCE",
+    "BOOK YOUR SUMMER CAMP IN DUBAI TODAY",
+    "FREQUENTLY ASKED QUESTION (FAQS)",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/kids-birthday-packages": {
+   "ok": true,
+   "url": "https://gogovillage.ae/kids-birthday-packages",
+   "title": "Kids Indoor Birthday Party Venues in Dubai | Gogo Village",
+   "description": "Celebrate your child’s special day at Gogo Village with kids indoor birthday party packages in Dubai, including themed parties, interactive play areas, decorations, and exciting add-ons.",
+   "prices": {
+    "weekday": {
+     "label": "Weekday",
+     "prices": [
+      100
+     ]
+    },
+    "weekend": {
+     "label": "Weekend",
+     "prices": [
+      120
+     ]
+    },
+    "extra kids meal ": {
+     "label": "Extra kids meal: .",
+     "prices": [
+      50
+     ]
+    },
+    "nonrefundable deposit required": {
+     "label": "non-refundable deposit required.",
+     "prices": [
+      750
+     ]
+    },
+    "grip socks required  if purchased": {
+     "label": "Grip socks required ( if purchased).",
+     "prices": [
+      10
+     ]
+    },
+    "face painting 15 kids": {
+     "label": "Face Painting (15 kids)",
+     "prices": [
+      400
+     ]
+    },
+    "extra face painting per kid": {
+     "label": "Extra Face Painting (per kid)",
+     "prices": [
+      25
+     ]
+    },
+    "starts at": {
+     "label": "Starts at",
+     "prices": [
+      30
+     ]
+    },
+    "customised piñata": {
+     "label": "Customised Piñata",
+     "prices": [
+      200
+     ]
+    },
+    "clown show": {
+     "label": "Clown Show",
+     "prices": [
+      700
+     ]
+    },
+    "magic show": {
+     "label": "Magic Show",
+     "prices": [
+      700
+     ]
+    },
+    "mini science experiment": {
+     "label": "Mini Science Experiment",
+     "prices": [
+      700
+     ]
+    },
+    "welcome board": {
+     "label": "Welcome Board",
+     "prices": [
+      250
+     ]
+    },
+    "popcorn machine 1 hr": {
+     "label": "Popcorn Machine (1 hr)",
+     "prices": [
+      400
+     ]
+    },
+    "cotton candy machine": {
+     "label": "Cotton Candy Machine",
+     "prices": [
+      400
+     ]
+    },
+    "character appearance": {
+     "label": "Character Appearance",
+     "prices": [
+      300
+     ]
+    },
+    "snow  bubble machine": {
+     "label": "Snow / Bubble Machine",
+     "prices": [
+      350
+     ]
+    },
+    "cutout character": {
+     "label": "Cut-out Character",
+     "prices": [
+      300
+     ]
+    },
+    "welcome board  balloons": {
+     "label": "Welcome Board + Balloons",
+     "prices": [
+      500
+     ]
+    },
+    "photography 1 hour": {
+     "label": "Photography (1 hour)",
+     "prices": [
+      350
+     ]
+    },
+    "corkage fee": {
+     "label": "Corkage Fee",
+     "prices": [
+      100
+     ]
+    }
+   },
+   "headings": [
+    "KIDS BIRTHDAY PARTY IN DUBAI",
+    "HOW IT WORKS",
+    "01 / Choose your date.",
+    "02 / Pick Your Birthday Party Package.",
+    "03 / Customize Your Celebration.",
+    "04 / Arrive & celebrate — we manage the flow",
+    "BIRTHDAY PARTY PACKAGES IN DUBAI",
+    "ADD ONS & T&C",
+    "WHY CHOOSE GOGO VILLAGE",
+    "Some Our Previous Celebration",
+    "FREQUENTLY ASKED QUESTION (FAQS)",
+    "BOOK YOUR KIDS BIRTHDAY PARTY IN DUBAI TODAY",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/outdoor-birthday-party": {
+   "ok": true,
+   "url": "https://gogovillage.ae/outdoor-birthday-party",
+   "title": "Kids Outdoor Birthday Party Packages in Dubai | Gogo Village",
+   "description": "Outdoor birthday party in Dubai with themed décor, bouncy castles, games and full setup. Stress-free kids party setup at your chosen location by Gogo Village.",
+   "prices": {
+    "weekdays monthu  weekends frisun  setup inclusion 25 kids  additional kid varies by packag": {
+     "label": "Weekdays: Mon–Thu • Weekends: Fri–Sun • Setup inclusion: 25 kids • Additional kid: varies by package • VAT: 5%…",
+     "prices": [
+      300
+     ]
+    },
+    "weekdays": {
+     "label": "WEEKDAYS",
+     "prices": [
+      1.9
+     ]
+    },
+    "weekends": {
+     "label": "WEEKENDS",
+     "prices": [
+      2.1
+     ]
+    },
+    "additional kid": {
+     "label": "Additional kid:",
+     "prices": [
+      50
+     ]
+    },
+    "clown show 20 minutes": {
+     "label": "Clown show (20 minutes)",
+     "prices": [
+      600
+     ]
+    },
+    "magic show 30 minutes": {
+     "label": "Magic show (30 minutes)",
+     "prices": [
+      700
+     ]
+    },
+    "science experiment 30 minutes": {
+     "label": "Science experiment (30 minutes)",
+     "prices": [
+      700
+     ]
+    },
+    "messy play corner 3 trays": {
+     "label": "Messy Play corner (3 trays)",
+     "prices": [
+      600
+     ]
+    },
+    "snow  bubble machine": {
+     "label": "Snow / Bubble Machine",
+     "prices": [
+      600
+     ]
+    },
+    "disco light  smoke machine": {
+     "label": "Disco light / smoke machine",
+     "prices": [
+      300
+     ]
+    },
+    "bouncy castle ball pit": {
+     "label": "Bouncy castle (Ball pit)",
+     "prices": [
+      400
+     ]
+    },
+    "bouncy castle water 0": {
+     "label": "Bouncy castle (Water) 0",
+     "prices": [
+      1.6
+     ]
+    },
+    "bubble house 2 hours 0": {
+     "label": "Bubble House (2 hours) 0",
+     "prices": [
+      1.6
+     ]
+    },
+    "football soap pitch 2 hours 0": {
+     "label": "Football soap pitch (2 hours) 0",
+     "prices": [
+      1.2
+     ]
+    },
+    "electric light car 1 hour 0": {
+     "label": "Electric light car (1 hour) 0",
+     "prices": [
+      1
+     ]
+    },
+    "photography 1 hour": {
+     "label": "Photography (1 hour)",
+     "prices": [
+      600
+     ]
+    },
+    "additional kids attendant per hour": {
+     "label": "Additional kids attendant (per hour)",
+     "prices": [
+      600
+     ]
+    },
+    "additional decoration": {
+     "label": "Additional decoration",
+     "prices": [
+      80
+     ]
+    },
+    "character appearance 20 minutes": {
+     "label": "Character appearance (20 minutes)",
+     "prices": [
+      500
+     ]
+    },
+    "goodie bags starts from ": {
+     "label": "Goodie Bags (starts from) +",
+     "prices": [
+      40
+     ]
+    }
+   },
+   "headings": [
+    "OUTDOOR BIRTHDAY PARTY",
+    "Perfect for",
+    "HOW IT WORKS",
+    "01/ Choose your date & location",
+    "02/ Select your setup & package",
+    "03/ We bring the fun & manage rest",
+    "OUTDOOR PARTY PACKAGES",
+    "Silver Package",
+    "Gold Package",
+    "Platinum Package",
+    "Diamond Package",
+    "ADD ONS & T&C",
+    "Add-Ons",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/events": {
+   "ok": true,
+   "url": "https://gogovillage.ae/events",
+   "title": "Upcoming Kids & Family Events in Dubai | Gogo Village",
+   "description": "Kids events in Dubai including seasonal celebrations, holiday camps and family activities in a safe indoor environment at Gogo Village.",
+   "prices": {},
+   "headings": [
+    "UPCOMING KIDS EVENTS & ACTIVITIES IN DUBAI",
+    "FREQUENTLY ASKED QUESTION (FAQS)",
+    "BOOK OUR EVENT IN DUBAI",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/blog": {
+   "ok": true,
+   "url": "https://gogovillage.ae/blog",
+   "title": "Kids Activities in Dubai | Parenting & Play Ideas – Gogo Journal",
+   "description": "Discover kids activities in Dubai, creative play ideas, birthday planning guides and family event updates at The Gogo Journal.",
+   "prices": {},
+   "headings": [
+    "Blog",
+    "THE GOGO JOURNAL",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/kids-halloween-party-at-gogo-village": {
+   "ok": true,
+   "url": "https://gogovillage.ae/kids-halloween-party-at-gogo-village",
+   "title": "Kids Halloween Party at Gogo Village for Kids -",
+   "description": "Join Halloween Party at Gogo Village on 25 October from 4 PM to 7 PM. A kids Halloween event for ages 4–10 with Frankenstein, painting, games, face painting, costumes, and best costume gift.",
+   "prices": {},
+   "headings": [
+    "Kids Halloween Party at Gogo Village",
+    "Event Details",
+    "What’s Included?",
+    "Meet Frankenstein",
+    "Creepy House Painting",
+    "Creepy Game",
+    "Face Painting",
+    "Gift for Best Costume",
+    "Halloween Costumes",
+    "Why Parents Will Like This Event",
+    "Toddler Halloween Party on 18 October",
+    "Book Your Child’s Spot",
+    "Related Posts",
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/category/events": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/events",
+   "title": "Events -",
+   "description": "",
+   "prices": {
+    "join super mario game quest at gogo village on 22 august from 400 pm to 600 pm kids can en": {
+     "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
+     "prices": [
+      130
+     ]
+    },
+    "join backtoschool friendship carnival at gogo village on saturday 15th august from 400 pm ": {
+     "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
+     "prices": [
+      130
+     ]
+    },
+    "join puppy rescue adventure day at gogo village on saturday 8th august from 400 pm to 600 ": {
+     "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
+     "prices": [
+      130
+     ]
+    },
+    "join adventure day in madagascar at gogo village on 25 july from 400 pm to 600 pm kids can": {
+     "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "headings": [
+    "Category: Events",
+    "Kids Halloween Party at Gogo Village",
+    "Toddlers Halloween Party 2026 at Gogo Village",
+    "Super Mario Game Quest at Gogo Village",
+    "Back-to-School Friendship Carnival at Gogo Village",
+    "Puppy Rescue Adventure Day at Gogo Village",
+    "Adventure Day in Madagascar at Gogo Village",
+    "Gogo Summer Camp Dubai",
+    "Eid Creative Play Pass at Gogo Village",
+    "Eid Al Adha 4 Hour Fun Pass at Gogo Village",
+    "Earth Day Activities for Kids in Dubai – Family Fun Day",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village": {
+   "ok": true,
+   "url": "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village",
+   "title": "Toddlers Halloween Party 2026 at Gogo Village -",
+   "description": "Join Halloween Party at Gogo Village on 18 October 2026 from 10 AM to 12 PM. A toddler-friendly Halloween event for ages 1–3 with mascot, music, dance, sensory play.",
+   "prices": {},
+   "headings": [
+    "Toddlers Halloween Party 2026 at Gogo Village",
+    "Event Details",
+    "What’s Included?",
+    "A Toddler-Friendly Halloween Event in Dubai",
+    "Why Parents Will Like This Event",
+    "Halloween Costumes for Toddlers",
+    "Book Your Child’s Spot",
+    "Related Posts",
+    "Leave a Reply Cancel reply",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/gogovillage",
+  "facebook": "https://www.facebook.com/gogovillage",
+  "tiktok": "https://www.tiktok.com/@gogovillageuae",
+  "x": "https://x.com/gogovillage",
+  "linkedin": "http://linkedin.com/company/gogo-village",
+  "youtube": "https://www.youtube.com/@gogovillage"
+ },
+ "allPaths": [
+  "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
+  "https://gogovillage.ae/blog",
+  "https://gogovillage.ae/category/events",
+  "https://gogovillage.ae/category/kids-birthday-party",
+  "https://gogovillage.ae/category/kids-halloween-party",
+  "https://gogovillage.ae/contact-us",
+  "https://gogovillage.ae/events",
+  "https://gogovillage.ae/halloween-party-at-gogo-village",
+  "https://gogovillage.ae/halloween-party-dubai-toddlers",
+  "https://gogovillage.ae/ice-skating",
+  "https://gogovillage.ae/kids-birthday-packages",
+  "https://gogovillage.ae/kids-halloween-party-at-gogo-village",
+  "https://gogovillage.ae/lava-dance",
+  "https://gogovillage.ae/outdoor-birthday-party",
+  "https://gogovillage.ae/school-trip",
+  "https://gogovillage.ae/summer-camp",
+  "https://gogovillage.ae/super-mario-game-quest-dubai",
+  "https://gogovillage.ae/terms-and-conditions",
+  "https://gogovillage.ae/toddlers-access",
+  "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village",
+  "https://gogovillage.ae/villagers-access",
+  "https://gogovillage.ae/workshop",
+  "https://gogovillage.ae/wp-content/uploads/2026/11/Gogo_Indoor_Birthday_Package.pdf"
+ ],
+ "owner": ""
+}
