@@ -257,26 +257,6 @@
   ]
  },
  {
-  "id": "8e5037f91062",
-  "ts": "2026-12-01T17:24:01.927Z",
-  "competitor": "activate",
-  "name": "Activate",
-  "own": false,
-  "type": "new_content",
-  "importance": 55,
-  "title": {
-   "en": "Activate added on Access denied: Error 1015, You are being rate limited, What happened?",
-   "ru": "Activate добавил на «Access denied»: Error 1015, You are being rate limited, What happened?"
-  },
-  "url": "https://playactivate.com/corporate-events",
-  "key": "https://playactivate.com/corporate-eventsError 1015,You are being rate limited,What happened?",
-  "items": [
-   "Error 1015",
-   "You are being rate limited",
-   "What happened?"
-  ]
- },
- {
   "id": "10d00722bdef",
   "ts": "2026-12-01T17:24:01.927Z",
   "competitor": "gogovillage",
@@ -1305,26 +1285,6 @@
    "Party Add on",
    "General Wall Balloons & Banner",
    "Premium Balloon towers, wall balloons, banners"
-  ]
- },
- {
-  "id": "92a9dbc76a05",
-  "ts": "2026-12-01T14:10:03.937Z",
-  "competitor": "activate",
-  "name": "Activate",
-  "own": false,
-  "type": "new_content",
-  "importance": 55,
-  "title": {
-   "en": "Activate added on Access denied: Error 1015, You are being rate limited, What happened?",
-   "ru": "Activate добавил на «Access denied»: Error 1015, You are being rate limited, What happened?"
-  },
-  "url": "https://playactivate.com/birthday-parties",
-  "key": "https://playactivate.com/birthday-partiesError 1015,You are being rate limited,What happened?",
-  "items": [
-   "Error 1015",
-   "You are being rate limited",
-   "What happened?"
   ]
  },
  {

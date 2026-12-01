@@ -279,7 +279,7 @@ function diffPages(comp, prev, cur) {
     }
     // Headings = new attractions, zones, promos
     const oldH = new Set([...old.headings.map(norm), ...mem.headings]);
-    const JUNK = /^(leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us|contact us|get in touch|connect with us|get a call back)/i;
+    const JUNK = /^(access denied|error \d|attention required|just a moment|you are being rate limited|403 forbidden|page not found|leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us|contact us|get in touch|connect with us|get a call back)/i;
     const newH = page.headings.filter(h => h.length > 3 && h.length < 120 && !JUNK.test(h.trim()) && !oldH.has(norm(h)));
     if (newH.length > 15) {
       events.push(ev(comp, 'redesign', 50,
@@ -462,6 +462,8 @@ async function main() {
         }));
         for (const t of targets) {
           const d = t.data || loaded.get(t.url);
+          // a block / rate-limit page is a failed load, not new content
+          if (d.ok && /(access denied|error 10\d\d|you are being rate limited|attention required|just a moment\.\.\.)/i.test((d.title || '') + ' ' + (d.headings || []).slice(0, 3).join(' '))) { d.ok = false; d.error = 'blocked'; }
           cur.pages[t.url] = d.ok ? {
             ok: true, url: t.url, title: clean(d.title), description: clean(d.description),
             prices: extractPrices(d.text || ''), offers: extractOffers(d.text || ''), headings: [...new Set((d.headings || []).map(clean))].slice(0, 120),
