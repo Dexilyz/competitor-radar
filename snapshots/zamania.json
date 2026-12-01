@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:24:01.927Z",
+ "checkedAt": "2026-12-01T17:49:43.621Z",
  "pages": {
   "https://zamania.ae/": {
    "ok": true,
@@ -186,6 +186,17 @@
  "ogImage": "",
  "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
  "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
+ "sitemap": {
+  "https://zamania.ae/": "2026-11-19T07:02:52+00:00",
+  "https://zamania.ae/bestparty/": "2026-11-24T21:06:43+00:00",
+  "https://zamania.ae/zamania-whatsapp/": "2026-11-19T11:53:03+00:00",
+  "https://zamania.ae/privacy_policy/": "2026-11-17T11:44:06+00:00",
+  "https://zamania.ae/contacts/": "2026-11-17T11:36:29+00:00",
+  "https://zamania.ae/workshops/": "2026-11-17T11:34:25+00:00",
+  "https://zamania.ae/ticketsandbooking/": "2026-11-17T11:32:04+00:00",
+  "https://zamania.ae/restaurant/": "2026-11-17T11:29:38+00:00",
+  "https://zamania.ae/kids-park/": "2026-11-11T03:23:20+00:00"
+ },
  "seen": {
   "prices": [
    "give your little warrior a birthday to remember at zamania our allinone kids birthday part",

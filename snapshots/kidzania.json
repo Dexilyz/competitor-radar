@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:24:01.927Z",
+ "checkedAt": "2026-12-01T17:49:43.621Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -169,6 +169,20 @@
  "ogImage": "https://d1eilicilqktnj.cloudfront.net/franchises/logo_franchises/28/original/kz-logo-color-full.png?1539208425",
  "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
  "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
+ "sitemap": {
+  "http://kidzania.ae/en-ae": "2018-09-30T10:25:56+00:00",
+  "https://tickets.kidzania.ae/": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/activities": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/school-visits": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/birthday-parties": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/what-is-kidzania": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/ticket-prices": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/kidzos-redemption": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/partners": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/faq": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/pages/we-care-contact-us": "2018-09-30T10:25:56+00:00",
+  "http://kidzania.ae/en-ae/privacy": "2018-09-30T10:25:56+00:00"
+ },
  "seen": {
   "prices": [
    "economy 4  16 yrs",

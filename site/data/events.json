@@ -1,5 +1,207 @@
 [
  {
+  "id": "d6b33ecece09",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Epic Parties, Big Fun & Nonstop Play for All: EPIC PARTIES MADE MINI",
+   "ru": "Bounce добавил на «Epic Parties, Big Fun & Nonstop Play for All»: EPIC PARTIES MADE MINI"
+  },
+  "url": "https://bounce.ae/parties-events",
+  "key": "https://bounce.ae/parties-eventsEPIC PARTIES MADE MINI",
+  "items": [
+   "EPIC PARTIES MADE MINI"
+  ]
+ },
+ {
+  "id": "c66e28dfe7fa",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Holiday Camp in Dubai, Abu Dhabi & Sharjah: CHOOSE YOUR CAMP, WINTER CAMP",
+   "ru": "Bounce добавил на «Holiday Camp in Dubai, Abu Dhabi & Sharjah»: CHOOSE YOUR CAMP, WINTER CAMP"
+  },
+  "url": "https://bounce.ae/programs-activities/holiday-camp",
+  "key": "https://bounce.ae/programs-activities/holiday-campCHOOSE YOUR CAMP,WINTER CAMP",
+  "items": [
+   "CHOOSE YOUR CAMP",
+   "WINTER CAMP"
+  ]
+ },
+ {
+  "id": "62044461fb38",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Best Indoor Kids Play Area in Dubai & Abu Dhabi",
+   "ru": "Leo & Loona добавил новую страницу: Best Indoor Kids Play Area in Dubai & Abu Dhabi"
+  },
+  "url": "https://leoloona.ae/",
+  "key": "https://leoloona.ae/"
+ },
+ {
+  "id": "fdb3d16d22a4",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Kids Birthday Party in Dubai & Abu Dhabi",
+   "ru": "Leo & Loona добавил новую страницу: Kids Birthday Party in Dubai & Abu Dhabi"
+  },
+  "url": "https://leoloona.ae/kids-birthday-party",
+  "key": "https://leoloona.ae/kids-birthday-party"
+ },
+ {
+  "id": "6486e7ffe067",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Birthday Party Packages Dubai",
+   "ru": "Leo & Loona добавил новую страницу: Birthday Party Packages Dubai"
+  },
+  "url": "https://leoloona.ae/packages-dubai",
+  "key": "https://leoloona.ae/packages-dubai"
+ },
+ {
+  "id": "6a294e92ffd1",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Birthday Party Packages Abu Dhabi",
+   "ru": "Leo & Loona добавил новую страницу: Birthday Party Packages Abu Dhabi"
+  },
+  "url": "https://leoloona.ae/packages-yasmall",
+  "key": "https://leoloona.ae/packages-yasmall"
+ },
+ {
+  "id": "6908cfb4a40d",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Birthday Party Packages",
+   "ru": "Leo & Loona добавил новую страницу: Birthday Party Packages"
+  },
+  "url": "https://leoloona.ae/packages-dalma",
+  "key": "https://leoloona.ae/packages-dalma"
+ },
+ {
+  "id": "df19247be089",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Best Indoor Kids Birthday Party Venue in Dubai",
+   "ru": "Leo & Loona добавил новую страницу: Best Indoor Kids Birthday Party Venue in Dubai"
+  },
+  "url": "https://leoloona.ae/party",
+  "key": "https://leoloona.ae/party"
+ },
+ {
+  "id": "dccee8b8b672",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Tickets Abu Dhabi",
+   "ru": "Leo & Loona добавил новую страницу: Tickets Abu Dhabi"
+  },
+  "url": "https://leoloona.ae/price-yasmall",
+  "key": "https://leoloona.ae/price-yasmall"
+ },
+ {
+  "id": "56a28ea99846",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Dalma Price",
+   "ru": "Leo & Loona добавил новую страницу: Dalma Price"
+  },
+  "url": "https://leoloona.ae/price-dalma",
+  "key": "https://leoloona.ae/price-dalma"
+ },
+ {
+  "id": "ecdd96ff09b8",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Admission Prices for Kids Park in Dubai",
+   "ru": "Leo & Loona добавил новую страницу: Admission Prices for Kids Park in Dubai"
+  },
+  "url": "https://leoloona.ae/price-dubai",
+  "key": "https://leoloona.ae/price-dubai"
+ },
+ {
+  "id": "e6bf6f07414b",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Leo & Loona added a new page: Parks",
+   "ru": "Leo & Loona добавил новую страницу: Parks"
+  },
+  "url": "https://leoloona.ae/parks",
+  "key": "https://leoloona.ae/parks"
+ },
+ {
+  "id": "aebcad2f9723",
+  "ts": "2026-12-01T17:49:43.621Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Leo & Loona may be opening somewhere new: /packages-yasmall, /parks, /price-yasmall, /restaurant-yasmall, /yasmall",
+   "ru": "Leo & Loona, похоже, открывает новое место: /packages-yasmall, /parks, /price-yasmall, /restaurant-yasmall, /yasmall"
+  },
+  "url": "https://leoloona.ae/packages-yasmall",
+  "key": "https://leoloona.ae/packages-yasmall,https://leoloona.ae/parks,https://leoloona.ae/price-yasmall,https://leoloona.ae/restaurant-yasmall,https://leoloona.ae/yasmall"
+ },
+ {
   "id": "5bdee24aec08",
   "ts": "2026-12-01T17:24:01.927Z",
   "competitor": "bounce",
@@ -2058,6 +2260,40 @@
   ]
  },
  {
+  "id": "fdd71cc5a11e",
+  "ts": "2026-11-30T13:51:37.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Yas World Resort adds a new chapter to a familiar Abu Dhabi stay - Condé Nast Traveller Middle East",
+   "ru": "Yas World Resort adds a new chapter to a familiar Abu Dhabi stay - Condé Nast Traveller Middle East"
+  },
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWpvN21jd1dZZmdYNGZ4VlZkTWkzT0t1NzBFa05vUXIxRHRrNXpMX0g3MVVENTBXZVplQlhuQm1oa0N5N3ljTXBidWNock53THRheXhJd3RUNG9oMXlZcm16V2paOFNTNkdUeFU2V3lkV0hpWmlJdldxa3FmNHBUa0tRRXpqOXBpb3FGaTQ4Z1FQYm1Qa2tOaHNfTF9aY1IxTk5TdlhrYThxN243NHYw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeWpvN21jd1dZZmdYNGZ4VlZkTWkzT0t1NzBFa05vUXIxRHRrNXpMX0g3MVVENTBXZVplQlhuQm1oa0N5N3ljTXBidWNock53THRheXhJd3RUNG9oMXlZcm16V2paOFNTNkdUeFU2V3lkV0hpWmlJdldxa3FmNHBUa0tRRXpqOXBpb3FGaTQ4Z1FQYm1Qa2tOaHNfTF9aY1IxTk5TdlhrYThxN243NHYw?oc=5",
+  "source": "Condé Nast Traveller Middle East",
+  "lang": "en"
+ },
+ {
+  "id": "222eeee88a55",
+  "ts": "2026-11-25T05:52:34.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Dubai with kids: the theme-park capital you underestimated - South Coast Register",
+   "ru": "Dubai with kids: the theme-park capital you underestimated - South Coast Register"
+  },
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5fa0VyanM1SlFESm9hLVpLVlFJME02SU02S2V6azZNcF9SMEt5b1BkVDB6WXFmZGNSSWJrMnF0VEo3YnUtN1JOX2VvQWdVOHBtaWt4Y0p3czNWTkdyY1k3aGxiYXFaSUgxYTVQZGFwSEJFaEZCVUM3cXVtRXo5YUZodU5RYlZQVnZtazQzTmdyRUFqME9sN0hzOG1WYUNiaTN4R25FX0VPTG5VTWc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5fa0VyanM1SlFESm9hLVpLVlFJME02SU02S2V6azZNcF9SMEt5b1BkVDB6WXFmZGNSSWJrMnF0VEo3YnUtN1JOX2VvQWdVOHBtaWt4Y0p3czNWTkdyY1k3aGxiYXFaSUgxYTVQZGFwSEJFaEZCVUM3cXVtRXo5YUZodU5RYlZQVnZtazQzTmdyRUFqME9sN0hzOG1WYUNiaTN4R25FX0VPTG5VTWc?oc=5",
+  "source": "South Coast Register",
+  "lang": "en"
+ },
+ {
   "id": "d1ae20fb0c8c",
   "ts": "2026-11-16T06:03:06.000Z",
   "competitor": "booboolaand",
@@ -2092,6 +2328,23 @@
   "lang": "en"
  },
  {
+  "id": "f646d9beb354",
+  "ts": "2026-11-09T08:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Ocean Basket opens at Ibn Battuta Mall with a platter-first seafood menu - FEAST Magazine",
+   "ru": "Ocean Basket opens at Ibn Battuta Mall with a platter-first seafood menu - FEAST Magazine"
+  },
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY002RHNSakxESTJWYURzVU5rbTQwSVpDaDZqZ1V0bjlXNHBzbjlzUlM5UlpSbnlHdDhsY3pSM1hIblEwR0JWMDRtMHc2MWhHMHlnaEw1dmFWNENxejIxMkRIRnBFTjBtbkxoSDB3Unpydk1UTTFXMzZqZFJ0VVVmX0NFQTdzWVNucmFXc2hwbmd6OExJem5XUnVxcjc0Y2pIdlAzeWV6UjBFODJmeks0?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY002RHNSakxESTJWYURzVU5rbTQwSVpDaDZqZ1V0bjlXNHBzbjlzUlM5UlpSbnlHdDhsY3pSM1hIblEwR0JWMDRtMHc2MWhHMHlnaEw1dmFWNENxejIxMkRIRnBFTjBtbkxoSDB3Unpydk1UTTFXMzZqZFJ0VVVmX0NFQTdzWVNucmFXc2hwbmd6OExJem5XUnVxcjc0Y2pIdlAzeWV6UjBFODJmeks0?oc=5",
+  "source": "FEAST Magazine",
+  "lang": "en"
+ },
+ {
   "id": "59b3d3c190bd",
   "ts": "2026-11-04T08:00:00.000Z",
   "competitor": "booboolaand",
@@ -2106,6 +2359,108 @@
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFZxakNyQk9hRTNobWVMU2tocWxBZUxtMkptTnJmY0F5OE02b3h5bDN6T1poTGpoQ2VjNGdNYVB2MURjVTlDaWRWMUhUTk9uT0U2cmtqVjFOWUxLZkVYMzdCZXQwM2sxRjNZRmJiUWJHNk94czJnY1g4V1ZGQXQzX0Q4aXkwZFhDaUkxTDJlMUV3RldydTRsSTVOV1JGR3I2dnYyNzRhZmxqN25rTTZRTDZ1VVZmS3E5Zkl5TDFvUdIBxAFBVV95cUxOdlBDNTNfdFdGSzM4ZVozNjJ2Mm5acERVWXhqRkpQQ0ZzWENYNW9LZGxJMERWOGRXSlRESDlEZlJfMlZ0aVJ3R1lUbnVIZEpwbHdPQ0hyR1l0VGJYTDUwWWpPX196a3pBaGo4OFotbWlkSVhzM0JoZWFyT3ZHMTEyQkpvVWRTUndoZDRYVnNHcXozT3NVakdZUVdLVF93ek12QmNkNU5aX3NDX183YlU4THBndmlCQWY4MVdfVDZPbHVzTUpt?oc=5",
   "key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFZxakNyQk9hRTNobWVMU2tocWxBZUxtMkptTnJmY0F5OE02b3h5bDN6T1poTGpoQ2VjNGdNYVB2MURjVTlDaWRWMUhUTk9uT0U2cmtqVjFOWUxLZkVYMzdCZXQwM2sxRjNZRmJiUWJHNk94czJnY1g4V1ZGQXQzX0Q4aXkwZFhDaUkxTDJlMUV3RldydTRsSTVOV1JGR3I2dnYyNzRhZmxqN25rTTZRTDZ1VVZmS3E5Zkl5TDFvUdIBxAFBVV95cUxOdlBDNTNfdFdGSzM4ZVozNjJ2Mm5acERVWXhqRkpQQ0ZzWENYNW9LZGxJMERWOGRXSlRESDlEZlJfMlZ0aVJ3R1lUbnVIZEpwbHdPQ0hyR1l0VGJYTDUwWWpPX196a3pBaGo4OFotbWlkSVhzM0JoZWFyT3ZHMTEyQkpvVWRTUndoZDRYVnNHcXozT3NVakdZUVdLVF93ek12QmNkNU5aX3NDX183YlU4THBndmlCQWY4MVdfVDZPbHVzTUpt?oc=5",
   "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
+  "id": "37fdada297ef",
+  "ts": "2026-11-02T08:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Dubai Festival City Mall welcomes Season 4 of Festival Bay with a new line-up of dining and entertainment experiences - The Filipino Times",
+   "ru": "Dubai Festival City Mall welcomes Season 4 of Festival Bay with a new line-up of dining and entertainment experiences - The Filipino Times"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbWdoTkhSYU9aTmxGcDhNYVdOZVVQVVliRmFXVU1tWjgzeWFmNWFETnVkdHVMTTNJcV84b0QzR0ZUTjdmcUdVSWVDWVgtUVY0NnNFa2VRZ2ZmaUgwbXRMQXFYRXhjNXBSZ3hhMWk5SENIUmlNU3VmQk9WX3FDcVlEaEItYl9GaFRaRlJrSHlhYzdWRUppQko5TjByUkNZZy10dlVOaVM5QzNTZ0tlc3BKOWV6VkdRY2lMMmNDZjlVbjBVdE5vNHlWUzcxLVFtdTkzTlRiaGNKYW9QVEJ6SkxfU3pZMUVSWHVLTnJYeF9GUFRCNGxXTnlGYWZieHNONkk?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbWdoTkhSYU9aTmxGcDhNYVdOZVVQVVliRmFXVU1tWjgzeWFmNWFETnVkdHVMTTNJcV84b0QzR0ZUTjdmcUdVSWVDWVgtUVY0NnNFa2VRZ2ZmaUgwbXRMQXFYRXhjNXBSZ3hhMWk5SENIUmlNU3VmQk9WX3FDcVlEaEItYl9GaFRaRlJrSHlhYzdWRUppQko5TjByUkNZZy10dlVOaVM5QzNTZ0tlc3BKOWV6VkdRY2lMMmNDZjlVbjBVdE5vNHlWUzcxLVFtdTkzTlRiaGNKYW9QVEJ6SkxfU3pZMUVSWHVLTnJYeF9GUFRCNGxXTnlGYWZieHNONkk?oc=5",
+  "source": "The Filipino Times",
+  "lang": "en"
+ },
+ {
+  "id": "b9b81e04792b",
+  "ts": "2026-10-30T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "SQUATWOLF HITS THE CAPITAL: homegrown performance wear brand opens 12th store at Yas Mall in its 10th year - EIN News",
+   "ru": "SQUATWOLF HITS THE CAPITAL: homegrown performance wear brand opens 12th store at Yas Mall in its 10th year - EIN News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY19MUUlvX3c5aG0yUVJpY1BJV083RnljVXZTNG9LRnBnbnBTclB2bVBwWTdaeElPbzFUVEprYmNNc3ZfWlZfUWlKMHl2U2pVNUN6V0luRktFdkJiYi1vbEdweWhJbDV4M1NVUjJzMm54ZXB1cUhWbVNDU1g5S0RRQ3d5ajFSYTZSd1YtaExOM2trTk9CU2tQVHlJbExPd2VmelQtVTRZTDQwVGw3dGdDbFFtaFM1WTZUUGV5RVd4OXFKSWNBaVlBazNmdzJYd3JqMFVNSXBsbkRlYmltclVOWg?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY19MUUlvX3c5aG0yUVJpY1BJV083RnljVXZTNG9LRnBnbnBTclB2bVBwWTdaeElPbzFUVEprYmNNc3ZfWlZfUWlKMHl2U2pVNUN6V0luRktFdkJiYi1vbEdweWhJbDV4M1NVUjJzMm54ZXB1cUhWbVNDU1g5S0RRQ3d5ajFSYTZSd1YtaExOM2trTk9CU2tQVHlJbExPd2VmelQtVTRZTDQwVGw3dGdDbFFtaFM1WTZUUGV5RVd4OXFKSWNBaVlBazNmdzJYd3JqMFVNSXBsbkRlYmltclVOWg?oc=5",
+  "source": "EIN News",
+  "lang": "en"
+ },
+ {
+  "id": "f6a44f508c4f",
+  "ts": "2026-10-28T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Dubai's Global Village Retains Title Of The World's Most-Visited Theme Park - Forbes",
+   "ru": "Dubai's Global Village Retains Title Of The World's Most-Visited Theme Park - Forbes"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcDlVNTctcEdKZExSSnpabUx0QjFPVU5IM0ZwRFpCN2RRUmxsUXI5b0s5Mk15UVc0NXdiTWZhcHl2VzNZaEZHbEJUT28wUHJXdnlTM3J2YUZtcE1jU1AzbElQNWRLWGRMcDQ0OUZiUUNyc0pvejhScjhUM2xIc2RVdDVuWm5iUEcySU5MWHdlbjJXNGVXSkR5Ymx0aWFySTlQdmF1WmxzMjlpSVVZdFFkTGFmSnFjX2xSU05wd2Y3NlZ1b3lrWlE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcDlVNTctcEdKZExSSnpabUx0QjFPVU5IM0ZwRFpCN2RRUmxsUXI5b0s5Mk15UVc0NXdiTWZhcHl2VzNZaEZHbEJUT28wUHJXdnlTM3J2YUZtcE1jU1AzbElQNWRLWGRMcDQ0OUZiUUNyc0pvejhScjhUM2xIc2RVdDVuWm5iUEcySU5MWHdlbjJXNGVXSkR5Ymx0aWFySTlQdmF1WmxzMjlpSVVZdFFkTGFmSnFjX2xSU05wd2Y3NlZ1b3lrWlE?oc=5",
+  "source": "Forbes",
+  "lang": "en"
+ },
+ {
+  "id": "5c0239df7b27",
+  "ts": "2026-10-28T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Dubai Seafood Fans, Ocean Basket Has Just Opened At Ibn Battuta Mall With Big Platters To Share! - Curly Tales",
+   "ru": "Dubai Seafood Fans, Ocean Basket Has Just Opened At Ibn Battuta Mall With Big Platters To Share! - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2NzREdyUzRqLTZ6S3A1MS1JdklXTS1nNVE3dzBFSXZOUFI4c1RkNmgxdExtZFFZWmJnYnZpeWNBMzJzVU9fSFV2VnA3bDNvWjdmeWljbG1jd3JXSUNvYlZFQm1PcHB1SU9sU1NPWUpuNmlwa19lNkpVTGlMTHZ3Z0Q3UkhsakkwNmktMzZyQWV3OHUwR0s4YXZiY1kzeW9WZkdlTGNPZjJjdEFhUmJINHh2R2FNR1R6ZXJkV1lYR2RqaEJwT250WWI3NkxTQTFo0gHWAUFVX3lxTFBva1ZYQmJ6bVcxeTF1bWgtU3VuQXJmX2piLUlXd3BXLTJJQ3BicGRDZy1OOFZ2aUxKTktQbVpRek40cFY0dTQwa3pFOGdidDZRaVhBQW94S3p6b1pPVGQzeUlMNk5qSGVWYW55bHJrYmxzVUJabWN0MkUxbzUxYmN1WVp2Y3ZhWlBZb1ZnWl8xcG9MUG03ZVVWNWhRaUhPSjlyNHFCY1NVT1l0ZXowQVF4S2RLSUt5bV93T2FXWmhsSU83Mmd4NFhOME0xY0NCeVBOR2oxOVE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2NzREdyUzRqLTZ6S3A1MS1JdklXTS1nNVE3dzBFSXZOUFI4c1RkNmgxdExtZFFZWmJnYnZpeWNBMzJzVU9fSFV2VnA3bDNvWjdmeWljbG1jd3JXSUNvYlZFQm1PcHB1SU9sU1NPWUpuNmlwa19lNkpVTGlMTHZ3Z0Q3UkhsakkwNmktMzZyQWV3OHUwR0s4YXZiY1kzeW9WZkdlTGNPZjJjdEFhUmJINHh2R2FNR1R6ZXJkV1lYR2RqaEJwT250WWI3NkxTQTFo0gHWAUFVX3lxTFBva1ZYQmJ6bVcxeTF1bWgtU3VuQXJmX2piLUlXd3BXLTJJQ3BicGRDZy1OOFZ2aUxKTktQbVpRek40cFY0dTQwa3pFOGdidDZRaVhBQW94S3p6b1pPVGQzeUlMNk5qSGVWYW55bHJrYmxzVUJabWN0MkUxbzUxYmN1WVp2Y3ZhWlBZb1ZnWl8xcG9MUG03ZVVWNWhRaUhPSjlyNHFCY1NVT1l0ZXowQVF4S2RLSUt5bV93T2FXWmhsSU83Mmd4NFhOME0xY0NCeVBOR2oxOVE?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
+  "id": "117c3c28cb4a",
+  "ts": "2026-10-27T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Dubai’s Largest Zip Line Spot, Aventura Parks Reopens For A New Season Of Treeline Thrills & Family Fun - Curly Tales",
+   "ru": "Dubai’s Largest Zip Line Spot, Aventura Parks Reopens For A New Season Of Treeline Thrills & Family Fun - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWGhFN1NXelJ2TmJ2QjB6aFppR3RmRWFUWm1lc1BOWW9oYUZkZjFEZXc0WldtMFdPLV9ER1lmS1NKUlFvdGxaR21CWXRPdXBMVEo3WTNiMHoyalhEeEVmOEpNTlpNUWtickZ4TWpKcjlLRW5hcWJXMzVLV0NiT1lVb3JXdk9hQzROb3BINTMzUmhvQy1WVlFRR0doOW9PbFdRNnhUQy1iZEVXa2Y4Yzhabjhhd3dMSHBTNFZLX1ZjNEkwdFJzNUZrXzF4Z1g4U3VsZldES2UxT2FRWEw1SlJqdNIB5gFBVV95cUxPSW1PWW5uRFN4UTg3cWRmVmxQbWJoOF9mc0dPZ0xadlNheXpXcFgtZ2RxLU1LLUtma0pyN25fb1ZacUctaEdSa29hUVBtQWhyZVVXMTFBN3VrNzFWN0p4dUVIc2JhaFF1aGJzV04xb0R5TzFWZm13UThienZ3U1ZkRFplSFl0d2Q1SEhHT2J2WTNVaWQzV1E2eEY4M2xoSzJ1ZXJCRGFJNXc0TXd1NV9EVXhYUzJYdlBqSk94c1FtaVp4ZzI4ck5EVkVnNmEyaGdEdnhTeFJqRUZPY1FBcXhmd1Jrb1N3QQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWGhFN1NXelJ2TmJ2QjB6aFppR3RmRWFUWm1lc1BOWW9oYUZkZjFEZXc0WldtMFdPLV9ER1lmS1NKUlFvdGxaR21CWXRPdXBMVEo3WTNiMHoyalhEeEVmOEpNTlpNUWtickZ4TWpKcjlLRW5hcWJXMzVLV0NiT1lVb3JXdk9hQzROb3BINTMzUmhvQy1WVlFRR0doOW9PbFdRNnhUQy1iZEVXa2Y4Yzhabjhhd3dMSHBTNFZLX1ZjNEkwdFJzNUZrXzF4Z1g4U3VsZldES2UxT2FRWEw1SlJqdNIB5gFBVV95cUxPSW1PWW5uRFN4UTg3cWRmVmxQbWJoOF9mc0dPZ0xadlNheXpXcFgtZ2RxLU1LLUtma0pyN25fb1ZacUctaEdSa29hUVBtQWhyZVVXMTFBN3VrNzFWN0p4dUVIc2JhaFF1aGJzV04xb0R5TzFWZm13UThienZ3U1ZkRFplSFl0d2Q1SEhHT2J2WTNVaWQzV1E2eEY4M2xoSzJ1ZXJCRGFJNXc0TXd1NV9EVXhYUzJYdlBqSk94c1FtaVp4ZzI4ck5EVkVnNmEyaGdEdnhTeFJqRUZPY1FBcXhmd1Jrb1N3QQ?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
+  "id": "7de3a6ecdbe4",
+  "ts": "2026-10-24T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Avenues Bahrain Renew FIBA 3x3 Manama Masters Partnership - News of Bahrain",
+   "ru": "Avenues Bahrain Renew FIBA 3x3 Manama Masters Partnership - News of Bahrain"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFdYRmNCbWpBTk8tYW5LZEJEWnozaU1xcTRYeDFXVzB4bWFVLXhoNy1paWVvOXZBOFBjaFhqM2NsWjNQblNKQjhpSUVWZ2tzem1vc1NoOUMwbEYtYjJxU1p5WEhzcGtTbG1hZGc4MG1IaEp3bTJRZGU5Z0ZoeWJjRE1UdFBMM3ZaOHl4czhaUC1qODhHVnIzS2N2dDFOTlE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFdYRmNCbWpBTk8tYW5LZEJEWnozaU1xcTRYeDFXVzB4bWFVLXhoNy1paWVvOXZBOFBjaFhqM2NsWjNQblNKQjhpSUVWZ2tzem1vc1NoOUMwbEYtYjJxU1p5WEhzcGtTbG1hZGc4MG1IaEp3bTJRZGU5Z0ZoeWJjRE1UdFBMM3ZaOHl4czhaUC1qODhHVnIzS2N2dDFOTlE?oc=5",
+  "source": "News of Bahrain",
   "lang": "en"
  },
  {
@@ -2126,6 +2481,40 @@
   "lang": "en"
  },
  {
+  "id": "620692ec3317",
+  "ts": "2026-10-20T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "The Baby & Kids Expo Dubai 2026 returns this month - Time Out Dubai",
+   "ru": "The Baby & Kids Expo Dubai 2026 returns this month - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2tFNlk3eHNiUmhzc2h3S0tQXzNFUEh3NlNrYm9pcFBrd1hHam5vVVZNempVZnp1bGhYLWw0RFpOTXNiMXVwc1dxRktoTC1hS1RiOExDdWRnbld2NGJYT2lkQjN5ano4M0tfR3hjX1lUSExiRGFxZkdqcGlmSlVCakppQjRZLWRWRFRUOUkzSE84N20t?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2tFNlk3eHNiUmhzc2h3S0tQXzNFUEh3NlNrYm9pcFBrd1hHam5vVVZNempVZnp1bGhYLWw0RFpOTXNiMXVwc1dxRktoTC1hS1RiOExDdWRnbld2NGJYT2lkQjN5ano4M0tfR3hjX1lUSExiRGFxZkdqcGlmSlVCakppQjRZLWRWRFRUOUkzSE84N20t?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "5474211fd8d2",
+  "ts": "2026-10-20T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Free skincare fest at Dubai Festival City Mall lets shoppers try 13 brands before buying - The Global Filipino Magazine",
+   "ru": "Free skincare fest at Dubai Festival City Mall lets shoppers try 13 brands before buying - The Global Filipino Magazine"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDlWamdySHEzNUpwT3hDOFhFRFBmbDRyd3NwRU90dU9JcTVOTjhTeXJ5bF9NaHZsLWlIR0pTWVNSTEEzUl9Ld05ma2dpaG1ZdVkzNmNkeUY5cTJXVEtYWjBlMkhRRTFvS3VQNkZNUVhDd3d1aXBCR08ybnZfQWctRlVoOEMyYXY0dWxPSThQeTdUY05PcElBVXlDR0FHY3FYU3YwU09ZRGw0S1pWemhjUlIzMUszaHQ5cVJHNEYzQWpPMDlnR0E?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaDlWamdySHEzNUpwT3hDOFhFRFBmbDRyd3NwRU90dU9JcTVOTjhTeXJ5bF9NaHZsLWlIR0pTWVNSTEEzUl9Ld05ma2dpaG1ZdVkzNmNkeUY5cTJXVEtYWjBlMkhRRTFvS3VQNkZNUVhDd3d1aXBCR08ybnZfQWctRlVoOEMyYXY0dWxPSThQeTdUY05PcElBVXlDR0FHY3FYU3YwU09ZRGw0S1pWemhjUlIzMUszaHQ5cVJHNEYzQWpPMDlnR0E?oc=5",
+  "source": "The Global Filipino Magazine",
+  "lang": "en"
+ },
+ {
   "id": "b82db131fbd4",
   "ts": "2026-10-19T07:00:00.000Z",
   "competitor": "olioli",
@@ -2143,6 +2532,23 @@
   "lang": "en"
  },
  {
+  "id": "1366ef206f81",
+  "ts": "2026-10-16T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "A New Waterpark Is Coming To Dubai Parks And Resorts & Here’s What We Know! - Curly Tales",
+   "ru": "A New Waterpark Is Coming To Dubai Parks And Resorts & Here’s What We Know! - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZElfeWRvVXRaU1pNOUcxTzduSk4zQThzNjJpSHMtYkNwSzQxWTdTWGt6UDBKXzVUeFpxUXRvVld3YzhhNFdqbG9TOUwtOEpoYzctZFRrY2thbjhwVVVsN04yeEJ1emNwMlduenBPMVdpMVFQZnZodlJYOEhndjRfbEtSb1I2LXoxWjJ2RGxkYlVtb3lkdG5ySGVvVzRYSlU3SmtYQ0g2OXFEZlF5UFFhcjl0dTgwRVnSAbwBQVVfeXFMTzNhZXdSb0tSQlNzU3FQTHJtbzZLdm1lSEJWdGRPY1dJSzhqaElLMm94Vl9yeVowd2pYNUkwcDhUNVc4NUlkOHloNFlGSVNkWEhta1ZOVEgwWUVYTDRySnB2RXdXNTlHY05MdEUzb2RZZEVqR1NTQllfU3JZbGp1NlNnc1dtc0NWQ1FYREZaMmdwdm80X2psTTBKaEF6eTd3cGRmZEJJN3pyT0FVdHF2WVlpUWx5UXFYWjg3ZHU?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZElfeWRvVXRaU1pNOUcxTzduSk4zQThzNjJpSHMtYkNwSzQxWTdTWGt6UDBKXzVUeFpxUXRvVld3YzhhNFdqbG9TOUwtOEpoYzctZFRrY2thbjhwVVVsN04yeEJ1emNwMlduenBPMVdpMVFQZnZodlJYOEhndjRfbEtSb1I2LXoxWjJ2RGxkYlVtb3lkdG5ySGVvVzRYSlU3SmtYQ0g2OXFEZlF5UFFhcjl0dTgwRVnSAbwBQVVfeXFMTzNhZXdSb0tSQlNzU3FQTHJtbzZLdm1lSEJWdGRPY1dJSzhqaElLMm94Vl9yeVowd2pYNUkwcDhUNVc4NUlkOHloNFlGSVNkWEhta1ZOVEgwWUVYTDRySnB2RXdXNTlHY05MdEUzb2RZZEVqR1NTQllfU3JZbGp1NlNnc1dtc0NWQ1FYREZaMmdwdm80X2psTTBKaEF6eTd3cGRmZEJJN3pyT0FVdHF2WVlpUWx5UXFYWjg3ZHU?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
   "id": "2915fd30b971",
   "ts": "2026-10-14T07:00:00.000Z",
   "competitor": "madcap",
@@ -2157,6 +2563,159 @@
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWo3T2VKWDdrak5RVHJ5SVNyV1daSnA3X1NrWFdpV29BZ2xDOVEyMno5ZGh0VE5EVWRxTFVOY3BLdnBLS2tpUVVQc3VoMEVXOG1ETmZRRlBsU1B2MzNmNGxnaW5XaF9kMURhNVRhMTFIaUhEWFEtekhUSlpUazhGU1UtbHNMT3poQVExRHNmTnc3LVJzb1E?oc=5",
   "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWo3T2VKWDdrak5RVHJ5SVNyV1daSnA3X1NrWFdpV29BZ2xDOVEyMno5ZGh0VE5EVWRxTFVOY3BLdnBLS2tpUVVQc3VoMEVXOG1ETmZRRlBsU1B2MzNmNGxnaW5XaF9kMURhNVRhMTFIaUhEWFEtekhUSlpUazhGU1UtbHNMT3poQVExRHNmTnc3LVJzb1E?oc=5",
   "source": "Wisden",
+  "lang": "en"
+ },
+ {
+  "id": "cdef31cf1d1a",
+  "ts": "2026-10-13T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Dubai’s Ibn Battuta Mall Announces 38 new and Upcoming Openings - Retail & Leisure International",
+   "ru": "Dubai’s Ibn Battuta Mall Announces 38 new and Upcoming Openings - Retail & Leisure International"
+  },
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUFsQzI0b2xSNjVWeGZIZER0WXNRYjZFMXc2UjJmNFcwdGdwQlBHWHl4aGd6Qm00eDctUDN6cFJRMEJZR2ExaHlqOEN2MWEtNnQtYzZqNFdFNTZ1MWZYYTQtX1hnOVlvRl9TNElnVDVtQ1h2ZTJGRzBMVWdHclh3MDlhRFJjX080M0c4NVpjdw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUFsQzI0b2xSNjVWeGZIZER0WXNRYjZFMXc2UjJmNFcwdGdwQlBHWHl4aGd6Qm00eDctUDN6cFJRMEJZR2ExaHlqOEN2MWEtNnQtYzZqNFdFNTZ1MWZYYTQtX1hnOVlvRl9TNElnVDVtQ1h2ZTJGRzBMVWdHclh3MDlhRFJjX080M0c4NVpjdw?oc=5",
+  "source": "Retail & Leisure International",
+  "lang": "en"
+ },
+ {
+  "id": "edb27eac37d0",
+  "ts": "2026-10-13T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Ibn Battuta Mall adds 21 businesses, with Roxy Cinemas to follow - Tbreak UAE",
+   "ru": "Ibn Battuta Mall adds 21 businesses, with Roxy Cinemas to follow - Tbreak UAE"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80bWhLbmtkb1FlWE9OVU9yMUxjNTBFY3BSN3BidnVfazRMdmVOVF80VU9vcTNWMFl0SllCUEVqd3pZQ1JKWklMWVJISng0Q25sRWRlV1BoclF0NHBPSXc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80bWhLbmtkb1FlWE9OVU9yMUxjNTBFY3BSN3BidnVfazRMdmVOVF80VU9vcTNWMFl0SllCUEVqd3pZQ1JKWklMWVJISng0Q25sRWRlV1BoclF0NHBPSXc?oc=5",
+  "source": "Tbreak UAE",
+  "lang": "en"
+ },
+ {
+  "id": "9e04a7eb2ef5",
+  "ts": "2026-10-13T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Roxy Cinemas among 38 new openings coming to Ibn Battuta Mall - What's On",
+   "ru": "Roxy Cinemas among 38 new openings coming to Ibn Battuta Mall - What's On"
+  },
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGp1RU5Bbk1jUkgzODgySzJTaXVlZkF4UXVtNGlINDJfQTlDS2s3N2kyemdYMld4UkpHN1ZlUUFaSU9xNURCZ2JFRmNLby1OdHAxTEU1ejBUMGctbVh3NE5ab0g4b21ZbGpOa3JMcjk5RmJ2ZEVPUktBRnA5Q1YwVENKOFdBWnpqN05zT0xFdnZCMXM?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGp1RU5Bbk1jUkgzODgySzJTaXVlZkF4UXVtNGlINDJfQTlDS2s3N2kyemdYMld4UkpHN1ZlUUFaSU9xNURCZ2JFRmNLby1OdHAxTEU1ejBUMGctbVh3NE5ab0g4b21ZbGpOa3JMcjk5RmJ2ZEVPUktBRnA5Q1YwVENKOFdBWnpqN05zT0xFdnZCMXM?oc=5",
+  "source": "What's On",
+  "lang": "en"
+ },
+ {
+  "id": "6c9916c716fa",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Dubai Holding Entertainment plans new park and Global Village coaster - Blooloop",
+   "ru": "Dubai Holding Entertainment plans new park and Global Village coaster - Blooloop"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02RDVsVFNKQzJBWU4xS3RKbjBDTHFmVDM4b1JQNi03ZV9lYUtpSy1GbGJ2SWVHOWszTS1PTFdUOU9CQWpQZ3d2SkI2Ty1scDB5aFZjOUpTWlVzMFdEVVV6WEgwT1BNZWFPbmc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02RDVsVFNKQzJBWU4xS3RKbjBDTHFmVDM4b1JQNi03ZV9lYUtpSy1GbGJ2SWVHOWszTS1PTFdUOU9CQWpQZ3d2SkI2Ty1scDB5aFZjOUpTWlVzMFdEVVV6WEgwT1BNZWFPbmc?oc=5",
+  "source": "Blooloop",
+  "lang": "en"
+ },
+ {
+  "id": "ca9550b936c0",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Dubai’s Ibn Battuta Mall brings back cinemas, adds 38 new brands - Gulf News",
+   "ru": "Dubai’s Ibn Battuta Mall brings back cinemas, adds 38 new brands - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDVzNS1KbFlqUWxzMWFDaU1HMXJjc0szal9QVGpKcENxby1ibEJCMlpnMjU2ZkFzRGU2WFRSQWI1RDEwUDJoakFUT3QzZ1VleEh5T0NUb0ZxX29jTDlkZjAybjhneVJhMVN4Q0ZER2l1TDJzbEw2cHZQdG8wRGs2UGFaS3BmNVlDQWdlNU5ScFYzWG16TExwLVVORlhPVWs2TDAzeng1Nk4wTTZPajVkX9IBwwFBVV95cUxPT29IT1d2bVJSQWFJVGpMaGdPUG1HSEUxTl9ON2s4cVU5bUlTMm5RNllsVnB5R255aUJlVUN5bWU2NWthVVZnWXRDWG1hV2hoYXItSE5hWDdvOV80UXJGbHU3eDY3WVdOeFZpZDQ2UDcxYklSek5hSF80bmN1d0F2Vjl2dTlxX2xEZlNUdGdCdF94dGhkaXZpaUlIdnk3UGZwdVlWcHdFeEtaeGk5dVdUeG5ZMjZfUThNR2JMQkwyQk43LXM?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdDVzNS1KbFlqUWxzMWFDaU1HMXJjc0szal9QVGpKcENxby1ibEJCMlpnMjU2ZkFzRGU2WFRSQWI1RDEwUDJoakFUT3QzZ1VleEh5T0NUb0ZxX29jTDlkZjAybjhneVJhMVN4Q0ZER2l1TDJzbEw2cHZQdG8wRGs2UGFaS3BmNVlDQWdlNU5ScFYzWG16TExwLVVORlhPVWs2TDAzeng1Nk4wTTZPajVkX9IBwwFBVV95cUxPT29IT1d2bVJSQWFJVGpMaGdPUG1HSEUxTl9ON2s4cVU5bUlTMm5RNllsVnB5R255aUJlVUN5bWU2NWthVVZnWXRDWG1hV2hoYXItSE5hWDdvOV80UXJGbHU3eDY3WVdOeFZpZDQ2UDcxYklSek5hSF80bmN1d0F2Vjl2dTlxX2xEZlNUdGdCdF94dGhkaXZpaUlIdnk3UGZwdVlWcHdFeEtaeGk5dVdUeG5ZMjZfUThNR2JMQkwyQk43LXM?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "85c89cd34b95",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Ibn Battuta Mall announces huge expansion - Time Out Dubai",
+   "ru": "Ibn Battuta Mall announces huge expansion - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWjVvNFhXWmxBUTU3VUg1aTl6b0NqMzFKTl9PcW1uUkRtMkI4aFhSdldhQnpZOG1GVmdsX0E4R2FqQ2FiZl9hLUxFZXlJYTZkMVQ3VTNJdTByc1Y2RUN1ZFQ3dmpMWU5WQVowTXlYelE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GWjVvNFhXWmxBUTU3VUg1aTl6b0NqMzFKTl9PcW1uUkRtMkI4aFhSdldhQnpZOG1GVmdsX0E4R2FqQ2FiZl9hLUxFZXlJYTZkMVQ3VTNJdTByc1Y2RUN1ZFQ3dmpMWU5WQVowTXlYelE?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "503b95078b9e",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Dubai’s Ibn Battuta Mall expands with 38 new outlets - Gulf Business",
+   "ru": "Dubai’s Ibn Battuta Mall expands with 38 new outlets - Gulf Business"
+  },
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmU3LS13NWxmeDQ5dXQxY1dZa1BMRWZHcTJ6elJfVURxWHlaN3RraUFZVXFkdWE5eVRzRTRaQnVEY1lrWGtSY1BmTHVIMlN0ZTdLeWswMUJEZm0xMTdnb3J2Y2l4WVdNTGZKdHgxVjIxQ1dsVWJwcWRVbWRoeWlJRVB3ZlIyc21RNVRQOWkycGR6OGR2T3VoX2NXNHZFUFMyV2cweTZ6R0xuY2h1TWpmMHlxZmN2UkhVTnJJdHNn?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmU3LS13NWxmeDQ5dXQxY1dZa1BMRWZHcTJ6elJfVURxWHlaN3RraUFZVXFkdWE5eVRzRTRaQnVEY1lrWGtSY1BmTHVIMlN0ZTdLeWswMUJEZm0xMTdnb3J2Y2l4WVdNTGZKdHgxVjIxQ1dsVWJwcWRVbWRoeWlJRVB3ZlIyc21RNVRQOWkycGR6OGR2T3VoX2NXNHZFUFMyV2cweTZ6R0xuY2h1TWpmMHlxZmN2UkhVTnJJdHNn?oc=5",
+  "source": "Gulf Business",
+  "lang": "en"
+ },
+ {
+  "id": "2bfb0b3ecc8b",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "No, Dubai's Ibn Battuta Mall is not 'dying': 38 new openings announced - Khaleej Times",
+   "ru": "No, Dubai's Ibn Battuta Mall is not 'dying': 38 new openings announced - Khaleej Times"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjl3WnJnaGVjdXRXMS03Z3h3QzQwcHBOZ0RpUmJQM1ZucERNVjN4VThZQjNvS0pWX21UNzBEenVIN0Ytbm1tc0J6UElwWkZZTUZBRWc5WExubE1CZ2h1MGpTQTFiaV9OSDlZcFprVFZrMU1yUjNhQldaRldUc2pQN3pKR2FTYmxOZE5QNko1UEhaTGxZaUpXeXBMbTNsaUnSAacBQVVfeXFMTUpmbDltNHh6WWFPd3ltdkQtWC1fSGxuUDFSM2dyUDFVYmZhY01Zc1FMVFZidk0teS1mVDhyb0VCeVRkRmFvbTQ4aFM5eG1rUWxQejVsbW1fY2g2SzJQMFQ2a2pvV2ZSUW1yWU0xMzJHa2stQkpVY0lwa3JoUmlPeF81NGVHZXFWalRzcWhmVzB2SFF6QkhnVlVEWF9Cd0ttOUNEdGlYSUU?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjl3WnJnaGVjdXRXMS03Z3h3QzQwcHBOZ0RpUmJQM1ZucERNVjN4VThZQjNvS0pWX21UNzBEenVIN0Ytbm1tc0J6UElwWkZZTUZBRWc5WExubE1CZ2h1MGpTQTFiaV9OSDlZcFprVFZrMU1yUjNhQldaRldUc2pQN3pKR2FTYmxOZE5QNko1UEhaTGxZaUpXeXBMbTNsaUnSAacBQVVfeXFMTUpmbDltNHh6WWFPd3ltdkQtWC1fSGxuUDFSM2dyUDFVYmZhY01Zc1FMVFZidk0teS1mVDhyb0VCeVRkRmFvbTQ4aFM5eG1rUWxQejVsbW1fY2g2SzJQMFQ2a2pvV2ZSUW1yWU0xMzJHa2stQkpVY0lwa3JoUmlPeF81NGVHZXFWalRzcWhmVzB2SFF6QkhnVlVEWF9Cd0ttOUNEdGlYSUU?oc=5",
+  "source": "Khaleej Times",
+  "lang": "en"
+ },
+ {
+  "id": "9174f736314e",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Ibn Battuta Mall to offer 38 new retail, dining and entertainment openings - Construction Week Online",
+   "ru": "Ibn Battuta Mall to offer 38 new retail, dining and entertainment openings - Construction Week Online"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazlfTTVGZ3VscU5wYW1wdmRlOURHQS1faF9ELXNqQ2F3LUs3X0I4NDNMS2dTeDdEb0o1bWVzXzhtRmlkd3RRMXJWSWVxZjItX0FhV3p0cFY2QXhuX1JEUUNYTWI2WGpULXJKcEhuTzdYNGZKQVNHVXNvbXp6QVo5NXZLUUJaMUZrSklkdlhmUUtzUzVwQTVtd0tQdTJxUnhTRWRycXE3WFQ3QUZwYzNnSXBvSUlIRldxanlXTHBhQloxZmlWOHJ2Mw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazlfTTVGZ3VscU5wYW1wdmRlOURHQS1faF9ELXNqQ2F3LUs3X0I4NDNMS2dTeDdEb0o1bWVzXzhtRmlkd3RRMXJWSWVxZjItX0FhV3p0cFY2QXhuX1JEUUNYTWI2WGpULXJKcEhuTzdYNGZKQVNHVXNvbXp6QVo5NXZLUUJaMUZrSklkdlhmUUtzUzVwQTVtd0tQdTJxUnhTRWRycXE3WFQ3QUZwYzNnSXBvSUlIRldxanlXTHBhQloxZmlWOHJ2Mw?oc=5",
+  "source": "Construction Week Online",
   "lang": "en"
  },
  {
@@ -2208,6 +2767,40 @@
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZHY21OUkNtV29pQXBjNEZIV1lCTjMyM0w0ejhEbG1Nb2U1UEZHSUdyekM2QU5OZk1DUXF0a1lRakhJLXV6QThReW15bXNWV3hnVTQtMjhWUWlJUmRzQnUtNmd4NU5GMW1sQnRBTkxCc2h3YUhsbjh4SW8zcUhONnRJdTFvODZvWDFwY3JHamxvcUlrSnRNOGVB?oc=5",
   "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXZHY21OUkNtV29pQXBjNEZIV1lCTjMyM0w0ejhEbG1Nb2U1UEZHSUdyekM2QU5OZk1DUXF0a1lRakhJLXV6QThReW15bXNWV3hnVTQtMjhWUWlJUmRzQnUtNmd4NU5GMW1sQnRBTkxCc2h3YUhsbjh4SW8zcUhONnRJdTFvODZvWDFwY3JHamxvcUlrSnRNOGVB?oc=5",
   "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "e3d36dfb9705",
+  "ts": "2026-10-06T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Park season is here: Dubai's outdoor parks for kids, area by area, with entry prices - Gulf News",
+   "ru": "Park season is here: Dubai's outdoor parks for kids, area by area, with entry prices - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFVBcnNWcWIxX081YkFXakliaDE2a3lXZ3l0Q0cyamZ1T0EwY25nWFZIVllIajRwX1dQSEUtMFZXYml6MjFuODlEVmpBRXRaNlJXaG9TX2JDbHBwa3VKUHVXZThqQWE2VWhETjRwaUVWdjI0MmlWM082dGRHdENlMmdvYWRvS1RmUXo0VGZEZk5VNDNEcmRrSkZueG9wREdDZUpCV0MtZnJCQ1RtZUVmdXRQbEhLRThpeE9HQTlNLVTSAdABQVVfeXFMTmtZTXZfUTNoamw3QUVBLXBmWE1tQk1IdnpiTG1PNFZlR0FzYUlDRWRsVmdiQlBsOFJsWlhNWk9uSnZnbkdBZ3VTdVQzNFVjVVdQN1Z5eU1VTXVEZDFyMXVDNk1PU3ZyeGFtSWNCbjU3c1VEMkNGdFZHQ3haTjZMbUZPSTJVMDh1RTBaWkFUd1I3NHJrTkJyeWhBS0NJUi1oZlA1X0hPSi1LbHY4TFZUR2JPNHFweHEtM2xXWWRFSUs3cVROaUNmYVRyZGhZVU5wag?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFVBcnNWcWIxX081YkFXakliaDE2a3lXZ3l0Q0cyamZ1T0EwY25nWFZIVllIajRwX1dQSEUtMFZXYml6MjFuODlEVmpBRXRaNlJXaG9TX2JDbHBwa3VKUHVXZThqQWE2VWhETjRwaUVWdjI0MmlWM082dGRHdENlMmdvYWRvS1RmUXo0VGZEZk5VNDNEcmRrSkZueG9wREdDZUpCV0MtZnJCQ1RtZUVmdXRQbEhLRThpeE9HQTlNLVTSAdABQVVfeXFMTmtZTXZfUTNoamw3QUVBLXBmWE1tQk1IdnpiTG1PNFZlR0FzYUlDRWRsVmdiQlBsOFJsWlhNWk9uSnZnbkdBZ3VTdVQzNFVjVVdQN1Z5eU1VTXVEZDFyMXVDNk1PU3ZyeGFtSWNCbjU3c1VEMkNGdFZHQ3haTjZMbUZPSTJVMDh1RTBaWkFUd1I3NHJrTkJyeWhBS0NJUi1oZlA1X0hPSi1LbHY4TFZUR2JPNHFweHEtM2xXWWRFSUs3cVROaUNmYVRyZGhZVU5wag?oc=5",
+  "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "376a2fa1c316",
+  "ts": "2026-10-05T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Shurooq presents ‘The Motor Show – Sharjah:' A Waterfront celebration of cars, community and family fun - Gulf Today",
+   "ru": "Shurooq presents ‘The Motor Show – Sharjah:' A Waterfront celebration of cars, community and family fun - Gulf Today"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVDdwOWNjRVFBeG1RZm9URVJCWG5DcXEzdnd3NW1MSXpkZ2RhU3I3TEJBWEJHa2VSd2Nqd0ZDMnoyZmVUUmhWbkhEQ3drOXlmOS1tRHRZOU1haHFHbnE2M1k0cmpONDVFRzllYm5kOUpJdzZUOHFjelFWNkhIVlR3V2ZpcnBvYkJBZEhmVWRIUU9pc3BTT1FFV3lrZ2FnSFVnNVc1ZkxKSDlOdHFOOS01eHR2azlJRF9ISmZwLTU0dExGSFdVWXdTdEItY2xKaHdpWWpsRTZKdlY4UQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVDdwOWNjRVFBeG1RZm9URVJCWG5DcXEzdnd3NW1MSXpkZ2RhU3I3TEJBWEJHa2VSd2Nqd0ZDMnoyZmVUUmhWbkhEQ3drOXlmOS1tRHRZOU1haHFHbnE2M1k0cmpONDVFRzllYm5kOUpJdzZUOHFjelFWNkhIVlR3V2ZpcnBvYkJBZEhmVWRIUU9pc3BTT1FFV3lrZ2FnSFVnNVc1ZkxKSDlOdHFOOS01eHR2azlJRF9ISmZwLTU0dExGSFdVWXdTdEItY2xKaHdpWWpsRTZKdlY4UQ?oc=5",
+  "source": "Gulf Today",
   "lang": "en"
  },
  {

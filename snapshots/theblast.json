@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:24:01.927Z",
+ "checkedAt": "2026-12-01T17:49:43.621Z",
  "pages": {
   "https://theblastbh.com/": {
    "ok": true,
@@ -33,6 +33,9 @@
  "ogImage": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/2.png",
  "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
  "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
+ "sitemap": {
+  "http://theblastbh.com/": "2026-05-05"
+ },
  "seen": {
   "prices": [],
   "offers": [],

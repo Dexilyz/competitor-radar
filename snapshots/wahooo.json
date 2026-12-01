@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:24:01.927Z",
+ "checkedAt": "2026-12-01T17:49:43.621Z",
  "pages": {
   "https://wahooo.com/lander": {
    "ok": true,
@@ -32,6 +32,9 @@
  "ogImage": "",
  "logo": "",
  "icon": "data:,",
+ "sitemap": {
+  "https://wahooo.com/lander": ""
+ },
  "seen": {
   "prices": [],
   "offers": [],
