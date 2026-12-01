@@ -1,5 +1,606 @@
 [
  {
+  "id": "cb186b30645f",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Fun City put up a new banner: mobile image",
+   "ru": "Fun City повесил новый баннер: mobile image"
+  },
+  "url": "https://funcityarabia.com/en-ae",
+  "key": "imghttps://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto,https://ik.imagekit.io/funcity/lml-cms/media/uae_mob-banner_winter-special_dd_nov-2026_en_8ATmrOnc8.jpg?tr=w-600,fo-auto,https://ik.imagekit.io/funcity/lml-cms/media/uae_new-web-banner_shukran_sept-2026_en_29kZhCHaP.jpg?tr=w-1200,fo-auto,https://ik.imagekit.io/funcity/lml-cms/media/uae_new-mob-banner_shukran_sept-2026_en_q3EzMUD25.jpg?tr=w-600,fo-auto",
+  "image": "https://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto"
+ },
+ {
+  "id": "0328955c4f32",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Trampoline Price & Offers: JUMP ON THESE OFFERS!, BOUNCE TICKET PRICES",
+   "ru": "Bounce добавил на «Trampoline Price & Offers»: JUMP ON THESE OFFERS!, BOUNCE TICKET PRICES"
+  },
+  "url": "https://bounce.ae/offers-and-pricing",
+  "key": "https://bounce.ae/offers-and-pricingJUMP ON THESE OFFERS!,BOUNCE TICKET PRICES",
+  "items": [
+   "JUMP ON THESE OFFERS!",
+   "BOUNCE TICKET PRICES"
+  ]
+ },
+ {
+  "id": "170e888d378c",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Epic Parties, Big Fun & Nonstop Play for All: PARTIES AND EVENTS WITH MORE VIBES, UNFORGETTABLE BIRTHDAY PARTIES, LADIES NIGHT VIBES",
+   "ru": "Bounce добавил на «Epic Parties, Big Fun & Nonstop Play for All»: PARTIES AND EVENTS WITH MORE VIBES, UNFORGETTABLE BIRTHDAY PARTIES, LADIES NIGHT VIBES"
+  },
+  "url": "https://bounce.ae/parties-events",
+  "key": "https://bounce.ae/parties-eventsPARTIES AND EVENTS WITH MORE VIBES,UNFORGETTABLE BIRTHDAY PARTIES,LADIES NIGHT VIBES",
+  "items": [
+   "PARTIES AND EVENTS WITH MORE VIBES",
+   "UNFORGETTABLE BIRTHDAY PARTIES",
+   "LADIES NIGHT VIBES"
+  ]
+ },
+ {
+  "id": "f9e968188871",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Bounce removed a price: Minimum spend of 0 per booking.",
+   "ru": "Bounce убрал цену: Minimum spend of 0 per booking."
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesrmminimum spend of 0 per booking",
+  "items": [
+   {
+    "label": "Minimum spend of 0 per booking.",
+    "prices": [
+     1.15
+    ]
+   }
+  ],
+  "where": "Birthday Party Packages"
+ },
+ {
+  "id": "dcb296e4f4e7",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: WHY BOUNCE BIRTHDAYS HIT DIFFERENT?, PARTY PROS, ALL-IN PACKAGES",
+   "ru": "Bounce добавил на «Birthday Party Packages»: WHY BOUNCE BIRTHDAYS HIT DIFFERENT?, PARTY PROS, ALL-IN PACKAGES"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesWHY BOUNCE BIRTHDAYS HIT DIFFERENT?,PARTY PROS,ALL-IN PACKAGES,ALL-STAR HOSTS,HOW A BOUNCE BIRTHDAY RUNS?",
+  "items": [
+   "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
+   "PARTY PROS",
+   "ALL-IN PACKAGES",
+   "ALL-STAR HOSTS",
+   "HOW A BOUNCE BIRTHDAY RUNS?"
+  ]
+ },
+ {
+  "id": "cb345f102370",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Ladies Fun Night: GIRL TAKE OVER",
+   "ru": "Bounce добавил на «Ladies Fun Night»: GIRL TAKE OVER"
+  },
+  "url": "https://bounce.ae/parties-events/ladies-night",
+  "key": "https://bounce.ae/parties-events/ladies-nightGIRL TAKE OVER",
+  "items": [
+   "GIRL TAKE OVER"
+  ]
+ },
+ {
+  "id": "78411f7da777",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Jump with the Olympians!: MASTERCLASS WITH LEGENDS AT BOUNCE, 14TH - 29TH NOVEMBER, WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
+   "ru": "Bounce добавил на «Jump with the Olympians!»: MASTERCLASS WITH LEGENDS AT BOUNCE, 14TH - 29TH NOVEMBER, WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS"
+  },
+  "url": "https://bounce.ae/parties-events/olympians",
+  "key": "https://bounce.ae/parties-events/olympiansMASTERCLASS WITH LEGENDS AT BOUNCE,14TH - 29TH NOVEMBER,WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
+  "items": [
+   "MASTERCLASS WITH LEGENDS AT BOUNCE",
+   "14TH - 29TH NOVEMBER",
+   "WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS"
+  ]
+ },
+ {
+  "id": "e97ad4df9505",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Team Building Activities in the UAE: LET'S MAKE IT HAPPEN!, WORK HARD, BOUNCE HARDER",
+   "ru": "Bounce добавил на «Team Building Activities in the UAE»: LET'S MAKE IT HAPPEN!, WORK HARD, BOUNCE HARDER"
+  },
+  "url": "https://bounce.ae/parties-events/team-building",
+  "key": "https://bounce.ae/parties-events/team-buildingLET'S MAKE IT HAPPEN!,WORK HARD, BOUNCE HARDER",
+  "items": [
+   "LET'S MAKE IT HAPPEN!",
+   "WORK HARD, BOUNCE HARDER"
+  ]
+ },
+ {
+  "id": "28609db467e3",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Holiday Camp in Dubai, Abu Dhabi & Sharjah: CHOOSE YOUR CAMP, WINTER CAMP, WHY OUR CAMPS ARE LEGENDARY",
+   "ru": "Bounce добавил на «Holiday Camp in Dubai, Abu Dhabi & Sharjah»: CHOOSE YOUR CAMP, WINTER CAMP, WHY OUR CAMPS ARE LEGENDARY"
+  },
+  "url": "https://bounce.ae/programs-activities/holiday-camp",
+  "key": "https://bounce.ae/programs-activities/holiday-campCHOOSE YOUR CAMP,WINTER CAMP,WHY OUR CAMPS ARE LEGENDARY,CAMP CALENDAR,FESTIVAL CITY MALL, DUBAI,AL QUOZ, DUBAI,MINIBOUNCE SPRINGS SOUK, DUBAI,KHALIFA CITY, ABU DHABI,MINIBOUNCE MOTOR CITY, DUBAI,MINIBOUNCE ARABIAN CENTER, DUBAI,MARINA MALL, ABU DHABI,MINIBOUNCE DALMA MALL, ABU DHABI,MINIBOUNCE REEM MALL, ABU DHABI,ALJADA, SHARJAH,SCHOOL'S OUT. CAMP'S IN.",
+  "items": [
+   "CHOOSE YOUR CAMP",
+   "WINTER CAMP",
+   "WHY OUR CAMPS ARE LEGENDARY",
+   "CAMP CALENDAR",
+   "FESTIVAL CITY MALL, DUBAI",
+   "AL QUOZ, DUBAI",
+   "MINIBOUNCE SPRINGS SOUK, DUBAI",
+   "KHALIFA CITY, ABU DHABI",
+   "MINIBOUNCE MOTOR CITY, DUBAI",
+   "MINIBOUNCE ARABIAN CENTER, DUBAI",
+   "MARINA MALL, ABU DHABI",
+   "MINIBOUNCE DALMA MALL, ABU DHABI",
+   "MINIBOUNCE REEM MALL, ABU DHABI",
+   "ALJADA, SHARJAH",
+   "SCHOOL'S OUT. CAMP'S IN."
+  ]
+ },
+ {
+  "id": "062b43374de6",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on BOUNCE X at Dubai Festival City Built for Action: BUILT FOR MORE ACTION, LOCATION AND TIMINGS, MORE TO DO",
+   "ru": "Bounce добавил на «BOUNCE X at Dubai Festival City Built for Action»: BUILT FOR MORE ACTION, LOCATION AND TIMINGS, MORE TO DO"
+  },
+  "url": "https://bounce.ae/locations/festival-city-dubai",
+  "key": "https://bounce.ae/locations/festival-city-dubaiBUILT FOR MORE ACTION,LOCATION AND TIMINGS,MORE TO DO",
+  "items": [
+   "BUILT FOR MORE ACTION",
+   "LOCATION AND TIMINGS",
+   "MORE TO DO"
+  ]
+ },
+ {
+  "id": "6ab8df363858",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Adventure Island listed a new price: PP (25 mins) AED 65 (+5 more)",
+   "ru": "Adventure Island: новая цена — PP (25 mins) 65 AED (ещё 5)"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiespp 25 mins,party service fee,per player hour,general wall balloons  banner,premium balloon towers wall balloons banners,20 pp tbd based on theme  design",
+  "items": [
+   {
+    "label": "PP (25 mins)",
+    "prices": [
+     65
+    ]
+   },
+   {
+    "label": "Party service fee",
+    "prices": [
+     200
+    ]
+   },
+   {
+    "label": "per player/ hour",
+    "prices": [
+     69
+    ]
+   },
+   {
+    "label": "General Wall Balloons & Banner",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "Premium Balloon towers, wall balloons, banners",
+    "prices": [
+     500
+    ]
+   },
+   {
+    "label": "20- pp (TBD based on theme & design)",
+    "prices": [
+     25
+    ]
+   }
+  ],
+  "where": "Birthday Party Venue In Dubai"
+ },
+ {
+  "id": "eb3743bf578c",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure Island added on Birthday Party Venue In Dubai: NEON PACKAGES, Island Add On, Canopy Trail – Skyline Rope Course",
+   "ru": "Adventure Island добавил на «Birthday Party Venue In Dubai»: NEON PACKAGES, Island Add On, Canopy Trail – Skyline Rope Course"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiesNEON PACKAGES,Island Add On,Canopy Trail – Skyline Rope Course,Little Island – Soft play session,Party Add on,General Wall Balloons & Banner,Premium Balloon towers, wall balloons, banners",
+  "items": [
+   "NEON PACKAGES",
+   "Island Add On",
+   "Canopy Trail – Skyline Rope Course",
+   "Little Island – Soft play session",
+   "Party Add on",
+   "General Wall Balloons & Banner",
+   "Premium Balloon towers, wall balloons, banners"
+  ]
+ },
+ {
+  "id": "92a9dbc76a05",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Activate added on Access denied: Error 1015, You are being rate limited, What happened?",
+   "ru": "Activate добавил на «Access denied»: Error 1015, You are being rate limited, What happened?"
+  },
+  "url": "https://playactivate.com/birthday-parties",
+  "key": "https://playactivate.com/birthday-partiesError 1015,You are being rate limited,What happened?",
+  "items": [
+   "Error 1015",
+   "You are being rate limited",
+   "What happened?"
+  ]
+ },
+ {
+  "id": "44eb0ea73fbc",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "promo",
+  "importance": 75,
+  "title": {
+   "en": "Air Maniax started a promotion: Special Offers",
+   "ru": "Air Maniax запустил акцию: Special Offers"
+  },
+  "url": "https://airmaniax.com/camps",
+  "key": "https://airmaniax.com/campspromospecial offers,the annual pass cannot be exchanged or utilised by any person other than the individual th,the annual pass will expire 365 days after purchase,4 pairs of socks will be given per month while your annual pass is active,any annual pass purchased is to be used solely at the location the pass was purchased at u",
+  "items": [
+   "Special Offers",
+   "The Annual Pass cannot be exchanged or utilised by any person other than the individual that purchased the pass.",
+   "The annual pass will expire 365 days after purchase.",
+   "4 pairs of socks will be given per month while your annual pass is active.",
+   "Any annual pass purchased is to be used solely at the location the pass was purchased at unless stated otherwise."
+  ],
+  "where": "Camps"
+ },
+ {
+  "id": "0b4c33be7494",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Air Maniax added on Camps: Contact Us, Get in touch",
+   "ru": "Air Maniax добавил на «Camps»: Contact Us, Get in touch"
+  },
+  "url": "https://airmaniax.com/camps",
+  "key": "https://airmaniax.com/campsContact Us,Get in touch",
+  "items": [
+   "Contact Us",
+   "Get in touch"
+  ]
+ },
+ {
+  "id": "7764a805a9d2",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Wall Climbing AED 59 (+1 more)",
+   "ru": "Black Bunny: новая цена — Wall Climbing 59 AED (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinewall climbing,bowling",
+  "items": [
+   {
+    "label": "Wall Climbing",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Bowling",
+    "prices": [
+     65
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "711b50dc800a",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Pool Table (+1 more)",
+   "ru": "Black Bunny убрал цену: Pool Table (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermpool table,go kart",
+  "items": [
+   {
+    "label": "Pool Table",
+    "prices": [
+     49
+    ]
+   },
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "67fdbf202326",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Wall Climbing, Bowling",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Wall Climbing, Bowling"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineWall Climbing,Bowling",
+  "items": [
+   "Wall Climbing",
+   "Bowling"
+  ]
+ },
+ {
+  "id": "dcb6e9db8c3f",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Gogo Village added on Play. Learn. Celebrate.: BARSHA PARK & RIPE MARKET, SCHOOL TRIPS & TIE-UPS",
+   "ru": "Gogo Village добавил на «Play. Learn. Celebrate.»: BARSHA PARK & RIPE MARKET, SCHOOL TRIPS & TIE-UPS"
+  },
+  "url": "https://gogovillage.ae/",
+  "key": "https://gogovillage.ae/BARSHA PARK & RIPE MARKET,SCHOOL TRIPS & TIE-UPS",
+  "items": [
+   "BARSHA PARK & RIPE MARKET",
+   "SCHOOL TRIPS & TIE-UPS"
+  ]
+ },
+ {
+  "id": "f89957fed620",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Gogo Village added on Kids Halloween Party at Gogo Village for Kids: Leave a Reply Cancel reply",
+   "ru": "Gogo Village добавил на «Kids Halloween Party at Gogo Village for Kids»: Leave a Reply Cancel reply"
+  },
+  "url": "https://gogovillage.ae/kids-halloween-party-at-gogo-village",
+  "key": "https://gogovillage.ae/kids-halloween-party-at-gogo-villageLeave a Reply Cancel reply",
+  "items": [
+   "Leave a Reply Cancel reply"
+  ]
+ },
+ {
+  "id": "cbc7469ead7e",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Gogo Village added a new page: Events",
+   "ru": "Gogo Village добавил новую страницу: Events"
+  },
+  "url": "https://gogovillage.ae/category/events",
+  "key": "https://gogovillage.ae/category/events"
+ },
+ {
+  "id": "a05bee76d8e8",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Adventure HQ: GIANT Talon 4/29 Mountain Bike",
+   "ru": "Adventure HQ добавил на «Adventure HQ»: GIANT Talon 4/29 Mountain Bike"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/GIANT Talon 4/29 Mountain Bike",
+  "items": [
+   "GIANT Talon 4/29 Mountain Bike"
+  ]
+ },
+ {
+  "id": "99e7d0179e95",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Boo Boo Laand added on Dubai's Best Kids Birthday Party Packages: Live Shows to make memories",
+   "ru": "Boo Boo Laand добавил на «Dubai's Best Kids Birthday Party Packages»: Live Shows to make memories"
+  },
+  "url": "https://www.booboolaand.com/celebrations",
+  "key": "https://www.booboolaand.com/celebrationsLive Shows to make memories",
+  "items": [
+   "Live Shows to make memories"
+  ]
+ },
+ {
+  "id": "5120f3f0e551",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Boo Boo Laand added on Dubai's Best Kids Birthday Party Packages: Live Shows to make memories, Party Packages Options",
+   "ru": "Boo Boo Laand добавил на «Dubai's Best Kids Birthday Party Packages»: Live Shows to make memories, Party Packages Options"
+  },
+  "url": "https://booboolaand.com/Celebrations",
+  "key": "https://booboolaand.com/CelebrationsLive Shows to make memories,Party Packages Options",
+  "items": [
+   "Live Shows to make memories",
+   "Party Packages Options"
+  ]
+ },
+ {
+  "id": "8dd26422d1dd",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Loco Bear listed a new price: You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag… AED 199",
+   "ru": "Loco Bear: новая цена — You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag… 199 AED"
+  },
+  "url": "https://locobear.ae/winter-camp-dubai",
+  "key": "https://locobear.ae/winter-camp-dubaiyou can book a single day a full week or multiple weeks singleday bookings start from  whi",
+  "items": [
+   {
+    "label": "You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag…",
+    "prices": [
+     199
+    ]
+   }
+  ],
+  "where": "Kids winter camp in dubai"
+ },
+ {
+  "id": "70329d424d2b",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Loco Bear added on Kids winter camp in dubai: Book your Child&#8217;s spot today!, Slime &amp; Crafts, HALF &#8211; DAY",
+   "ru": "Loco Bear добавил на «Kids winter camp in dubai»: Book your Child&#8217;s spot today!, Slime &amp; Crafts, HALF &#8211; DAY"
+  },
+  "url": "https://locobear.ae/winter-camp-dubai",
+  "key": "https://locobear.ae/winter-camp-dubaiBook your Child&#8217;s spot today!,Slime &amp; Crafts,HALF &#8211; DAY,FULL &#8211; DAY,1 WEEK &#8211; HALF DAY,1 WEEK &#8211; FULL DAY,Winter Camp Dates, Timings &#038; Ages,Book Your Kid&#8217;s Winter Camp Today",
+  "items": [
+   "Book your Child&#8217;s spot today!",
+   "Slime &amp; Crafts",
+   "HALF &#8211; DAY",
+   "FULL &#8211; DAY",
+   "1 WEEK &#8211; HALF DAY",
+   "1 WEEK &#8211; FULL DAY",
+   "Winter Camp Dates, Timings &#038; Ages",
+   "Book Your Kid&#8217;s Winter Camp Today"
+  ]
+ },
+ {
+  "id": "82fc51473bc7",
+  "ts": "2026-12-01T14:10:03.937Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: Start the new year with a playgroup morning full of smiles.\nCircle time, creative play and proud lit",
+   "ru": "Kids Zone повесил новый баннер: Start the new year with a playgroup morning full of smiles.\nCircle time, creative play and proud lit"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQKuzu3nTikAW33RsfCM9E5LY5qZ6OvbLLUc8et1QncYS_nHXPDE19gBHzXSk9cr6yNDaGFIatKi-A&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU7e7kJ2zQjbHfWszo9mVvNqcXdfxNlkrvrTlnAXVo90A&oe=6B14C008,https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/938484743_1177774371608478_8128864091436298393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6xnf364X3ZYQ7kNvwHqAJCs&_nc_oc=AdqfUiFjrJrE0h5s8WEBaaMKceZ4diw7Q_s6BVMgHPqqqSKx10XYjwJOJlDqy6pD-hQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQJk0c6C1Eknp4eowkAjCFtOjudvysdJa4Gk_4sT65vUMvN_nAofk5JVUCS5movPyDw-eI9ayByhSw&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWt3gLGiItwax_9wcJU7a-woqbhtoSnwErssaUqLBBTeA&oe=6B149B08",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQKuzu3nTikAW33RsfCM9E5LY5qZ6OvbLLUc8et1QncYS_nHXPDE19gBHzXSk9cr6yNDaGFIatKi-A&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU7e7kJ2zQjbHfWszo9mVvNqcXdfxNlkrvrTlnAXVo90A&oe=6B14C008"
+ },
+ {
   "id": "ba49b21773e7",
   "ts": "2026-12-01T12:10:04.192Z",
   "competitor": "bounce",
@@ -1309,6 +1910,23 @@
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMWNXREdSaHlDQlhEenp2dHBmbW1jUHllam8wZEN6WEZlbXlXOHlRWHU5WkhZOXh3bUJhVFhpS0RVVWswU1lxNFkwY2R0LWE1SGh0anA0RHpCM1dxb0drNUhnbXlTamZlb3ZqaXdqeko?oc=5",
   "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMWNXREdSaHlDQlhEenp2dHBmbW1jUHllam8wZEN6WEZlbXlXOHlRWHU5WkhZOXh3bUJhVFhpS0RVVWswU1lxNFkwY2R0LWE1SGh0anA0RHpCM1dxb0drNUhnbXlTamZlb3ZqaXdqeko?oc=5",
   "source": "What's On",
+  "lang": "en"
+ },
+ {
+  "id": "8cd5d9054534",
+  "ts": "2026-05-27T07:00:00.000Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "BOUNCE Brings Free Style Spirit to Riyadh, Saudi Arabia Grand Opening — LBB - LBB - Little Black Book",
+   "ru": "BOUNCE Brings Free Style Spirit to Riyadh, Saudi Arabia Grand Opening — LBB - LBB - Little Black Book"
+  },
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKc0t6bHA0Tlo0LUNXVThya2plNGhZOS01LUU0aE1McXhVc2xOYTVEd2YyOFRxcXp5WEItLWsxLVZ2ZE9SSjJ1enRRRzNENDhXdFdvaUJTS1dBYnY0cnhsY2l1T0dBUUgtWGZWUkxhNzZRUmRwNUppS1hPMGYzUQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKc0t6bHA0Tlo0LUNXVThya2plNGhZOS01LUU0aE1McXhVc2xOYTVEd2YyOFRxcXp5WEItLWsxLVZ2ZE9SSjJ1enRRRzNENDhXdFdvaUJTS1dBYnY0cnhsY2l1T0dBUUgtWGZWUkxhNzZRUmRwNUppS1hPMGYzUQ?oc=5",
+  "source": "LBB - Little Black Book",
   "lang": "en"
  },
  {

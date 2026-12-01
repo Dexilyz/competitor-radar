@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T12:10:04.192Z",
+ "checkedAt": "2026-12-01T14:10:03.937Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -35,9 +35,9 @@
     "Our Attractions",
     "Let’s make your birthday party Funtastic!",
     "Great Savings At Funcity",
-    "Funday Tuesday",
     "Play Membership",
     "Double Deal",
+    "Funday Tuesday",
     "The Fun Journal",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
@@ -375,85 +375,6 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/en-ae/promotions/funday-tuesday": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "description": "Funcity",
-   "prices": {
-    "enjoy unlimited fun for ": {
-     "label": "Enjoy Unlimited Fun for !",
-     "prices": [
-      1
-     ]
-    },
-    "who says fun is only for the weekends make your tuesdays extra exciting with fun citys fun": {
-     "label": "Who says fun is only for the weekends? Make your Tuesdays extra exciting with Fun City’s Funday Tuesday! Enjoy…",
-     "prices": [
-      1
-     ]
-    },
-    " 30": {
-     "label": "+ 30",
-     "prices": [
-      120
-     ]
-    },
-    "for blue plays is back with the new credit model get 150 play credits for ": {
-     "label": "for Blue plays is back with the new Credit Model. Get 150 play credits for !",
-     "prices": [
-      1,
-      120
-     ]
-    },
-    " 75": {
-     "label": "+ 75",
-     "prices": [
-      175
-     ]
-    },
-    "for blue plays is back with the new credit model get 250 play credits for ": {
-     "label": "for Blue plays is back with the new Credit Model. Get 250 play credits for !",
-     "prices": [
-      1,
-      175
-     ]
-    },
-    " 150": {
-     "label": "+ 150",
-     "prices": [
-      300
-     ]
-    },
-    "for blue plays is back with the new credit model get 450 play credits for ": {
-     "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
-     "prices": [
-      1,
-      300
-     ]
-    }
-   },
-   "offers": {
-    "enjoy unlimited fun for aed 1": "Enjoy Unlimited Fun for AED 1!"
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Funday Tuesday",
-    "Explore Our Funday Tuesday Packages",
-    "120.00",
-    "AED 120 + 30",
-    "175.00",
-    "AED 175 + 75",
-    "300.00",
-    "AED 300 + 150",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
   "https://funcityarabia.com/en-ae/promotions/play-membership": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
@@ -483,6 +404,35 @@
     "Explore Our Play Membership Packages",
     "175.00",
     "Play Membership - Renewal",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/double-deal": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "a replacement fee of applies if your powercard is lost or damaged": {
+     "label": "A replacement fee of applies if your Powercard is lost or damaged.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Double Deal",
+    "Explore Our Double Deal Packages",
+    "360.00",
+    "Double Deal!",
+    "450.00",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -530,12 +480,22 @@
    "w": 612
   },
   {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fc_triple-deal-launch_web_banners_nov-2026_en_d3yny7_8R.jpg?tr=w-1200,fo-auto",
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto",
    "alt": "",
    "w": 1200
   },
   {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fc_triple-deal-launch_mob_banners_nov-2026_en_HIQuXaSVl.jpg?tr=w-600,fo-auto",
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_mob-banner_winter-special_dd_nov-2026_en_8ATmrOnc8.jpg?tr=w-600,fo-auto",
+   "alt": "mobile image",
+   "w": 600
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_new-web-banner_shukran_sept-2026_en_29kZhCHaP.jpg?tr=w-1200,fo-auto",
+   "alt": "",
+   "w": 1200
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_new-mob-banner_shukran_sept-2026_en_q3EzMUD25.jpg?tr=w-600,fo-auto",
    "alt": "mobile image",
    "w": 600
   },
@@ -572,16 +532,6 @@
   {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_big_rides_GiNZ5GixAy.jpg",
    "alt": "Big Rides",
-   "w": 1700
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
-   "alt": "Video Games",
-   "w": 1700
-  },
-  {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/birthday_party_web__1buQeS_r.jpg",
-   "alt": "",
    "w": 1700
   }
  ],

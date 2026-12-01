@@ -1,40 +1,40 @@
 {
- "checkedAt": "2026-12-01T12:10:04.192Z",
+ "checkedAt": "2026-12-01T14:10:03.937Z",
  "pages": {
   "https://gogovillage.ae/": {
    "ok": true,
    "url": "https://gogovillage.ae/",
-   "title": "Play. Learn. Celebrate. | Indoor Playground &amp; Soft Play Dubai",
+   "title": "Play. Learn. Celebrate. | Indoor Playground & Soft Play Dubai",
    "description": "Experience a fun and safe indoor playground in Dubai with soft play, kids activities, workshops, exciting birthday parties and kids events throughout the month",
    "prices": {},
    "offers": {},
    "headings": [
-    "Dubai's Best SOFT play and Indoor Playground!",
-    "EXPLORE OUR Exciting Kids Activities !",
-    "Toddlers Access",
-    "Villagers Access",
-    "Kids Birthday Party",
-    "Kids Workshop",
-    "Cafe",
-    "Kids' Birthday Packages",
-    "Upcoming Events!",
-    "Why Families Love us!",
-    "More Than an Indoor Playground",
-    "Gogo Fun Festival",
-    "Barsha Park &amp; Ripe Market",
-    "School Trips &amp; Tie-Ups",
-    "Summer Camps",
-    "Ice Skating Experiences",
-    "Lava Dance",
-    "Private Hall Hire",
-    "Moms Meetups(Soon)",
-    "What Parents Say About us",
-    "Plan Your Visit",
-    "The Gogo Journal",
-    "Frequently Asked Question (FAQs)",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
+    "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
+    "VILLAGERS ACCESS",
+    "KIDS BIRTHDAY PARTY",
+    "KIDS WORKSHOP",
+    "CAFE",
+    "TODDLERS ACCESS",
+    "KIDS' BIRTHDAY PACKAGES",
+    "UPCOMING EVENTS!",
+    "WHY FAMILIES LOVE US!",
+    "MORE THAN AN INDOOR PLAYGROUND",
+    "ICE SKATING EXPERIENCES",
+    "LAVA DANCE",
+    "PRIVATE HALL HIRE",
+    "MOMS MEETUPS(SOON)",
+    "GOGO FUN FESTIVAL",
+    "BARSHA PARK & RIPE MARKET",
+    "SCHOOL TRIPS & TIE-UPS",
+    "SUMMER CAMPS",
+    "WHAT PARENTS SAY ABOUT US",
+    "PLAN YOUR VISIT",
+    "THE GOGO JOURNAL",
+    "FREQUENTLY ASKED QUESTION (FAQS)",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/summer-camp": {
@@ -416,7 +416,56 @@
     "Toddler Halloween Party on 18 October",
     "Book Your Child’s Spot",
     "Related Posts",
-    "Leave a Reply",
+    "Leave a Reply Cancel reply",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/events": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/events",
+   "title": "Events -",
+   "description": "",
+   "prices": {
+    "join super mario game quest at gogo village on 22 august from 400 pm to 600 pm kids can en": {
+     "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
+     "prices": [
+      130
+     ]
+    },
+    "join backtoschool friendship carnival at gogo village on saturday 15th august from 400 pm ": {
+     "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
+     "prices": [
+      130
+     ]
+    },
+    "join puppy rescue adventure day at gogo village on saturday 8th august from 400 pm to 600 ": {
+     "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
+     "prices": [
+      130
+     ]
+    },
+    "join adventure day in madagascar at gogo village on 25 july from 400 pm to 600 pm kids can": {
+     "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Category: Events",
+    "Kids Halloween Party at Gogo Village",
+    "Toddlers Halloween Party 2026 at Gogo Village",
+    "Super Mario Game Quest at Gogo Village",
+    "Back-to-School Friendship Carnival at Gogo Village",
+    "Puppy Rescue Adventure Day at Gogo Village",
+    "Adventure Day in Madagascar at Gogo Village",
+    "Gogo Summer Camp Dubai",
+    "Eid Creative Play Pass at Gogo Village",
+    "Eid Al Adha 4 Hour Fun Pass at Gogo Village",
+    "Earth Day Activities for Kids in Dubai – Family Fun Day",
     "OUR ADDRESS",
     "NAVIGATION",
     "CONNECT WITH US"
@@ -553,23 +602,6 @@
     "NAVIGATION",
     "CONNECT WITH US"
    ]
-  },
-  "https://gogovillage.ae/category/kids-birthday-party": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/kids-birthday-party",
-   "title": "Kids Birthday Party -",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Category: Kids Birthday Party",
-    "Birthday Party Checklist for Parents: Plan the Perfect Celebration in Dubai",
-    "Indoor vs Outdoor Birthday Party in Dubai – What’s Better for Kids?",
-    "Unraveling the Secrets to Hosting a Standard Birthday Party for Kids: A Professional Guide",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
-   ]
   }
  },
  "social": {
@@ -583,6 +615,7 @@
  "allPaths": [
   "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
   "https://gogovillage.ae/blog",
+  "https://gogovillage.ae/category/events",
   "https://gogovillage.ae/category/kids-birthday-party",
   "https://gogovillage.ae/category/kids-halloween-party",
   "https://gogovillage.ae/contact-us",
@@ -606,7 +639,68 @@
  ],
  "owner": "",
  "home": "https://gogovillage.ae/",
- "images": [],
+ "images": [
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
+   "alt": "Mommy Wellness at Gogo Village",
+   "w": 2204
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/11/World-Childrens-Day-2000x647-1.webp",
+   "alt": "World-Childrens-Day-2000x647",
+   "w": 2000
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-30-at-12.56.42-PM.jpeg",
+   "alt": "WhatsApp Image 2026-03-30 at 12.56.42 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.53-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.53 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
+   "alt": "Villagers Access",
+   "w": 1278
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/birthday-cake-with-party-accessories-confetti-blue-background_11zon-1536x1024.webp",
+   "alt": "Kids Birthday Party",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
+   "alt": "Kids Workshop",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg",
+   "alt": "Cafe",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
+   "alt": "Toddlers Access",
+   "w": 1276
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg",
+   "alt": "Cars themed outdoor kids birthday party in Dubai with custom decorations and character-inspired setup.",
+   "w": 956
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
+   "alt": "truck-theme-kids-birthday-party-dubai-gogo-village",
+   "w": 1600
+  }
+ ],
  "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
  "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
  "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png"
