@@ -1,5 +1,352 @@
 [
  {
+  "id": "c0282fdbdfd2",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Activate added on Birthday Parties: Level-up your next birthday, Party planning alone? Not at Activate., We’re the cheat code for birthday party fun.",
+   "ru": "Activate добавил на «Birthday Parties»: Level-up your next birthday, Party planning alone? Not at Activate., We’re the cheat code for birthday party fun."
+  },
+  "url": "https://playactivate.com/birthday-parties",
+  "key": "https://playactivate.com/birthday-partiesLevel-up your next birthday,Party planning alone? Not at Activate.,We’re the cheat code for birthday party fun.,What do we need?,Date & Time,Estimated Guests,Contact Information",
+  "items": [
+   "Level-up your next birthday",
+   "Party planning alone? Not at Activate.",
+   "We’re the cheat code for birthday party fun.",
+   "What do we need?",
+   "Date & Time",
+   "Estimated Guests",
+   "Contact Information"
+  ]
+ },
+ {
+  "id": "326441888d74",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Trampoline Price & Offers: JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+   "ru": "Bounce добавил на «Trampoline Price & Offers»: JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!"
+  },
+  "url": "https://bounce.ae/offers-and-pricing",
+  "key": "https://bounce.ae/offers-and-pricingJUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+  "items": [
+   "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!"
+  ]
+ },
+ {
+  "id": "49a21a247641",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Bounce removed a price: Half Day: Full Day: (+1 more)",
+   "ru": "Bounce убрал цену: Half Day: Full Day: (ещё 1)"
+  },
+  "url": "https://bounce.ae/programs-activities/holiday-camp",
+  "key": "https://bounce.ae/programs-activities/holiday-camprmhalf day full day,half day full day ",
+  "items": [
+   {
+    "label": "Half Day: Full Day:",
+    "prices": [
+     210,
+     300
+    ]
+   },
+   {
+    "label": "Half Day: Full Day: .",
+    "prices": [
+     840,
+     1100
+    ]
+   }
+  ],
+  "where": "Holiday Camp in Dubai, Abu Dhabi & Sharjah"
+ },
+ {
+  "id": "c8e4ba7a52a8",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Bounce removed a price: Half Day: Full Day:",
+   "ru": "Bounce убрал цену: Half Day: Full Day:"
+  },
+  "url": "https://bounce.ae/minibounce/holiday-camp",
+  "key": "https://bounce.ae/minibounce/holiday-camprmhalf day full day",
+  "items": [
+   {
+    "label": "Half Day: Full Day:",
+    "prices": [
+     190,
+     270
+    ]
+   }
+  ],
+  "where": "miniBOUNCE Holiday Camp for Little Jumpers!"
+ },
+ {
+  "id": "9c02b86ffca4",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Go Kart AED 49 (+1 more)",
+   "ru": "Black Bunny: новая цена — Go Kart 49 AED (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinego kart,pool table",
+  "items": [
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ]
+   },
+   {
+    "label": "Pool Table",
+    "prices": [
+     49
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "adf3ad8ee830",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Soft Play (+1 more)",
+   "ru": "Black Bunny убрал цену: Soft Play (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermsoft play,bowling",
+  "items": [
+   {
+    "label": "Soft Play",
+    "prices": [
+     85,
+     160
+    ]
+   },
+   {
+    "label": "Bowling",
+    "prices": [
+     65
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "463bbed09174",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Go Kart, Pool Table",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Go Kart, Pool Table"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineGo Kart,Pool Table",
+  "items": [
+   "Go Kart",
+   "Pool Table"
+  ]
+ },
+ {
+  "id": "701b6592730b",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Boo Boo Laand cut ticket prices: Child Ticket (3-15years) AED 249 → 199 and 1 more",
+   "ru": "Boo Boo Laand снизил цены на билеты: Child Ticket (3-15years) 249 → 199 AED и ещё 1"
+  },
+  "url": "https://booboolaand.com/buy-tickets",
+  "key": "https://booboolaand.com/buy-tickets[{\"label\":\"Child Ticket (3-15years)\",\"from\":249,\"to\":199},{\"label\":\"Toddler Ticket (1-2years)\",\"from\":189,\"to\":139}]",
+  "changes": [
+   {
+    "label": "Child Ticket (3-15years)",
+    "from": 249,
+    "to": 199
+   },
+   {
+    "label": "Toddler Ticket (1-2years)",
+    "from": 189,
+    "to": 139
+   }
+  ],
+  "where": "Buy Tickets"
+ },
+ {
+  "id": "7501e1071be3",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Boo Boo Laand added on Buy Tickets: UAE National Day Celebrations",
+   "ru": "Boo Boo Laand добавил на «Buy Tickets»: UAE National Day Celebrations"
+  },
+  "url": "https://booboolaand.com/buy-tickets",
+  "key": "https://booboolaand.com/buy-ticketsUAE National Day Celebrations",
+  "items": [
+   "UAE National Day Celebrations"
+  ]
+ },
+ {
+  "id": "9615709569fb",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Boo Boo Laand put up a new banner",
+   "ru": "Boo Boo Laand повесил новый баннер"
+  },
+  "url": "https://www.booboolaand.com/",
+  "key": "imghttps://www.booboolaand.com/wp-content/uploads/2025/12/Gemini_Generated_Image_971uiz971uiz971u-clean.webp",
+  "image": "https://www.booboolaand.com/wp-content/uploads/2025/12/Gemini_Generated_Image_971uiz971uiz971u-clean.webp"
+ },
+ {
+  "id": "987074309643",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Loco Bear removed a price: You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag…",
+   "ru": "Loco Bear убрал цену: You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag…"
+  },
+  "url": "https://locobear.ae/winter-camp-dubai",
+  "key": "https://locobear.ae/winter-camp-dubairmyou can book a single day a full week or multiple weeks singleday bookings start from  whi",
+  "items": [
+   {
+    "label": "You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag…",
+    "prices": [
+     199
+    ]
+   }
+  ],
+  "where": "Kids winter camp in dubai"
+ },
+ {
+  "id": "f487f9ed3aa2",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Loco Bear added on Kids winter camp in dubai: Book your Child’s spot today!, Slime & Crafts, HALF – DAY",
+   "ru": "Loco Bear добавил на «Kids winter camp in dubai»: Book your Child’s spot today!, Slime & Crafts, HALF – DAY"
+  },
+  "url": "https://locobear.ae/winter-camp-dubai",
+  "key": "https://locobear.ae/winter-camp-dubaiBook your Child’s spot today!,Slime & Crafts,HALF – DAY,FULL – DAY,1 WEEK – HALF DAY,1 WEEK – FULL DAY,WINTER CAMP DATES, TIMINGS & AGES,Book Your Kid’s Winter Camp Today",
+  "items": [
+   "Book your Child’s spot today!",
+   "Slime & Crafts",
+   "HALF – DAY",
+   "FULL – DAY",
+   "1 WEEK – HALF DAY",
+   "1 WEEK – FULL DAY",
+   "WINTER CAMP DATES, TIMINGS & AGES",
+   "Book Your Kid’s Winter Camp Today"
+  ]
+ },
+ {
+  "id": "318f50b706d0",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Adventure HQ: EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
+   "ru": "Adventure HQ добавил на «Adventure HQ»: EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
+  "items": [
+   "EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh"
+  ]
+ },
+ {
+  "id": "3a9489458cac",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Adventure HQ cut ticket prices: Current price AED 399 → 319.20",
+   "ru": "Adventure HQ снизил цены на билеты: Current price 399 → 319.20 AED"
+  },
+  "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
+  "key": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents[{\"label\":\"Current price\",\"from\":399,\"to\":319.2}]",
+  "changes": [
+   {
+    "label": "Current price",
+    "from": 399,
+    "to": 319.2
+   }
+  ],
+  "where": "Shop Family Tents in Dubai &amp; UAE"
+ },
+ {
+  "id": "8304f1e4a9ee",
+  "ts": "2026-12-01T15:20:30.052Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: 🎂✨ Happy Birthday, Aarya! 🥳💖\n\nThank you for choosing Kids Zone to celebrate your special day! We hop",
+   "ru": "Kids Zone повесил новый баннер: 🎂✨ Happy Birthday, Aarya! 🥳💖\n\nThank you for choosing Kids Zone to celebrate your special day! We hop"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936661981_2610726596060158_2954067922273914193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=th1_6gHaBm0Q7kNvwFaOmZX&_nc_oc=Adr0Efp3fCHBBHHA91Sxu5i30mr1lwAEEY2LcydOHcA9LD0V4RsyMkY7_RM7BAWYNuI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKHlm-4gsUezPZTIHGN9MQXZl4t9_ERgUidHuEKTuZHZ-XzlFXRX8uyEIEDijEP4oP3PdVg9GSO5A&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWSodeF0ZuU1s_3BhmHJB8mzLVTvYepBSYsa0fVEOyKoQ&oe=6B14AD02,https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932340507_18654991462060780_2348299744717519157_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eJKhFCKATJIQ7kNvwFw-gmn&_nc_oc=AdqMtZBM1WAT51gQE1VxuZowQhJDOp_WSEfDnLXsClZ9FbbkjFw8pnn44RDCbIoiYgM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKlodZOo8JrbLm2YAtV_B2tBunkvczyjN7a6IWiSJDQRSqFzrQV9SMmvhp5whGOXxozWsu-SoltsQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU8Cx2NJczcNvE2uNGDPPXIu5bSAlZhJQR247G33D1oKg&oe=6B1499DE",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936661981_2610726596060158_2954067922273914193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=th1_6gHaBm0Q7kNvwFaOmZX&_nc_oc=Adr0Efp3fCHBBHHA91Sxu5i30mr1lwAEEY2LcydOHcA9LD0V4RsyMkY7_RM7BAWYNuI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKHlm-4gsUezPZTIHGN9MQXZl4t9_ERgUidHuEKTuZHZ-XzlFXRX8uyEIEDijEP4oP3PdVg9GSO5A&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWSodeF0ZuU1s_3BhmHJB8mzLVTvYepBSYsa0fVEOyKoQ&oe=6B14AD02"
+ },
+ {
   "id": "cb186b30645f",
   "ts": "2026-12-01T14:10:03.937Z",
   "competitor": "funcity",

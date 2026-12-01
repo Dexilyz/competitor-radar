@@ -1,6 +1,6 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -19,11 +19,11 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://www.magicplanetmena.com",
-  "reachable": true,
-  "pagesWatched": 2,
-  "news": 0,
+  "reachable": false,
+  "pagesWatched": 0,
+  "news": 10,
   "owner": null,
   "social": {},
   "pages": [
@@ -49,11 +49,11 @@
   "shotAt": null
  },
  "kidzania": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 4,
-  "news": 10,
+  "news": 21,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidzaniaAE",
@@ -188,14 +188,14 @@
   "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
   "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
   "shot": "shots/kidzania.jpg",
-  "shotAt": "2026-12-01T08:06:15.065Z"
+  "shotAt": "2026-12-01T15:20:10.817Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 13,
-  "news": 0,
+  "news": 10,
   "owner": "Landmark Leisure LLC",
   "social": {
    "facebook": "https://www.facebook.com/funcitycomeplay",
@@ -259,12 +259,12 @@
     "ok": true
    },
    {
-    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
     "title": "Fun City: The Ultimate Game Zone for Kids",
     "ok": true
    },
    {
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
+    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
     "title": "Fun City: The Ultimate Game Zone for Kids",
     "ok": true
    }
@@ -415,6 +415,73 @@
     "page": "Fun City: The Ultimate Game Zone for Kids"
    },
    {
+    "label": "Enjoy Unlimited Fun for !",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "Who says fun is only for the weekends? Make your Tuesdays extra exciting with Fun City’s Funday Tuesday! Enjoy…",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 30",
+    "prices": [
+     120
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 150 play credits for !",
+    "prices": [
+     1,
+     120
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 75",
+    "prices": [
+     175
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 250 play credits for !",
+    "prices": [
+     1,
+     175
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 150",
+    "prices": [
+     300
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
+    "prices": [
+     1,
+     300
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
     "label": "Get your Fun City Play Area Membership for just /month and enjoy unlimited access to our huge indoor soft play…",
     "prices": [
      175
@@ -429,19 +496,12 @@
     ],
     "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
     "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "A replacement fee of applies if your Powercard is lost or damaged.",
-    "prices": [
-     5
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
    }
   ],
   "offers": [
    "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone).",
    "Cafe Works 20% off on total bill",
+   "Enjoy Unlimited Fun for AED 1!",
    "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun."
   ],
   "headings": [
@@ -456,9 +516,9 @@
    "Our Attractions",
    "Let’s make your birthday party Funtastic!",
    "Great Savings At Funcity",
+   "Funday Tuesday",
    "Play Membership",
    "Double Deal",
-   "Funday Tuesday",
    "The Fun Journal",
    "Download Our App Now",
    "Receive the latest news from the Fun City",
@@ -532,10 +592,10 @@
   "logo": "https://funcityarabia.com/images/fc-logo.svg",
   "icon": "https://funcityarabia.com/apple-touch-icon.png",
   "shot": "shots/funcity.jpg",
-  "shotAt": "2026-12-01T08:06:17.016Z"
+  "shotAt": "2026-12-01T15:20:10.815Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -554,7 +614,7 @@
   "shotAt": null
  },
  "bounce": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -724,33 +784,6 @@
     "page": "Birthday Party Packages"
    },
    {
-    "label": "Half Day: Full Day:",
-    "prices": [
-     210,
-     300
-    ],
-    "url": "https://bounce.ae/programs-activities/holiday-camp",
-    "page": "Holiday Camp in Dubai, Abu Dhabi & Sharjah"
-   },
-   {
-    "label": "Half Day: Full Day: .",
-    "prices": [
-     840,
-     1100
-    ],
-    "url": "https://bounce.ae/programs-activities/holiday-camp",
-    "page": "Holiday Camp in Dubai, Abu Dhabi & Sharjah"
-   },
-   {
-    "label": "Half Day: Full Day:",
-    "prices": [
-     190,
-     270
-    ],
-    "url": "https://bounce.ae/minibounce/holiday-camp",
-    "page": "miniBOUNCE Holiday Camp for Little Jumpers!"
-   },
-   {
     "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
     "prices": [
      150
@@ -773,14 +806,12 @@
    "20% OFF F&B for Parents"
   ],
   "headings": [
-   "BOUNCE, THE OG TRAMPOLINE PARK",
-   "JUMP ON THESE OFFERS!",
+   "JUMPONTHESEOFFERS!",
    "2 HOURS + ICEE 🥤",
    "DOUBLE DEAL 🇦🇪",
    "HOLIDAY SPECIAL",
    "MULTI VISIT PASS",
    "BIG ENERGY... AND NON STOP MOVES!",
-   "EPIC PARTIES, FREESTYLE VIBES",
    "Jump In. Level Up. Repeat.",
    "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
    "HOLIDAY CAMP.... GOOD TIMES!",
@@ -800,19 +831,21 @@
    "ALJADA, SHARJAH",
    "GET READY FOR MORE | BOUNCE ACTION!",
    "OFFERS AND PRICING",
-   "BOUNCE TICKET PRICES",
    "1 HOUR PASS",
    "1 HOUR PASS - MINIBOUNCE ZONE",
    "MINIBOUNCE ZONE MULTI VISIT PASS",
-   "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+   "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
    "1 HOUR + POPCORN 🍿",
    "2 HOURS COMBO 🇦🇪",
    "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
-   "PARTIES AND EVENTS WITH MORE VIBES",
-   "UNFORGETTABLE BIRTHDAY PARTIES",
-   "EPIC PARTIES MADE MINI",
-   "TEAM BUILDINGS THAT BRING IT"
+   "WHY BOUNCE IS THE PERFECT EVENT VENUE",
+   "BRING ON THE ENERGY",
+   "WE HOST IT ALL",
+   "NO BORING BITS",
+   "LET'S PLAN YOUR NEXT EVENT!",
+   "BIRTHDAY PARTY PACKAGES AT BOUNCE",
+   "WHY CELEBRATE AT BOUNCE?"
   ],
   "images": [
    {
@@ -850,10 +883,10 @@
   "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
   "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
   "shot": "shots/bounce.jpg",
-  "shotAt": "2026-12-01T08:06:20.801Z"
+  "shotAt": "2026-12-01T15:20:10.815Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://olioli.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -1152,13 +1185,13 @@
   "logo": "https://olioli.ae/wp-content/uploads/2023/08/footer-logo.png",
   "icon": "https://olioli.ae/wp-content/uploads/2023/09/cropped-cropped-star-ylw-180x180.png",
   "shot": "shots/olioli.jpg",
-  "shotAt": "2026-12-01T08:06:20.014Z"
+  "shotAt": "2026-12-01T15:20:10.818Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://adventureisland.ae",
-  "reachable": true,
-  "pagesWatched": 5,
+  "reachable": false,
+  "pagesWatched": 0,
   "news": 9,
   "owner": null,
   "social": {
@@ -1512,17 +1545,17 @@
   "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
   "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
   "shot": "shots/adventureisland.jpg",
-  "shotAt": "2026-12-01T08:08:01.478Z"
+  "shotAt": "2026-12-01T15:20:10.813Z"
  },
  "activate": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://playactivate.com",
   "reachable": true,
   "pagesWatched": 3,
-  "news": 19,
+  "news": 9,
   "owner": "Activate Games",
   "social": {
-   "youtube": "https://www.youtube.com/s/player/7c6eea4a/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/e7620c75/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://instagram.com/activategames",
    "tiktok": "https://tiktok.com/@activategames",
    "facebook": "https://facebook.com/activategames"
@@ -1540,7 +1573,7 @@
    },
    {
     "url": "https://playactivate.com/birthday-parties",
-    "title": "Access denied | playactivate.com used Cloudflare to restrict access | playactivate.com | Cloudflare",
+    "title": "Birthday Parties | Activate Games",
     "ok": true
    }
   ],
@@ -1557,9 +1590,13 @@
    "It's game over for traditional workshops and retreats",
    "Event planning without the extra work",
    "Say goodbye to trust falls",
-   "Error 1015",
-   "You are being rate limited",
-   "What happened?"
+   "Level-up your next birthday",
+   "Party planning alone? Not at Activate.",
+   "We’re the cheat code for birthday party fun.",
+   "What do we need?",
+   "Date & Time",
+   "Estimated Guests",
+   "Contact Information"
   ],
   "images": [
    {
@@ -1607,10 +1644,10 @@
   "logo": null,
   "icon": "https://playactivate.com/favicon.ico",
   "shot": "shots/activate.jpg",
-  "shotAt": "2026-12-01T08:08:32.634Z"
+  "shotAt": "2026-12-01T15:20:10.813Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://missionplay.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -1638,10 +1675,10 @@
   "logo": "https://missionplay.com/assets/logo.webp",
   "icon": null,
   "shot": "shots/missionplay.jpg",
-  "shotAt": "2026-12-01T08:08:40.931Z"
+  "shotAt": "2026-12-01T15:20:10.818Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://gogovillage.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -2181,10 +2218,10 @@
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
   "shot": "shots/gogovillage.jpg",
-  "shotAt": "2026-12-01T08:07:44.922Z"
+  "shotAt": "2026-12-01T15:20:10.816Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://www.blackbunny.ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -2253,6 +2290,14 @@
     "page": "Trampoline Park"
    },
    {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
     "label": "Wall Climbing",
     "prices": [
      59
@@ -2279,18 +2324,9 @@
     "page": "Trampoline Park"
    },
    {
-    "label": "Soft Play",
+    "label": "Pool Table",
     "prices": [
-     85,
-     160
-    ],
-    "url": "https://www.blackbunny.ae/product/trampoline",
-    "page": "Trampoline Park"
-   },
-   {
-    "label": "Bowling",
-    "prices": [
-     65
+     49
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
@@ -2312,10 +2348,10 @@
    "How long can I jump?",
    "Can adults join kids on trampolines?",
    "Related products",
+   "Go Kart",
    "Wall Climbing",
    "Recharge",
-   "Soft Play",
-   "Bowling",
+   "Pool Table",
    "Join the Best Family Entertainment Events in Dubai",
    "Stay tuned for upcoming events!",
    "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
@@ -2369,14 +2405,14 @@
   "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
   "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
   "shot": "shots/blackbunny.jpg",
-  "shotAt": "2026-12-01T08:08:48.640Z"
+  "shotAt": "2026-12-01T15:20:10.814Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 28,
+  "news": 29,
   "owner": null,
   "social": {},
   "pages": [],
@@ -2391,7 +2427,7 @@
   "shotAt": null
  },
  "sparkys": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2410,7 +2446,7 @@
   "shotAt": null
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2429,7 +2465,7 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -2454,23 +2490,23 @@
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
-    "title": "",
-    "ok": false
+    "title": "Buy Backpacks Online | Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
-    "title": "",
-    "ok": false
+    "title": "Buy Hydration Packs Online in UAE | Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
-    "title": "",
-    "ok": false
+    "title": "Buy Travel Backpacks in UAE | Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "title": "",
-    "ok": false
+    "title": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain | Adventure HQ UAE",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
@@ -2479,33 +2515,33 @@
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
-    "title": "",
-    "ok": false
+    "title": "Buy Mattresses and Hammocks Online at Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
-    "title": "",
-    "ok": false
+    "title": "Buy Camping Pillows Online at Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
-    "title": "",
-    "ok": false
+    "title": "Buy Hammocks Online at Adventure HQ",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "title": "",
-    "ok": false
+    "title": "Shop Insulated Coolers &amp; Cool Boxes for Camping | Adventure HQ UAE",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "title": "",
-    "ok": false
+    "title": "Buy Hard Coolers &amp; Ice Boxes | Adventure HQ UAE",
+    "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "title": "",
-    "ok": false
+    "title": "Cooler Accessories — Adventure HQ",
+    "ok": true
    }
   ],
   "prices": [
@@ -2614,6 +2650,222 @@
     "page": "adventurezone — Adventure HQ"
    },
    {
+    "label": "1.00",
+    "prices": [
+     1.79
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "2.80",
+    "prices": [
+     1.43
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "5.00",
+    "prices": [
+     1.83
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "8.00",
+    "prices": [
+     1.46
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "8.80",
+    "prices": [
+     1.48
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "9.00",
+    "prices": [
+     1.05
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     209
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     209
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "Adventure HQ is the UAE's largest outdoor superstore, with over 90,000 square feet of retail space and more th…",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
+    "page": "Buy Backpacks Online"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     289
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     231.2
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "Adventure HQ has been supplying outdoor gear across the UAE since 2011, with three stores and a catalogue that…",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "Adventure HQ sells a full range of hydration packs online with delivery across the UAE, plus three physical st…",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
+    "page": "Buy Hydration Packs Online in UAE"
+   },
+   {
+    "label": "5.00",
+    "prices": [
+     1.63
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
+    "page": "Buy Travel Backpacks in UAE"
+   },
+   {
+    "label": "8.00",
+    "prices": [
+     1.3
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
+    "page": "Buy Travel Backpacks in UAE"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
+    "page": "Buy Travel Backpacks in UAE"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
+    "page": "Buy Travel Backpacks in UAE"
+   },
+   {
+    "label": "9.00",
+    "prices": [
+     1.04
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
+    "label": "9.20",
+    "prices": [
+     1.19
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     314.7
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     3
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
+    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+   },
+   {
     "label": "Free shipping on all orders over",
     "prices": [
      150
@@ -2632,7 +2884,7 @@
    {
     "label": "Current price",
     "prices": [
-     399
+     319.2
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
     "page": "Shop Family Tents in Dubai &amp; UAE"
@@ -2644,6 +2896,255 @@
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
     "page": "Shop Family Tents in Dubai &amp; UAE"
+   },
+   {
+    "label": "9.00",
+    "prices": [
+     1.04
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "9.20",
+    "prices": [
+     1.19
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     49
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     47.2
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+    "page": "Buy Mattresses and Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "page": "Buy Camping Pillows Online at Adventure HQ"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     185
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "page": "Buy Camping Pillows Online at Adventure HQ"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     148
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "page": "Buy Camping Pillows Online at Adventure HQ"
+   },
+   {
+    "label": "Price:",
+    "prices": [
+     28
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "page": "Buy Camping Pillows Online at Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
+    "page": "Buy Camping Pillows Online at Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+    "page": "Buy Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     70
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+    "page": "Buy Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     70
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+    "page": "Buy Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Price:",
+    "prices": [
+     495
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+    "page": "Buy Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
+    "page": "Buy Hammocks Online at Adventure HQ"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     30
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     24
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Price: 0.00",
+    "prices": [
+     3
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Price: -",
+    "prices": [
+     75,
+     105
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Price: 7.00",
+    "prices": [
+     1.85
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
+    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
+    "page": "Buy Hard Coolers &amp; Ice Boxes"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     346
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
+    "page": "Buy Hard Coolers &amp; Ice Boxes"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     276.8
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
+    "page": "Buy Hard Coolers &amp; Ice Boxes"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
+    "page": "Buy Hard Coolers &amp; Ice Boxes"
+   },
+   {
+    "label": "Free shipping on all orders over",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
+    "page": "Cooler Accessories — Adventure HQ"
+   },
+   {
+    "label": "Original price",
+    "prices": [
+     30
+    ],
+    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
+    "page": "Cooler Accessories — Adventure HQ"
+   },
+   {
+    "label": "Current price",
+    "prices": [
+     24
+    ],
+    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
+    "page": "Cooler Accessories — Adventure HQ"
+   },
+   {
+    "label": "When you spend +",
+    "prices": [
+     150
+    ],
+    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
+    "page": "Cooler Accessories — Adventure HQ"
    }
   ],
   "offers": [
@@ -2699,7 +3200,7 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://airmaniax.com",
   "reachable": true,
   "pagesWatched": 13,
@@ -2798,11 +3299,6 @@
   "offers": [
    "HOW DOES THE ANNUAL PASS WORK?",
    "Special Offers",
-   "How does the annual pass work?",
-   "The Annual Pass cannot be exchanged or utilised by any person other than the individual that purchased the pass.",
-   "The annual pass will expire 365 days after purchase.",
-   "4 pairs of socks will be given per month while your annual pass is active.",
-   "Any annual pass purchased is to be used solely at the location the pass was purchased at unless stated otherwise.",
    "Air Maniax Annual Pass",
    "PLUS 20% OFF Premium Activity or get 6 months for only AED1799",
    "Select your park below to WhatsApp us and order your Annual Pass today!",
@@ -2838,17 +3334,13 @@
    "Holiday Camps",
    "JUMP into the world of Holiday Fun!",
    "School Holidays Monday to Friday | 8:30am – 2pm! 10% SIBLING DISCOUNT!",
-   "Awesome camps!",
+   "AWESOME CAMPS!",
    "CLICK HERE TO BOOK",
    "BOOK EARLY",
    "SAVE 10% WHEN YOU BOOK EARLY",
-   "General Inquiries",
-   "How does the annual pass work?",
-   "Contact Us",
-   "Get in touch",
-   "Visit us",
    "Special Offers",
-   "Unforgettable Birthdays"
+   "Unforgettable Birthdays",
+   "BIRTHDAY PARTY TERMS AND CONDITIONS"
   ],
   "images": [
    {
@@ -2871,10 +3363,10 @@
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
   "shot": "shots/airmaniax.jpg",
-  "shotAt": "2026-12-01T08:06:42.132Z"
+  "shotAt": "2026-12-01T15:20:10.813Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://fabyland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -2893,7 +3385,7 @@
   "shotAt": null
  },
  "zamania": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://zamania.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -3059,10 +3551,10 @@
   "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
   "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
   "shot": "shots/zamania.jpg",
-  "shotAt": "2026-12-01T08:11:43.000Z"
+  "shotAt": "2026-12-01T15:20:10.821Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://leoloona.ae",
   "reachable": true,
   "pagesWatched": 10,
@@ -3344,10 +3836,10 @@
   "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
   "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
   "shot": "shots/leoloona.jpg",
-  "shotAt": "2026-12-01T08:11:36.353Z"
+  "shotAt": "2026-12-01T15:20:10.817Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3366,7 +3858,7 @@
   "shotAt": null
  },
  "zeal": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3385,7 +3877,7 @@
   "shotAt": null
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3404,7 +3896,7 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://wahooo.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -3433,10 +3925,10 @@
   "logo": null,
   "icon": "data:,",
   "shot": "shots/wahooo.jpg",
-  "shotAt": "2026-12-01T08:09:25.944Z"
+  "shotAt": "2026-12-01T15:20:10.820Z"
  },
  "funscape": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3455,7 +3947,7 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3474,7 +3966,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3493,7 +3985,7 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3512,7 +4004,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -3534,10 +4026,10 @@
   "logo": null,
   "icon": null,
   "shot": "shots/yabeela.jpg",
-  "shotAt": "2026-12-01T08:09:36.837Z"
+  "shotAt": "2026-12-01T15:20:10.820Z"
  },
  "funworks": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
   "pagesWatched": 12,
@@ -3775,10 +4267,10 @@
   "logo": "https://funworks.ae/img/base/logo-fw-en.png",
   "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png",
   "shot": "shots/funworks.jpg",
-  "shotAt": "2026-12-01T08:09:17.870Z"
+  "shotAt": "2026-12-01T15:20:10.815Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 10,
@@ -3918,7 +4410,7 @@
    {
     "label": "Child Ticket (3-15years)",
     "prices": [
-     249
+     199
     ],
     "url": "https://booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
@@ -3926,7 +4418,7 @@
    {
     "label": "Toddler Ticket (1-2years)",
     "prices": [
-     189
+     139
     ],
     "url": "https://booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
@@ -4015,8 +4507,6 @@
    "Birthdays at Boo Boo Laand",
    "Your Perfect Party Starts Here",
    "Celebrate with Favorite Characters",
-   "Live Shows to make memories",
-   "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
    "Frequently asked questions",
    "Because One Visit Is Never Enough !",
    "Simple Steps to More Fun",
@@ -4024,32 +4514,39 @@
    "Purchase Online",
    "Book Your Time Slot",
    "Play & Repeat!",
-   "Multi-Visit Passes",
    "5 Visits",
    "10 Visits",
    "20 Visits",
-   "Why Families Love the MVP",
-   "Frequently Asked Questions",
    "Multi-Visit Pass Terms",
    "1. Pass Entitlements",
    "2. Usage",
-   "3. Venue Access"
+   "3. Venue Access",
+   "4. Exclusions",
+   "5. Additional Terms",
+   "Ready for More Magic?",
+   "Book Your Adventure Today!",
+   "Book Your Tickets Today!"
   ],
   "images": [
    {
     "src": "https://www.booboolaand.com/wp-content/uploads/2024/07/shape-bg-2-1357x1536.png",
     "alt": "",
     "w": 1280
+   },
+   {
+    "src": "https://www.booboolaand.com/wp-content/uploads/2025/12/Gemini_Generated_Image_971uiz971uiz971u-clean.webp",
+    "alt": "",
+    "w": 800
    }
   ],
   "ogImage": "https://www.booboolaand.com/wp-content/uploads/2026/01/kids-play-area.jpeg",
   "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
   "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png",
   "shot": "shots/booboolaand.jpg",
-  "shotAt": "2026-12-01T08:09:24.442Z"
+  "shotAt": "2026-12-01T15:20:10.814Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://locobear.ae",
   "reachable": true,
   "pagesWatched": 8,
@@ -4169,14 +4666,6 @@
     ],
     "url": "https://locobear.ae/winter-camp-dubai",
     "page": "Kids winter camp in dubai"
-   },
-   {
-    "label": "You can book a single day, a full week or multiple weeks. Single-day bookings start from , while weekly packag…",
-    "prices": [
-     199
-    ],
-    "url": "https://locobear.ae/winter-camp-dubai",
-    "page": "Kids winter camp in dubai"
    }
   ],
   "offers": [
@@ -4274,10 +4763,10 @@
   "logo": "https://locobear.ae/wp-content/uploads/2026/01/logo-bw-600x173.png",
   "icon": "https://locobear.ae/wp-content/uploads/2026/06/Favicon_64.png",
   "shot": "shots/locobear.jpg",
-  "shotAt": "2026-12-01T08:09:49.464Z"
+  "shotAt": "2026-12-01T15:20:10.818Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -4477,14 +4966,14 @@
   "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
   "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
   "shot": "shots/abracadabra.jpg",
-  "shotAt": "2026-12-01T08:10:40.265Z"
+  "shotAt": "2026-12-01T15:20:10.812Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 10,
+  "news": 0,
   "owner": null,
   "social": {},
   "pages": [],
@@ -4499,7 +4988,7 @@
   "shotAt": null
  },
  "madcap": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4518,7 +5007,7 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -4526,7 +5015,7 @@
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
-   "youtube": "https://www.youtube.com/s/player/dd41e5de/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://www.instagram.com/kidshquae"
   },
   "pages": [
@@ -4925,10 +5414,10 @@
   "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
   "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
   "shot": "shots/kidshq.jpg",
-  "shotAt": "2026-12-01T08:10:36.545Z"
+  "shotAt": "2026-12-01T15:20:10.816Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4947,11 +5436,11 @@
   "shotAt": null
  },
  "theblast": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
-  "news": 18,
+  "news": 54,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/theblast.bh",
@@ -4982,10 +5471,10 @@
   "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
   "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
   "shot": "shots/theblast.jpg",
-  "shotAt": "2026-12-01T08:11:24.058Z"
+  "shotAt": "2026-12-01T15:20:10.819Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5004,7 +5493,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5023,11 +5512,11 @@
   "shotAt": null
  },
  "kidszone": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
   "pagesWatched": 13,
-  "news": 10,
+  "news": 25,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidszonedubai",
@@ -5645,34 +6134,44 @@
     "w": 800
    },
    {
-    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQIZRowcNkHfiQsz2uTXQAJFKkivlFwL6LWI8m6Wp_1IO9YkQAOKVsVUiFFdMr_qBSU1nLG2YGHkMQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUAcofO4j9mEeAw5snvw1TQKGccQdZRj4eXlYbOAF_0og&oe=6B14A741",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQL_rmK31rvWUEJeNRrXAkHQkD6C_om5GikrfvXFD0VSS0lrYmwn4ygCFDwxokqJVVQJh-X83Byhjg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUfeR1OUpiQCL7cjGpmzavhcA9jaSq_042NjUVxvjDhow&oe=6B14A741",
     "alt": "6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event",
     "w": 1080
    },
    {
-    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQKuzu3nTikAW33RsfCM9E5LY5qZ6OvbLLUc8et1QncYS_nHXPDE19gBHzXSk9cr6yNDaGFIatKi-A&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU7e7kJ2zQjbHfWszo9mVvNqcXdfxNlkrvrTlnAXVo90A&oe=6B14C008",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQLtmxrGKU9JJrXI619D9SeDsNqSysR7zVoafbxVwhc5HnqJv05quYIEPpI9j_y3a-CJNmV8rM-NCw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVHrKTFESMeYgvDvMNAmKkL8Tl8URRoOrRfA5bI8IzlLw&oe=6B14C008",
     "alt": "Start the new year with a playgroup morning full of smiles.\nCircle time, creative play and proud lit",
     "w": 1080
    },
    {
-    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/938484743_1177774371608478_8128864091436298393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6xnf364X3ZYQ7kNvwHqAJCs&_nc_oc=AdqfUiFjrJrE0h5s8WEBaaMKceZ4diw7Q_s6BVMgHPqqqSKx10XYjwJOJlDqy6pD-hQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQJk0c6C1Eknp4eowkAjCFtOjudvysdJa4Gk_4sT65vUMvN_nAofk5JVUCS5movPyDw-eI9ayByhSw&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWt3gLGiItwax_9wcJU7a-woqbhtoSnwErssaUqLBBTeA&oe=6B149B08",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/938484743_1177774371608478_8128864091436298393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6xnf364X3ZYQ7kNvwHqAJCs&_nc_oc=AdqfUiFjrJrE0h5s8WEBaaMKceZ4diw7Q_s6BVMgHPqqqSKx10XYjwJOJlDqy6pD-hQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQITXSt8HW39cRPHPFl8Y-s5A8IjI3EaTpkLu7qCy11tmMQDwJ0rWqncis-3S1xGa_JJz6wyUb9OTA&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQW8npbd7YNJ-3v_oY2mw3w2iiGeq3nu6vnPSwc_ez6b2Q&oe=6B149B08",
     "alt": "Long weekend plans at Dubai Mall? 🛍️\nDrop the kids at Kids Zone and shop, eat or watch a movie while",
     "w": 640
    },
    {
-    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=xQKz5RZYFcyBXEggoNFbGw&_nc_tpa=Q5bMBQJyYwb8Wq5FjBlwkM6SsA6LIovIlL8bXfEtiqTSFx7RX751XmfF_h5QROWrntr_ZR2YBfelkht__A&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQXLipdHwabrvJ_cfl7wrnZNDz3NuC7umJh1i9payw_xqg&oe=6B14A1B1",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936661981_2610726596060158_2954067922273914193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=th1_6gHaBm0Q7kNvwFaOmZX&_nc_oc=Adr0Efp3fCHBBHHA91Sxu5i30mr1lwAEEY2LcydOHcA9LD0V4RsyMkY7_RM7BAWYNuI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKHlm-4gsUezPZTIHGN9MQXZl4t9_ERgUidHuEKTuZHZ-XzlFXRX8uyEIEDijEP4oP3PdVg9GSO5A&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWSodeF0ZuU1s_3BhmHJB8mzLVTvYepBSYsa0fVEOyKoQ&oe=6B14AD02",
+    "alt": "🎂✨ Happy Birthday, Aarya! 🥳💖\n\nThank you for choosing Kids Zone to celebrate your special day! We hop",
+    "w": 640
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKesCy3mAJl0iVovuXZkYaLKcGLACzYSj_cbkDF1PfNrjg5H2Uzrwx08B0vZuQqpCfVKF0o8--2hg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQWb-ArqvNeazldb4BnNGnZOSDMNMkYoAQzKh5VvXNhrnw&oe=6B14A1B1",
     "alt": "Under the sea birthday 🧜‍♀️🐚\nShells, bubbles and a mermaid tail backdrop, all set up and ready when",
     "w": 640
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932340507_18654991462060780_2348299744717519157_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eJKhFCKATJIQ7kNvwFw-gmn&_nc_oc=AdqMtZBM1WAT51gQE1VxuZowQhJDOp_WSEfDnLXsClZ9FbbkjFw8pnn44RDCbIoiYgM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=hy-GwfzyUcN7EYefVE9dMQ&_nc_tpa=Q5bMBQKlodZOo8JrbLm2YAtV_B2tBunkvczyjN7a6IWiSJDQRSqFzrQV9SMmvhp5whGOXxozWsu-SoltsQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQU8Cx2NJczcNvE2uNGDPPXIu5bSAlZhJQR247G33D1oKg&oe=6B1499DE",
+    "alt": "Santa joined our Christmas party and the smiles said it all. 🎅\nTwinkly set-up, happy little guests a",
+    "w": 1080
    }
   ],
   "ogImage": "https://www.kidszone.ae/img/hero-1.jpg",
   "logo": "https://www.kidszone.ae/img/logo.webp",
   "icon": "https://www.kidszone.ae/favicon.png?v=2",
   "shot": "shots/kidszone.jpg",
-  "shotAt": "2026-12-01T08:10:11.352Z"
+  "shotAt": "2026-12-01T15:20:10.817Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 7,
@@ -5931,14 +6430,14 @@
   "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
   "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
   "shot": "shots/thehood.jpg",
-  "shotAt": "2026-12-01T08:10:41.790Z"
+  "shotAt": "2026-12-01T15:20:10.820Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-01T14:10:03.937Z",
+  "checkedAt": "2026-12-01T15:20:30.052Z",
   "site": "https://popinandplay.com",
   "reachable": true,
   "pagesWatched": 7,
-  "news": 7,
+  "news": 9,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",
@@ -6156,6 +6655,6 @@
   "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
   "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
   "shot": "shots/popinandplay.jpg",
-  "shotAt": "2026-12-01T08:11:04.149Z"
+  "shotAt": "2026-12-01T15:20:10.819Z"
  }
 }

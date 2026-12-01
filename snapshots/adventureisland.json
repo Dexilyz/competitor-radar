@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T14:10:03.937Z",
+ "checkedAt": "2026-12-01T15:20:30.052Z",
  "pages": {
   "https://adventureisland.ae/": {
    "ok": true,
@@ -369,8 +369,6 @@
   "https://adventureisland.ae/summer-camp",
   "https://adventureisland.ae/terms-conditions"
  ],
- "owner": "",
- "home": "https://adventureisland.ae/",
  "images": [
   {
    "src": "https://adventureisland.ae/wp-content/uploads/2025/02/Screenshot-2024-12-16-at-12.25.21.webp",
@@ -415,5 +413,6 @@
  ],
  "ogImage": "https://adventureisland.ae/wp-content/uploads/2025/02/Adventure-Island.webp",
  "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
- "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png"
+ "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
+ "home": "https://adventureisland.ae/"
 }

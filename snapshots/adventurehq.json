@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T14:10:03.937Z",
+ "checkedAt": "2026-12-01T15:20:30.052Z",
  "pages": {
   "https://adventurehq.ae/": {
    "ok": true,
@@ -187,6 +187,7 @@
     "ECOFLOW River 2 Pro Portable Power Station 800W",
     "EcoFlow Alternator Charger Plus 1000W",
     "EcoFlow River 3 Plus 286Wh Portable Power Station | 600W Output | 10ms UPS | Solar Generator",
+    "EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
     "Find Your Perfect Ride",
     "BMC Teammachine SLR THREE 105, Black/White, Medium",
     "SCOTT Contrail 30",
@@ -202,8 +203,7 @@
     "Spinn Fun 8D 24\" MTB",
     "DAHON BIKE Boardwalk 16",
     "DAHON BIKE Boardwalk 20",
-    "Liv Alight 2 Disc",
-    "GIANT Talon 4/29 Mountain Bike"
+    "Liv Alight 2 Disc"
    ]
   },
   "https://adventurehq.ae/pages/adventurezone": {
@@ -244,28 +244,325 @@
    ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
-   "status": 429,
-   "error": null
+   "title": "Buy Backpacks Online | Adventure HQ",
+   "description": "Adventure HQ offers a wide selection of high-quality cycling backpacks. Browse our latest collection now and buy the best cycling backpacks online at Adventure HQ",
+   "prices": {
+    "100": {
+     "label": "1.00",
+     "prices": [
+      1.79
+     ]
+    },
+    "280": {
+     "label": "2.80",
+     "prices": [
+      1.43
+     ]
+    },
+    "500": {
+     "label": "5.00",
+     "prices": [
+      1.83
+     ]
+    },
+    "800": {
+     "label": "8.00",
+     "prices": [
+      1.46
+     ]
+    },
+    "880": {
+     "label": "8.80",
+     "prices": [
+      1.48
+     ]
+    },
+    "900": {
+     "label": "9.00",
+     "prices": [
+      1.05
+     ]
+    },
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      209
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      209
+     ]
+    },
+    "adventure hq is the uaes largest outdoor superstore with over 90000 square feet of retail ": {
+     "label": "Adventure HQ is the UAE's largest outdoor superstore, with over 90,000 square feet of retail space and more th…",
+     "prices": [
+      150
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Backpacks",
+    "Filters",
+    "Price",
+    "HIKERR - CGT Trekking poles aluminium",
+    "OSPREY Duro 6 (with Reservoir)",
+    "OSPREY Duro Dyna Belt W Flasks",
+    "DEUTER Futura 27",
+    "DEUTER Durascent 28 Sl Climbing Backpack",
+    "OSPREY Hydraulics 3L Reservoir",
+    "OSPREY Hydraulics Lt 2.5L Reservoir",
+    "OSPREY Women's Ariel Plus 60",
+    "OSPREY Aether Plus 70",
+    "OSPREY Aether Plus 60",
+    "OSPREY Katari 3 - Black",
+    "OSPREY Katari 7 - Black | Low-profile Design with AirScape Backpanel | 100D Nylon Mini Diamond Shadow",
+    "OSPREY Katari 3",
+    "OSPREY Sojourn 45L/22 - Flash Black",
+    "OZTRAIL Blue Tongue 2L Hydration Pack - Blue",
+    "OZTRAIL Hydration Reservoir 2L",
+    "Trespass 25L Backpack Alder, Black",
+    "Trespass 35L Backpack Rocka, Navy",
+    "Trespass 35L Backpack Rocka, Grey",
+    "Trespass 33 Litre Rucksack Trek 33, Electric Blue",
+    "Trespass DLX 75L Flint Rucksack Hiking Backpack with Hi Visibility Raincover Twinpeak, Flint",
+    "Trespass 33 Litre Rucksack Trek 33, Ash X",
+    "Shop Camping &amp; Outdoor Backpacks &amp; Bags in UAE",
+    "Discover Camping Backpacks, Duffel Bags &amp; Daypacks",
+    "Explore Outdoor Backpack Brands",
+    "Must-Have Backpack Accessories",
+    "Our Popular Backpack Picks",
+    "Why Outdoor Enthusiasts Choose Adventure HQ",
+    "FAQs",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
-   "status": 429,
-   "error": null
+   "title": "Buy Hydration Packs Online in UAE | Adventure HQ",
+   "description": "Explore hydration gear for every outdoor adventure. Shop packs, vests, bladders, tubes, and cleaning kits. Discover top brands, limited-time offers, fast UAE delivery, and flexible Tabby payment options.",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      289
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      231.2
+     ]
+    },
+    "adventure hq has been supplying outdoor gear across the uae since 2011 with three stores a": {
+     "label": "Adventure HQ has been supplying outdoor gear across the UAE since 2011, with three stores and a catalogue that…",
+     "prices": [
+      150
+     ]
+    },
+    "adventure hq sells a full range of hydration packs online with delivery across the uae plu": {
+     "label": "Adventure HQ sells a full range of hydration packs online with delivery across the UAE, plus three physical st…",
+     "prices": [
+      150
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Hydration Packs",
+    "Filters",
+    "Price",
+    "OSPREY Hydraulics 3L Reservoir",
+    "OSPREY Hydraulics Lt 2.5L Reservoir",
+    "OSPREY Duro 6 (with Reservoir)",
+    "OSPREY Duro Dyna Belt W Flasks",
+    "OZTRAIL Blue Tongue 2L Hydration Pack - Blue",
+    "OZTRAIL Hydration Reservoir 2L",
+    "Buy Camping &amp; Outdoor Hydration Packs in UAE",
+    "Key Features to Look for in a Hydration Pack",
+    "Best Hydration Packs for Different Outdoor Activities",
+    "Shop Hydration Packs from Top Outdoor Brands",
+    "Best-Selling Hydration Packs",
+    "Why Buy Hydration Packs from Adventure HQ UAE?",
+    "FAQs",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-travel-backpacks",
-   "status": 429,
-   "error": null
+   "title": "Buy Travel Backpacks in UAE | Adventure HQ",
+   "description": "Shop durable, well-organised travel backpacks for trips, treks and adventures. Adventure HQ Dubai stocks dependable packs with free delivery over AED 1000.",
+   "prices": {
+    "500": {
+     "label": "5.00",
+     "prices": [
+      1.63
+     ]
+    },
+    "800": {
+     "label": "8.00",
+     "prices": [
+      1.3
+     ]
+    },
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Travel Backpacks",
+    "Filters",
+    "Price",
+    "OSPREY Sojourn 45L/22 - Flash Black",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-tents-shelters": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-   "status": 429,
-   "error": null
+   "title": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain | Adventure HQ UAE",
+   "description": "Shop the best camping tents, dome tents, and 4-person family tents for desert, beach, and mountain trips. Explore tents in Dubai and Abu Dhabi stores or online. Free delivery on orders over AED 150; easy returns.",
+   "prices": {
+    "900": {
+     "label": "9.00",
+     "prices": [
+      1.04
+     ]
+    },
+    "920": {
+     "label": "9.20",
+     "prices": [
+      1.19
+     ]
+    },
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      314.7
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      3
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Tents & Shelters",
+    "Filters",
+    "Price",
+    "OZTRAIL Festival 15 Full Inner Tent Kit - Blue/Grey",
+    "OZTRAIL Shock Cord Per Meter 3MM - White",
+    "OZTRAIL 4.2m Shade Dome Deluxe With Sunwall",
+    "KLYMIT Cross Canyon 2 Tent Footprint Ground Tarp",
+    "OZTRAIL Festival 15 Gutter System",
+    "OZTRAIL Gazebo Solid Wall 3.0",
+    "OZTRAIL Gazebo Solid Wall 2.4",
+    "OZTRAIL Gazebo Mesh Wall 3.0",
+    "OZTRAIL Easy Fold 1-person Stretcher Tent",
+    "OZTRAIL Hydroflow Deluxe 4.5 Gazebo - Blue",
+    "OZTRAIL Tent Repair Vinyl Tape",
+    "OZTRAIL Polypropylene Sand Peg 400MM",
+    "OZTRAIL Brass Eyelets | Repair For Torn Cover | 20 Brass Plated Eyelets",
+    "OZTRAIL Mosquito Net Double Bell",
+    "OZTRAIL Gazebo Solid Wall Centre Zip 3.0",
+    "OZTRAIL Double Guy Rope Set Plastic",
+    "OZTRAIL Fast Frame Blockout Lumos 6-person Tent",
+    "OZTRAIL Fast Frame Front Wall To Suit 420",
+    "OZTRAIL Mosquito Net Single Bell - White",
+    "OZTRAIL 7M Double Guy Rope Set 7MM With Wooden Runner & Trace Spring",
+    "OZTRAIL Polypropylene Sand Peg 300MM -",
+    "OZTRAIL Gazebo Base Pod Kit (Pack Of 4)",
+    "OZTRAIL Mosquito Net Single Bell - Green",
+    "OZTRAIL Fast Frame Blockout Lumos 4-person Tent",
+    "Shop Camping Tents &amp; Shelters Online at Adventure HQ",
+    "Find the Right Camping Tent for Your Adventure",
+    "Camping Tents vs Hiking &amp; Backpacking Tents",
+    "Shop Camping Tents by Brand",
+    "Featured &amp; Top-Selling Camping Tents",
+    "What Else Do You Need for a Camping Trip?",
+    "Why Buy Camping Tents from Adventure HQ?",
+    "FAQs",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents": {
    "ok": true,
@@ -288,7 +585,7 @@
     "current price": {
      "label": "Current price",
      "prices": [
-      399
+      319.2
      ]
     },
     "when you spend ": {
@@ -298,6 +595,7 @@
      ]
     }
    },
+   "offers": {},
    "headings": [
     "Added To Cart",
     "",
@@ -313,40 +611,415 @@
    ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
-   "status": 429,
-   "error": null
+   "title": "Buy Mattresses and Hammocks Online at Adventure HQ",
+   "description": "Adventure HQ offers a wide selection of premium mattresses and hammocks from top brands, ensuring that you get a good night&#39;s. Shop our collection today at Adventure HQ",
+   "prices": {
+    "900": {
+     "label": "9.00",
+     "prices": [
+      1.04
+     ]
+    },
+    "920": {
+     "label": "9.20",
+     "prices": [
+      1.19
+     ]
+    },
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      49
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      47.2
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Mats & Mattresses",
+    "Filters",
+    "Price",
+    "OZTRAIL Camp Towel",
+    "OZTRAIL Kennedy Hooded Sleeping Bag - Blue/Grey",
+    "OZTRAIL Festival 15 Full Inner Tent Kit - Blue/Grey",
+    "OZTRAIL Air Bed Queen 23CM",
+    "OZTRAIL Shock Cord Per Meter 3MM - White",
+    "OZTRAIL Sturt Hooded Sleeping Bag",
+    "CORE Instant Cabin 6-Person 3-Season Family Tent",
+    "OZTRAIL Sand Bag Kit (Pack Of 4 Bags)",
+    "XTM Dreamliner 230 Merino Wool Sleeping Bag Liner",
+    "ELEMENTAL Emergency Camping Blanket",
+    "OZTRAIL 4.2m Shade Dome Deluxe With Sunwall",
+    "OZTRAIL 3 Shelf Cupboard",
+    "OZTRAIL Galaxy 2 Seater Sofa With Arms - Blue/Grey",
+    "COMPANION Pro Nano X2 Cooking System",
+    "OZTRAIL Kingsford Sleeping Bag 0°C",
+    "OZTRAIL Big Boy Arm Chair - Black",
+    "CAMPFIRE Campfire Plate Grill",
+    "OZTRAIL Kids Junior Kingsford Sleeping Bag 0°C",
+    "CORE Lighted Instant Cabin 6-Person 3-Season Family Tent",
+    "OZTRAIL Aluminium Stretcher Large - Grey",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-pillows",
-   "status": 429,
-   "error": null
+   "title": "Buy Camping Pillows Online at Adventure HQ",
+   "description": "Adventure HQ, offer a wide selection of high-quality camping pillows that are perfect for your next adventure. Shop our collection of camping pillows today at Adventure HQ",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      185
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      148
+     ]
+    },
+    "price": {
+     "label": "Price:",
+     "prices": [
+      28
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Pillows",
+    "Filters",
+    "Price",
+    "OZTRAIL Contour Comfort Self Inflating Pillow",
+    "BSENSIBLE Memory Foam Traveller Pillow With Waterproof Pillowcase",
+    "SEA TO SUMMIT Aeros Case Traveller Sleeping Pillow",
+    "KLYMIT Pillow X Regular",
+    "SEA TO SUMMIT Pillow Aeros Premium L - Regular",
+    "SEA TO SUMMIT AEROS ULTRALIGHT PILLOW L GREY",
+    "KLYMIT Pillow X Large",
+    "SEA TO SUMMIT Aeros Premium Traveller Sleeping Pillow - Lime",
+    "SEA TO SUMMIT Aeros Premium Traveller Sleeping Pillow - Navy",
+    "Buy Pillows Online",
+    "OUR TOP SELLERS",
+    "1. ELEMENTAL Inflatable Neck Rest Sleeping Pillow",
+    "2. SEA TO SUMMIT Aeros Case Traveller Sleeping Pillow",
+    "3. OZTRAIL Pro-stretch Inflatable Sleeping Pillow",
+    "Which Pillow is Best for Camping?",
+    "Buy Pillows Online at Adventure HQ",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-hammocks",
-   "status": 429,
-   "error": null
+   "title": "Buy Hammocks Online at Adventure HQ",
+   "description": "Adventure HQ offers a wide selection of high-quality hammocks that are perfect for relaxing outdoors. Shop our latest collection of hammocks today at Adventure HQ",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      70
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      70
+     ]
+    },
+    "price": {
+     "label": "Price:",
+     "prices": [
+      495
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Hammocks",
+    "Filters",
+    "Price",
+    "PROCAMP Double Hammock | Windproof Hammock | 210T Nylon Parachute Material",
+    "Buy Hammocks Online",
+    "Our Top Sellers",
+    "OZTRAIL Anywhere Hammock Double with Steel Frame",
+    "How to Hang a Camping Hammock?",
+    "Step 1: Find the Right Spot",
+    "Step 2: Choose Your Suspension System",
+    "Step 3: Wrap the Straps Around the Trees",
+    "Step 4: Attach the Carabiners to the Straps",
+    "Step 5: Hang Your Hammock",
+    "Step 6: Adjust the Height and Tension",
+    "Step 7: Test It Out",
+    "What Else Can I Find in the Sleeping Range at Adventure HQ?",
+    "Buy Camping Hammocks Online at Adventure HQ",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-cooling-storage": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-   "status": 429,
-   "error": null
+   "title": "Shop Insulated Coolers &amp; Cool Boxes for Camping | Adventure HQ UAE",
+   "description": "Buy cool boxes, cooler bags and portable cooling gear that keep food and drinks cold on beach days and road trips. Enjoy free delivery over AED 150 across the UAE.",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      30
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      24
+     ]
+    },
+    "price 000": {
+     "label": "Price: 0.00",
+     "prices": [
+      3
+     ]
+    },
+    "price ": {
+     "label": "Price: -",
+     "prices": [
+      75,
+      105
+     ]
+    },
+    "price 700": {
+     "label": "Price: 7.00",
+     "prices": [
+      1.85
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Coolers",
+    "Filters",
+    "Price",
+    "ELEMENTAL Flint Fire Starter",
+    "COLEMAN Chair Quad Cooler - Blue",
+    "COMPANION Lithium Single Zone Fridge Cover 60L",
+    "DOMETIC CI-RDH Rod Holder For CI Icebox",
+    "DOMETIC Insulated Ice And Passive Coolbox",
+    "COMPANION Ice Brick Small (150ML)",
+    "DOMETIC Cool Ice Seat Cushion CI-SC70 - White",
+    "DOMETIC CI-SC42 Seat Cushion For CI-42 - White",
+    "DOMETIC Patrol 20",
+    "DOMETIC Cool Ice Seat Cushion CI-SC55 - White",
+    "COLEMAN Coleman Cooler Jug Performance 1.0Gal",
+    "COLEMAN Coleman Cooler Xtreme 52Qt Chest Space",
+    "DOMETIC Coolice Ci-Bop Attachable Bottle Opener",
+    "IGLOO Legend 1 Quart",
+    "DOMETIC Cool Ice Seat Cushion CI-SC85/85W - White",
+    "DOMETIC Patrol 20 Insulated Ice And Passive Coolbox - Slate",
+    "DOMETIC Wci22 Passive Cool Box -LAGUNE",
+    "COMPANION Gel Pack - Extra Large",
+    "COMPANION Gel Pack - Large",
+    "Buy Coolers Online",
+    "OUR TOP SELLERS",
+    "1. DOMETIC Mobile Compressor Toolbox 25L",
+    "2. OZTRAIL Collapsible Cooler",
+    "3. COLEMAN 316 Series 150 Quart Hard Cooler - Marine",
+    "How to Choose the Best Cooler?",
+    "1. Size and Capacity",
+    "2. Insulation",
+    "3. Durability",
+    "4. Ease of Use",
+    "5. Price",
+    "Buy Coolers Online at Adventure HQ",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-   "status": 429,
-   "error": null
+   "title": "Buy Hard Coolers &amp; Ice Boxes | Adventure HQ UAE",
+   "description": "Shop heavy-duty hard coolers and ice boxes for camping, fishing and road trips. Adventure HQ Dubai carries rugged options with free delivery over AED 1000.",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      346
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      276.8
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Hard Coolers",
+    "Filters",
+    "Price",
+    "COLEMAN Chair Quad Cooler - Blue",
+    "DOMETIC Wci22 Passive Cool Box -LAGUNE",
+    "DOMETIC Patrol 20",
+    "DOMETIC Insulated Ice And Passive Coolbox",
+    "DOMETIC Patrol 20 Insulated Ice And Passive Coolbox - Slate",
+    "COLEMAN Coleman Cooler Jug Performance 1.0Gal",
+    "COLEMAN Coleman Cooler Xtreme 52Qt Chest Space",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   },
   "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories": {
-   "ok": false,
+   "ok": true,
    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-   "status": 429,
-   "error": null
+   "title": "Cooler Accessories — Adventure HQ",
+   "description": "",
+   "prices": {
+    "free shipping on all orders over": {
+     "label": "Free shipping on all orders over",
+     "prices": [
+      150
+     ]
+    },
+    "original price": {
+     "label": "Original price",
+     "prices": [
+      30
+     ]
+    },
+    "current price": {
+     "label": "Current price",
+     "prices": [
+      24
+     ]
+    },
+    "when you spend ": {
+     "label": "When you spend +",
+     "prices": [
+      150
+     ]
+    }
+   },
+   "offers": {},
+   "headings": [
+    "Added To Cart",
+    "",
+    "Cooler Accessories",
+    "Filters",
+    "Price",
+    "ELEMENTAL Flint Fire Starter",
+    "COMPANION Gel Pack - Large",
+    "COMPANION Gel Pack - Extra Large",
+    "COMPANION Ice Brick Small (150ML)",
+    "DOMETIC CI-RDH Rod Holder For CI Icebox",
+    "DOMETIC Cool Ice Seat Cushion CI-SC70 - White",
+    "DOMETIC Coolice Ci-Bop Attachable Bottle Opener",
+    "DOMETIC CI-SC42 Seat Cushion For CI-42 - White",
+    "DOMETIC Cool Ice Seat Cushion CI-SC55 - White",
+    "DOMETIC Cool Ice Seat Cushion CI-SC85/85W - White",
+    "Categories",
+    "Adventure Zone",
+    "Let us Help You",
+    "Sign up For Newsletter",
+    "Added to your cart:"
+   ]
   }
  },
  "social": {
@@ -743,6 +1416,7 @@
   "https://adventurehq.ae/products/ecoflow-1000w-alternator-charger-ef-alternator-charger-1000w-std",
   "https://adventurehq.ae/products/ecoflow-800w-alternator-charger",
   "https://adventurehq.ae/products/ecoflow-delta-3-1024wh-portable-power-station-1800w-output-56-min-fast-charge-10ms-ups",
+  "https://adventurehq.ae/products/ecoflow-delta-3-max-2048wh-portable-power-station-3000w-output-68-min-fast-charge-expandable-to-10kwh",
   "https://adventurehq.ae/products/ecoflow-delta-3-plus-1024wh-portable-power-station-1800w-output-500w-solar-56-min-charge",
   "https://adventurehq.ae/products/ecoflow-glacier-portable-refrigerator-120w",
   "https://adventurehq.ae/products/ecoflow-river-2-max-512wh-portable-power-station-500w-output-60-minute-fast-charge-solar-generator",
