@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -147,12 +147,6 @@
      "prices": [
       1
      ]
-    },
-    "turn every day into play day keep your kids entertained all month long for just ": {
-     "label": "Turn every day into play day! Keep your kids entertained all month long for just .",
-     "prices": [
-      175
-     ]
     }
    },
    "offers": {},
@@ -176,63 +170,10 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/birthdays",
    "title": "Kids Birthday Party Packages in UAE | Fun City",
-   "description": "Celebrate with Fun City's kids' birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
-   "prices": {
-    "mon  thur": {
-     "label": "(Mon - Thur)",
-     "prices": [
-      55
-     ]
-    },
-    "with food": {
-     "label": "with Food",
-     "prices": [
-      65
-     ]
-    },
-    "fri  sun": {
-     "label": "(Fri - Sun)",
-     "prices": [
-      65
-     ]
-    },
-    "fun party package": {
-     "label": "Fun Party Package",
-     "prices": [
-      99
-     ]
-    },
-    "wow party packages": {
-     "label": "Wow Party Packages",
-     "prices": [
-      149
-     ]
-    },
-    "epic party packages": {
-     "label": "Epic Party Packages",
-     "prices": [
-      199
-     ]
-    }
-   },
-   "offers": {
-    "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Make Every Birthday Special With Us!",
-    "Our Birthday Packages",
-    "Awesome Party Package",
-    "Fun Party Package",
-    "Wow Party Packages",
-    "Epic Party Packages",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
+   "description": "Celebrate with Fun City&#x27;s kids&#x27; birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
+   "prices": {},
+   "offers": {},
+   "headings": []
   },
   "https://funcityarabia.com/en-ae/attractions/play-area": {
    "ok": true,
@@ -353,86 +294,13 @@
    "url": "https://funcityarabia.com/en-ae/attractions/video-games",
    "title": "Fun City: The Ultimate Game Zone for Kids",
    "description": "Funcity",
-   "prices": {
-    "every visit is a chance to play explore and create unforgettable gaming memories that your": {
-     "label": "Every visit is a chance to play, explore, and create unforgettable gaming memories that your family will cheri…",
-     "prices": [
-      1
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
     "Your Shopping Cart",
     "Video Games",
     "Turn That Game Mode On!",
     "Video Games Available At",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/promotions/play-membership": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "description": "Funcity",
-   "prices": {
-    "get your fun city play area membership for just month and enjoy unlimited access to our hu": {
-     "label": "Get your Fun City Play Area Membership for just /month and enjoy unlimited access to our huge indoor soft play…",
-     "prices": [
-      175
-     ]
-    },
-    "gripped socks need to be purchased at each": {
-     "label": "Gripped socks need to be purchased at each.",
-     "prices": [
-      5
-     ]
-    }
-   },
-   "offers": {
-    "get your fun city play area membership for just aed 175month and enjoy unlimited access to": "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun.",
-    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Play Membership",
-    "Explore Our Play Membership Packages",
-    "175.00",
-    "Play Membership - Renewal",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/promotions/double-deal": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "description": "Funcity",
-   "prices": {
-    "a replacement fee of applies if your powercard is lost or damaged": {
-     "label": "A replacement fee of applies if your Powercard is lost or damaged.",
-     "prices": [
-      5
-     ]
-    }
-   },
-   "offers": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Double Deal",
-    "Explore Our Double Deal Packages",
-    "360.00",
-    "Double Deal!",
-    "450.00",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -537,5 +405,99 @@
  ],
  "ogImage": "",
  "logo": "https://funcityarabia.com/images/fc-logo.svg",
- "icon": "https://funcityarabia.com/apple-touch-icon.png"
+ "icon": "https://funcityarabia.com/apple-touch-icon.png",
+ "seen": {
+  "prices": [
+   "more joy in every tap 26 plays for ",
+   "ultimate fun boost 40 plays for",
+   "fun made easy 12 plays at ",
+   "level up the fun 19 plays for just ",
+   "will be charged for replacement of lost or damaged card",
+   "reimagine your tuesdays by indulging your kids in fun for just ",
+   "turn every day into play day keep your kids entertained all month long for just ",
+   "mon  thur",
+   "with food",
+   "fri  sun",
+   "fun party package",
+   "wow party packages",
+   "epic party packages",
+   "with funday tuesday enjoy kiddie rides for just each",
+   "with funday tuesday enjoy big rides for just each",
+   "every visit is a chance to play explore and create unforgettable gaming memories that your",
+   "get your fun city play area membership for just month and enjoy unlimited access to our hu",
+   "gripped socks need to be purchased at each",
+   "a replacement fee of applies if your powercard is lost or damaged"
+  ],
+  "offers": [
+   "renew your existing play membership to continue unlimited access to our soft play area the",
+   "cafe works 20 off on total bill",
+   "get your fun city play area membership for just aed 175month and enjoy unlimited access to"
+  ],
+  "headings": [
+   "your shopping cart",
+   "pricing",
+   "winter special",
+   "20400",
+   "play membership  renewal",
+   "17500",
+   "28800",
+   "creating everlasting smiles since 1999",
+   "our attractions",
+   "lets make your birthday party funtastic",
+   "great savings at funcity",
+   "play membership",
+   "double deal",
+   "funday tuesday",
+   "the fun journal",
+   "download our app now",
+   "receive the latest news from the fun city",
+   "explore",
+   "play",
+   "help",
+   "contact",
+   "exclusive online packages for you",
+   "play packages",
+   "12 plays",
+   "12000",
+   "16300",
+   "funday tuesday packages",
+   "aed 120  30",
+   "aed 300  150",
+   "30000",
+   "aed 175  75",
+   "playzone",
+   "play explore laugh repeat",
+   "our exciting atrractions",
+   "play area",
+   "redemption  novelty games",
+   "balls  walls",
+   "kiddie rides",
+   "big rides",
+   "video games",
+   "save big play bigger",
+   "active promotions",
+   "make every birthday special with us",
+   "our birthday packages",
+   "awesome party package",
+   "fun party package",
+   "wow party packages",
+   "epic party packages",
+   "unleash the craziness in your kid",
+   "play area available at",
+   "let every win count",
+   "redemption  novelty games available at",
+   "immersive games like no other",
+   "balls  walls available at",
+   "big fun for little ones at fun city",
+   "kiddie rides available at",
+   "take your seat buckle up and get ready for nonstop fun with big rides at fun city",
+   "big rides available at",
+   "turn that game mode on",
+   "video games available at",
+   "explore our play membership packages",
+   "explore our double deal packages",
+   "36000",
+   "45000"
+  ]
+ }
 }

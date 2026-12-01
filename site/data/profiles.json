@@ -1,6 +1,6 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -19,10 +19,10 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://www.magicplanetmena.com",
-  "reachable": true,
-  "pagesWatched": 2,
+  "reachable": false,
+  "pagesWatched": 0,
   "news": 10,
   "owner": null,
   "social": {},
@@ -49,11 +49,11 @@
   "shotAt": null
  },
  "kidzania": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 4,
-  "news": 21,
+  "news": 10,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidzaniaAE",
@@ -188,13 +188,13 @@
   "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
   "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
   "shot": "shots/kidzania.jpg",
-  "shotAt": "2026-12-01T08:06:15.065Z"
+  "shotAt": "2026-12-01T17:11:28.490Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
-  "pagesWatched": 13,
+  "pagesWatched": 11,
   "news": 10,
   "owner": "Landmark Leisure LLC",
   "social": {
@@ -255,16 +255,6 @@
    },
    {
     "url": "https://funcityarabia.com/en-ae/attractions/video-games",
-    "title": "Fun City: The Ultimate Game Zone for Kids",
-    "ok": true
-   },
-   {
-    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
-    "title": "Fun City: The Ultimate Game Zone for Kids",
-    "ok": true
-   },
-   {
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
     "title": "Fun City: The Ultimate Game Zone for Kids",
     "ok": true
    }
@@ -335,62 +325,6 @@
     "page": "Fun City Promotions & Offers in UAE"
    },
    {
-    "label": "Turn every day into play day! Keep your kids entertained all month long for just .",
-    "prices": [
-     175
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions",
-    "page": "Fun City Promotions & Offers in UAE"
-   },
-   {
-    "label": "(Mon - Thur)",
-    "prices": [
-     55
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
-    "label": "with Food",
-    "prices": [
-     65
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
-    "label": "(Fri - Sun)",
-    "prices": [
-     65
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
-    "label": "Fun Party Package",
-    "prices": [
-     99
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
-    "label": "Wow Party Packages",
-    "prices": [
-     149
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
-    "label": "Epic Party Packages",
-    "prices": [
-     199
-    ],
-    "url": "https://funcityarabia.com/en-ae/birthdays",
-    "page": "Kids Birthday Party Packages in UAE"
-   },
-   {
     "label": "With Funday Tuesday, enjoy kiddie rides for just each!",
     "prices": [
      1
@@ -405,44 +339,10 @@
     ],
     "url": "https://funcityarabia.com/en-ae/attractions/big-rides",
     "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "Every visit is a chance to play, explore, and create unforgettable gaming memories that your family will cheri…",
-    "prices": [
-     1
-    ],
-    "url": "https://funcityarabia.com/en-ae/attractions/video-games",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "Get your Fun City Play Area Membership for just /month and enjoy unlimited access to our huge indoor soft play…",
-    "prices": [
-     175
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "Gripped socks need to be purchased at each.",
-    "prices": [
-     5
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "A replacement fee of applies if your Powercard is lost or damaged.",
-    "prices": [
-     5
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
    }
   ],
   "offers": [
-   "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone).",
-   "Cafe Works 20% off on total bill",
-   "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun."
+   "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
   ],
   "headings": [
    "Your Shopping Cart",
@@ -532,14 +432,14 @@
   "logo": "https://funcityarabia.com/images/fc-logo.svg",
   "icon": "https://funcityarabia.com/apple-touch-icon.png",
   "shot": "shots/funcity.jpg",
-  "shotAt": "2026-12-01T08:06:17.016Z"
+  "shotAt": "2026-12-01T17:11:28.488Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 9,
+  "news": 0,
   "owner": null,
   "social": {},
   "pages": [],
@@ -554,11 +454,11 @@
   "shotAt": null
  },
  "bounce": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://bounce.ae",
   "reachable": true,
-  "pagesWatched": 13,
-  "news": 20,
+  "pagesWatched": 11,
+  "news": 10,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/bouncemideast/",
@@ -622,16 +522,6 @@
     "url": "https://bounce.ae/book-now",
     "title": "Book Your Bounce Session at Any UAE Location | Bounce",
     "ok": true
-   },
-   {
-    "url": "https://bounce.ae/minibounce/holiday-camp",
-    "title": "miniBOUNCE Holiday Camp for Little Jumpers! | Bounce UAE",
-    "ok": true
-   },
-   {
-    "url": "https://bounce.ae/locations/festival-city-dubai",
-    "title": "BOUNCE X at Dubai Festival City Built for Action | Bounce",
-    "ok": true
    }
   ],
   "prices": [
@@ -692,22 +582,6 @@
     "page": "Trampoline Price & Offers"
    },
    {
-    "label": "This November, move, climb and explore, then enjoy a well-earned treat! Every 1-HOUR pass comes with popcorn f…",
-    "prices": [
-     85
-    ],
-    "url": "https://bounce.ae/offers-and-pricing",
-    "page": "Trampoline Price & Offers"
-   },
-   {
-    "label": "Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for . Valid until 13th Dec",
-    "prices": [
-     120
-    ],
-    "url": "https://bounce.ae/offers-and-pricing",
-    "page": "Trampoline Price & Offers"
-   },
-   {
     "label": "1 HOUR PASS",
     "prices": [
      80
@@ -719,6 +593,14 @@
     "label": "Prices shown are per kid",
     "prices": [
      115
+    ],
+    "url": "https://bounce.ae/parties-events/parties",
+    "page": "Birthday Party Packages"
+   },
+   {
+    "label": "Minimum spend of 0 per booking.",
+    "prices": [
+     1.15
     ],
     "url": "https://bounce.ae/parties-events/parties",
     "page": "Birthday Party Packages"
@@ -740,31 +622,6 @@
     ],
     "url": "https://bounce.ae/programs-activities/holiday-camp",
     "page": "Holiday Camp in Dubai, Abu Dhabi & Sharjah"
-   },
-   {
-    "label": "Half Day: Full Day:",
-    "prices": [
-     190,
-     270
-    ],
-    "url": "https://bounce.ae/minibounce/holiday-camp",
-    "page": "miniBOUNCE Holiday Camp for Little Jumpers!"
-   },
-   {
-    "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
-    "prices": [
-     150
-    ],
-    "url": "https://bounce.ae/locations/festival-city-dubai",
-    "page": "BOUNCE X at Dubai Festival City Built for Action"
-   },
-   {
-    "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
-    "prices": [
-     250
-    ],
-    "url": "https://bounce.ae/locations/festival-city-dubai",
-    "page": "BOUNCE X at Dubai Festival City Built for Action"
    }
   ],
   "offers": [
@@ -779,7 +636,6 @@
    "HOLIDAY SPECIAL",
    "MULTI VISIT PASS",
    "BIG ENERGY... AND NON STOP MOVES!",
-   "EPIC PARTIES, FREESTYLE VIBES",
    "Jump In. Level Up. Repeat.",
    "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
    "HOLIDAY CAMP.... GOOD TIMES!",
@@ -799,8 +655,6 @@
    "ALJADA, SHARJAH",
    "GET READY FOR MORE | BOUNCE ACTION!",
    "OFFERS AND PRICING",
-   "JUMP ON THESE OFFERS!",
-   "BOUNCE TICKET PRICES",
    "1 HOUR PASS",
    "1 HOUR PASS - MINIBOUNCE ZONE",
    "MINIBOUNCE ZONE MULTI VISIT PASS",
@@ -810,9 +664,12 @@
    "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
    "PARTIES AND EVENTS WITH MORE VIBES",
-   "UNFORGETTABLE BIRTHDAY PARTIES",
+   "TEAM BUILDINGS THAT BRING IT",
    "LADIES NIGHT VIBES",
-   "WHY BOUNCE IS THE PERFECT EVENT VENUE"
+   "WHY BOUNCE IS THE PERFECT EVENT VENUE",
+   "BRING ON THE ENERGY",
+   "WE HOST IT ALL",
+   "NO BORING BITS"
   ],
   "images": [
    {
@@ -850,14 +707,14 @@
   "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
   "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
   "shot": "shots/bounce.jpg",
-  "shotAt": "2026-12-01T08:06:20.801Z"
+  "shotAt": "2026-12-01T17:11:28.488Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://olioli.ae",
   "reachable": true,
   "pagesWatched": 11,
-  "news": 10,
+  "news": 0,
   "owner": null,
   "social": {
    "youtube": "https://youtube.com/@oliolichildrensmuseum3171",
@@ -1054,17 +911,11 @@
   ],
   "offers": [
    "The perfect way to have fun with the whole family, and enjoy unlimited visits for 3-months at great value!",
-   "OliOli® 3 Month Memberships For Unlimited Fun! | Dubai, UAE",
    "Members get access to exclusive benefits, including discounts at our cafe and birthday parties, plus FREE entry to all temporary exhibitions.",
    "An OliOli® membership is the perfect way to have fun and enjoy unlimited visits for 3-months at great value.",
    "Unlimited fun for 3 months, with each membership valid for 1 child + 1 adult.",
-   "10% discount on: Café spends, Extra guests, Special Programs (i.e. Summer camps , After-School programs), Special events (i.e. MessFest), Workshops, Member’s Birthday Party and Membership renewal.",
+   "10% discount on: Café spends, Extra guests, Special Programs (i.e. Summer camps, After-School programs), Special events (i.e. MessFest), Workshops, Member’s Birthday Party and Membership renewal.",
    "How do I use my 10% discount?",
-   "Café Spend: Present your membership QR code directly at La petite treehouse cafe inside OliOli to apply 10% discount",
-   "Extra Guests: 10% discount on admission tickets when accompanied by the member at the moment of check-in.",
-   "Special Programs, Events & Workshops: 10% discount applies on the programs fees for the member and friends as long as all are bought in the same transaction.",
-   "Birthdays: 10% discount only applies for the member’s birthday party if it occurs during the validity of your membership. The discount is applicable on the birthday package only.",
-   "Membership Renewal: 10% discount applies only to the member when purchasing a renewal within 3 months after their membership expires.",
    "10% discount cannot be used in conjunction with any other offer or discounts.",
    "Siblings’ discount offered as 10% discount on the camp fees for every SECOND AND SUBSEQUENT SIBLING – to be disbursed on the start day of camp. T&Cs Apply.",
    "Unlimited visits for 3 months, with each membership valid for 1 child + 1 adult.",
@@ -1102,7 +953,7 @@
    "Bulk Gift Vouchers",
    "Memerships",
    "Memberships",
-   "Membership T&amp;Cs:",
+   "Membership T&Cs:",
    "Winter Camps",
    "Just a few of the exciting activities you can discover!",
    "A Typical Camp Day, End to End",
@@ -1158,13 +1009,13 @@
   "logo": "https://olioli.ae/wp-content/uploads/2023/08/footer-logo.png",
   "icon": "https://olioli.ae/wp-content/uploads/2023/09/cropped-cropped-star-ylw-180x180.png",
   "shot": "shots/olioli.jpg",
-  "shotAt": "2026-12-01T08:06:20.014Z"
+  "shotAt": "2026-12-01T17:11:28.491Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://adventureisland.ae",
-  "reachable": true,
-  "pagesWatched": 5,
+  "reachable": false,
+  "pagesWatched": 0,
   "news": 9,
   "owner": null,
   "social": {
@@ -1510,14 +1361,14 @@
   "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
   "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
   "shot": "shots/adventureisland.jpg",
-  "shotAt": "2026-12-01T08:08:01.478Z"
+  "shotAt": "2026-12-01T17:11:28.486Z"
  },
  "activate": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://playactivate.com",
   "reachable": true,
   "pagesWatched": 3,
-  "news": 19,
+  "news": 9,
   "owner": "Activate Games",
   "social": {
    "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
@@ -1609,10 +1460,10 @@
   "logo": null,
   "icon": "https://playactivate.com/favicon.ico",
   "shot": "shots/activate.jpg",
-  "shotAt": "2026-12-01T08:08:32.634Z"
+  "shotAt": "2026-12-01T17:11:28.486Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://missionplay.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -1640,13 +1491,13 @@
   "logo": "https://missionplay.com/assets/logo.webp",
   "icon": null,
   "shot": "shots/missionplay.jpg",
-  "shotAt": "2026-12-01T08:08:40.931Z"
+  "shotAt": "2026-12-01T17:11:28.491Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://gogovillage.ae",
   "reachable": true,
-  "pagesWatched": 13,
+  "pagesWatched": 11,
   "news": 7,
   "owner": null,
   "social": {
@@ -1712,16 +1563,6 @@
     "url": "https://gogovillage.ae/category/kids-halloween-party",
     "title": "Kids Halloween Party -",
     "ok": true
-   },
-   {
-    "url": "https://gogovillage.ae/halloween-party-dubai-toddlers",
-    "title": "Halloween Party Dubai for Toddlers | Gogo Village",
-    "ok": true
-   },
-   {
-    "url": "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
-    "title": "Birthday Party Checklist for Parents | Best Party Venues &amp; Packages in Dubai",
-    "ok": true
    }
   ],
   "prices": [
@@ -1782,7 +1623,7 @@
     "page": "Kids Indoor Birthday Party Venues in Dubai"
    },
    {
-    "label": "Starts at",
+    "label": "Goodie Bags Starts at",
     "prices": [
      30
     ],
@@ -1894,7 +1735,23 @@
     "page": "Kids Indoor Birthday Party Venues in Dubai"
    },
    {
-    "label": "Weekdays: Mon–Thu • Weekends: Fri–Sun • Setup inclusion: 25 kids • Additional kid: varies by package • VAT: 5%…",
+    "label": "Extra Decoration Starts at",
+    "prices": [
+     500
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Yes, we have budget-friendly options starting from per child.",
+    "prices": [
+     100
+    ],
+    "url": "https://gogovillage.ae/kids-birthday-packages",
+    "page": "Kids Indoor Birthday Party Venues in Dubai"
+   },
+   {
+    "label": "Delivery/Setup fee (Dubai):",
     "prices": [
      300
     ],
@@ -1902,7 +1759,7 @@
     "page": "Kids Outdoor Birthday Party Packages in Dubai"
    },
    {
-    "label": "WEEKDAYS",
+    "label": "Weekdays 0",
     "prices": [
      1.9
     ],
@@ -1910,7 +1767,7 @@
     "page": "Kids Outdoor Birthday Party Packages in Dubai"
    },
    {
-    "label": "WEEKENDS",
+    "label": "Weekends 0",
     "prices": [
      2.1
     ],
@@ -2052,46 +1909,6 @@
     ],
     "url": "https://gogovillage.ae/outdoor-birthday-party",
     "page": "Kids Outdoor Birthday Party Packages in Dubai"
-   },
-   {
-    "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Before anything else, decide how much you&#8217;re willing to spend. Birthday party costs in Dubai can vary wi…",
-    "prices": [
-     500
-    ],
-    "url": "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
-    "page": "Birthday Party Checklist for Parents"
    }
   ],
   "offers": [],
@@ -2123,9 +1940,9 @@
    "NAVIGATION",
    "CONNECT WITH US",
    "Summer Camp",
-   "SUMMER CAMP IN DUBAI",
-   "(AGES 3–9)",
-   "8 WEEKS OF THEMED SUMMER CAMP ACTIVITIES",
+   "Summer Camp in Dubai",
+   "(Ages 3–9)",
+   "8 Weeks of Themed Summer Camp Activities",
    "Weekly Themes",
    "Workshops & Learning Sessions",
    "Group Games & Social Play",
@@ -2133,9 +1950,9 @@
    "Creative Sessions",
    "Structured Play",
    "Daily Schedule (9 AM – 2 PM)",
-   "WHY PARENTS CHOOSE OUR SUMMER CAMP IN DUBAI",
+   "Why Parents Choose Our Summer Camp IN DUBAI",
    "REAL-WORLD LEARNING EXPERIENCE",
-   "BOOK YOUR SUMMER CAMP IN DUBAI TODAY"
+   "Book Your Summer Camp in Dubai Today"
   ],
   "images": [
    {
@@ -2183,10 +2000,10 @@
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
   "shot": "shots/gogovillage.jpg",
-  "shotAt": "2026-12-01T08:07:44.922Z"
+  "shotAt": "2026-12-01T17:11:28.489Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://www.blackbunny.ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -2255,6 +2072,14 @@
     "page": "Trampoline Park"
    },
    {
+    "label": "Bowling",
+    "prices": [
+     65
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
     "label": "Pool Table",
     "prices": [
      49
@@ -2263,35 +2088,18 @@
     "page": "Trampoline Park"
    },
    {
-    "label": "Go Kart",
+    "label": "Wall Climbing",
     "prices": [
-     49
+     59
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
    },
    {
-    "label": "Recharge",
+    "label": "Soft Play",
     "prices": [
-     275,
-     4.97
-    ],
-    "url": "https://www.blackbunny.ae/product/trampoline",
-    "page": "Trampoline Park"
-   },
-   {
-    "label": "Price range: through 5",
-    "prices": [
-     275,
-     4.97
-    ],
-    "url": "https://www.blackbunny.ae/product/trampoline",
-    "page": "Trampoline Park"
-   },
-   {
-    "label": "Bowling",
-    "prices": [
-     65
+     85,
+     160
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
@@ -2313,10 +2121,10 @@
    "How long can I jump?",
    "Can adults join kids on trampolines?",
    "Related products",
-   "Pool Table",
-   "Go Kart",
-   "Recharge",
    "Bowling",
+   "Pool Table",
+   "Wall Climbing",
+   "Soft Play",
    "Join the Best Family Entertainment Events in Dubai",
    "Stay tuned for upcoming events!",
    "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
@@ -2370,10 +2178,10 @@
   "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
   "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
   "shot": "shots/blackbunny.jpg",
-  "shotAt": "2026-12-01T08:08:48.640Z"
+  "shotAt": "2026-12-01T17:11:28.487Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2392,7 +2200,7 @@
   "shotAt": null
  },
  "sparkys": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2411,11 +2219,11 @@
   "shotAt": null
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 6,
+  "news": 0,
   "owner": null,
   "social": {},
   "pages": [],
@@ -2430,10 +2238,10 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
-  "pagesWatched": 13,
+  "pagesWatched": 11,
   "news": 2,
   "owner": null,
   "social": {
@@ -2470,12 +2278,12 @@
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "title": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain | Adventure HQ UAE",
+    "title": "Buy Camping Tents & Shelters for Desert & Mountain | Adventure HQ UAE",
     "ok": true
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "title": "Shop Family Tents in Dubai &amp; UAE | Adventure HQ",
+    "title": "Shop Family Tents in Dubai & UAE | Adventure HQ",
     "ok": true
    },
    {
@@ -2495,17 +2303,7 @@
    },
    {
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "title": "Shop Insulated Coolers &amp; Cool Boxes for Camping | Adventure HQ UAE",
-    "ok": true
-   },
-   {
-    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "title": "Buy Hard Coolers &amp; Ice Boxes | Adventure HQ UAE",
-    "ok": true
-   },
-   {
-    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "title": "Cooler Accessories — Adventure HQ",
+    "title": "Shop Insulated Coolers & Cool Boxes for Camping | Adventure HQ UAE",
     "ok": true
    }
   ],
@@ -2687,14 +2485,6 @@
     "page": "Buy Backpacks Online"
    },
    {
-    "label": "Adventure HQ is the UAE's largest outdoor superstore, with over 90,000 square feet of retail space and more th…",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags",
-    "page": "Buy Backpacks Online"
-   },
-   {
     "label": "When you spend +",
     "prices": [
      150
@@ -2722,22 +2512,6 @@
     "label": "Current price",
     "prices": [
      231.2
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
-    "page": "Buy Hydration Packs Online in UAE"
-   },
-   {
-    "label": "Adventure HQ has been supplying outdoor gear across the UAE since 2011, with three stores and a catalogue that…",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
-    "page": "Buy Hydration Packs Online in UAE"
-   },
-   {
-    "label": "Adventure HQ sells a full range of hydration packs online with delivery across the UAE, plus three physical st…",
-    "prices": [
-     150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-backpacks-bags-hydration-packs",
     "page": "Buy Hydration Packs Online in UAE"
@@ -2788,7 +2562,7 @@
      1.04
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "9.20",
@@ -2796,7 +2570,7 @@
      1.19
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "Free shipping on all orders over",
@@ -2804,7 +2578,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "Current price",
@@ -2812,7 +2586,7 @@
      314.7
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "Original price",
@@ -2820,7 +2594,7 @@
      3
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "When you spend +",
@@ -2828,7 +2602,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters",
-    "page": "Buy Camping Tents &amp; Shelters for Desert &amp; Mountain"
+    "page": "Buy Camping Tents & Shelters for Desert & Mountain"
    },
    {
     "label": "Free shipping on all orders over",
@@ -2836,7 +2610,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "page": "Shop Family Tents in Dubai &amp; UAE"
+    "page": "Shop Family Tents in Dubai & UAE"
    },
    {
     "label": "Original price",
@@ -2844,7 +2618,7 @@
      399
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "page": "Shop Family Tents in Dubai &amp; UAE"
+    "page": "Shop Family Tents in Dubai & UAE"
    },
    {
     "label": "Current price",
@@ -2852,7 +2626,7 @@
      319.2
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "page": "Shop Family Tents in Dubai &amp; UAE"
+    "page": "Shop Family Tents in Dubai & UAE"
    },
    {
     "label": "When you spend +",
@@ -2860,7 +2634,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-tents-shelters-family-tents",
-    "page": "Shop Family Tents in Dubai &amp; UAE"
+    "page": "Shop Family Tents in Dubai & UAE"
    },
    {
     "label": "9.00",
@@ -2996,7 +2770,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "Original price",
@@ -3004,7 +2778,7 @@
      30
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "Current price",
@@ -3012,7 +2786,7 @@
      24
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "Price: 0.00",
@@ -3020,7 +2794,7 @@
      3
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "Price: -",
@@ -3029,7 +2803,7 @@
      105
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "Price: 7.00",
@@ -3037,7 +2811,7 @@
      1.85
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    },
    {
     "label": "When you spend +",
@@ -3045,71 +2819,7 @@
      150
     ],
     "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage",
-    "page": "Shop Insulated Coolers &amp; Cool Boxes for Camping"
-   },
-   {
-    "label": "Free shipping on all orders over",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "page": "Buy Hard Coolers &amp; Ice Boxes"
-   },
-   {
-    "label": "Original price",
-    "prices": [
-     346
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "page": "Buy Hard Coolers &amp; Ice Boxes"
-   },
-   {
-    "label": "Current price",
-    "prices": [
-     276.8
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "page": "Buy Hard Coolers &amp; Ice Boxes"
-   },
-   {
-    "label": "When you spend +",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/camping-outdoor-cooling-storage-hard-coolers",
-    "page": "Buy Hard Coolers &amp; Ice Boxes"
-   },
-   {
-    "label": "Free shipping on all orders over",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "page": "Cooler Accessories — Adventure HQ"
-   },
-   {
-    "label": "Original price",
-    "prices": [
-     30
-    ],
-    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "page": "Cooler Accessories — Adventure HQ"
-   },
-   {
-    "label": "Current price",
-    "prices": [
-     24
-    ],
-    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "page": "Cooler Accessories — Adventure HQ"
-   },
-   {
-    "label": "When you spend +",
-    "prices": [
-     150
-    ],
-    "url": "https://adventurehq.ae/collections/ccamping-outdoor-cooling-storage-cooler-accessories",
-    "page": "Cooler Accessories — Adventure HQ"
+    "page": "Shop Insulated Coolers & Cool Boxes for Camping"
    }
   ],
   "offers": [
@@ -3165,10 +2875,10 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://airmaniax.com",
   "reachable": true,
-  "pagesWatched": 13,
+  "pagesWatched": 11,
   "news": 10,
   "owner": null,
   "social": {
@@ -3230,16 +2940,6 @@
    {
     "url": "https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi/birthday-form",
     "title": "Birthday Form - Al Jimi Mall Al Ain Abu Dhabi",
-    "ok": true
-   },
-   {
-    "url": "https://airmaniax.com/nad-al-sheba-dubai/birthday-form",
-    "title": "Birthday Form - Nad Al Sheba Dubai",
-    "ok": true
-   },
-   {
-    "url": "https://airmaniax.com/motor-city/birthday-form",
-    "title": "Birthday Form - Motor City",
     "ok": true
    }
   ],
@@ -3305,9 +3005,7 @@
    "SAVE 10% WHEN YOU BOOK EARLY",
    "Special Offers",
    "Unforgettable Birthdays",
-   "BIRTHDAY PARTY TERMS AND CONDITIONS",
-   "Contact Us",
-   "Get in touch"
+   "BIRTHDAY PARTY TERMS AND CONDITIONS"
   ],
   "images": [
    {
@@ -3330,10 +3028,10 @@
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
   "shot": "shots/airmaniax.jpg",
-  "shotAt": "2026-12-01T08:06:42.132Z"
+  "shotAt": "2026-12-01T17:11:28.487Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://fabyland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -3352,96 +3050,96 @@
   "shotAt": null
  },
  "zamania": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://zamania.ae",
   "reachable": true,
-  "pagesWatched": 3,
+  "pagesWatched": 4,
   "news": 8,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/zamania.ae",
-   "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark",
-   "tiktok": "https://www.tiktok.com/@zamania.ae"
+   "tiktok": "https://www.tiktok.com/@zamania.ae",
+   "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark"
   },
   "pages": [
    {
-    "url": "https://zamania.ae/",
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "title": "Buy Zamania Ibn Battuta Mall Tickets",
+    "ok": true
+   },
+   {
+    "url": "https://booking.zamania.ae/book/zamania",
+    "title": "Zamania | Buy Tickets Online",
+    "ok": true
+   },
+   {
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall/date",
+    "title": "Buy Zamania Ibn Battuta Mall Tickets",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae",
     "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
-    "ok": true
-   },
-   {
-    "url": "https://zamania.ae/kids-park",
-    "title": "Ninja Course, Climbing Walls & Trampolines Dubai | Zamania",
-    "ok": true
-   },
-   {
-    "url": "https://zamania.ae/bestparty",
-    "title": "Kids Birthday Party Packages Dubai from AED 2,340 | Zamania",
     "ok": true
    }
   ],
   "prices": [
    {
-    "label": "Give your little warrior a birthday to remember at Zamania. Our all-in-one kids birthday party packages bring …",
+    "label": "AGES 5–14",
     "prices": [
-     2.34
+     149
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    },
    {
-    "label": "Each additional adult needs a ticket:",
+    "label": "Full break (mon-fri)",
     "prices": [
-     35
+     1890
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    },
    {
-    "label": "from",
+    "label": "Flexible 10 days (mon-fri)",
     "prices": [
-     850
+     1560
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    },
    {
-    "label": "from 1",
+    "label": "Fixed week (mon-fri)",
     "prices": [
-     500
+     780
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    },
    {
-    "label": "(+1 kg candy)",
+    "label": "Single day (mon-fri)",
     "prices": [
-     450
+     190
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    },
    {
-    "label": "/ 10 kids",
+    "label": "Flexible 5 days (mon-fri)",
     "prices": [
-     100
+     835
     ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
-   },
-   {
-    "label": "/ 1 hour",
-    "prices": [
-     990
-    ],
-    "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+    "page": "Buy Zamania Ibn Battuta Mall Tickets"
    }
   ],
   "offers": [
-   "UNLIMITED PARTY IDEAS"
+   "unlimited day pass",
+   "SPECIAL OFFERS"
   ],
   "headings": [
+   "Ibn Battuta Mall",
+   "PICK YOUR LOCATION",
    "FIRST INDOOR ADVENTURE AND SPORTAINMENT PARK IN DUBAI",
    "FIRST SPORTAINMENT PARK IN DUBAI",
    "KIDS' EVENTS",
@@ -3458,70 +3156,23 @@
    "Do you offer all-inclusive kids birthday party packages?",
    "Is Zamania an indoor playground in Dubai with a restaurant?",
    "Where is Zamania Kids Park & restaurant located?",
-   "CHINA COURT | IBN BATTUTA MALL",
-   "ALL-IN-ONE BIRTHDAY PARTY PACKAGES",
-   "CHOOSE AN AGE GROUP",
-   "CHOOSE A BIRTHDAY PACKAGE",
-   "ADULTS",
-   "PARTY FOR ANY EVENT",
-   "ALL-DAY ACCESS",
-   "CUSTOMIZED CAKES",
-   "THEMED DECORATIONS",
-   "EDUCATION & WORKSHOPS",
-   "PROFESSIONAL ANIMATORS",
-   "SHOWS",
-   "BE THE FIRST TO KNOW"
+   "CHINA COURT | IBN BATTUTA MALL"
   ],
   "images": [
    {
-    "src": "https://zamania.ae/wp-content/uploads/2026/07/photo.png",
+    "src": "https://booking.zamania.ae/_next/static/media/mascot_zamania.3y_0rzra45bpl.webp",
     "alt": "",
-    "w": 1920
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/11/1_screen_Zantaro@4x.png",
-    "alt": "Zantaro",
-    "w": 906
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_main_form.png",
-    "alt": "",
-    "w": 1920
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/2_screen_photos.png",
-    "alt": "",
-    "w": 1921
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_main-frame.png",
-    "alt": "",
-    "w": 1920
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/3_screen_spiderman.png",
-    "alt": "",
-    "w": 791
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_brand_pattern_full-scaled.png",
-    "alt": "",
-    "w": 2560
-   },
-   {
-    "src": "https://zamania.ae/wp-content/uploads/2026/04/4_screen_main-frame.png",
-    "alt": "",
-    "w": 1922
+    "w": 920
    }
   ],
   "ogImage": null,
-  "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
-  "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
+  "logo": "https://booking.zamania.ae/_next/static/media/logo.3z_moig_7prbx.webp",
+  "icon": "https://booking.zamania.ae/icons/universal-icon.png",
   "shot": "shots/zamania.jpg",
-  "shotAt": "2026-12-01T08:11:43.000Z"
+  "shotAt": "2026-12-01T17:11:28.493Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://leoloona.ae",
   "reachable": true,
   "pagesWatched": 10,
@@ -3803,10 +3454,10 @@
   "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
   "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
   "shot": "shots/leoloona.jpg",
-  "shotAt": "2026-12-01T08:11:36.353Z"
+  "shotAt": "2026-12-01T17:11:28.490Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3825,7 +3476,7 @@
   "shotAt": null
  },
  "zeal": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3844,7 +3495,7 @@
   "shotAt": null
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3863,7 +3514,7 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://wahooo.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -3892,10 +3543,10 @@
   "logo": null,
   "icon": "data:,",
   "shot": "shots/wahooo.jpg",
-  "shotAt": "2026-12-01T08:09:25.944Z"
+  "shotAt": "2026-12-01T17:11:28.492Z"
  },
  "funscape": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3914,7 +3565,7 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3933,7 +3584,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3952,7 +3603,7 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3971,7 +3622,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -3993,13 +3644,13 @@
   "logo": null,
   "icon": null,
   "shot": "shots/yabeela.jpg",
-  "shotAt": "2026-12-01T08:09:36.837Z"
+  "shotAt": "2026-12-01T17:11:28.492Z"
  },
  "funworks": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
-  "pagesWatched": 12,
+  "pagesWatched": 11,
   "news": 0,
   "owner": "Landmark Leisure LLC",
   "social": {
@@ -4060,11 +3711,6 @@
    },
    {
     "url": "https://funworks.ae/en-ae/attractions/big-rides",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://funworks.ae/en-ae/attractions/balls-and-walls",
     "title": "",
     "ok": true
    }
@@ -4234,14 +3880,14 @@
   "logo": "https://funworks.ae/img/base/logo-fw-en.png",
   "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png",
   "shot": "shots/funworks.jpg",
-  "shotAt": "2026-12-01T08:09:17.870Z"
+  "shotAt": "2026-12-01T17:11:28.488Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 10,
-  "news": 13,
+  "news": 12,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
@@ -4377,7 +4023,7 @@
    {
     "label": "Child Ticket (3-15years)",
     "prices": [
-     249
+     199
     ],
     "url": "https://booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
@@ -4385,7 +4031,7 @@
    {
     "label": "Toddler Ticket (1-2years)",
     "prices": [
-     189
+     139
     ],
     "url": "https://booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
@@ -4439,14 +4085,6 @@
     ],
     "url": "https://booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
-   },
-   {
-    "label": "Share the magic by purchasing a Gift card for a loved one. Our gift cards allow you to choose your value allow…",
-    "prices": [
-     150
-    ],
-    "url": "https://booboolaand.com/buy-tickets",
-    "page": "Buy Tickets"
    }
   ],
   "offers": [
@@ -4472,27 +4110,27 @@
    "ALL DAY PASS",
    "EXTRA MAGIC",
    "Birthdays at Boo Boo Laand",
-   "Your Perfect Party Starts Here",
-   "Celebrate with Favorite Characters",
-   "Live Shows to make memories",
-   "Party Packages Options",
-   "Whimsical Celebration",
-   "Legendary Celebration",
-   "Build Your Own Celebration",
-   "The Lil’ Royal’s Celebration",
    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
    "Frequently asked questions",
    "Because One Visit Is Never Enough !",
    "Simple Steps to More Fun",
-   "Choose Your Pass",
-   "Purchase Online",
-   "Book Your Time Slot",
-   "Play & Repeat!",
-   "Multi-Visit Passes",
    "5 Visits",
    "10 Visits",
    "20 Visits",
-   "Why Families Love the MVP"
+   "Multi-Visit Pass Terms",
+   "1. Pass Entitlements",
+   "2. Usage",
+   "3. Venue Access",
+   "4. Exclusions",
+   "5. Additional Terms",
+   "Ready for More Magic?",
+   "Book Your Adventure Today!",
+   "Book Your Tickets Today!",
+   "UAE National Day Celebrations",
+   "Boo Boo Slime Co. Experience",
+   "2-Hour Pass",
+   "All Day Pass",
+   "Drop Off Service"
   ],
   "images": [
    {
@@ -4510,10 +4148,10 @@
   "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
   "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png",
   "shot": "shots/booboolaand.jpg",
-  "shotAt": "2026-12-01T08:09:24.442Z"
+  "shotAt": "2026-12-01T17:11:28.487Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://locobear.ae",
   "reachable": true,
   "pagesWatched": 8,
@@ -4594,23 +4232,6 @@
     "page": "Kids Birthday Party Venue & Packages in Dubai, Al Quoz"
    },
    {
-    "label": "With Kids Play Free, every Adult All Day Pass at unlocks a complimentary All Day Pass for one child aged 15 or…",
-    "prices": [
-     349
-    ],
-    "url": "https://locobear.ae/tourist-offers",
-    "page": "Tourist Offers in Dubai"
-   },
-   {
-    "label": "For groups, couples, and friends travelling together, the Double Loco Pass and Double Loco Mini-Pass keep the …",
-    "prices": [
-     349,
-     259
-    ],
-    "url": "https://locobear.ae/tourist-offers",
-    "page": "Tourist Offers in Dubai"
-   },
-   {
     "label": "BUY 1 ADULT ALL ACCESS PASS AND GET 1 KIDS ALL ACCESS PASS FREE",
     "prices": [
      349
@@ -4625,14 +4246,6 @@
     ],
     "url": "https://locobear.ae/tourist-offers",
     "page": "Tourist Offers in Dubai"
-   },
-   {
-    "label": "GO LOCO Winter Camp is an indoor holiday camp for kids aged 5 to 14, running Monday to Friday from December 14…",
-    "prices": [
-     199
-    ],
-    "url": "https://locobear.ae/winter-camp-dubai",
-    "page": "Kids winter camp in dubai"
    }
   ],
   "offers": [
@@ -4730,10 +4343,10 @@
   "logo": "https://locobear.ae/wp-content/uploads/2026/01/logo-bw-600x173.png",
   "icon": "https://locobear.ae/wp-content/uploads/2026/06/Favicon_64.png",
   "shot": "shots/locobear.jpg",
-  "shotAt": "2026-12-01T08:09:49.464Z"
+  "shotAt": "2026-12-01T17:11:28.491Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -4933,10 +4546,10 @@
   "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
   "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
   "shot": "shots/abracadabra.jpg",
-  "shotAt": "2026-12-01T08:10:40.265Z"
+  "shotAt": "2026-12-01T17:11:28.486Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4955,7 +4568,7 @@
   "shotAt": null
  },
  "madcap": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4974,7 +4587,7 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -4982,7 +4595,7 @@
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
-   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/e7620c75/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://www.instagram.com/kidshquae"
   },
   "pages": [
@@ -5260,14 +4873,6 @@
     ],
     "url": "https://kidshq.ae/birthdays",
     "page": "Kids Birthday Party Venue in Al"
-   },
-   {
-    "label": "Prices depend on a few things: how many kids you’re inviting (minimum 10), which package you go with, and whet…",
-    "prices": [
-     140
-    ],
-    "url": "https://kidshq.ae/birthdays",
-    "page": "Kids Birthday Party Venue in Al"
    }
   ],
   "offers": [
@@ -5352,10 +4957,10 @@
   "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
   "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
   "shot": "shots/kidshq.jpg",
-  "shotAt": "2026-12-01T08:10:36.545Z"
+  "shotAt": "2026-12-01T17:11:28.489Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5374,7 +4979,7 @@
   "shotAt": null
  },
  "theblast": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -5409,10 +5014,10 @@
   "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
   "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
   "shot": "shots/theblast.jpg",
-  "shotAt": "2026-12-01T08:11:24.058Z"
+  "shotAt": "2026-12-01T17:11:28.492Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5431,7 +5036,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5450,10 +5055,10 @@
   "shotAt": null
  },
  "kidszone": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
-  "pagesWatched": 13,
+  "pagesWatched": 11,
   "news": 26,
   "owner": null,
   "social": {
@@ -5517,16 +5122,6 @@
     "url": "https://www.kidszone.ae/christmas-party-planning-decorations-dubai",
     "title": "Christmas Party Venue in Dubai 2026 | Kids Zone",
     "ok": true
-   },
-   {
-    "url": "https://www.kidszone.ae/easter-party-services-decoration-activities",
-    "title": "Easter Parties and Egg Hunts Dubai | Kids Zone Dubai",
-    "ok": true
-   },
-   {
-    "url": "https://www.kidszone.ae/blog",
-    "title": "Kids Zone Dubai Blog | Tips, Activities & Family Fun",
-    "ok": true
    }
   ],
   "prices": [
@@ -5587,22 +5182,6 @@
     "page": "Indoor Playground & Play Area near Dubai Mall"
    },
    {
-    "label": "Our indoor playground is open 365 days a year, Sunday 10 AM to midnight, Monday to Thursday 9 AM to 11 PM, Fri…",
-    "prices": [
-     100
-    ],
-    "url": "https://www.kidszone.ae/kids-play-zone-dubai",
-    "page": "Indoor Playground & Play Area near Dubai Mall"
-   },
-   {
-    "label": "Themed birthday parties for kids at Kids Zone, Souk Al Bahar, next to Burj Khalifa. We handle hosting, food, e…",
-    "prices": [
-     120
-    ],
-    "url": "https://www.kidszone.ae/birthday-party",
-    "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
     "label": "Burj Khalifa Theme Bash",
     "prices": [
      120
@@ -5625,50 +5204,6 @@
     ],
     "url": "https://www.kidszone.ae/birthday-party",
     "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
-    "label": "An deposit through secure Stripe checkout confirms your date straight away. The balance is paid on the party d…",
-    "prices": [
-     500
-    ],
-    "url": "https://www.kidszone.ae/birthday-party",
-    "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
-    "label": "The Burj Khalifa Theme Bash ( /child) is our starter package with 2 hours, 1 host, food, balloon stands, popco…",
-    "prices": [
-     120,
-     155,
-     218
-    ],
-    "url": "https://www.kidszone.ae/birthday-party",
-    "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
-    "label": "Indoor birthday parties from /child at Souk Al Bahar, next to Burj Khalifa. Book online and confirm your date …",
-    "prices": [
-     120
-    ],
-    "url": "https://www.kidszone.ae/birthday-party",
-    "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
-    "label": "Looking for a kids birthday party in Dubai? Kids Zone offers indoor birthday party packages at our venue in So…",
-    "prices": [
-     120,
-     155,
-     218
-    ],
-    "url": "https://www.kidszone.ae/birthday-party",
-    "page": "Kids Birthday Party Venue & Packages Dubai"
-   },
-   {
-    "label": "Birthday party at your home, villa, hotel, park or any venue in Dubai. We bring the full party setup with deco…",
-    "prices": [
-     2.3
-    ],
-    "url": "https://www.kidszone.ae/party-anywhere-dubai",
-    "page": "Mobile Birthday Party Dubai"
    },
    {
     "label": "Pay deposit to confirm your date",
@@ -5880,32 +5415,6 @@
     "page": "Mobile Birthday Party Dubai"
    },
    {
-    "label": "We cover all of Dubai with free delivery. Outside Dubai (Sharjah, Ajman, Abu Dhabi) + .",
-    "prices": [
-     400
-    ],
-    "url": "https://www.kidszone.ae/party-anywhere-dubai",
-    "page": "Mobile Birthday Party Dubai"
-   },
-   {
-    "label": "Packages starting from 0 with free delivery in Dubai. Pay deposit to confirm your date.",
-    "prices": [
-     2.3,
-     500
-    ],
-    "url": "https://www.kidszone.ae/party-anywhere-dubai",
-    "page": "Mobile Birthday Party Dubai"
-   },
-   {
-    "label": "Looking for birthday party ideas at home in Dubai? We are Dubai's trusted kids party planner with 17+ years of…",
-    "prices": [
-     2.3,
-     2.8
-    ],
-    "url": "https://www.kidszone.ae/party-anywhere-dubai",
-    "page": "Mobile Birthday Party Dubai"
-   },
-   {
     "label": "0 per event",
     "prices": [
      1.6
@@ -5964,31 +5473,6 @@
    },
    {
     "label": "MONTHLY MEMBERSHIP",
-    "prices": [
-     950
-    ],
-    "url": "https://www.kidszone.ae/playarea-membership",
-    "page": "Kids Zone Membership"
-   },
-   {
-    "label": "Come three times a week and each visit costs under , with up to 2 hours of play every time.",
-    "prices": [
-     80
-    ],
-    "url": "https://www.kidszone.ae/playarea-membership",
-    "page": "Kids Zone Membership"
-   },
-   {
-    "label": "One hour of play is at the door. Members who come three times a week pay under a visit and can stay up to 2 ho…",
-    "prices": [
-     100,
-     80
-    ],
-    "url": "https://www.kidszone.ae/playarea-membership",
-    "page": "Kids Zone Membership"
-   },
-   {
-    "label": "Join the Kids Zone membership today for /month. Unlimited visits, priority entry and exclusive discounts. Sign…",
     "prices": [
      950
     ],
@@ -6072,24 +5556,44 @@
     "w": 800
    },
    {
-    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qtWqR2EgTZg55qHd-3ZEHg&_nc_tpa=Q5bMBQKgg0uLAuctz7nllj88IgJR65XlSSSnec6qA3CkKeeYx162u2iOC8Zcicug29FRBgXeyH3Ua1nEmQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWaL3SX1Y0M5I8D5HuHXpGBjhZXbTZdwmXQe3ShfYJY_A&oe=6B14C008",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQIwvUWRuelmYCHJ84fhyzisABmfn3TSmSWjhmjj0349gm7LFdxWIMy1ji6y23YdR3Df54fJHXsNxg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXg2Fp1II2MXjaHwSoRMn-IU9_sPSUBadkMxYcm7SOSNA&oe=6B14DF81",
+    "alt": "6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/940006577_18655885561060780_345736571144056556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J5IX5F8-B2gQ7kNvwFLdoAe&_nc_oc=Adp3oO6EfwNL-E3jLgp3Gv8302GmDiVF1SNQvmfpYWOzkpPYeRb5_SMRulxJytlOUlc&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQIU486lAqE1dFT7CsgKR1mCK7K7HPO5y9UUinf5mgEmyZ8IUaAqbPfkUIkB3uKFhlqlatI-_WYQLw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQUBYB4BGN2kbniKDxfzEBvwcOpfzkdQiT9g9P_wKTKA2Q&oe=6B14C008",
     "alt": "Start the new year with a playgroup morning full of smiles.\nCircle time, creative play and proud lit",
     "w": 1080
    },
    {
-    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qtWqR2EgTZg55qHd-3ZEHg&_nc_tpa=Q5bMBQLesqMgY8m7JUPzvizNTmP3WMzG31AiOWLpZg2oW6AzZRsbGbcEnLYBskPHYWrgjx18pJ6tChqCYA&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQUf1iijAK9x34PIUbRRnuuiC5V_JfMdaiQlwlyivSAcPg&oe=6B14D9F1",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/938484743_1177774371608478_8128864091436298393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6xnf364X3ZYQ7kNvwHqAJCs&_nc_oc=AdqfUiFjrJrE0h5s8WEBaaMKceZ4diw7Q_s6BVMgHPqqqSKx10XYjwJOJlDqy6pD-hQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQJt-MayQGmyt1-4wZqUApnsN779bijuQQdWBrlmN0Z14VFrp2KREv8Y4Y9UnjZfs3Aa83p_qsgrFg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQXzKJ_ayzO4nScJOFrGIbwINxfRAZMy_YhVmR2azDGa3g&oe=6B14D348",
+    "alt": "Long weekend plans at Dubai Mall? 🛍️\nDrop the kids at Kids Zone and shop, eat or watch a movie while",
+    "w": 640
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936661981_2610726596060158_2954067922273914193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=th1_6gHaBm0Q7kNvwFaOmZX&_nc_oc=Adr0Efp3fCHBBHHA91Sxu5i30mr1lwAEEY2LcydOHcA9LD0V4RsyMkY7_RM7BAWYNuI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQLVHp1Ov3WgTh0sle6Jhmtwv_FOZp9e-DlDY0uLvmHGcYgQZNYieKKhxd9-YEFoBE0tI-MfGFE3xw&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQUF3ydMBBTN4IT_-VbKZ1zksQeoo8NWB3b91jKTVRZjVw&oe=6B14E542",
+    "alt": "🎂✨ Happy Birthday, Aarya! 🥳💖\n\nThank you for choosing Kids Zone to celebrate your special day! We hop",
+    "w": 640
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQKCUBxikCmnkxq497g30N76rmtkZHRjtdSefMA_wTp9epZUFDlL02CRF9mCtW1vvk8Z_81OtndvUQ&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQUPnXHACBoj0GsqiBp66notTn3OoU40hsZ8kLFD4CUGOA&oe=6B14D9F1",
     "alt": "Under the sea birthday 🧜‍♀️🐚\nShells, bubbles and a mermaid tail backdrop, all set up and ready when",
     "w": 640
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932340507_18654991462060780_2348299744717519157_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eJKhFCKATJIQ7kNvwFw-gmn&_nc_oc=AdqMtZBM1WAT51gQE1VxuZowQhJDOp_WSEfDnLXsClZ9FbbkjFw8pnn44RDCbIoiYgM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQKwq2st7XJo0MiUSp1wpC0_o8rZQUwLyx5bd0WRHtJnHp-qlahTDuKXygOGxKQqiOUTjnCDevEAVw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXDeWt1EpvR5pIsQ1IVfglXNrv2F0KlMFJmqiO438yXOg&oe=6B14D21E",
+    "alt": "Santa joined our Christmas party and the smiles said it all. 🎅\nTwinkly set-up, happy little guests a",
+    "w": 1080
    }
   ],
   "ogImage": "https://www.kidszone.ae/img/hero-1.jpg",
   "logo": "https://www.kidszone.ae/img/logo.webp",
   "icon": "https://www.kidszone.ae/favicon.png?v=2",
   "shot": "shots/kidszone.jpg",
-  "shotAt": "2026-12-01T08:10:11.352Z"
+  "shotAt": "2026-12-01T17:11:28.489Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 7,
@@ -6161,14 +5665,6 @@
     "page": "The Hood by Mamahood"
    },
    {
-    "label": "Need a helping hand? Supervised nanny service is available at per hour, charged separately from your day pass.",
-    "prices": [
-     75
-    ],
-    "url": "https://thehood.ae/",
-    "page": "The Hood by Mamahood"
-   },
-   {
     "label": "/ hour",
     "prices": [
      75
@@ -6178,14 +5674,6 @@
    },
    {
     "label": "Price:",
-    "prices": [
-     75
-    ],
-    "url": "https://thehood.ae/",
-    "page": "The Hood by Mamahood"
-   },
-   {
-    "label": "I understand that the day pass does not include child supervision. I am responsible for supervising my child u…",
     "prices": [
      75
     ],
@@ -6209,9 +5697,9 @@
     "page": "Affordable Event Space Dubai"
    },
    {
-    "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
+    "label": "One-time ticket:",
     "prices": [
-     59.99
+     35
     ],
     "url": "https://thehood.ae/event/newborn-care-from-day-one-%f0%9f%91%b6",
     "page": "Newborn Care from Day One 👶"
@@ -6221,32 +5709,8 @@
     "prices": [
      35
     ],
-    "url": "https://thehood.ae/event/newborn-care-from-day-one-%f0%9f%91%b6",
-    "page": "Newborn Care from Day One 👶"
-   },
-   {
-    "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
-    "prices": [
-     59.99
-    ],
     "url": "https://thehood.ae/event/newborn-care-and-beyond-understanding-nurturing-and-breastfeeding-your-baby",
     "page": "Newborn Care and Beyond: Understanding, Nurturing and Breastfeeding Your Baby"
-   },
-   {
-    "label": "One-time ticket:",
-    "prices": [
-     35
-    ],
-    "url": "https://thehood.ae/event/newborn-care-and-beyond-understanding-nurturing-and-breastfeeding-your-baby",
-    "page": "Newborn Care and Beyond: Understanding, Nurturing and Breastfeeding Your Baby"
-   },
-   {
-    "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
-    "prices": [
-     59.99
-    ],
-    "url": "https://thehood.ae/event/mamahood-x-medcare-topic-to-be-confirmed",
-    "page": "Mamahood × Medcare: Topic to be confirmed!"
    },
    {
     "label": "One-time ticket:",
@@ -6348,14 +5812,14 @@
   "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
   "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
   "shot": "shots/thehood.jpg",
-  "shotAt": "2026-12-01T08:10:41.790Z"
+  "shotAt": "2026-12-01T17:11:28.492Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-01T15:49:42.488Z",
+  "checkedAt": "2026-12-01T17:15:57.217Z",
   "site": "https://popinandplay.com",
   "reachable": true,
   "pagesWatched": 7,
-  "news": 6,
+  "news": 9,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",
@@ -6470,25 +5934,6 @@
     ],
     "url": "https://popinandplay.com/kids-birthday-parties",
     "page": "Kids Birthday Parties Places in Abu Dhabi"
-   },
-   {
-    "label": "A supervised play area Abu Dhabi parents can trust lets children aged 5 and above stay without a parent from p…",
-    "prices": [
-     20,
-     80,
-     246
-    ],
-    "url": "https://popinandplay.com/news-pop-in-play",
-    "page": "Pop In & Play"
-   },
-   {
-    "label": "The best things to do in Yas Mall with kids are LEGO building at Pop in & Play, soft play at Leo & Loona, care…",
-    "prices": [
-     69,
-     159
-    ],
-    "url": "https://popinandplay.com/news-pop-in-play",
-    "page": "Pop In & Play"
    }
   ],
   "offers": [],
@@ -6573,6 +6018,6 @@
   "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
   "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
   "shot": "shots/popinandplay.jpg",
-  "shotAt": "2026-12-01T08:11:04.149Z"
+  "shotAt": "2026-12-01T17:11:28.491Z"
  }
 }

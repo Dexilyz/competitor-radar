@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://popinandplay.com/": {
    "ok": true,
@@ -159,23 +159,7 @@
    "url": "https://popinandplay.com/news-pop-in-play",
    "title": "Pop In & Play | Latest News & Exciting Updates in Abu Dhabi",
    "description": "Stay informed with the latest news and exciting updates from Pop In & Play in Abu Dhabi. Discover new activities, events, and much more!",
-   "prices": {
-    "a supervised play area abu dhabi parents can trust lets children aged 5 and above stay wit": {
-     "label": "A supervised play area Abu Dhabi parents can trust lets children aged 5 and above stay without a parent from p…",
-     "prices": [
-      20,
-      80,
-      246
-     ]
-    },
-    "the best things to do in yas mall with kids are lego building at pop in  play soft play at": {
-     "label": "The best things to do in Yas Mall with kids are LEGO building at Pop in & Play, soft play at Leo & Loona, care…",
-     "prices": [
-      69,
-      159
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
     "LATEST NEWS",
@@ -255,5 +239,54 @@
  ],
  "ogImage": "https://popinandplay.com/wp-content/uploads/2023/05/DSC_3985-2-scaled.jpg",
  "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
- "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico"
+ "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
+ "seen": {
+  "prices": [
+   "first hour",
+   "extra hour",
+   "per child minimum 10 children",
+   "when booked online in advance",
+   "on the day",
+   "package up to 10 kids  2 hours exclusive party time  endless fun for",
+   "from",
+   "a supervised play area abu dhabi parents can trust lets children aged 5 and above stay wit",
+   "the best things to do in yas mall with kids are lego building at pop in  play soft play at"
+  ],
+  "offers": [],
+  "headings": [
+   "brick building activities for kids",
+   "play is just the beginning",
+   "educational building brick activities for kids",
+   "birthday party package",
+   "kids birthday parties abu dhabi",
+   "party theme options",
+   "addons",
+   "lets get your party booked",
+   "our locations",
+   "discover our centres",
+   "the mall world trade center",
+   "yas mall yas island",
+   "galleria mall",
+   "capital mall",
+   "deerfields mall",
+   "speak with the team",
+   "our promotions",
+   "offers and deals",
+   "national day party",
+   "day play",
+   "exclusive party room",
+   "2 hours for the price of 1 every monday  tuesday",
+   "the entertainer app",
+   "book now",
+   "session ticket",
+   "reviews",
+   "latest news",
+   "celebrate your birthday with us",
+   "newsarticles",
+   "how to plan a kids birthday party in abu dhabi stepbystep timeline",
+   "indoor birthday party games for kids ages 510",
+   "day play explained supervised play packages for busy parents",
+   "things to do in yas mall with kids play eat  explore"
+  ]
+ }
 }

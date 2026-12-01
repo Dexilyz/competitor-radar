@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://airmaniax.com/": {
    "ok": true,
@@ -146,9 +146,7 @@
    },
    "headings": [
     "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS",
-    "Contact Us",
-    "Get in touch"
+    "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
   },
   "https://airmaniax.com/al-quoz-dubai/birthday-form": {
@@ -162,9 +160,7 @@
    },
    "headings": [
     "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS",
-    "Contact Us",
-    "Get in touch"
+    "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
   },
   "https://airmaniax.com/yas-mall-abu-dhabi/birthday-form": {
@@ -178,9 +174,7 @@
    },
    "headings": [
     "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS",
-    "Contact Us",
-    "Get in touch"
+    "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
   },
   "https://airmaniax.com/mercato-mall-dubai/birthday-form": {
@@ -194,9 +188,7 @@
    },
    "headings": [
     "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS",
-    "Contact Us",
-    "Get in touch"
+    "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
   },
   "https://airmaniax.com/marina-mall-abu-dhabi/birthday-form": {
@@ -210,43 +202,13 @@
    },
    "headings": [
     "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS",
-    "Contact Us",
-    "Get in touch"
+    "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
   },
   "https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi/birthday-form": {
    "ok": true,
    "url": "https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi/birthday-form",
    "title": "Birthday Form - Al Jimi Mall Al Ain Abu Dhabi",
-   "description": "A party request form must be filled out in order to process your booking. Minimum booking for each birthday party is 10. All bookings require a deposit equivalent to the value of 8 kids. Deposits once paid are non-refundable by cash. However, we can offer arranging new dates for parties which are then valid for",
-   "prices": {},
-   "offers": {
-    "special offers": "Special Offers"
-   },
-   "headings": [
-    "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS"
-   ]
-  },
-  "https://airmaniax.com/nad-al-sheba-dubai/birthday-form": {
-   "ok": true,
-   "url": "https://airmaniax.com/nad-al-sheba-dubai/birthday-form",
-   "title": "Birthday Form - Nad Al Sheba Dubai",
-   "description": "A party request form must be filled out in order to process your booking. Minimum booking for each birthday party is 10. All bookings require a deposit equivalent to the value of 8 kids. Deposits once paid are non-refundable by cash. However, we can offer arranging new dates for parties which are then valid for",
-   "prices": {},
-   "offers": {
-    "special offers": "Special Offers"
-   },
-   "headings": [
-    "Unforgettable Birthdays",
-    "BIRTHDAY PARTY TERMS AND CONDITIONS"
-   ]
-  },
-  "https://airmaniax.com/motor-city/birthday-form": {
-   "ok": true,
-   "url": "https://airmaniax.com/motor-city/birthday-form",
-   "title": "Birthday Form - Motor City",
    "description": "A party request form must be filled out in order to process your booking. Minimum booking for each birthday party is 10. All bookings require a deposit equivalent to the value of 8 kids. Deposits once paid are non-refundable by cash. However, we can offer arranging new dates for parties which are then valid for",
    "prices": {},
    "offers": {
@@ -363,5 +325,58 @@
  ],
  "ogImage": "",
  "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
- "icon": ""
+ "icon": "",
+ "seen": {
+  "prices": [
+   "now only",
+   "plus 20 off premium activity or get 6 months for only"
+  ],
+  "offers": [
+   "how does the annual pass work",
+   "special offers",
+   "air maniax annual pass",
+   "plus 20 off premium activity or get 6 months for only aed1799",
+   "select your park below to whatsapp us and order your annual pass today",
+   "the annual pass is not available at nad al sheba mall"
+  ],
+  "headings": [
+   "welcome to uaes largest indoor inflatable family adventure parks",
+   "choose your park",
+   "dubai uae",
+   "al quoz dubai",
+   "arabian center dubai",
+   "mercato mall dubai",
+   "motor city",
+   "nad al sheba dubai",
+   "abu dhabi uae",
+   "al jimi mall al ain abu dhabi",
+   "marina mall abu dhabi",
+   "yas mall abu dhabi",
+   "sharjah uae",
+   "al maleha road",
+   "gujarat india",
+   "ahmedabad",
+   "blogs",
+   "general inquiries",
+   "how does the annual pass work",
+   "is air maniax safe",
+   "do i need to book in advance",
+   "do i need to wear air maniax socks",
+   "can a carer go free with a child",
+   "visit us",
+   "abu dhabi",
+   "get in touch",
+   "holiday camps",
+   "jump into the world of holiday fun",
+   "school holidays monday to friday  830am  2pm 10 sibling discount",
+   "awesome camps",
+   "click here to book",
+   "book early",
+   "save 10 when you book early",
+   "special offers",
+   "unforgettable birthdays",
+   "birthday party terms and conditions",
+   "contact us"
+  ]
+ }
 }

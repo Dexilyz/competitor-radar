@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://gogovillage.ae/": {
    "ok": true,
@@ -46,9 +46,9 @@
    "offers": {},
    "headings": [
     "Summer Camp",
-    "SUMMER CAMP IN DUBAI",
-    "(AGES 3–9)",
-    "8 WEEKS OF THEMED SUMMER CAMP ACTIVITIES",
+    "Summer Camp in Dubai",
+    "(Ages 3–9)",
+    "8 Weeks of Themed Summer Camp Activities",
     "Weekly Themes",
     "Workshops & Learning Sessions",
     "Group Games & Social Play",
@@ -56,13 +56,13 @@
     "Creative Sessions",
     "Structured Play",
     "Daily Schedule (9 AM – 2 PM)",
-    "WHY PARENTS CHOOSE OUR SUMMER CAMP IN DUBAI",
+    "Why Parents Choose Our Summer Camp IN DUBAI",
     "REAL-WORLD LEARNING EXPERIENCE",
-    "BOOK YOUR SUMMER CAMP IN DUBAI TODAY",
-    "FREQUENTLY ASKED QUESTION (FAQS)",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Book Your Summer Camp in Dubai Today",
+    "Frequently Asked Question (FAQs)",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/kids-birthday-packages": {
@@ -113,8 +113,8 @@
       25
      ]
     },
-    "starts at": {
-     "label": "Starts at",
+    "goodie bags starts at": {
+     "label": "Goodie Bags Starts at",
      "prices": [
       30
      ]
@@ -196,25 +196,37 @@
      "prices": [
       100
      ]
+    },
+    "extra decoration starts at": {
+     "label": "Extra Decoration Starts at",
+     "prices": [
+      500
+     ]
+    },
+    "yes we have budgetfriendly options starting from per child": {
+     "label": "Yes, we have budget-friendly options starting from per child.",
+     "prices": [
+      100
+     ]
     }
    },
    "offers": {},
    "headings": [
-    "KIDS BIRTHDAY PARTY IN DUBAI",
-    "HOW IT WORKS",
+    "Kids Birthday Party in Dubai",
+    "How It Works",
     "01 / Choose your date.",
     "02 / Pick Your Birthday Party Package.",
     "03 / Customize Your Celebration.",
     "04 / Arrive & celebrate — we manage the flow",
     "BIRTHDAY PARTY PACKAGES IN DUBAI",
-    "ADD ONS & T&C",
+    "Add ons & T&C",
     "WHY CHOOSE GOGO VILLAGE",
     "Some Our Previous Celebration",
-    "FREQUENTLY ASKED QUESTION (FAQS)",
-    "BOOK YOUR KIDS BIRTHDAY PARTY IN DUBAI TODAY",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Frequently Asked Question (FAQs)",
+    "Book Your Kids Birthday Party in Dubai Today",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/outdoor-birthday-party": {
@@ -223,20 +235,20 @@
    "title": "Kids Outdoor Birthday Party Packages in Dubai | Gogo Village",
    "description": "Outdoor birthday party in Dubai with themed décor, bouncy castles, games and full setup. Stress-free kids party setup at your chosen location by Gogo Village.",
    "prices": {
-    "weekdays monthu  weekends frisun  setup inclusion 25 kids  additional kid varies by packag": {
-     "label": "Weekdays: Mon–Thu • Weekends: Fri–Sun • Setup inclusion: 25 kids • Additional kid: varies by package • VAT: 5%…",
+    "deliverysetup fee dubai": {
+     "label": "Delivery/Setup fee (Dubai):",
      "prices": [
       300
      ]
     },
-    "weekdays": {
-     "label": "WEEKDAYS",
+    "weekdays 0": {
+     "label": "Weekdays 0",
      "prices": [
       1.9
      ]
     },
-    "weekends": {
-     "label": "WEEKENDS",
+    "weekends 0": {
+     "label": "Weekends 0",
      "prices": [
       2.1
      ]
@@ -346,22 +358,22 @@
    },
    "offers": {},
    "headings": [
-    "OUTDOOR BIRTHDAY PARTY",
+    "Outdoor Birthday Party",
     "Perfect for",
-    "HOW IT WORKS",
+    "How It Works",
     "01/ Choose your date & location",
     "02/ Select your setup & package",
     "03/ We bring the fun & manage rest",
-    "OUTDOOR PARTY PACKAGES",
+    "Outdoor Party Packages",
     "Silver Package",
     "Gold Package",
     "Platinum Package",
     "Diamond Package",
-    "ADD ONS & T&C",
+    "Add ons & T&C",
     "Add-Ons",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/events": {
@@ -372,12 +384,12 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "UPCOMING KIDS EVENTS & ACTIVITIES IN DUBAI",
-    "FREQUENTLY ASKED QUESTION (FAQS)",
-    "BOOK OUR EVENT IN DUBAI",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Upcoming Kids Events & Activities in Dubai",
+    "Frequently Asked Question (FAQs)",
+    "Book Our Event in Dubai",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/blog": {
@@ -389,10 +401,10 @@
    "offers": {},
    "headings": [
     "Blog",
-    "THE GOGO JOURNAL",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "The Gogo Journal",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/kids-halloween-party-at-gogo-village": {
@@ -416,10 +428,10 @@
     "Toddler Halloween Party on 18 October",
     "Book Your Child’s Spot",
     "Related Posts",
-    "Leave a Reply",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Leave a Reply Cancel reply",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/category/events": {
@@ -427,32 +439,7 @@
    "url": "https://gogovillage.ae/category/events",
    "title": "Events -",
    "description": "",
-   "prices": {
-    "join super mario game quest at gogo village on 22 august from 400 pm to 600 pm kids can en": {
-     "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
-     "prices": [
-      130
-     ]
-    },
-    "join backtoschool friendship carnival at gogo village on saturday 15th august from 400 pm ": {
-     "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
-     "prices": [
-      130
-     ]
-    },
-    "join puppy rescue adventure day at gogo village on saturday 8th august from 400 pm to 600 ": {
-     "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
-     "prices": [
-      130
-     ]
-    },
-    "join adventure day in madagascar at gogo village on 25 july from 400 pm to 600 pm kids can": {
-     "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
-     "prices": [
-      130
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
     "Category: Events",
@@ -531,76 +518,9 @@
     "Category: Kids Halloween Party",
     "Halloween Party at Gogo Village",
     "Toddlers Halloween Party 2026 at Gogo Village",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/halloween-party-dubai-toddlers": {
-   "ok": true,
-   "url": "https://gogovillage.ae/halloween-party-dubai-toddlers",
-   "title": "Halloween Party Dubai for Toddlers | Gogo Village",
-   "description": "Join Halloween Party at Gogo Village on 18 October from 10 AM to 12 PM. A toddler-friendly Halloween event for ages 1–3 with mascot, music, dance, sensory play.",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Toddlers Halloween Party 2026 at Gogo Village",
-    "Event Details",
-    "What Is Included?",
-    "A Halloween Party for Toddlers",
-    "Why Halloween Is Fun for Young Children",
-    "Halloween Activities for Toddlers",
-    "Meet the Skeleton Mascot",
-    "Music and Dance",
-    "Sensory Play",
-    "Halloween Costumes",
-    "A Safe Indoor Halloween Event in Dubai",
-    "Halloween Costumes for Kids",
-    "Halloween Decorations and Theme",
-    "Why Parents Will Love This Halloween Party",
-    "A Simple Halloween Celebration for Little Ones",
-    "Book Your Child’s Spot",
-    "Final Thoughts",
-    "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/birthday-party-checklist-parents-dubai": {
-   "ok": true,
-   "url": "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
-   "title": "Birthday Party Checklist for Parents | Best Party Venues &amp; Packages in Dubai",
-   "description": "Plan your child&#039;s perfect birthday with our complete checklist! Discover the best birthday party venues in Dubai, affordable packages, themes, decorations &amp; more. Start planning today!",
-   "prices": {
-    "before anything else decide how much you8217re willing to spend birthday party costs in du": {
-     "label": "Before anything else, decide how much you&#8217;re willing to spend. Birthday party costs in Dubai can vary wi…",
-     "prices": [
-      500
-     ]
-    }
-   },
-   "offers": {},
-   "headings": [
-    "Birthday Party Checklist for Parents: Plan the Perfect Celebration in Dubai",
-    "✅ 1. Set Your Budget First",
-    "✅ 2. Choose a Date &amp; Time",
-    "✅ 3. Pick a Theme",
-    "✅ 4. Find the Right Venue",
-    "✅ 5. Book Entertainment Early",
-    "✅ 6. Sort Your Invitations",
-    "✅ 7. Plan the Food &amp; Cake",
-    "✅ 8. Arrange Decorations",
-    "✅ 9. Plan the Party Schedule",
-    "✅ 10. Prepare Party Favours",
-    "✅ 11. On the Day: Parent Survival Tips",
-    "✅ 12. After the Party",
-    "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   }
  },
@@ -703,5 +623,185 @@
  ],
  "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
  "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
- "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png"
+ "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
+ "seen": {
+  "prices": [
+   "weekday",
+   "weekend",
+   "extra kids meal ",
+   "nonrefundable deposit required",
+   "grip socks required  if purchased",
+   "face painting 15 kids",
+   "extra face painting per kid",
+   "starts at",
+   "customised piñata",
+   "clown show",
+   "magic show",
+   "mini science experiment",
+   "welcome board",
+   "popcorn machine 1 hr",
+   "cotton candy machine",
+   "character appearance",
+   "snow  bubble machine",
+   "cutout character",
+   "welcome board  balloons",
+   "photography 1 hour",
+   "corkage fee",
+   "weekdays monthu  weekends frisun  setup inclusion 25 kids  additional kid varies by packag",
+   "weekdays",
+   "weekends",
+   "additional kid",
+   "clown show 20 minutes",
+   "magic show 30 minutes",
+   "science experiment 30 minutes",
+   "messy play corner 3 trays",
+   "disco light  smoke machine",
+   "bouncy castle ball pit",
+   "bouncy castle water 0",
+   "bubble house 2 hours 0",
+   "football soap pitch 2 hours 0",
+   "electric light car 1 hour 0",
+   "additional kids attendant per hour",
+   "additional decoration",
+   "character appearance 20 minutes",
+   "goodie bags starts from ",
+   "join super mario game quest at gogo village on 22 august from 400 pm to 600 pm kids can en",
+   "join backtoschool friendship carnival at gogo village on saturday 15th august from 400 pm ",
+   "join puppy rescue adventure day at gogo village on saturday 8th august from 400 pm to 600 ",
+   "join adventure day in madagascar at gogo village on 25 july from 400 pm to 600 pm kids can",
+   "before anything else decide how much you8217re willing to spend birthday party costs in du",
+   "goodie bags starts at",
+   "extra decoration starts at",
+   "yes we have budgetfriendly options starting from per child",
+   "deliverysetup fee dubai",
+   "weekdays 0",
+   "weekends 0"
+  ],
+  "offers": [],
+  "headings": [
+   "dubais best soft play and indoor playground",
+   "explore our exciting kids activities ",
+   "villagers access",
+   "kids birthday party",
+   "kids workshop",
+   "cafe",
+   "toddlers access",
+   "kids birthday packages",
+   "upcoming events",
+   "why families love us",
+   "more than an indoor playground",
+   "ice skating experiences",
+   "lava dance",
+   "private hall hire",
+   "moms meetupssoon",
+   "gogo fun festival",
+   "barsha park  ripe market",
+   "school trips  tieups",
+   "summer camps",
+   "what parents say about us",
+   "plan your visit",
+   "the gogo journal",
+   "frequently asked question faqs",
+   "our address",
+   "navigation",
+   "connect with us",
+   "summer camp",
+   "summer camp in dubai",
+   "ages 39",
+   "8 weeks of themed summer camp activities",
+   "weekly themes",
+   "workshops  learning sessions",
+   "group games  social play",
+   "handson activities",
+   "creative sessions",
+   "structured play",
+   "daily schedule 9 am  2 pm",
+   "why parents choose our summer camp in dubai",
+   "realworld learning experience",
+   "book your summer camp in dubai today",
+   "kids birthday party in dubai",
+   "how it works",
+   "01  choose your date",
+   "02  pick your birthday party package",
+   "03  customize your celebration",
+   "04  arrive  celebrate  we manage the flow",
+   "birthday party packages in dubai",
+   "add ons  tc",
+   "why choose gogo village",
+   "some our previous celebration",
+   "book your kids birthday party in dubai today",
+   "outdoor birthday party",
+   "perfect for",
+   "01 choose your date  location",
+   "02 select your setup  package",
+   "03 we bring the fun  manage rest",
+   "outdoor party packages",
+   "silver package",
+   "gold package",
+   "platinum package",
+   "diamond package",
+   "addons",
+   "upcoming kids events  activities in dubai",
+   "book our event in dubai",
+   "blog",
+   "kids halloween party at gogo village",
+   "event details",
+   "whats included",
+   "meet frankenstein",
+   "creepy house painting",
+   "creepy game",
+   "face painting",
+   "gift for best costume",
+   "halloween costumes",
+   "why parents will like this event",
+   "toddler halloween party on 18 october",
+   "book your childs spot",
+   "related posts",
+   "leave a reply",
+   "category events",
+   "toddlers halloween party 2026 at gogo village",
+   "super mario game quest at gogo village",
+   "backtoschool friendship carnival at gogo village",
+   "puppy rescue adventure day at gogo village",
+   "adventure day in madagascar at gogo village",
+   "gogo summer camp dubai",
+   "eid creative play pass at gogo village",
+   "eid al adha 4 hour fun pass at gogo village",
+   "earth day activities for kids in dubai  family fun day",
+   "a toddlerfriendly halloween event in dubai",
+   "halloween costumes for toddlers",
+   "halloween party at gogo village",
+   "a halloween party for kids in dubai",
+   "why children enjoy halloween activities",
+   "halloween costumes for kids",
+   "halloween decorations and theme",
+   "a safe indoor halloween event",
+   "final thoughts",
+   "category kids halloween party",
+   "what is included",
+   "a halloween party for toddlers",
+   "why halloween is fun for young children",
+   "halloween activities for toddlers",
+   "meet the skeleton mascot",
+   "music and dance",
+   "sensory play",
+   "a safe indoor halloween event in dubai",
+   "why parents will love this halloween party",
+   "a simple halloween celebration for little ones",
+   "leave a reply cancel reply",
+   "birthday party checklist for parents plan the perfect celebration in dubai",
+   " 1 set your budget first",
+   " 2 choose a date  time",
+   " 3 pick a theme",
+   " 4 find the right venue",
+   " 5 book entertainment early",
+   " 6 sort your invitations",
+   " 7 plan the food  cake",
+   " 8 arrange decorations",
+   " 9 plan the party schedule",
+   " 10 prepare party favours",
+   " 11 on the day parent survival tips",
+   " 12 after the party"
+  ]
+ }
 }

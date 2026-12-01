@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -168,5 +168,52 @@
  "images": [],
  "ogImage": "https://d1eilicilqktnj.cloudfront.net/franchises/logo_franchises/28/original/kz-logo-color-full.png?1539208425",
  "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
- "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png"
+ "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
+ "seen": {
+  "prices": [
+   "economy 4  16 yrs",
+   "premium 4  16 yrs",
+   "adult 17 yrs and above",
+   "toddler 2  3 yrs",
+   "standard ticket price",
+   "1  food  beverage voucher",
+   "1  kidzania retail shop voucher",
+   "annual pass price"
+  ],
+  "offers": [
+   "choose a day ticket or an annual pass to save money on multiple visits",
+   "enjoy the best kids day out ever or buy an annual pass for yearround fun",
+   "annual pass",
+   "annual pass price aed 1999",
+   "15 discount on dubai ice rink tickets day session"
+  ],
+  "headings": [
+   "ticket prices",
+   "opening times",
+   "book now",
+   "learning and fun rolled into one",
+   "activities",
+   "promotions  events",
+   "birthday parties",
+   "standard price",
+   "operational hours",
+   "book your visit",
+   "industry partners",
+   "kidzania around the world",
+   "contact",
+   "follow us on social media",
+   "zanku for contacting us",
+   "find your kidzania",
+   "a party theyll remember forever",
+   "economy",
+   "premium",
+   "toddler",
+   "baby",
+   "free",
+   "adult",
+   "annual pass",
+   "kidzania titans",
+   "become a kidzania citizen today"
+  ]
+ }
 }

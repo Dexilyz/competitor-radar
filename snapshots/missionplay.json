@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://missionplay.com/": {
    "ok": true,
@@ -26,5 +26,18 @@
  "images": [],
  "ogImage": "",
  "logo": "https://missionplay.com/assets/logo.webp",
- "icon": ""
+ "icon": "",
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "headings": [
+   "everyone has another level most never reach it",
+   "there are thousands of hours between a beginner and an expert",
+   "four steps turn the data a performer already produces into a decision they can act on",
+   "gaming proves it sports extends it",
+   "gaming",
+   "sports",
+   "schedule a live walkthrough of the gaming product the engine behind it and what comes next"
+  ]
+ }
 }

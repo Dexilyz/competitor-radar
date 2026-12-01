@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -148,5 +148,28 @@
  ],
  "ogImage": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1280,c_limit/v1787231461/2026_02_11-12_Activate_MEGAGRID_0212_WebsiteNew_size_1_vmlmz4.jpg",
  "logo": "",
- "icon": "https://playactivate.com/favicon.ico"
+ "icon": "https://playactivate.com/favicon.ico",
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "headings": [
+   "liveaction games",
+   "plan your first visit",
+   "levelup your next event",
+   "explore game rooms",
+   "ways to play",
+   "open mode",
+   "the games await",
+   "its game over for traditional workshops and retreats",
+   "event planning without the extra work",
+   "say goodbye to trust falls",
+   "levelup your next birthday",
+   "party planning alone not at activate",
+   "were the cheat code for birthday party fun",
+   "what do we need",
+   "date  time",
+   "estimated guests",
+   "contact information"
+  ]
+ }
 }

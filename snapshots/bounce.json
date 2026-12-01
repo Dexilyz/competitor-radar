@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -30,7 +30,6 @@
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
     "BIG ENERGY... AND NON STOP MOVES!",
-    "EPIC PARTIES, FREESTYLE VIBES",
     "Jump In. Level Up. Repeat.",
     "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
     "HOLIDAY CAMP.... GOOD TIMES!",
@@ -97,18 +96,6 @@
       765
      ]
     },
-    "this november move climb and explore then enjoy a wellearned treat every 1hour pass comes ": {
-     "label": "This November, move, climb and explore, then enjoy a well-earned treat! Every 1-HOUR pass comes with popcorn f…",
-     "prices": [
-      85
-     ]
-    },
-    "play snack and celebrate get 2 hours of playtime  popcorn  a drink for  valid until 13th d": {
-     "label": "Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for . Valid until 13th Dec",
-     "prices": [
-      120
-     ]
-    },
     "1 hour pass": {
      "label": "1 HOUR PASS",
      "prices": [
@@ -121,12 +108,10 @@
    },
    "headings": [
     "OFFERS AND PRICING",
-    "JUMP ON THESE OFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
-    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
@@ -146,7 +131,7 @@
    "offers": {},
    "headings": [
     "PARTIES AND EVENTS WITH MORE VIBES",
-    "UNFORGETTABLE BIRTHDAY PARTIES",
+    "TEAM BUILDINGS THAT BRING IT",
     "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
@@ -166,6 +151,12 @@
      "prices": [
       115
      ]
+    },
+    "minimum spend of 0 per booking": {
+     "label": "Minimum spend of 0 per booking.",
+     "prices": [
+      1.15
+     ]
     }
    },
    "offers": {
@@ -175,11 +166,12 @@
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
     "WHY CELEBRATE AT BOUNCE?",
-    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
@@ -195,8 +187,6 @@
    "offers": {},
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
-    "GIRL TAKE OVER",
-    "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
     "BRING YOUR BESTIES",
@@ -213,21 +203,11 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "MASTERCLASS WITH LEGENDS AT BOUNCE",
-    "14TH - 29TH NOVEMBER",
-    "LUCAS SANTOS",
-    "MELANIA RODRIGUEZ",
-    "PEDRO FERREIRA",
-    "PIERRE GOUZOU",
-    "ROBERT VILARASAU",
-    "SANTIAGO FERRARI",
-    "SAMUEL CASTRO ROA",
     "WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
     "TRAIN WITH LEGENDS",
     "NEXT-LEVEL TRICKS",
     "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
-    "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
    ]
@@ -240,12 +220,12 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR",
     "EARN BROWNIE POINTS WITH YOUR TEAM",
     "HIGH ENERGY BONDING",
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
-    "LET'S MAKE IT HAPPEN!",
     "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
@@ -259,7 +239,6 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "TRICK NIGHT UNFILTERED",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -298,23 +277,7 @@
     "SUMMER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
-    "STAY SOCIAL",
-    "PROGRESS & DEVELOP",
-    "COMPETITIVE FUN",
-    "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "FESTIVAL CITY MALL, DUBAI",
-    "AL QUOZ, DUBAI",
-    "MINIBOUNCE SPRINGS SOUK, DUBAI",
-    "KHALIFA CITY, ABU DHABI",
-    "MINIBOUNCE MOTOR CITY, DUBAI",
-    "MINIBOUNCE ARABIAN CENTER, DUBAI",
-    "MARINA MALL, ABU DHABI",
-    "MINIBOUNCE DALMA MALL, ABU DHABI",
-    "MINIBOUNCE REEM MALL, ABU DHABI",
-    "ALJADA, SHARJAH",
-    "EPIC CAMP HIGHLIGHTS",
     "SCHOOL'S OUT. CAMP'S IN.",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
@@ -340,67 +303,6 @@
     "DALMA MALL, ABU DHABI",
     "REEM MALL, ABU DHABI",
     "HAVE A QUESTION? | GET IN TOUCH!"
-   ]
-  },
-  "https://bounce.ae/minibounce/holiday-camp": {
-   "ok": true,
-   "url": "https://bounce.ae/minibounce/holiday-camp",
-   "title": "miniBOUNCE Holiday Camp for Little Jumpers! | Bounce UAE",
-   "description": "Let your kids jump, learn, and grow with miniBOUNCE Holiday Camps. Tailored activities, safe play zones, and energetic coaches make every day exciting.",
-   "prices": {
-    "half day full day": {
-     "label": "Half Day: Full Day:",
-     "prices": [
-      190,
-      270
-     ]
-    }
-   },
-   "offers": {},
-   "headings": [
-    "HOLIDAY CAMP FOR TINY JUMPERS",
-    "HOLIDAY CAMP DATES",
-    "TIMINGS",
-    "PRICING",
-    "CAMP HIGHLIGHTS",
-    "EXHAUSTED CAMPERS, HAPPY PARENTS",
-    "HAVE MORE QUESTIONS?"
-   ]
-  },
-  "https://bounce.ae/locations/festival-city-dubai": {
-   "ok": true,
-   "url": "https://bounce.ae/locations/festival-city-dubai",
-   "title": "BOUNCE X at Dubai Festival City Built for Action | Bounce",
-   "description": "BOUNCE X is Dubai’s next-gen indoor adventure hub! From freestyle zones to adrenaline-pumping runs, jump into action at Festival City today.",
-   "prices": {
-    "enjoy 2 hours of jump time  cool down with an icee slushy for ": {
-     "label": "Enjoy 2 HOURS of jump time + cool down with an ICEE slushy for .",
-     "prices": [
-      150
-     ]
-    },
-    "national day offer 2 people get 2 hours of jump time for  limited time only": {
-     "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
-     "prices": [
-      250
-     ]
-    }
-   },
-   "offers": {
-    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
-   },
-   "headings": [
-    "BOUNCE X DUBAI FESTIVAL CITY MALL",
-    "BUILT FOR MORE ACTION",
-    "LOCATION AND TIMINGS",
-    "RULE LADIES NIGHT AT BOUNCE!",
-    "REFUEL AT THE BOUNCE CAFE",
-    "JUMP ON THESE OFFERS!",
-    "2 HOURS + ICEE 🥤",
-    "DOUBLE DEAL 🇦🇪",
-    "HOLIDAY SPECIAL",
-    "MULTI VISIT PASS",
-    "READY FOR MORE|| AT BOUNCE X?"
    ]
   }
  },
@@ -499,5 +401,160 @@
  ],
  "ogImage": "https://bounce.ae/wp-content/uploads/2025/06/jump-into-fun-4.jpg",
  "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
- "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png"
+ "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
+ "seen": {
+  "prices": [
+   "enjoy 2 hours of jump time  cool down with an icee slushy for ",
+   "national day offer 2 people get 2 hours of jump time for  limited time only",
+   "pass",
+   "1 hour pass  minibounce zone",
+   "starting from",
+   "this november move climb and explore then enjoy a wellearned treat every 1hour pass comes ",
+   "play snack and celebrate get 2 hours of playtime  popcorn  a drink for  valid until 13th d",
+   "1 hour pass",
+   "prices shown are per kid",
+   "half day full day",
+   "half day full day ",
+   "minimum spend of 0 per booking"
+  ],
+  "offers": [
+   "national day offer 2 people get 2 hours of jump time for aed 250 limited time only",
+   "10 off fb for parents",
+   "20 off fb for parents"
+  ],
+  "headings": [
+   "jumpontheseoffers",
+   "2 hours  icee ",
+   "double deal ",
+   "holiday special",
+   "multi visit pass",
+   "big energy and non stop moves",
+   "epic parties freestyle vibes",
+   "jump in level up repeat",
+   "learn next level skills at bounce freestyle academy",
+   "holiday camp good times",
+   "catch us on our feed",
+   "what the bounce fans have to say",
+   "ready to jump in",
+   "find your nearest social",
+   "festival city mall dubai",
+   "al quoz dubai",
+   "minibounce springs souk dubai",
+   "khalifa city abu dhabi",
+   "minibounce motor city dubai",
+   "minibounce arabian center dubai",
+   "marina mall abu dhabi",
+   "minibounce dalma mall abu dhabi",
+   "minibounce reem mall abu dhabi",
+   "aljada sharjah",
+   "get ready for more  bounce action",
+   "offers and pricing",
+   "jump on these offers",
+   "bounce ticket prices",
+   "1 hour pass",
+   "1 hour pass  minibounce zone",
+   "minibounce zone multi visit pass",
+   "jump on these minibounce events  offers",
+   "1 hour  popcorn ",
+   "2 hours combo ",
+   "minibounce ticket price",
+   "ready for more lets get jumping",
+   "parties and events with more vibes",
+   "unforgettable birthday parties",
+   "ladies night vibes",
+   "why bounce is the perfect event venue",
+   "bring on the energy",
+   "we host it all",
+   "no boring bits",
+   "lets plan your next event",
+   "birthday party packages at bounce",
+   "why celebrate at bounce",
+   "how a bounce birthday runs",
+   "bounce the place for unforgettable birthday fun",
+   "your private party room cake cutting songs and surprises",
+   "indoor birthday party fun in a safe contained space",
+   "loved by kids approved by parents",
+   "get a call back",
+   "lock in your party package",
+   "terms  conditions",
+   "have more questions",
+   "ladies night at bounce dfc khalifa city  sharjah",
+   "girl take over",
+   "why ladies night at bounce rocks",
+   "just for the girls",
+   "energy for days",
+   "bring your besties",
+   "ready to rule ladies night at bounce",
+   "dont miss out",
+   "what the girls have to say",
+   "masterclass with legends at bounce",
+   "14th  29th november",
+   "lucas santos",
+   "melania rodriguez",
+   "pedro ferreira",
+   "pierre gouzou",
+   "robert vilarasau",
+   "santiago ferrari",
+   "samuel castro roa",
+   "why you dont want to miss the bounce with olympians",
+   "train with legends",
+   "nextlevel tricks",
+   "onceinalifetime energy",
+   "find a masterclass near you",
+   "tbt olympians",
+   "check out the previous bounce with olympians",
+   "lock in your spot",
+   "earn brownie points with your team",
+   "high energy bonding",
+   "everything handled",
+   "totally unforgettable",
+   "trust falls they trusted us instead",
+   "lets make it happen",
+   "work hard bounce harder",
+   "enter like colleagues leave like legends",
+   "trick night unfiltered",
+   "weekend starts here",
+   "full party mode",
+   "all styles no limits",
+   "own the night",
+   "what the freestylers have to say",
+   "holiday camps in dubai abu dhabi  sharjah",
+   "winter camp dates",
+   "timings",
+   "pricing",
+   "the best holiday camp in the uae",
+   "summer camp",
+   "midterm camps",
+   "minibounce holiday camp",
+   "why our camps are legendary",
+   "stay social",
+   "progress  develop",
+   "competitive fun",
+   "camp calendar",
+   "lets find your closest venue",
+   "epic camp highlights",
+   "schools out camps in",
+   "exhausted campers happy parents",
+   "get the grip socks ready lets book",
+   "arabian center dubai",
+   "motor city dubai",
+   "springs souk dubai",
+   "dalma mall abu dhabi",
+   "reem mall abu dhabi",
+   "have a question  get in touch",
+   "holiday camp for tiny jumpers",
+   "holiday camp dates",
+   "camp highlights",
+   "bounce x dubai festival city mall",
+   "built for more action",
+   "location and timings",
+   "rule ladies night at bounce",
+   "refuel at the bounce cafe",
+   "ready for more at bounce x",
+   "team buildings that bring it",
+   "take a bounce birthday party tour",
+   "birthday party venues across the uae",
+   "finally a team building worth showing up for"
+  ]
+ }
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://thehood.ae/": {
    "ok": true,
@@ -25,12 +25,6 @@
       75
      ]
     },
-    "need a helping hand supervised nanny service is available at per hour charged separately f": {
-     "label": "Need a helping hand? Supervised nanny service is available at per hour, charged separately from your day pass.",
-     "prices": [
-      75
-     ]
-    },
     " hour": {
      "label": "/ hour",
      "prices": [
@@ -39,12 +33,6 @@
     },
     "price": {
      "label": "Price:",
-     "prices": [
-      75
-     ]
-    },
-    "i understand that the day pass does not include child supervision i am responsible for sup": {
-     "label": "I understand that the day pass does not include child supervision. I am responsible for supervising my child u…",
      "prices": [
       75
      ]
@@ -187,12 +175,6 @@
    "title": "Newborn Care from Day One 👶 - The Hood BY MAMAHOOD",
    "description": "Parenting workshops, kids' activities & wellness events at The Hood by Mamahood, Dubai. Boutique family space in Umm Al Sheif. Book your spot today.",
    "prices": {
-    "free for mamahood members with an active subscription memberships start at per month": {
-     "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
-     "prices": [
-      59.99
-     ]
-    },
     "onetime ticket": {
      "label": "One-time ticket:",
      "prices": [
@@ -215,12 +197,6 @@
    "title": "Newborn Care and Beyond: Understanding, Nurturing and Breastfeeding Your Baby - The Hood BY MAMAHOOD",
    "description": "Parenting workshops, kids' activities & wellness events at The Hood by Mamahood, Dubai. Boutique family space in Umm Al Sheif. Book your spot today.",
    "prices": {
-    "free for mamahood members with an active subscription memberships start at per month": {
-     "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
-     "prices": [
-      59.99
-     ]
-    },
     "onetime ticket": {
      "label": "One-time ticket:",
      "prices": [
@@ -243,12 +219,6 @@
    "title": "Mamahood × Medcare: Topic to be confirmed! - The Hood BY MAMAHOOD",
    "description": "Parenting workshops, kids' activities & wellness events at The Hood by Mamahood, Dubai. Boutique family space in Umm Al Sheif. Book your spot today.",
    "prices": {
-    "free for mamahood members with an active subscription memberships start at per month": {
-     "label": "Free for Mamahood members with an active subscription (memberships start at per month)",
-     "prices": [
-      59.99
-     ]
-    },
     "onetime ticket": {
      "label": "One-time ticket:",
      "prices": [
@@ -346,5 +316,110 @@
  ],
  "ogImage": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
  "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
- "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png"
+ "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
+ "seen": {
+  "prices": [
+   "work comfortably let you child play all day ",
+   "day pass ",
+   " day",
+   "need a helping hand supervised nanny service is available at per hour charged separately f",
+   " hour",
+   "price",
+   "i understand that the day pass does not include child supervision i am responsible for sup",
+   "click to pay  book day pass",
+   "starting from hour",
+   "free for mamahood members with an active subscription memberships start at per month",
+   "onetime ticket"
+  ],
+  "offers": [
+   "special offers"
+  ],
+  "headings": [
+   "a place to thrive play and connect",
+   "one price everything included",
+   "work relax and let your child play",
+   "aed 75  day",
+   "need a helping hand optional",
+   "aed 75  hour",
+   "about us",
+   "find your balance at the hood work relax and connect",
+   "the hood environment",
+   "use the time for you",
+   "community space",
+   "flexible childcare",
+   "childrens play room",
+   "highspeed wifi",
+   "meeting rooms with presentationready tv",
+   "private phone booth",
+   "lactation room",
+   "workstations",
+   "specialty coffee",
+   "free parking",
+   "community events",
+   "hear from our guests",
+   "hear from our community",
+   "our brand partners",
+   "visit our location",
+   "the hood by mamahood",
+   "event space in dubai for workshops party birthdays  corporate meetups",
+   "event space details",
+   "capacity",
+   "layout options",
+   "best for",
+   "location",
+   "included setup",
+   "refreshments",
+   "parking",
+   "operating hours",
+   "pricing  flexible packages",
+   "starting from aed 100hour",
+   "duration of your event",
+   "number of guests",
+   "layout  equipment setup",
+   "day  time of booking",
+   "services we provide",
+   "customizable setup",
+   "catering",
+   "friendly atmosphere",
+   "audiovisual equipment",
+   "choose your ideal event space setup",
+   "workshop  training setup",
+   "corporate meeting setup",
+   "celebration  party setup",
+   "wellness  community setup",
+   "event space gallery",
+   "why choose the hood event space",
+   "central jumeirah location",
+   "up to 50 guests capacity",
+   "flexible seating layouts",
+   "affordable hourly rates",
+   "specialty coffee  refreshments",
+   "calm modern and familyfriendly environment",
+   "trusted by our community with excellent google reviews",
+   "frequently asked questions faq",
+   "find us  hear from our guests",
+   "booking and inquiry form",
+   "family events  workshops in dubai",
+   "events search and views navigation",
+   "event views navigation",
+   "december 2026",
+   "january 2027",
+   "blog",
+   "popup space in dubai a guide for small brands",
+   "christmas party venue in dubai a family guide",
+   "yearend office party venue in dubai a small team guide up to 50 guests",
+   "team building venue in dubai a practical guide for small teams",
+   "winter camp in dubai 2026 a parents guide to the december school break",
+   "private gathering spaces in dubai for groups under 20",
+   "pregnancy yoga in dubai benefits safe poses and where to find classes",
+   "postnatal support in dubai what help is available for new moms",
+   "how to choose a familyfriendly event venue in dubai for parents and children",
+   "newborn care from day one",
+   "details",
+   "organizer",
+   "venue",
+   "newborn care and beyond understanding nurturing and breastfeeding your baby",
+   "mamahood  medcare topic to be confirmed"
+  ]
+ }
 }

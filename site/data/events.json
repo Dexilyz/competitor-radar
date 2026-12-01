@@ -1,5 +1,318 @@
 [
  {
+  "id": "077ead6369f7",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Epic Parties, Big Fun & Nonstop Play for All: TEAM BUILDINGS THAT BRING IT",
+   "ru": "Bounce добавил на «Epic Parties, Big Fun & Nonstop Play for All»: TEAM BUILDINGS THAT BRING IT"
+  },
+  "url": "https://bounce.ae/parties-events",
+  "key": "https://bounce.ae/parties-eventsTEAM BUILDINGS THAT BRING IT",
+  "items": [
+   "TEAM BUILDINGS THAT BRING IT"
+  ]
+ },
+ {
+  "id": "d933892a80a0",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Bounce listed a new price: Minimum spend of 0 per booking. AED 1.15",
+   "ru": "Bounce: новая цена — Minimum spend of 0 per booking. 1.15 AED"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesminimum spend of 0 per booking",
+  "items": [
+   {
+    "label": "Minimum spend of 0 per booking.",
+    "prices": [
+     1.15
+    ]
+   }
+  ],
+  "where": "Birthday Party Packages"
+ },
+ {
+  "id": "f01adc52aca2",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: TAKE A BOUNCE BIRTHDAY PARTY TOUR, BIRTHDAY PARTY VENUES ACROSS THE UAE",
+   "ru": "Bounce добавил на «Birthday Party Packages»: TAKE A BOUNCE BIRTHDAY PARTY TOUR, BIRTHDAY PARTY VENUES ACROSS THE UAE"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesTAKE A BOUNCE BIRTHDAY PARTY TOUR,BIRTHDAY PARTY VENUES ACROSS THE UAE",
+  "items": [
+   "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
+   "BIRTHDAY PARTY VENUES ACROSS THE UAE"
+  ]
+ },
+ {
+  "id": "9a1c60e70532",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "promo",
+  "importance": 75,
+  "title": {
+   "en": "OliOli started a promotion: 10% discount on: Café spends, Extra guests, Special Programs (i.e. Summer camps, After-School programs), Special events (i.e. MessFest), Workshops, Member’s Birthday Party and Membership renewal.",
+   "ru": "OliOli запустил акцию: 10% discount on: Café spends, Extra guests, Special Programs (i.e. Summer camps, After-School programs), Special events (i.e. MessFest), Workshops, Member’s Birthday Party and Membership renewal."
+  },
+  "url": "https://olioli.ae/memberships",
+  "key": "https://olioli.ae/membershipspromo10 discount on café spends extra guests special programs ie summer camps afterschool progr",
+  "items": [
+   "10% discount on: Café spends, Extra guests, Special Programs (i.e. Summer camps, After-School programs), Special events (i.e. MessFest), Workshops, Member’s Birthday Party and Membership renewal."
+  ],
+  "where": "OliOli® 3 Month Memberships For Unlimited Fun!"
+ },
+ {
+  "id": "b8a2d54f6389",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Gogo Village listed a new price: Goodie Bags Starts at AED 30 (+2 more)",
+   "ru": "Gogo Village: новая цена — Goodie Bags Starts at 30 AED (ещё 2)"
+  },
+  "url": "https://gogovillage.ae/kids-birthday-packages",
+  "key": "https://gogovillage.ae/kids-birthday-packagesgoodie bags starts at,extra decoration starts at,yes we have budgetfriendly options starting from per child",
+  "items": [
+   {
+    "label": "Goodie Bags Starts at",
+    "prices": [
+     30
+    ]
+   },
+   {
+    "label": "Extra Decoration Starts at",
+    "prices": [
+     500
+    ]
+   },
+   {
+    "label": "Yes, we have budget-friendly options starting from per child.",
+    "prices": [
+     100
+    ]
+   }
+  ],
+  "where": "Kids Indoor Birthday Party Venues in Dubai"
+ },
+ {
+  "id": "33c487b2552d",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Gogo Village listed a new price: Delivery/Setup fee (Dubai): AED 300 (+2 more)",
+   "ru": "Gogo Village: новая цена — Delivery/Setup fee (Dubai): 300 AED (ещё 2)"
+  },
+  "url": "https://gogovillage.ae/outdoor-birthday-party",
+  "key": "https://gogovillage.ae/outdoor-birthday-partydeliverysetup fee dubai,weekdays 0,weekends 0",
+  "items": [
+   {
+    "label": "Delivery/Setup fee (Dubai):",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "Weekdays 0",
+    "prices": [
+     1.9
+    ]
+   },
+   {
+    "label": "Weekends 0",
+    "prices": [
+     2.1
+    ]
+   }
+  ],
+  "where": "Kids Outdoor Birthday Party Packages in Dubai"
+ },
+ {
+  "id": "cebc33100a95",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Wall Climbing AED 59 (+1 more)",
+   "ru": "Black Bunny: новая цена — Wall Climbing 59 AED (ещё 1)"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinewall climbing,soft play",
+  "items": [
+   {
+    "label": "Wall Climbing",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Soft Play",
+    "prices": [
+     85,
+     160
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "f943c7ae0025",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Wall Climbing, Soft Play",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Wall Climbing, Soft Play"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineWall Climbing,Soft Play",
+  "items": [
+   "Wall Climbing",
+   "Soft Play"
+  ]
+ },
+ {
+  "id": "dd92f90855fe",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: 6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event",
+   "ru": "Kids Zone повесил новый баннер: 6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQIwvUWRuelmYCHJ84fhyzisABmfn3TSmSWjhmjj0349gm7LFdxWIMy1ji6y23YdR3Df54fJHXsNxg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXg2Fp1II2MXjaHwSoRMn-IU9_sPSUBadkMxYcm7SOSNA&oe=6B14DF81,https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/938484743_1177774371608478_8128864091436298393_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6xnf364X3ZYQ7kNvwHqAJCs&_nc_oc=AdqfUiFjrJrE0h5s8WEBaaMKceZ4diw7Q_s6BVMgHPqqqSKx10XYjwJOJlDqy6pD-hQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQJt-MayQGmyt1-4wZqUApnsN779bijuQQdWBrlmN0Z14VFrp2KREv8Y4Y9UnjZfs3Aa83p_qsgrFg&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQXzKJ_ayzO4nScJOFrGIbwINxfRAZMy_YhVmR2azDGa3g&oe=6B14D348,https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/936661981_2610726596060158_2954067922273914193_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=th1_6gHaBm0Q7kNvwFaOmZX&_nc_oc=Adr0Efp3fCHBBHHA91Sxu5i30mr1lwAEEY2LcydOHcA9LD0V4RsyMkY7_RM7BAWYNuI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQLVHp1Ov3WgTh0sle6Jhmtwv_FOZp9e-DlDY0uLvmHGcYgQZNYieKKhxd9-YEFoBE0tI-MfGFE3xw&_nc_ct=RQosPBUKFQoAAAA&oh=00_AQUF3ydMBBTN4IT_-VbKZ1zksQeoo8NWB3b91jKTVRZjVw&oe=6B14E542,https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932340507_18654991462060780_2348299744717519157_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=eJKhFCKATJIQ7kNvwFw-gmn&_nc_oc=AdqMtZBM1WAT51gQE1VxuZowQhJDOp_WSEfDnLXsClZ9FbbkjFw8pnn44RDCbIoiYgM&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQKwq2st7XJo0MiUSp1wpC0_o8rZQUwLyx5bd0WRHtJnHp-qlahTDuKXygOGxKQqiOUTjnCDevEAVw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXDeWt1EpvR5pIsQ1IVfglXNrv2F0KlMFJmqiO438yXOg&oe=6B14D21E",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=gwKtKLSm3JD7j4HvieL3sw&_nc_tpa=Q5bMBQIwvUWRuelmYCHJ84fhyzisABmfn3TSmSWjhmjj0349gm7LFdxWIMy1ji6y23YdR3Df54fJHXsNxg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXg2Fp1II2MXjaHwSoRMn-IU9_sPSUBadkMxYcm7SOSNA&oe=6B14DF81"
+ },
+ {
+  "id": "d829f2868e45",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Buy Mattresses and Hammocks Online at Adventure HQ: OZTRAIL Toilet Chair, OZTRAIL Halo TentLamp 100 Lumens",
+   "ru": "Adventure HQ добавил на «Buy Mattresses and Hammocks Online at Adventure HQ»: OZTRAIL Toilet Chair, OZTRAIL Halo TentLamp 100 Lumens"
+  },
+  "url": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattresses",
+  "key": "https://adventurehq.ae/collections/camping-outdoor-sleeping-sleeping-mats-mattressesOZTRAIL Toilet Chair,OZTRAIL Halo TentLamp 100 Lumens",
+  "items": [
+   "OZTRAIL Toilet Chair",
+   "OZTRAIL Halo TentLamp 100 Lumens"
+  ]
+ },
+ {
+  "id": "7f015561a895",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Zamania added a new page: Buy Zamania Ibn Battuta Mall Tickets",
+   "ru": "Zamania добавил новую страницу: Buy Zamania Ibn Battuta Mall Tickets"
+  },
+  "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+  "key": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent"
+ },
+ {
+  "id": "38a24a97f139",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Zamania added a new page: Zamania",
+   "ru": "Zamania добавил новую страницу: Zamania"
+  },
+  "url": "https://booking.zamania.ae/book/zamania",
+  "key": "https://booking.zamania.ae/book/zamania"
+ },
+ {
+  "id": "87476494b42c",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Zamania added a new page: Indoor Playground & Adventure Park in Dubai",
+   "ru": "Zamania добавил новую страницу: Indoor Playground & Adventure Park in Dubai"
+  },
+  "url": "https://zamania.ae",
+  "key": "https://zamania.ae"
+ },
+ {
+  "id": "7db886d96ba5",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Zamania put up a new banner",
+   "ru": "Zamania повесил новый баннер"
+  },
+  "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+  "key": "imghttps://booking.zamania.ae/_next/static/media/mascot_zamania.3y_0rzra45bpl.webp",
+  "image": "https://booking.zamania.ae/_next/static/media/mascot_zamania.3y_0rzra45bpl.webp"
+ },
+ {
+  "id": "d782ca1d82d3",
+  "ts": "2026-12-01T17:15:57.217Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Zamania may be opening somewhere new: /book/zamania/ibn-battuta-mall/date",
+   "ru": "Zamania, похоже, открывает новое место: /book/zamania/ibn-battuta-mall/date"
+  },
+  "url": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall/date",
+  "key": "https://booking.zamania.ae/book/zamania/ibn-battuta-mall/date"
+ },
+ {
   "id": "3131bbe8d949",
   "ts": "2026-12-01T15:49:42.488Z",
   "competitor": "olioli",

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T15:49:42.488Z",
+ "checkedAt": "2026-12-01T17:15:57.217Z",
  "pages": {
   "https://yabeela.com/": {
    "ok": true,
@@ -18,5 +18,10 @@
  "images": [],
  "ogImage": "",
  "logo": "",
- "icon": ""
+ "icon": "",
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "headings": []
+ }
 }
