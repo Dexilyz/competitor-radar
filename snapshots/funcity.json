@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T10:10:04.485Z",
+ "checkedAt": "2026-12-01T12:10:04.192Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -35,9 +35,9 @@
     "Our Attractions",
     "Let’s make your birthday party Funtastic!",
     "Great Savings At Funcity",
+    "Funday Tuesday",
     "Play Membership",
     "Double Deal",
-    "Funday Tuesday",
     "The Fun Journal",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
@@ -375,6 +375,85 @@
     "CONTACT"
    ]
   },
+  "https://funcityarabia.com/en-ae/promotions/funday-tuesday": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "description": "Funcity",
+   "prices": {
+    "enjoy unlimited fun for ": {
+     "label": "Enjoy Unlimited Fun for !",
+     "prices": [
+      1
+     ]
+    },
+    "who says fun is only for the weekends make your tuesdays extra exciting with fun citys fun": {
+     "label": "Who says fun is only for the weekends? Make your Tuesdays extra exciting with Fun City’s Funday Tuesday! Enjoy…",
+     "prices": [
+      1
+     ]
+    },
+    " 30": {
+     "label": "+ 30",
+     "prices": [
+      120
+     ]
+    },
+    "for blue plays is back with the new credit model get 150 play credits for ": {
+     "label": "for Blue plays is back with the new Credit Model. Get 150 play credits for !",
+     "prices": [
+      1,
+      120
+     ]
+    },
+    " 75": {
+     "label": "+ 75",
+     "prices": [
+      175
+     ]
+    },
+    "for blue plays is back with the new credit model get 250 play credits for ": {
+     "label": "for Blue plays is back with the new Credit Model. Get 250 play credits for !",
+     "prices": [
+      1,
+      175
+     ]
+    },
+    " 150": {
+     "label": "+ 150",
+     "prices": [
+      300
+     ]
+    },
+    "for blue plays is back with the new credit model get 450 play credits for ": {
+     "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
+     "prices": [
+      1,
+      300
+     ]
+    }
+   },
+   "offers": {
+    "enjoy unlimited fun for aed 1": "Enjoy Unlimited Fun for AED 1!"
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Funday Tuesday",
+    "Explore Our Funday Tuesday Packages",
+    "120.00",
+    "AED 120 + 30",
+    "175.00",
+    "AED 175 + 75",
+    "300.00",
+    "AED 300 + 150",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
   "https://funcityarabia.com/en-ae/promotions/play-membership": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
@@ -404,35 +483,6 @@
     "Explore Our Play Membership Packages",
     "175.00",
     "Play Membership - Renewal",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/promotions/double-deal": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "description": "Funcity",
-   "prices": {
-    "a replacement fee of applies if your powercard is lost or damaged": {
-     "label": "A replacement fee of applies if your Powercard is lost or damaged.",
-     "prices": [
-      5
-     ]
-    }
-   },
-   "offers": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Double Deal",
-    "Explore Our Double Deal Packages",
-    "360.00",
-    "Double Deal!",
-    "450.00",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",

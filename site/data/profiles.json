@@ -1,6 +1,6 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -19,7 +19,7 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://www.magicplanetmena.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -49,7 +49,7 @@
   "shotAt": null
  },
  "kidzania": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -191,7 +191,7 @@
   "shotAt": "2026-12-01T08:06:15.065Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -259,12 +259,12 @@
     "ok": true
    },
    {
-    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
     "title": "Fun City: The Ultimate Game Zone for Kids",
     "ok": true
    },
    {
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
+    "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
     "title": "Fun City: The Ultimate Game Zone for Kids",
     "ok": true
    }
@@ -415,6 +415,73 @@
     "page": "Fun City: The Ultimate Game Zone for Kids"
    },
    {
+    "label": "Enjoy Unlimited Fun for !",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "Who says fun is only for the weekends? Make your Tuesdays extra exciting with Fun City’s Funday Tuesday! Enjoy…",
+    "prices": [
+     1
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 30",
+    "prices": [
+     120
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 150 play credits for !",
+    "prices": [
+     1,
+     120
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 75",
+    "prices": [
+     175
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 250 play credits for !",
+    "prices": [
+     1,
+     175
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "+ 150",
+    "prices": [
+     300
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
+    "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
+    "prices": [
+     1,
+     300
+    ],
+    "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+    "page": "Fun City: The Ultimate Game Zone for Kids"
+   },
+   {
     "label": "Get your Fun City Play Area Membership for just /month and enjoy unlimited access to our huge indoor soft play…",
     "prices": [
      175
@@ -429,19 +496,12 @@
     ],
     "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
     "page": "Fun City: The Ultimate Game Zone for Kids"
-   },
-   {
-    "label": "A replacement fee of applies if your Powercard is lost or damaged.",
-    "prices": [
-     5
-    ],
-    "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
    }
   ],
   "offers": [
    "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone).",
    "Cafe Works 20% off on total bill",
+   "Enjoy Unlimited Fun for AED 1!",
    "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun."
   ],
   "headings": [
@@ -456,9 +516,9 @@
    "Our Attractions",
    "Let’s make your birthday party Funtastic!",
    "Great Savings At Funcity",
+   "Funday Tuesday",
    "Play Membership",
    "Double Deal",
-   "Funday Tuesday",
    "The Fun Journal",
    "Download Our App Now",
    "Receive the latest news from the Fun City",
@@ -535,7 +595,7 @@
   "shotAt": "2026-12-01T08:06:17.016Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -554,11 +614,11 @@
   "shotAt": null
  },
  "bounce": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 13,
-  "news": 9,
+  "news": 0,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/bouncemideast/",
@@ -782,7 +842,7 @@
   ],
   "headings": [
    "BOUNCE, THE OG TRAMPOLINE PARK",
-   "JUMPONTHESEOFFERS!",
+   "JUMP ON THESE OFFERS!",
    "2 HOURS + ICEE 🥤",
    "DOUBLE DEAL 🇦🇪",
    "HOLIDAY SPECIAL",
@@ -808,8 +868,6 @@
    "ALJADA, SHARJAH",
    "GET READY FOR MORE | BOUNCE ACTION!",
    "OFFERS AND PRICING",
-   "JUMP ON THESE OFFERS!",
-   "BOUNCE TICKET PRICES",
    "1 HOUR PASS",
    "1 HOUR PASS - MINIBOUNCE ZONE",
    "MINIBOUNCE ZONE MULTI VISIT PASS",
@@ -818,9 +876,11 @@
    "2 HOURS COMBO 🇦🇪",
    "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
-   "PARTIES AND EVENTS WITH MORE VIBES",
-   "UNFORGETTABLE BIRTHDAY PARTIES",
-   "EPIC PARTIES MADE MINI"
+   "EPIC PARTIES MADE MINI",
+   "TEAM BUILDINGS THAT BRING IT",
+   "WHY BOUNCE IS THE PERFECT EVENT VENUE",
+   "BRING ON THE ENERGY",
+   "WE HOST IT ALL"
   ],
   "images": [
    {
@@ -861,7 +921,7 @@
   "shotAt": "2026-12-01T08:06:20.801Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://olioli.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -1163,7 +1223,7 @@
   "shotAt": "2026-12-01T08:06:20.014Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://adventureisland.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -1347,54 +1407,6 @@
     "page": "Birthday Party Venue In Dubai"
    },
    {
-    "label": "PP (25 mins)",
-    "prices": [
-     65
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
-    "label": "Party service fee",
-    "prices": [
-     200
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
-    "label": "per player/ hour",
-    "prices": [
-     69
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
-    "label": "General Wall Balloons & Banner",
-    "prices": [
-     300
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
-    "label": "Premium Balloon towers, wall balloons, banners",
-    "prices": [
-     500
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
-    "label": "20- pp (TBD based on theme & design)",
-    "prices": [
-     25
-    ],
-    "url": "https://adventureisland.ae/birthday-parties",
-    "page": "Birthday Party Venue In Dubai"
-   },
-   {
     "label": "* A Party Service Fee applies. This covers plates, cutlery, napkins, candles, cake cutting and serving by your…",
     "prices": [
      200
@@ -1459,20 +1471,20 @@
    "Ultimate Fun Package",
    "179 AED",
    "ULTIMATE FUN",
-   "NEON PACKAGES",
    "NEON JUST FUN",
    "NEON ULTIMATE FUN",
    "JUST FUN",
+   "LITTLE ISLAND",
    "Little Island Package",
    "129 AED",
+   "JBR ADD-ONS",
+   "ADD-ONS",
    "Party Area Decoration Customised",
    "Custom Cupcakes",
    "Party Service Fee",
    "Unlimited Water",
    "Additional Party Room Time",
-   "CITY CENTRE DEIRA ADD-ONS",
-   "Island Add On",
-   "Canopy Trail – Skyline Rope Course"
+   "Best Indoor Playground for Birthday Parties"
   ],
   "images": [
    {
@@ -1523,14 +1535,14 @@
   "shotAt": "2026-12-01T08:08:01.478Z"
  },
  "activate": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://playactivate.com",
   "reachable": true,
   "pagesWatched": 3,
   "news": 19,
   "owner": "Activate Games",
   "social": {
-   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/e7620c75/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://instagram.com/activategames",
    "tiktok": "https://tiktok.com/@activategames",
    "facebook": "https://facebook.com/activategames"
@@ -1622,11 +1634,11 @@
   "shotAt": "2026-12-01T08:08:32.634Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://missionplay.com",
   "reachable": true,
   "pagesWatched": 1,
-  "news": 5,
+  "news": 6,
   "owner": "Mission Play Holding Company, Inc",
   "social": {},
   "pages": [
@@ -1653,7 +1665,7 @@
   "shotAt": "2026-12-01T08:08:40.931Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://gogovillage.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -1670,7 +1682,7 @@
   "pages": [
    {
     "url": "https://gogovillage.ae/",
-    "title": "Play. Learn. Celebrate. | Indoor Playground & Soft Play Dubai",
+    "title": "Play. Learn. Celebrate. | Indoor Playground &amp; Soft Play Dubai",
     "ok": true
    },
    {
@@ -1704,11 +1716,6 @@
     "ok": true
    },
    {
-    "url": "https://gogovillage.ae/category/events",
-    "title": "Events -",
-    "ok": true
-   },
-   {
     "url": "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village",
     "title": "Toddlers Halloween Party 2026 at Gogo Village -",
     "ok": true
@@ -1731,6 +1738,11 @@
    {
     "url": "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
     "title": "Birthday Party Checklist for Parents | Best Party Venues & Packages in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://gogovillage.ae/category/kids-birthday-party",
+    "title": "Kids Birthday Party -",
     "ok": true
    }
   ],
@@ -2064,38 +2076,6 @@
     "page": "Kids Outdoor Birthday Party Packages in Dubai"
    },
    {
-    "label": "Join Super Mario Game Quest at Gogo Village on 22 August from 4:00 PM to 6:00 PM. Kids can enjoy mascot meet a…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Back-to-School Friendship Carnival at Gogo Village on Saturday, 15th August from 4:00 PM to 6:00 PM. Kids…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Puppy Rescue Adventure Day at Gogo Village on Saturday, 8th August from 4:00 PM to 6:00 PM. Kids can enjo…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
-    "label": "Join Adventure Day in Madagascar at Gogo Village on 25 July from 4:00 PM to 6:00 PM. Kids can enjoy a meet and…",
-    "prices": [
-     130
-    ],
-    "url": "https://gogovillage.ae/category/events",
-    "page": "Events"
-   },
-   {
     "label": "Before anything else, decide how much you’re willing to spend. Birthday party costs in Dubai can vary widely —…",
     "prices": [
      500
@@ -2106,32 +2086,32 @@
   ],
   "offers": [],
   "headings": [
-   "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
-   "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
-   "VILLAGERS ACCESS",
-   "KIDS BIRTHDAY PARTY",
-   "KIDS WORKSHOP",
-   "CAFE",
-   "TODDLERS ACCESS",
-   "KIDS' BIRTHDAY PACKAGES",
-   "UPCOMING EVENTS!",
-   "WHY FAMILIES LOVE US!",
-   "MORE THAN AN INDOOR PLAYGROUND",
-   "ICE SKATING EXPERIENCES",
-   "LAVA DANCE",
-   "PRIVATE HALL HIRE",
-   "MOMS MEETUPS(SOON)",
-   "GOGO FUN FESTIVAL",
-   "BARSHA PARK & RIPE MARKET",
-   "SCHOOL TRIPS & TIE-UPS",
-   "SUMMER CAMPS",
-   "WHAT PARENTS SAY ABOUT US",
-   "PLAN YOUR VISIT",
-   "THE GOGO JOURNAL",
-   "FREQUENTLY ASKED QUESTION (FAQS)",
-   "OUR ADDRESS",
-   "NAVIGATION",
-   "CONNECT WITH US",
+   "Dubai's Best SOFT play and Indoor Playground!",
+   "EXPLORE OUR Exciting Kids Activities !",
+   "Toddlers Access",
+   "Villagers Access",
+   "Kids Birthday Party",
+   "Kids Workshop",
+   "Cafe",
+   "Kids' Birthday Packages",
+   "Upcoming Events!",
+   "Why Families Love us!",
+   "More Than an Indoor Playground",
+   "Gogo Fun Festival",
+   "Barsha Park &amp; Ripe Market",
+   "School Trips &amp; Tie-Ups",
+   "Summer Camps",
+   "Ice Skating Experiences",
+   "Lava Dance",
+   "Private Hall Hire",
+   "Moms Meetups(Soon)",
+   "What Parents Say About us",
+   "Plan Your Visit",
+   "The Gogo Journal",
+   "Frequently Asked Question (FAQs)",
+   "Our Address",
+   "Navigation",
+   "Connect With us",
    "Summer Camp",
    "SUMMER CAMP IN DUBAI",
    "(AGES 3–9)",
@@ -2147,48 +2127,7 @@
    "REAL-WORLD LEARNING EXPERIENCE",
    "BOOK YOUR SUMMER CAMP IN DUBAI TODAY"
   ],
-  "images": [
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
-    "alt": "Mommy Wellness at Gogo Village",
-    "w": 2204
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/11/World-Childrens-Day-2000x647-1.webp",
-    "alt": "World-Childrens-Day-2000x647",
-    "w": 2000
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-30-at-12.56.42-PM.jpeg",
-    "alt": "WhatsApp Image 2026-03-30 at 12.56.42 PM",
-    "w": 1600
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.53-PM.jpeg",
-    "alt": "WhatsApp Image 2026-04-01 at 3.57.53 PM",
-    "w": 1600
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
-    "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
-    "w": 1600
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
-    "alt": "Villagers Access",
-    "w": 1278
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/birthday-cake-with-party-accessories-confetti-blue-background_11zon-1536x1024.webp",
-    "alt": "Kids Birthday Party",
-    "w": 1280
-   },
-   {
-    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
-    "alt": "Toddlers Access",
-    "w": 1276
-   }
-  ],
+  "images": [],
   "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
@@ -2196,7 +2135,7 @@
   "shotAt": "2026-12-01T08:07:44.922Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://www.blackbunny.ae",
   "reachable": true,
   "pagesWatched": 4,
@@ -2265,6 +2204,22 @@
     "page": "Trampoline Park"
    },
    {
+    "label": "Pool Table",
+    "prices": [
+     49
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ],
+    "url": "https://www.blackbunny.ae/product/trampoline",
+    "page": "Trampoline Park"
+   },
+   {
     "label": "Soft Play",
     "prices": [
      85,
@@ -2290,22 +2245,6 @@
     ],
     "url": "https://www.blackbunny.ae/product/trampoline",
     "page": "Trampoline Park"
-   },
-   {
-    "label": "Pool Table",
-    "prices": [
-     49
-    ],
-    "url": "https://www.blackbunny.ae/product/trampoline",
-    "page": "Trampoline Park"
-   },
-   {
-    "label": "Wall Climbing",
-    "prices": [
-     59
-    ],
-    "url": "https://www.blackbunny.ae/product/trampoline",
-    "page": "Trampoline Park"
    }
   ],
   "offers": [],
@@ -2324,10 +2263,10 @@
    "How long can I jump?",
    "Can adults join kids on trampolines?",
    "Related products",
+   "Pool Table",
+   "Go Kart",
    "Soft Play",
    "Recharge",
-   "Pool Table",
-   "Wall Climbing",
    "Join the Best Family Entertainment Events in Dubai",
    "Stay tuned for upcoming events!",
    "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
@@ -2384,7 +2323,7 @@
   "shotAt": "2026-12-01T08:08:48.640Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2403,7 +2342,7 @@
   "shotAt": null
  },
  "sparkys": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2422,7 +2361,7 @@
   "shotAt": null
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -2441,7 +2380,7 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -2711,11 +2650,11 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://airmaniax.com",
   "reachable": true,
   "pagesWatched": 13,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/airmaniax/",
@@ -2749,44 +2688,44 @@
     "ok": true
    },
    {
-    "url": "https://airmaniax.com/arabian-center-dubai/birthday-form",
-    "title": "Birthday Form - Arabian Center Dubai",
-    "ok": true
+    "url": "https://airmaniax.com/birthday_parties.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/al-quoz-dubai/birthday-form",
-    "title": "Birthday Form - Al Quoz Dubai",
-    "ok": true
+    "url": "https://airmaniax.com/holiday-camps.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/yas-mall-abu-dhabi/birthday-form",
-    "title": "Birthday Form - Yas Mall Abu Dhabi",
-    "ok": true
+    "url": "https://airmaniax.com/team-building-private-hire.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/mercato-mall-dubai/birthday-form",
-    "title": "Birthday Form - Mercato Mall Dubai",
-    "ok": true
+    "url": "https://airmaniax.com/outdoor_events.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/marina-mall-abu-dhabi/birthday-form",
-    "title": "Birthday Form - Marina Mall Abu Dhabi",
-    "ok": true
+    "url": "https://airmaniax.com/whats-on.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi/birthday-form",
-    "title": "Birthday Form - Al Jimi Mall Al Ain Abu Dhabi",
-    "ok": true
+    "url": "https://airmaniax.com/pricing.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/nad-al-sheba-dubai/birthday-form",
-    "title": "Birthday Form - Nad Al Sheba Dubai",
-    "ok": true
+    "url": "https://airmaniax.com/special-offer.html",
+    "title": "",
+    "ok": false
    },
    {
-    "url": "https://airmaniax.com/motor-city/birthday-form",
-    "title": "Birthday Form - Motor City",
-    "ok": true
+    "url": "https://airmaniax.com/opening-hours.html",
+    "title": "",
+    "ok": false
    }
   ],
   "prices": [
@@ -2808,8 +2747,13 @@
    }
   ],
   "offers": [
-   "HOW DOES THE ANNUAL PASS WORK?",
    "Special Offers",
+   "How does the annual pass work?",
+   "The Annual Pass cannot be exchanged or utilised by any person other than the individual that purchased the pass.",
+   "The annual pass will expire 365 days after purchase.",
+   "4 pairs of socks will be given per month while your annual pass is active.",
+   "Any annual pass purchased is to be used solely at the location the pass was purchased at unless stated otherwise.",
+   "HOW DOES THE ANNUAL PASS WORK?",
    "Air Maniax Annual Pass",
    "PLUS 20% OFF Premium Activity or get 6 months for only AED1799",
    "Select your park below to WhatsApp us and order your Annual Pass today!",
@@ -2817,59 +2761,47 @@
   ],
   "headings": [
    "Welcome to UAE’S Largest indoor inflatable family adventure parks!",
+   "SELECT YOUR LOCATION",
+   "Arabian Center Dubai",
+   "Al Jimi Mall Al Ain Abu Dhabi",
+   "Al Quoz Dubai",
+   "Marina Mall Abu Dhabi",
+   "Mercato Mall Dubai",
+   "Yas Mall Abu Dhabi",
+   "Nad Al Sheba Dubai",
+   "Motor City",
    "CHOOSE YOUR PARK",
    "DUBAI, UAE",
-   "AL QUOZ DUBAI",
-   "ARABIAN CENTER DUBAI",
-   "MERCATO MALL DUBAI",
-   "MOTOR CITY",
-   "NAD AL SHEBA DUBAI",
+   "Motor City Home Link",
    "ABU DHABI, UAE",
-   "AL JIMI MALL AL AIN ABU DHABI",
-   "MARINA MALL ABU DHABI",
-   "YAS MALL ABU DHABI",
    "SHARJAH, UAE",
    "AL MALEHA ROAD",
    "GUJARAT, INDIA",
+   "Ahmedabad Mall",
    "AHMEDABAD",
    "Blogs",
-   "GENERAL INQUIRIES",
-   "HOW DOES THE ANNUAL PASS WORK?",
+   "General Inquiries",
+   "How does the annual pass work?",
    "IS AIR MANIAX SAFE?",
    "DO I NEED TO BOOK IN ADVANCE?",
    "DO I NEED TO WEAR AIR MANIAX SOCKS?",
    "CAN A CARER GO FREE WITH A CHILD?",
-   "Visit Us",
+   "Contact Us",
+   "Get in touch",
+   "Visit us",
    "Abu Dhabi",
+   "GENERAL INQUIRIES",
+   "HOW DOES THE ANNUAL PASS WORK?",
    "Get In Touch",
+   "Visit Us",
    "Holiday Camps",
    "JUMP into the world of Holiday Fun!",
    "School Holidays Monday to Friday | 8:30am – 2pm! 10% SIBLING DISCOUNT!",
    "AWESOME CAMPS!",
    "CLICK HERE TO BOOK",
-   "BOOK EARLY",
-   "SAVE 10% WHEN YOU BOOK EARLY",
-   "Special Offers",
-   "Unforgettable Birthdays",
-   "BIRTHDAY PARTY TERMS AND CONDITIONS"
+   "BOOK EARLY"
   ],
-  "images": [
-   {
-    "src": "https://airmaniax.com/wp-content/uploads/2025/10/team-building-private-hire-bg.jpg",
-    "alt": "img",
-    "w": 1600
-   },
-   {
-    "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC09955-scaled.jpg",
-    "alt": "img",
-    "w": 2560
-   },
-   {
-    "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC07721-scaled-1.webp",
-    "alt": "img",
-    "w": 1600
-   }
-  ],
+  "images": [],
   "ogImage": null,
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
@@ -2877,7 +2809,7 @@
   "shotAt": "2026-12-01T08:06:42.132Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://fabyland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -2896,7 +2828,7 @@
   "shotAt": null
  },
  "zamania": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://zamania.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -3065,7 +2997,7 @@
   "shotAt": "2026-12-01T08:11:43.000Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://leoloona.ae",
   "reachable": true,
   "pagesWatched": 10,
@@ -3350,7 +3282,7 @@
   "shotAt": "2026-12-01T08:11:36.353Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3369,7 +3301,7 @@
   "shotAt": null
  },
  "zeal": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3388,7 +3320,7 @@
   "shotAt": null
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3407,7 +3339,7 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://wahooo.com",
   "reachable": true,
   "pagesWatched": 2,
@@ -3439,7 +3371,7 @@
   "shotAt": "2026-12-01T08:09:25.944Z"
  },
  "funscape": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3458,7 +3390,7 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3477,7 +3409,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3496,7 +3428,7 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -3515,7 +3447,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -3540,7 +3472,7 @@
   "shotAt": "2026-12-01T08:09:36.837Z"
  },
  "funworks": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
   "pagesWatched": 12,
@@ -3781,11 +3713,11 @@
   "shotAt": "2026-12-01T08:09:17.870Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 10,
-  "news": 13,
+  "news": 0,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
@@ -4018,12 +3950,6 @@
    "Birthdays at Boo Boo Laand",
    "Your Perfect Party Starts Here",
    "Celebrate with Favorite Characters",
-   "Live Shows to make memories",
-   "Party Packages Options",
-   "Whimsical Celebration",
-   "Legendary Celebration",
-   "Build Your Own Celebration",
-   "The Lil’ Royal’s Celebration",
    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
    "Frequently asked questions",
    "Because One Visit Is Never Enough !",
@@ -4036,7 +3962,13 @@
    "5 Visits",
    "10 Visits",
    "20 Visits",
-   "Why Families Love the MVP"
+   "Why Families Love the MVP",
+   "Frequently Asked Questions",
+   "Multi-Visit Pass Terms",
+   "1. Pass Entitlements",
+   "2. Usage",
+   "3. Venue Access",
+   "4. Exclusions"
   ],
   "images": [
    {
@@ -4052,7 +3984,7 @@
   "shotAt": "2026-12-01T08:09:24.442Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://locobear.ae",
   "reachable": true,
   "pagesWatched": 8,
@@ -4272,7 +4204,7 @@
   "shotAt": "2026-12-01T08:09:49.464Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 3,
@@ -4475,7 +4407,7 @@
   "shotAt": "2026-12-01T08:10:40.265Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4494,7 +4426,7 @@
   "shotAt": null
  },
  "madcap": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4513,7 +4445,7 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 5,
@@ -4521,7 +4453,7 @@
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
-   "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+   "youtube": "https://www.youtube.com/s/player/21c1f4b5/www-widgetapi.vflset/www-widgetapi.js",
    "instagram": "https://www.instagram.com/kidshquae"
   },
   "pages": [
@@ -4923,11 +4855,11 @@
   "shotAt": "2026-12-01T08:10:36.545Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 24,
+  "news": 26,
   "owner": null,
   "social": {},
   "pages": [],
@@ -4942,7 +4874,7 @@
   "shotAt": null
  },
  "theblast": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -4980,7 +4912,7 @@
   "shotAt": "2026-12-01T08:11:24.058Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -4999,7 +4931,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -5018,7 +4950,7 @@
   "shotAt": null
  },
  "kidszone": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
   "pagesWatched": 13,
@@ -5638,6 +5570,16 @@
     "src": "https://www.kidszone.ae/img/birthday-1-6d244e44.webp",
     "alt": "Birthday party at Kids Zone Dubai",
     "w": 800
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0fZBxKWDGAsLx1VF3L2e5g&_nc_tpa=Q5bMBQI0NWFdXraAjkIVQ4kAeKrCAmB2amP11cvvdLnSN3Mq1xGAs4PcPp7q1mcTB-8G58Z2lEJT1hLkHA&_nc_ct=RQgsPBUKFQQAAAA&oh=00_AQUXTp4QFAMJ2f1Xrf6j8MPYG8xOyZhf_ePgz0bxvszEvA&oe=6B14A741",
+    "alt": "6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0fZBxKWDGAsLx1VF3L2e5g&_nc_tpa=Q5bMBQKNqaThNwyRUj1TS3N3IVK3fGPYkXKEBmlbH_HhvBwBgkd6NPlG19PwmF9MxC-SL8fdovVrqAFlmw&_nc_ct=RQgsPBUKFQoAAAA&oh=00_AQUrhliascTupsOf8punVo8fDDIV1v3HT9155rWdV2eXrQ&oe=6B14A1B1",
+    "alt": "Under the sea birthday 🧜‍♀️🐚\nShells, bubbles and a mermaid tail backdrop, all set up and ready when",
+    "w": 640
    }
   ],
   "ogImage": "https://www.kidszone.ae/img/hero-1.jpg",
@@ -5647,11 +5589,11 @@
   "shotAt": "2026-12-01T08:10:11.352Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 7,
-  "news": 8,
+  "news": 17,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/thehood_mh"
@@ -5909,11 +5851,11 @@
   "shotAt": "2026-12-01T08:10:41.790Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-01T10:10:04.485Z",
+  "checkedAt": "2026-12-01T12:10:04.192Z",
   "site": "https://popinandplay.com",
   "reachable": true,
   "pagesWatched": 7,
-  "news": 9,
+  "news": 0,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",

@@ -1,5 +1,330 @@
 [
  {
+  "id": "ba49b21773e7",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on BOUNCE: JUMP ON THESE OFFERS!",
+   "ru": "Bounce добавил на «BOUNCE»: JUMP ON THESE OFFERS!"
+  },
+  "url": "https://bounce.ae/",
+  "key": "https://bounce.ae/JUMP ON THESE OFFERS!",
+  "items": [
+   "JUMP ON THESE OFFERS!"
+  ]
+ },
+ {
+  "id": "dff9f45de790",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: BIRTHDAY PARTY PACKAGES, CAKE AND FREESTYLE VIBES",
+   "ru": "Bounce добавил на «Birthday Party Packages»: BIRTHDAY PARTY PACKAGES, CAKE AND FREESTYLE VIBES"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesBIRTHDAY PARTY PACKAGES,CAKE AND FREESTYLE VIBES",
+  "items": [
+   "BIRTHDAY PARTY PACKAGES",
+   "CAKE AND FREESTYLE VIBES"
+  ]
+ },
+ {
+  "id": "773ceeadd1f9",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Team Building Activities in the UAE: FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR",
+   "ru": "Bounce добавил на «Team Building Activities in the UAE»: FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR"
+  },
+  "url": "https://bounce.ae/parties-events/team-building",
+  "key": "https://bounce.ae/parties-events/team-buildingFINALLY! A TEAM BUILDING WORTH SHOWING UP FOR",
+  "items": [
+   "FINALLY! A TEAM BUILDING WORTH SHOWING UP FOR"
+  ]
+ },
+ {
+  "id": "cee6bb32d23f",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Adventure Island removed a price: PP (25 mins) (+5 more)",
+   "ru": "Adventure Island убрал цену: PP (25 mins) (ещё 5)"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiesrmpp 25 mins,party service fee,per player hour,general wall balloons  banner,premium balloon towers wall balloons banners,20 pp tbd based on theme  design",
+  "items": [
+   {
+    "label": "PP (25 mins)",
+    "prices": [
+     65
+    ]
+   },
+   {
+    "label": "Party service fee",
+    "prices": [
+     200
+    ]
+   },
+   {
+    "label": "per player/ hour",
+    "prices": [
+     69
+    ]
+   },
+   {
+    "label": "General Wall Balloons & Banner",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "Premium Balloon towers, wall balloons, banners",
+    "prices": [
+     500
+    ]
+   },
+   {
+    "label": "20- pp (TBD based on theme & design)",
+    "prices": [
+     25
+    ]
+   }
+  ],
+  "where": "Birthday Party Venue In Dubai"
+ },
+ {
+  "id": "d85633e4f59a",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "adventureisland",
+  "name": "Adventure Island",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure Island added on Birthday Party Venue In Dubai: LITTLE ISLAND, JBR ADD-ONS, ADD-ONS",
+   "ru": "Adventure Island добавил на «Birthday Party Venue In Dubai»: LITTLE ISLAND, JBR ADD-ONS, ADD-ONS"
+  },
+  "url": "https://adventureisland.ae/birthday-parties",
+  "key": "https://adventureisland.ae/birthday-partiesLITTLE ISLAND,JBR ADD-ONS,ADD-ONS",
+  "items": [
+   "LITTLE ISLAND",
+   "JBR ADD-ONS",
+   "ADD-ONS"
+  ]
+ },
+ {
+  "id": "ec5dc63593ee",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "promo",
+  "importance": 75,
+  "title": {
+   "en": "Air Maniax started a promotion: Special Offers",
+   "ru": "Air Maniax запустил акцию: Special Offers"
+  },
+  "url": "https://airmaniax.com/",
+  "key": "https://airmaniax.com/promospecial offers,the annual pass cannot be exchanged or utilised by any person other than the individual th,the annual pass will expire 365 days after purchase,4 pairs of socks will be given per month while your annual pass is active,any annual pass purchased is to be used solely at the location the pass was purchased at u",
+  "items": [
+   "Special Offers",
+   "The Annual Pass cannot be exchanged or utilised by any person other than the individual that purchased the pass.",
+   "The annual pass will expire 365 days after purchase.",
+   "4 pairs of socks will be given per month while your annual pass is active.",
+   "Any annual pass purchased is to be used solely at the location the pass was purchased at unless stated otherwise."
+  ],
+  "where": "Indoor Amusement Park Dubai"
+ },
+ {
+  "id": "e27d6e669b2a",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Air Maniax added on Indoor Amusement Park Dubai: SELECT YOUR LOCATION, Motor City Home Link, Ahmedabad Mall",
+   "ru": "Air Maniax добавил на «Indoor Amusement Park Dubai»: SELECT YOUR LOCATION, Motor City Home Link, Ahmedabad Mall"
+  },
+  "url": "https://airmaniax.com/",
+  "key": "https://airmaniax.com/SELECT YOUR LOCATION,Motor City Home Link,Ahmedabad Mall,Get ready, India! A thrilling new Air Maniax park is on the way Air Maniax Ahmedabad, Gujarat, India OPENING SOON,Contact Us,Get in touch",
+  "items": [
+   "SELECT YOUR LOCATION",
+   "Motor City Home Link",
+   "Ahmedabad Mall",
+   "Get ready, India! A thrilling new Air Maniax park is on the way Air Maniax Ahmedabad, Gujarat, India OPENING SOON",
+   "Contact Us",
+   "Get in touch"
+  ]
+ },
+ {
+  "id": "be601b14c7e7",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "airmaniax",
+  "name": "Air Maniax",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Air Maniax may be opening somewhere new: /opening-hours.html",
+   "ru": "Air Maniax, похоже, открывает новое место: /opening-hours.html"
+  },
+  "url": "https://airmaniax.com/opening-hours.html",
+  "key": "https://airmaniax.com/opening-hours.html"
+ },
+ {
+  "id": "2bf1c2fbc2c4",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Gogo Village added on Play. Learn. Celebrate.: Barsha Park &amp; Ripe Market, School Trips &amp; Tie-Ups",
+   "ru": "Gogo Village добавил на «Play. Learn. Celebrate.»: Barsha Park &amp; Ripe Market, School Trips &amp; Tie-Ups"
+  },
+  "url": "https://gogovillage.ae/",
+  "key": "https://gogovillage.ae/Barsha Park &amp; Ripe Market,School Trips &amp; Tie-Ups",
+  "items": [
+   "Barsha Park &amp; Ripe Market",
+   "School Trips &amp; Tie-Ups"
+  ]
+ },
+ {
+  "id": "1f9bb28d742e",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Black Bunny listed a new price: Go Kart AED 49",
+   "ru": "Black Bunny: новая цена — Go Kart 49 AED"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinego kart",
+  "items": [
+   {
+    "label": "Go Kart",
+    "prices": [
+     49
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "19cce77f44f4",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "offer_removed",
+  "importance": 40,
+  "title": {
+   "en": "Black Bunny removed a price: Wall Climbing",
+   "ru": "Black Bunny убрал цену: Wall Climbing"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolinermwall climbing",
+  "items": [
+   {
+    "label": "Wall Climbing",
+    "prices": [
+     59
+    ]
+   }
+  ],
+  "where": "Trampoline Park"
+ },
+ {
+  "id": "5f11d439a206",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Black Bunny added on Trampoline Park: Go Kart",
+   "ru": "Black Bunny добавил на «Trampoline Park»: Go Kart"
+  },
+  "url": "https://www.blackbunny.ae/product/trampoline",
+  "key": "https://www.blackbunny.ae/product/trampolineGo Kart",
+  "items": [
+   "Go Kart"
+  ]
+ },
+ {
+  "id": "26adc3b6034e",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Loco Bear put up a new banner",
+   "ru": "Loco Bear повесил новый баннер"
+  },
+  "url": "https://locobear.ae/",
+  "key": "imghttps://locobear.ae/wp-content/uploads/2026/05/Blog-1.png,https://locobear.ae/wp-content/uploads/2026/10/MidTerm_Footer_1200x400.webp,https://locobear.ae/wp-content/uploads/2026/09/All-Day-Pass-Special-offer-Desktop-1200x400-1.jpg",
+  "image": "https://locobear.ae/wp-content/uploads/2026/05/Blog-1.png"
+ },
+ {
+  "id": "ba6c30be45fa",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Boo Boo Laand added on Dubai's Best Kids Birthday Party Packages: Celebrate with Favorite Characters",
+   "ru": "Boo Boo Laand добавил на «Dubai's Best Kids Birthday Party Packages»: Celebrate with Favorite Characters"
+  },
+  "url": "https://booboolaand.com/Celebrations",
+  "key": "https://booboolaand.com/CelebrationsCelebrate with Favorite Characters",
+  "items": [
+   "Celebrate with Favorite Characters"
+  ]
+ },
+ {
+  "id": "d74aab3e56ca",
+  "ts": "2026-12-01T12:10:04.192Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: 6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event",
+   "ru": "Kids Zone повесил новый баннер: 6:30 PM, an ordinary warehouse lane. 8 AM, an Eid Al Etihad flag-hoisting ceremony. 🇦🇪\n\nOur KZ Event"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0fZBxKWDGAsLx1VF3L2e5g&_nc_tpa=Q5bMBQI0NWFdXraAjkIVQ4kAeKrCAmB2amP11cvvdLnSN3Mq1xGAs4PcPp7q1mcTB-8G58Z2lEJT1hLkHA&_nc_ct=RQgsPBUKFQQAAAA&oh=00_AQUXTp4QFAMJ2f1Xrf6j8MPYG8xOyZhf_ePgz0bxvszEvA&oe=6B14A741,https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/926529333_1940778446886859_2198934934257070661_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=Z7IcZq208n4Q7kNvwHGWqOC&_nc_oc=AdquushM3iIFCoNRqrLm8Qe0fEUC9u-TMexYdqndxOjjNx_w6FN9XGje2m2rbPFSb4Q&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0fZBxKWDGAsLx1VF3L2e5g&_nc_tpa=Q5bMBQKNqaThNwyRUj1TS3N3IVK3fGPYkXKEBmlbH_HhvBwBgkd6NPlG19PwmF9MxC-SL8fdovVrqAFlmw&_nc_ct=RQgsPBUKFQoAAAA&oh=00_AQUrhliascTupsOf8punVo8fDDIV1v3HT9155rWdV2eXrQ&oe=6B14A1B1",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921147470_18655936801060780_294257209591400700_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=zu8M_I9Pi28Q7kNvwG5GTgj&_nc_oc=AdpJEBaA0EiinXgtRbbj_cxd8hjKC3OV2ef6p7tAvcpmiAwKmEcn409YnhocTr_RHTY&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=0fZBxKWDGAsLx1VF3L2e5g&_nc_tpa=Q5bMBQI0NWFdXraAjkIVQ4kAeKrCAmB2amP11cvvdLnSN3Mq1xGAs4PcPp7q1mcTB-8G58Z2lEJT1hLkHA&_nc_ct=RQgsPBUKFQQAAAA&oh=00_AQUXTp4QFAMJ2f1Xrf6j8MPYG8xOyZhf_ePgz0bxvszEvA&oe=6B14A741"
+ },
+ {
   "id": "d7e5673b3571",
   "ts": "2026-12-01T10:10:04.485Z",
   "competitor": "bounce",
@@ -1171,6 +1496,23 @@
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQWFCVWNkM0R1NGNBRHZxU0h2YTQ1c1dMTEhHRTFVQWVqOGN5RVpXRjM2TE9xeUVfeUpFU2lLaDNySnFWMmFleWtxWFptSXB6TFV4SUdKSjUwU1lTZ0ZfdUMxS3owVUk2eHRwemxkX0JKMUptaHNUQXFUY21EdzdUMUpudnFORUttcDBjM0M4Rm9XSDBJZm9rRTRKampkV1dGTzE2RlEyYXpfRjZIcUJSclBhdWpTVmJIclFDX3g0VjUtaE1SWldVLUF0Y253TVNmUkZYUFMtMTk3WmktNjc3YW40UQ?oc=5",
   "key": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQWFCVWNkM0R1NGNBRHZxU0h2YTQ1c1dMTEhHRTFVQWVqOGN5RVpXRjM2TE9xeUVfeUpFU2lLaDNySnFWMmFleWtxWFptSXB6TFV4SUdKSjUwU1lTZ0ZfdUMxS3owVUk2eHRwemxkX0JKMUptaHNUQXFUY21EdzdUMUpudnFORUttcDBjM0M4Rm9XSDBJZm9rRTRKampkV1dGTzE2RlEyYXpfRjZIcUJSclBhdWpTVmJIclFDX3g0VjUtaE1SWldVLUF0Y253TVNmUkZYUFMtMTk3WmktNjc3YW40UQ?oc=5",
   "source": "The Killeen Daily Herald",
+  "lang": "en"
+ },
+ {
+  "id": "4d96aec58959",
+  "ts": "2026-02-02T08:00:00.000Z",
+  "competitor": "missionplay",
+  "name": "Mission: Play!",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Mission Play: Reviving childhood imagination beyond screens - Gulf News",
+   "ru": "Mission Play: Reviving childhood imagination beyond screens - Gulf News"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXRfX2ktTm1XSll2ajVZNkdfRlRqSjJtUEx3dFFMZlBodHBERDduZHVtdEpDOHZZQ3c1Uk9uNTlxUlZacC0zM1g2TDVxaEIzNHBYY0FLb094UV9ESzJ5QkQ3ckZSeUdpZmVNT0M0VnhwVHNXS1h4THRFdHNrT2xMWU9VRGJ4bDhHVm85NW5TTlQ5UUpoQkFtMkJqTjJUam_SAa8BQVVfeXFMTXZSWVhCcXVLZFo2T1FLOXY3R2d4Ujlacm9zRkxTb2dqQzg0a2MwUFZ4N0VvY0h2dmNOUHVkbTJRc1pCRVNGZl9odmREWE4walNBWFF0MmJiUHMycjJsc29HS09wWUs5Mjd6VmIxb2dfaE8xS25ocWt3ZnN0MVo4d0pQbnRLbnZXLWQ2RHpTcTFkSm1ZZ1RGREtjSEZHeGhPZEl1UG8wVDJWcTI2SEN1Zw?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXRfX2ktTm1XSll2ajVZNkdfRlRqSjJtUEx3dFFMZlBodHBERDduZHVtdEpDOHZZQ3c1Uk9uNTlxUlZacC0zM1g2TDVxaEIzNHBYY0FLb094UV9ESzJ5QkQ3ckZSeUdpZmVNT0M0VnhwVHNXS1h4THRFdHNrT2xMWU9VRGJ4bDhHVm85NW5TTlQ5UUpoQkFtMkJqTjJUam_SAa8BQVVfeXFMTXZSWVhCcXVLZFo2T1FLOXY3R2d4Ujlacm9zRkxTb2dqQzg0a2MwUFZ4N0VvY0h2dmNOUHVkbTJRc1pCRVNGZl9odmREWE4walNBWFF0MmJiUHMycjJsc29HS09wWUs5Mjd6VmIxb2dfaE8xS25ocWt3ZnN0MVo4d0pQbnRLbnZXLWQ2RHpTcTFkSm1ZZ1RGREtjSEZHeGhPZEl1UG8wVDJWcTI2SEN1Zw?oc=5",
+  "source": "Gulf News",
   "lang": "en"
  },
  {
