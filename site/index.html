@@ -24,9 +24,8 @@
       <a href="#feed" data-nav="feed" data-i18n="nav_feed">All changes</a>
       <a href="#competitors" data-nav="competitors" data-i18n="nav_comp">Competitors</a>
       <a href="#prices" data-nav="prices" data-i18n="nav_prices">Prices</a>
-      <a href="#robot" data-nav="robot" data-i18n="nav_robot">Robot</a>
     </nav>
-    <button class="theme" data-refresh data-i18n-title="check_now" title="Check now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></svg></button>
+    <button class="upd" id="updBtn" aria-controls="updPanel" aria-expanded="false"><span class="dot"></span></button>
     <button class="theme" id="themeBtn" aria-label="Theme"></button>
     <div class="lang" role="group" aria-label="Language">
       <button data-lang="en">EN</button><button data-lang="ru">RU</button>
@@ -34,11 +33,12 @@
   </div>
 </header>
 
+<div class="upd-panel" id="updPanel" hidden></div>
 <main id="app" class="wrap"></main>
 
 <footer class="foot wrap">
   <span id="lastRun"></span>
-  <span data-i18n="foot_note">Checked automatically every 2 hours from public websites and Google News.</span>
+  <span data-i18n="foot_note">Checked automatically every hour: public websites, site maps, OpenStreetMap and Google News.</span>
 </footer>
 
 <script src="app.js"></script>

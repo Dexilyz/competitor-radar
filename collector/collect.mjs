@@ -6,6 +6,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
+import { discover } from './discover.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'site', 'data');
@@ -330,8 +331,8 @@ function diffPages(comp, prev, cur) {
 function decode(s) {
   return (s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
 }
-async function fetchNews(query) {
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query + ' when:1y')}&hl=en-AE&gl=AE&ceid=AE:en`;
+export async function fetchNews(query, window = '1y') {
+  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(query + ' when:' + window)}&hl=en-AE&gl=AE&ceid=AE:en`;
   const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
   const xml = await r.text();
   return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
@@ -354,6 +355,60 @@ function classifyNews(title) {
   if (/(price|ticket|discount|offer|deal|% off|free entry|promo)/.test(t)) return ['news_price', 85];
   if (/(open|launch|debut|new|expan|coming|arrive|unveil)/.test(t)) return ['news_opening', 80];
   return ['news', 60];
+}
+
+// ---------- sitemap ----------
+// The site's own list of pages: new pages and recently edited pages, cheaply, without opening them.
+const SM_SKIP = /(product|image|video|tag|author|category|attachment|wp-sitemap-users|post_tag)/i;
+async function fetchText(url) {
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000), redirect: 'follow' });
+    if (!r.ok) return '';
+    const t = await r.text();
+    return /<(urlset|sitemapindex)/i.test(t) ? t : '';
+  } catch { return ''; }
+}
+export async function readSitemap(site) {
+  let origin;
+  try { origin = new URL(site).origin; } catch { return null; }
+  let xml = '';
+  let robots = '';
+  try { const r = await fetch(origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(10000) }); if (r.ok) robots = await r.text(); } catch {}
+  const listed = [...robots.matchAll(/^\s*sitemap:\s*(\S+)/gim)].map(m => m[1]);
+  for (const u of [...listed, origin + '/sitemap.xml', origin + '/sitemap_index.xml', origin + '/wp-sitemap.xml']) { xml = await fetchText(u); if (xml) break; }
+  if (!xml) return null;
+  const out = {};
+  const addUrls = x => { for (const m of x.matchAll(/<url>([\s\S]*?)<\/url>/g)) { const loc = (m[1].match(/<loc>\s*([^<\s]+)/) || [])[1]; if (!loc) continue; out[decode(loc)] = (m[1].match(/<lastmod>\s*([^<\s]+)/) || [])[1] || ''; } };
+  if (/<sitemapindex/i.test(xml)) {
+    const kids = [...xml.matchAll(/<loc>\s*([^<\s]+)/g)].map(m => decode(m[1])).filter(u => !SM_SKIP.test(u)).slice(0, 6);
+    for (const k of kids) addUrls(await fetchText(k));
+  } else addUrls(xml);
+  const keys = Object.keys(out);
+  if (!keys.length) return null;
+  return Object.fromEntries(keys.slice(0, 2500).map(k => [k, out[k]]));
+}
+const pathOf = u => { try { return decodeURIComponent(new URL(u).pathname).replace(/\/$/, '') || '/'; } catch { return u; } };
+const niceSlug = u => pathOf(u).split('/').filter(Boolean).pop()?.replace(/[-_]+/g, ' ').replace(/\.\w+$/, '') || '/';
+function diffSitemap(comp, prev, cur) {
+  const out = [];
+  if (!prev || !cur) return out;
+  const added = Object.keys(cur).filter(u => !(u in prev) && !SKIP_RE.test(u));
+  if (added.length && added.length <= 60) {
+    const names = added.slice(0, 6).map(niceSlug);
+    out.push(ev(comp, 'site_pages', 55 + Math.min(15, added.length * 2),
+      `${added.length} new page${added.length > 1 ? 's' : ''} on ${comp.name}'s site: ${names.join(', ')}`,
+      `На сайте ${comp.name} ${added.length} нов. страниц: ${names.join(', ')}`,
+      { url: added[0], key: added.slice(0, 6).join('|'), pages: added.slice(0, 12) }));
+  }
+  const edited = Object.keys(cur).filter(u => u in prev && cur[u] && prev[u] && cur[u] !== prev[u] && SUBPAGE_RE.test(u) && !SKIP_RE.test(u));
+  if (edited.length && edited.length <= 40) {
+    const names = edited.slice(0, 6).map(niceSlug);
+    out.push(ev(comp, 'site_edit', 45,
+      `${comp.name} edited ${edited.length} page${edited.length > 1 ? 's' : ''}: ${names.join(', ')}`,
+      `${comp.name} обновил ${edited.length} стр.: ${names.join(', ')}`,
+      { url: edited[0], key: edited.map(u => u + cur[u]).slice(0, 6).join('|'), pages: edited.slice(0, 12) }));
+  }
+  return out;
 }
 
 // ---------- main ----------
@@ -415,13 +470,16 @@ async function main() {
           if (!d.ok && prev.pages?.[t.url]?.ok) cur.pages[t.url] = prev.pages[t.url];
         }
         status.pagesWatched = Object.keys(cur.pages).length;
+        cur.sitemap = await readSitemap(home.finalUrl || comp.site) || prev.sitemap || null;
+        if (prev.sitemap) fresh.push(...diffSitemap(comp, prev.sitemap, cur.sitemap));
+        status.sitemapPages = cur.sitemap ? Object.keys(cur.sitemap).length : 0;
         if (prev.checkedAt) fresh.push(...diffPages(comp, prev, cur));
         else diffPages(comp, {}, cur);
       } else {
         cur.pages = prev.pages || {};
         cur.allPaths = prev.allPaths || [];
         cur.social = prev.social || {};
-        for (const k of ['images', 'ogImage', 'logo', 'icon', 'home']) cur[k] = prev[k];
+        for (const k of ['images', 'ogImage', 'logo', 'icon', 'home', 'sitemap']) cur[k] = prev[k];
       }
     }
 
@@ -466,7 +524,7 @@ async function main() {
     };
     report[comp.id] = {
       ms: Date.now() - t0, site: !!comp.site, reachable: status.reachable, pages: status.pagesWatched,
-      prices: prices.length, offers: profiles[comp.id].offers.length, news: status.news || 0,
+      prices: prices.length, offers: profiles[comp.id].offers.length, news: status.news || 0, sitemap: status.sitemapPages || 0,
       shot: !!(cur.home && shotAge > 20 * 3600e3),
     };
     console.log('  done', comp.name, status.pagesWatched, 'pages');
@@ -476,6 +534,14 @@ async function main() {
 
   if (browser) await browser.close();
 
+  // New competitors: map + market and mall news
+  const discFile = path.join(SNAP, '_discover.json');
+  const disc = await discover({ all, prev: await readJson(discFile, {}), now: NOW, ev, fetchNews, newsSeen, sha });
+  fresh.push(...disc.fresh);
+  await writeJson(discFile, disc.state);
+  await writeJson(path.join(DATA, 'candidates.json'), disc.candidates);
+  console.log(`Discover: ${disc.mapCount} map places, ${disc.candidates.length} untracked, ${disc.newsCount} news, ${disc.fresh.length} new`);
+
   const added = fresh.filter(e => !known.has(e.id));
   const merged = [...added, ...existing].sort((a, b) => b.ts.localeCompare(a.ts)).slice(0, MAX_EVENTS);
   const oldProfiles = await readJson(path.join(DATA, 'profiles.json'), {});
@@ -483,11 +549,11 @@ async function main() {
   await writeJson(path.join(DATA, 'profiles.json'), { ...oldProfiles, ...profiles });
   await writeJson(path.join(DATA, 'competitors.json'), cfg);
   await writeJson(path.join(DATA, 'meta.json'), {
-    lastRun: NOW, newEvents: added.length, totalEvents: merged.length, durationSec: Math.round((Date.now() - started) / 1000),
+    lastRun: NOW, newEvents: added.length, candidates: disc.candidates.length, discover: { map: disc.mapCount, news: disc.newsCount, newEvents: added.filter(e => e.competitor === '_market').length }, totalEvents: merged.length, durationSec: Math.round((Date.now() - started) / 1000),
     report: Object.fromEntries(Object.entries(report).map(([id, r]) => [id, { ...r, newEvents: added.filter(e => e.competitor === id).length }])),
   });
   await writeJson(path.join(SNAP, '_news_seen.json'), newsSeen);
   console.log(`Done: ${added.length} new events, ${merged.length} total.`);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+if (!process.env.RADAR_NO_MAIN) main().catch(e => { console.error(e); process.exit(1); });
