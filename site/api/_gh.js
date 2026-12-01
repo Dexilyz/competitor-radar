@@ -1,8 +1,8 @@
 // Shared GitHub helpers for the robot status / "check now" endpoints.
 const REPO = 'Dexilyz/competitor-radar';
-const WF = 'collect.yml';
+export const WF = 'collect.yml';
 
-async function gh(path, init = {}) {
+export async function gh(path, init = {}) {
   const r = await fetch(`https://api.github.com/repos/${REPO}${path}`, {
     ...init,
     headers: {
@@ -18,9 +18,8 @@ async function gh(path, init = {}) {
   return body;
 }
 
-async function latestRuns(n = 5) {
+export async function latestRuns(n = 5) {
   const d = await gh(`/actions/workflows/${WF}/runs?per_page=${n}`);
   return (d && d.workflow_runs) || [];
 }
 
-module.exports = { gh, latestRuns, WF };

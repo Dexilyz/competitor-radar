@@ -1,10 +1,10 @@
 // POST /api/refresh — start the robot now (the "Check now" button).
 // Guarded so a stray tap cannot burn free GitHub minutes: one run at a time,
 // and at least 10 minutes between manual starts.
-const { gh, latestRuns, WF } = require('./_gh.js');
+import { gh, latestRuns, WF } from './_gh.js';
 const COOLDOWN_MIN = 10;
 
-module.exports = async (req, res) => {
+export default async function handler(req, res) {
   res.setHeader('cache-control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ ok: false, reason: 'method' });
   try {
@@ -21,4 +21,4 @@ module.exports = async (req, res) => {
   } catch (e) {
     res.status(200).json({ ok: false, reason: 'error', error: String(e.message || e) });
   }
-};
+}

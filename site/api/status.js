@@ -1,7 +1,7 @@
 // GET /api/status — what the robot is doing right now.
-const { gh, latestRuns } = require('./_gh.js');
+import { gh, latestRuns } from './_gh.js';
 
-module.exports = async (req, res) => {
+export default async function handler(req, res) {
   res.setHeader('cache-control', 'no-store');
   try {
     const runs = await latestRuns(6);
@@ -29,4 +29,4 @@ module.exports = async (req, res) => {
   } catch (e) {
     res.status(200).json({ state: 'unknown', error: String(e.message || e) });
   }
-};
+}
