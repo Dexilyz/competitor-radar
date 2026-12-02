@@ -1,7 +1,7 @@
 (() => {
   const T = {
     en: {
-      nav_home: 'Today', nav_feed: 'All changes', nav_comp: 'Competitors', nav_prices: 'Prices',
+      nav_home: 'Summary', nav_feed: 'All changes', th_light: 'Light', th_dark: 'Dark', h_home: 'Competitors of Leo & Loona and Zamania in the UAE and Bahrain.', h_feed: 'Everything the robot noticed, newest first.', h_comp: 'Who we watch, where they are and what entry costs.', h_prices: 'Advertised entry prices and price changes.', signals: 'Main signals this week', k_comp: 'Competitors watched', k_comp_n: '{n} untracked places on the map', k_day: 'Changes in 24 h', k_week: 'Changes in 7 days', k_week_n: '{n} about prices', k_entry: 'Cheapest entry', k_entry_n: '{n}', col_name: 'Competitor', col_where: 'Locations', col_entry: 'Entry, AED', col_7d: '7 days', col_status: 'Site', own_parks: 'Our parks', nav_comp: 'Competitors', nav_prices: 'Prices',
       foot_note: 'Checked automatically every hour: public websites, site maps, OpenStreetMap and Google News.',
       top_story: 'Top story', latest: 'Latest changes', see_all: 'See all',
       s_comp: 'competitors watched', s_day: 'changes in 24 h', s_week: 'changes in 7 days', s_pages: 'pages checked',
@@ -34,7 +34,7 @@
       st_setup: 'Starting the computer', st_checkout: 'Loading previous data', st_tools: 'Preparing tools', st_browser: 'Preparing the browser', st_collect: 'Checking websites and news', st_save: 'Saving results', st_finish: 'Finishing',
     },
     ru: {
-      nav_home: 'Сегодня', nav_feed: 'Все изменения', nav_comp: 'Конкуренты', nav_prices: 'Цены',
+      nav_home: 'Сводка', nav_feed: 'Все изменения', th_light: 'Светлая', th_dark: 'Тёмная', h_home: 'Конкуренты Leo & Loona и Zamania в ОАЭ и Бахрейне.', h_feed: 'Всё, что заметил робот, сначала новое.', h_comp: 'За кем следим, где они и сколько стоит вход.', h_prices: 'Объявленные цены входа и изменения цен.', signals: 'Главные сигналы недели', k_comp: 'Конкурентов под наблюдением', k_comp_n: 'ещё {n} мест на карте не отслеживаем', k_day: 'Изменений за сутки', k_week: 'Изменений за неделю', k_week_n: 'из них {n} про цены', k_entry: 'Самый дешёвый вход', k_entry_n: '{n}', col_name: 'Конкурент', col_where: 'Где', col_entry: 'Вход, AED', col_7d: '7 дней', col_status: 'Сайт', own_parks: 'Наши парки', nav_comp: 'Конкуренты', nav_prices: 'Цены',
       foot_note: 'Проверяется автоматически каждый час: открытые сайты, карты сайтов, OpenStreetMap и Google News.',
       top_story: 'Главное', latest: 'Последние изменения', see_all: 'Все',
       s_comp: 'конкурентов под наблюдением', s_day: 'изменений за сутки', s_week: 'изменений за неделю', s_pages: 'страниц проверяется',
@@ -85,7 +85,7 @@
   const TYPE_ICON = { promo: 'price', new_banner: 'page', price_change: 'price', new_offer: 'price', offer_removed: 'price', news_price: 'price', new_location: 'pin', news_opening: 'pin', news: 'news', social: 'social', market: 'news', mall_news: 'pin', new_venue: 'pin', site_pages: 'page', site_edit: 'page' };
   const PALETTE = ['#ff5a36', '#2a6df4', '#13804a', '#a43ad6', '#d98a00', '#0e8f9a', '#c2185b', '#5d4037', '#3949ab', '#00897b'];
 
-  let lang = localStorage.getItem('radar-lang') || 'en';
+  let lang = localStorage.getItem('radar-lang') || 'ru';
   let D = { events: [], profiles: {}, cfg: { competitors: [], own: [] }, meta: {} };
   const st = { type: '', comp: '', q: '', own: false };
 
@@ -98,7 +98,7 @@
   const host = u => { try { return new URL(u).host; } catch { return ''; } };
   const mono = c => {
     const logo = c.site ? `<img src="https://www.google.com/s2/favicons?domain=${esc(host(c.site))}&sz=128" alt="" loading="lazy" onload="if(this.naturalWidth<40)this.remove()" onerror="this.remove()">` : '';
-    return `<span class="mono${logo ? ' logo' : ''}" style="background:${c.own ? '#5b4be0' : color(c.id)}">${esc(initials(c.name))}${logo}</span>`;
+    return `<span class="mono${logo ? ' logo' : ''}${c.own ? ' own' : ''}">${esc(initials(c.name))}${logo}</span>`;
   };
   const cover = id => { const p = D.profiles[id] || {}; return p.shot || p.ogImage || p.images?.[0]?.src || ''; };
   const img = (src, cls = '') => src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
@@ -134,7 +134,7 @@
     if (e.where) det.push(esc(e.where));
     if (e.source) det.push(esc(e.source));
     return `<div class="item t-${e.type}">
-      <div class="ico">${c.site ? mono(c) : icon}</div>
+      ${c.site ? mono(c) : `<span class="mono glyph">${icon}</span>`}
       <div>
         <div class="who">${c.id === '_market' ? `<b>${esc(c.name)}</b>` : `<a href="#c/${esc(c.id)}"><b>${esc(c.name)}</b></a>`}${e.own ? `<span class="tag own">${t('ours')}</span>` : ''}<span class="tag">${t('ty_' + e.type)}</span><span title="${esc(fullDate(e.ts))}">${ago(e.ts)}</span></div>
         <div class="ttl">${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(evTitle(e))}</a>` : esc(evTitle(e))}</div>
@@ -147,56 +147,88 @@
   function priceBars(n = 99) {
     const list = priceRows().sort((a, b) => a.fromPrice - b.fromPrice).slice(0, n);
     const max = Math.max(...list.map(c => c.fromPrice), 1);
-    return list.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between"><a href="#c/${c.id}">${esc(c.name)}</a><b>${c.fromPrice}</b></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('');
+    return list.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><a href="#c/${c.id}">${esc(c.name)}</a><b>${c.fromPrice}</b></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('');
+  }
+
+  const PRICE_T = ['price_change', 'news_price', 'new_offer', 'promo'];
+  const okVal = x => x >= 15;
+  const junk = e => (e.type === 'new_offer' && !(e.items || []).some(x => (x.prices || []).some(okVal)))
+    || (e.type === 'new_location' && /(opening-hours|hours|contact|faq|privacy|terms|career|blog)/i.test(e.title?.en || ''));
+  const clean = list => (list || []).filter(e => !junk(e));
+  const ph = (h, sub) => `<div class="ph"><h1>${h}</h1>${sub ? `<p>${sub}</p>` : ''}</div>`;
+  const panel = (title, body, right = '') => `<section class="panel"><div class="panel-h"><h2>${title}</h2>${right}</div>${body}</section>`;
+
+  function signals() {
+    const week = Date.now() - 7 * 864e5;
+    let pool = D.events.filter(e => !e.own && new Date(e.ts) > week);
+    if (pool.length < 3) pool = D.events.filter(e => !e.own);
+    const seen = new Set(), out = [];
+    for (const e of [...pool].sort((a, b) => (b.importance - a.importance) || b.ts.localeCompare(a.ts))) {
+      const k = e.competitor + e.type;
+      if (seen.has(k)) continue;
+      seen.add(k); out.push(e);
+      if (out.length === 5) break;
+    }
+    return out;
+  }
+  function sigHtml(e, i) {
+    let v = '', sub = '';
+    if (e.changes && e.changes.length) {
+      const x = e.changes[0];
+      v = `AED ${x.to}`;
+      sub = e.changes.slice(0, 3).map(c => `${esc(c.label)}: ${c.from} → <span class="${c.to > c.from ? 'upv' : 'dnv'}">${c.to}</span>`).join(' · ');
+    } else if (e.items && typeof e.items[0] === 'object') {
+      const it = e.items.find(x => (x.prices || []).some(okVal));
+      if (it) { v = `AED ${it.prices.find(okVal)}`; sub = esc(it.label); }
+    }
+    const who = e.competitor === '_market' ? t('market') : e.name;
+    const meta = [who, t('ty_' + e.type), e.source || e.where, ago(e.ts)].filter(Boolean).map(esc).join(' · ');
+    const tag = e.url ? 'a' : 'div';
+    return `<${tag} class="sig"${e.url ? ` href="${esc(e.url)}" target="_blank" rel="noopener"` : ''}>
+      <span class="n">${String(i + 1).padStart(2, '0')}</span>
+      <span class="v${v ? '' : ' word'}">${v || esc(t('ty_' + e.type))}</span>
+      <div><div class="t">${esc(evTitle(e))}</div><div class="s">${sub ? sub + '<br>' : ''}${meta}</div></div></${tag}>`;
   }
 
   function viewHome() {
-    const h = pickHeadline();
     const day = Date.now() - 864e5, week = Date.now() - 7 * 864e5;
     const nonOwn = D.events.filter(e => !e.own);
-    const pages = Object.values(D.profiles).reduce((a, p) => a + (p.pagesWatched || 0), 0);
+    const wk = nonOwn.filter(e => new Date(e.ts) > week);
     const activity = {};
-    nonOwn.filter(e => new Date(e.ts) > week).forEach(e => { activity[e.competitor] = (activity[e.competitor] || 0) + 1; });
+    wk.forEach(e => { if (e.competitor !== '_market') activity[e.competitor] = (activity[e.competitor] || 0) + 1; });
     const top = Object.entries(activity).sort((a, b) => b[1] - a[1]).slice(0, 6);
-    const hero = h ? `
-      <section class="hero ${cover(h.competitor) || h.image ? 'with-img' : ''}">
-        ${img(h.image || cover(h.competitor), 'hero-img')}
-        <div class="hero-txt"><span class="kicker"><span class="dot"></span>${t('top_story')} · ${esc(t('ty_' + h.type))} · ${ago(h.ts)}</span>
-        <h1>${esc(evTitle(h))}</h1>
-        ${h.changes ? `<div class="changes">${h.changes.slice(0, 6).map(x => `<span class="chg">${esc(x.label)}: ${x.from} → <b>${x.to}</b> AED</span>`).join('')}</div>` : ''}
-        <div class="meta">${h.competitor === '_market' ? `<span>${t('market')}</span>` : `<a href="#c/${esc(h.competitor)}">${esc(h.name)}</a>`}${h.where ? `<span>${esc(h.where)}</span>` : ''}${h.source ? `<span>${esc(h.source)}</span>` : ''}${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener">${t('source')} ↗</a>` : ''}</div>
-      </div></section>` : `<section class="hero"><span class="kicker"><span class="dot"></span>${t('top_story')}</span><h1>${esc(t('quiet', { n: D.cfg.competitors.length }))}</h1></section>`;
-    return `${hero}
-      <section class="stats">
-        <div class="stat"><b>${D.cfg.competitors.length}</b><span>${t('s_comp')}</span></div>
-        <div class="stat"><b>${nonOwn.filter(e => new Date(e.ts) > day).length}</b><span>${t('s_day')}</span></div>
-        <div class="stat"><b>${nonOwn.filter(e => new Date(e.ts) > week).length}</b><span>${t('s_week')}</span></div>
-        <div class="stat"><b>${pages}</b><span>${t('s_pages')}</span></div>
+    const cheap = D.cfg.competitors.filter(c => c.fromPrice).sort((a, b) => a.fromPrice - b.fromPrice)[0];
+    const sig = signals();
+    const shown = new Set(sig);
+    return `${ph(t('nav_home'), t('h_home') + (D.meta.lastRun ? ' ' + t('last_run', { t: ago(D.meta.lastRun) }) + '.' : ''))}
+      <section class="kpis">
+        <div class="kpi"><span>${t('k_comp')}</span><b>${D.cfg.competitors.length}</b><small>${t('k_comp_n', { n: (D.cand || []).length })}</small></div>
+        <div class="kpi"><span>${t('k_day')}</span><b>${nonOwn.filter(e => new Date(e.ts) > day).length}</b><small>&nbsp;</small></div>
+        <div class="kpi"><span>${t('k_week')}</span><b>${wk.length}</b><small>${t('k_week_n', { n: wk.filter(e => PRICE_T.includes(e.type)).length })}</small></div>
+        <div class="kpi"><span>${t('k_entry')}</span><b>${cheap ? 'AED ' + cheap.fromPrice : '—'}</b><small>${cheap ? esc(cheap.name) : ''}</small></div>
       </section>
+      ${sig.length ? panel(t('signals'), sig.map(sigHtml).join('')) : panel(t('signals'), `<div class="empty">${esc(t('quiet', { n: D.cfg.competitors.length }))}</div>`)}
       <div class="cols">
-        <div><h2 class="sec">${t('latest')} <a href="#feed">${t('see_all')} →</a></h2>${feedHtml(nonOwn.filter(e => e !== h).slice(0, 30))}</div>
+        ${panel(t('latest'), feedHtml(nonOwn.filter(e => !shown.has(e)).slice(0, 30)), `<a href="#feed">${t('see_all')} →</a>`)}
         <aside class="side">
-          <h2 class="sec">&nbsp;</h2>
-          ${top.length ? `<div class="box"><h3>${t('active')}</h3>${top.filter(([id]) => id !== '_market').map(([id, n]) => `<div class="mini"><a href="#c/${id}">${esc(comp(id)?.name || id)}</a><b>${n}</b></div>`).join('')}</div>` : ''}
-          ${(D.cand || []).length ? `<div class="box"><h3>${t('cand')} · ${D.cand.length}</h3>${candMini(D.cand.slice(0, 7))}<a class="more" href="#competitors/cand">${t('see_map')} →</a></div>` : ''}
-          <div class="box"><h3>${t('cheapest')}</h3>${priceBars(10)}<a class="more" href="#prices">${t('see_all')} →</a></div>
+          ${top.length ? panel(t('active'), `<div class="pb">${top.map(([id, n]) => `<div class="mini"><a href="#c/${id}">${esc(comp(id)?.name || id)}</a><b>${n}</b></div>`).join('')}</div>`) : ''}
+          ${panel(t('cheapest'), `<div class="pb">${priceBars(8)}<a class="more" href="#prices">${t('see_all')} →</a></div>`)}
+          ${(D.cand || []).length ? panel(`${t('cand')} · ${D.cand.length}`, `<div class="pb">${candMini(D.cand.slice(0, 6))}<a class="more" href="#competitors/cand">${t('see_map')} →</a></div>`) : ''}
         </aside>
-      </div>
-      <h2 class="sec">${t('wall')} <a href="#competitors">${t('see_all')} →</a></h2>
-      <div class="wall">${D.cfg.competitors.filter(c => D.profiles[c.id]?.shot).map(c => `<a class="shot" href="#c/${c.id}">${img(cover(c.id))}<span>${mono(c)}${esc(c.name)}</span></a>`).join('')}</div>`;
+      </div>`;
   }
 
   function viewFeed() {
     const types = [...new Set(D.events.map(e => e.type))];
     let list = D.events.filter(e => (st.own || !e.own) && (!st.type || e.type === st.type) && (!st.comp || e.competitor === st.comp));
     if (st.q) { const q = st.q.toLowerCase(); list = list.filter(e => (evTitle(e) + ' ' + e.name).toLowerCase().includes(q)); }
-    return `<h2 class="sec">${t('nav_feed')}</h2>
+    return `${ph(t('nav_feed'), t('h_feed'))}
       <div class="filters">
         <input id="fq" placeholder="${t('search')}" value="${esc(st.q)}">
         <select id="ft"><option value="">${t('all_types')}</option>${types.map(x => `<option value="${x}" ${st.type === x ? 'selected' : ''}>${t('ty_' + x)}</option>`).join('')}</select>
         <select id="fc"><option value="">${t('all_comp')}</option>${allComps().map(c => `<option value="${c.id}" ${st.comp === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select>
         <button class="pill ${st.own ? 'on' : ''}" id="fo">${t('with_own')}</button>
-      </div>${feedHtml(list.slice(0, 300))}`;
+      </div><section class="panel">${feedHtml(list.slice(0, 300))}</section>`;
   }
 
   function statusHtml(c) {
@@ -209,16 +241,21 @@
 
   function viewCompetitors() {
     const week = Date.now() - 7 * 864e5;
-    const card = c => {
+    const row = c => {
       const n = D.events.filter(e => e.competitor === c.id && new Date(e.ts) > week).length;
-      return `<a class="card" href="#c/${c.id}">${cover(c.id) ? `<div class="cover">${img(cover(c.id))}</div>` : `<div class="cover empty" style="--c:${c.own ? '#5b4be0' : color(c.id)}"><span>${esc(c.name)}</span></div>`}<h3>${mono(c)}${esc(c.name)}</h3><div class="cat">${esc(c.category?.[lang] || '')}</div><div class="cat">${esc((c.locations || []).slice(0, 3).join(' · '))}</div>
-        <div class="row">${statusHtml(c)}<span>${n} / 7d</span></div></a>`;
+      return `<tr class="click" data-go="#c/${c.id}"><td><span class="cname">${mono(c)}<span><a href="#c/${c.id}">${esc(c.name)}</a><small>${esc(c.category?.[lang] || '')}</small></span></span></td>
+        <td class="muted hide-m">${esc((c.locations || []).slice(0, 3).join(' · '))}</td>
+        <td class="n">${c.fromPrice ? `<b>${c.fromPrice}</b>` : '<span class="muted">—</span>'}</td>
+        <td class="n">${n || '<span class="muted">0</span>'}</td>
+        <td class="hide-m">${statusHtml(c)}</td></tr>`;
     };
+    const table = list => `<div class="scroll-x"><table class="tbl"><thead><tr><th>${t('col_name')}</th><th class="hide-m">${t('col_where')}</th><th class="n">${t('col_entry')}</th><th class="n">${t('col_7d')}</th><th class="hide-m">${t('col_status')}</th></tr></thead><tbody>${list.map(row).join('')}</tbody></table></div>`;
     const groups = {};
     D.cfg.competitors.forEach(c => { const k = (c.country || 'UAE').split(',')[0].trim(); (groups[k] = groups[k] || []).push(c); });
-    return `<h2 class="sec">${t('nav_comp')} · ${D.cfg.competitors.length}</h2>${Object.entries(groups).map(([k, list]) => `<div class="country">${esc(t('c_' + k))} · ${list.length}</div><div class="grid">${list.map(card).join('')}</div>`).join('')}
-      <h2 class="sec">Leo &amp; Loona · Zamania</h2><div class="grid">${D.cfg.own.map(card).join('')}</div>
-      ${(D.cand || []).length ? `<h2 class="sec" id="cand">${t('cand')} · ${D.cand.length}</h2><p class="note">${t('cand_note')}</p><div class="cand">${candMini(D.cand)}</div>` : ''}`;
+    return `${ph(`${t('nav_comp')} · ${D.cfg.competitors.length}`, t('h_comp'))}
+      ${Object.entries(groups).map(([k, list]) => panel(`${esc(t('c_' + k))} · ${list.length}`, table(list))).join('')}
+      ${panel(t('own_parks'), table(D.cfg.own))}
+      ${(D.cand || []).length ? `<div id="cand"></div>${panel(`${t('cand')} · ${D.cand.length}`, `<p class="note" style="padding:0 18px">${t('cand_note')}</p><div class="cand">${candMini(D.cand)}</div>`)}` : ''}`;
   }
 
   const KIND = { indoor_play: ['Indoor play', 'Детская игровая'], trampoline_park: ['Trampoline park', 'Батутный парк'], amusement_arcade: ['Arcade / game zone', 'Игровые автоматы'], water_park: ['Water park', 'Аквапарк'], escape_game: ['Escape room', 'Квест'], theme_park: ['Theme park', 'Парк развлечений'], playground: ['Indoor playground', 'Крытая площадка'], kids_area: ['Kids area', 'Детская зона'] };
@@ -245,39 +282,37 @@
     const prices = p.prices || [];
     const evs = D.events.filter(e => e.competitor === id);
     return `<a class="back" href="#competitors">${t('back')}</a>
-      <div class="prof-head">${mono(c)}<div><h1>${esc(c.name)}</h1><p>${esc(c.category?.[lang] || '')} · ${statusHtml(c)}</p></div></div>
+      <div class="prof-head">${mono(c)}<div><h1>${esc(c.name)}</h1><p><span>${esc(c.category?.[lang] || '')}</span>${statusHtml(c)}</p></div></div>
       <div class="links">${links.join('')}</div>
-      <div class="facts">
-        <div class="fact"><span>${t('locations')}</span>${esc((c.locations || []).join(', ') || '—')}</div>
-        ${owner ? `<div class="fact"><span>${t('operator')}</span>${esc(owner)}</div>` : ''}
-        ${c.fromPrice ? `<div class="fact"><span>${t('from_price')}</span><b>AED ${c.fromPrice}</b><div class="note">${esc(c.fromPriceNote || '')}</div></div>` : ''}
-        <div class="fact"><span>${t('pages')}</span>${p.pagesWatched || 0}${p.checkedAt ? `<div class="note">${ago(p.checkedAt)}</div>` : ''}</div>
-      </div>
+      <section class="kpis">
+        <div class="kpi"><span>${t('locations')}</span><small style="font-size:14px;color:var(--fg)">${esc((c.locations || []).join(', ') || '—')}</small></div>
+        ${owner ? `<div class="kpi"><span>${t('operator')}</span><small style="font-size:14px;color:var(--fg)">${esc(owner)}</small></div>` : ''}
+        ${c.fromPrice ? `<div class="kpi"><span>${t('from_price')}</span><b>AED ${c.fromPrice}</b><small>${esc(c.fromPriceNote || '')}</small></div>` : ''}
+        <div class="kpi"><span>${t('pages')}</span><b>${p.pagesWatched || 0}</b><small>${p.checkedAt ? ago(p.checkedAt) : ''}</small></div>
+      </section>
       ${p.shot ? `<a class="bigshot" href="${esc(c.site)}" target="_blank" rel="noopener">${img(p.shot)}<span>${esc(t('shot_at', { t: p.shotAt ? ago(p.shotAt) : '' }))}</span></a>` : ''}
-      ${c.site ? `<h2 class="sec">${t('offers')}</h2>${(p.offers || []).length ? `<ul class="offers">${p.offers.map(o => `<li>${ICONS.price}<span>${esc(o)}</span></li>`).join('')}</ul>` : `<p class="note">${t('no_offers')}</p>`}` : ''}
-      ${(p.images || []).length ? `<h2 class="sec">${t('gallery')}</h2><div class="gallery">${p.images.map(i => `<a href="${esc(i.src)}" target="_blank" rel="noopener" title="${esc(i.alt)}">${img(i.src)}</a>`).join('')}</div>` : ''}
-      <h2 class="sec">${t('history')}</h2>${feedHtml(evs.slice(0, 100))}
-      ${(p.headings || []).length ? `<h2 class="sec">${t('on_site')}</h2><div class="chips">${p.headings.map(h => `<span>${esc(h)}</span>`).join('')}</div>` : ''}
-      <h2 class="sec">${t('detected')}</h2>
-      ${prices.length ? `<table class="prices"><thead><tr><th>${t('item')}</th><th>${t('page')}</th><th style="text-align:right">${t('price')}</th></tr></thead><tbody>
-        ${prices.map(x => `<tr><td>${esc(x.label)}</td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.page)}</a></td><td class="n">${x.prices.join(' / ')}</td></tr>`).join('')}</tbody></table>`
-        : `<p class="note">${t('no_prices')}</p>`}`;
+      ${c.site ? panel(t('offers'), (p.offers || []).length ? `<ul class="offers">${p.offers.map(o => `<li>${esc(o)}</li>`).join('')}</ul>` : `<div class="empty">${t('no_offers')}</div>`) : ''}
+      ${panel(t('history'), feedHtml(evs.slice(0, 100)))}
+      ${panel(t('detected'), prices.length ? `<div class="scroll-x"><table class="tbl"><thead><tr><th>${t('item')}</th><th class="hide-m">${t('page')}</th><th class="n">${t('price')}</th></tr></thead><tbody>
+        ${prices.map(x => `<tr><td>${esc(x.label)}</td><td class="hide-m"><a class="muted" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.page)}</a></td><td class="n"><b>${x.prices.join(' / ')}</b></td></tr>`).join('')}</tbody></table></div>`
+        : `<div class="empty">${t('no_prices')}</div>`)}
+      ${(p.headings || []).length ? panel(t('on_site'), `<div class="chips">${p.headings.map(h => `<span>${esc(h)}</span>`).join('')}</div>`) : ''}
+      ${(p.images || []).length ? panel(t('gallery'), `<div class="gallery">${p.images.map(i => `<a href="${esc(i.src)}" target="_blank" rel="noopener" title="${esc(i.alt)}">${img(i.src)}</a>`).join('')}</div>`) : ''}`;
   }
 
   const okPrice = x => x.prices[0] >= 15 && x.prices[0] <= 3000 && x.label && x.label.length < 90;
   function viewPrices() {
     const rows = priceRows().sort((a, b) => a.fromPrice - b.fromPrice);
     const max = Math.max(...rows.map(c => c.fromPrice));
-    const changes = D.events.filter(e => ['price_change', 'news_price', 'new_offer', 'promo'].includes(e.type));
-    return `<h2 class="sec">${t('compare')}</h2>
-      <div class="side"><div class="box">${rows.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><a href="#c/${c.id}">${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</a><span><b>AED ${c.fromPrice}</b> <span class="note">${esc(c.fromPriceNote || '')}</span></span></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('')}</div></div>
-      <p class="note">${t('compare_note')}</p>
-      <h2 class="sec">${t('site_prices')}</h2><p class="note">${t('site_prices_note')}</p>
+    const changes = D.events.filter(e => PRICE_T.includes(e.type));
+    return `${ph(t('nav_prices'), t('h_prices'))}
+      ${panel(t('compare'), `<div class="pb">${rows.map(c => `<div class="mini" style="display:block"><div style="display:flex;justify-content:space-between;gap:10px"><a href="#c/${c.id}">${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</a><span><span class="note hide-m">${esc(c.fromPriceNote || '')}</span> <b>AED ${c.fromPrice}</b></span></div><div class="bar"><i class="${c.own ? 'own' : ''}" style="width:${(c.fromPrice / max) * 100}%"></i></div></div>`).join('')}<p class="note">${t('compare_note')}</p></div>`)}
+      <div class="ph" style="margin-top:8px"><h1 style="font-size:19px">${t('site_prices')}</h1><p>${t('site_prices_note')}</p></div>
       <div class="pgrid">${allComps().filter(c => (D.profiles[c.id]?.prices || []).some(okPrice)).map(c => {
         const list = D.profiles[c.id].prices.filter(okPrice).slice(0, 8);
         return `<a class="pcard" href="#c/${c.id}"><h3>${mono(c)}${esc(c.name)}${c.own ? ` <span class="tag own">${t('ours')}</span>` : ''}</h3>${list.map(x => `<div class="pl"><span>${esc(x.label)}</span><b>${x.prices[0]}</b></div>`).join('')}</a>`;
       }).join('')}</div>
-      <h2 class="sec">${t('history')}</h2>${feedHtml(changes.slice(0, 150))}`;
+      ${panel(t('history'), feedHtml(changes.slice(0, 150)))}`;
   }
 
   // ---------- updating (header pill + drop-down panel) ----------
@@ -287,7 +322,7 @@
   let panelOpen = false;
   const stepKey = n => /set up/i.test(n) ? 'st_setup' : /checkout/i.test(n) ? 'st_checkout' : /setup-node|npm/i.test(n) ? 'st_tools'
     : /browser|playwright/i.test(n) ? 'st_browser' : /collect/i.test(n) ? 'st_collect' : /save/i.test(n) ? 'st_save' : 'st_finish';
-  const nextCron = () => { const d = new Date(); d.setUTCMinutes(7, 0, 0); while (d <= new Date()) d.setUTCHours(d.getUTCHours() + 1); return d; };
+  const nextCron = () => { const d = new Date(); d.setUTCMinutes(17, 0, 0); while (d <= new Date()) d.setUTCHours(d.getUTCHours() + 1); return d; };
   const hhmm = d => d.toLocaleTimeString(lang === 'ru' ? 'ru-RU' : 'en-GB', { hour: '2-digit', minute: '2-digit' });
   const usualMin = () => Math.max(1, Math.round(((R && R.lastDurationSec) || (D.meta.durationSec || 240) + 60) / 60));
   const running = () => !!(R && R.state === 'running');
@@ -296,8 +331,9 @@
   const CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
 
   function pillHtml() {
-    if (running()) return `<span class="spin"></span><span>${t('upd_running', { p: pct() })}</span>${CHEV}<i class="prog"><i style="width:${pct()}%"></i></i>`;
-    return `<span class="dot ok"></span><span>${D.meta.lastRun ? t('upd_ago', { t: ago(D.meta.lastRun) }) : t('never')}</span>${CHEV}`;
+    if (running()) return `<span class="spin"></span><span class="l1">${t('upd_running', { p: pct() })}</span>${CHEV}<span class="l2">${t('st_collect')}</span><i class="prog"><i style="width:${pct()}%"></i></i>`;
+    const old = !D.meta.lastRun || Date.now() - new Date(D.meta.lastRun) > 2.5 * 36e5;
+    return `<span class="dot ${old ? 'old' : 'ok'}"></span><span class="l1">${D.meta.lastRun ? t('upd_ago', { t: ago(D.meta.lastRun) }) : t('never')}</span>${CHEV}<span class="l2">${t('upd_next', { t: hhmm(nextCron()) })}</span>`;
   }
 
   function panelHtml() {
@@ -309,7 +345,7 @@
     const sub = running()
       ? t('r_elapsed', { m: Math.floor(elapsed() / 60), s: elapsed() % 60, d: usualMin() })
       : `${D.meta.lastRun ? t('r_last', { t: fullDate(D.meta.lastRun), d }) + ' · ' : ''}${t('upd_next', { t: hhmm(nextCron()) })}`;
-    return `<div class="wrap upd-in">
+    return `<div class="upd-in">
       <div class="upd-row">
         <div><b>${running() ? t('upd_running', { p: pct() }) : D.meta.lastRun ? t('upd_ago', { t: ago(D.meta.lastRun) }) : t('never')}</b>
           <div class="note">${sub}</div>
@@ -319,7 +355,7 @@
       ${steps}
       <details class="more-d"><summary>${t('r_what')}</summary><ol class="rwhat">${T[lang].r_steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol></details>
       <details class="more-d"><summary>${t('r_report')}</summary>
-      <table class="prices rtable"><thead><tr>${T[lang].r_cols.map((h, i) => `<th${i ? ' style="text-align:right"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>
+      <table class="tbl rtable"><thead><tr>${T[lang].r_cols.map((h, i) => `<th${i ? ' style="text-align:right"' : ''}>${h}</th>`).join('')}</tr></thead><tbody>
       ${rows.map(c => { const r = rep[c.id]; return `<tr><td><a href="#c/${c.id}">${esc(c.name)}</a>${!r.site ? ` <span class="note">${t('r_newsonly')}</span>` : r.reachable === false ? ` <span class="note warn">${t('r_offline')}</span>` : ''}</td><td class="n">${r.pages}</td><td class="n">${r.prices}</td><td class="n">${r.offers}</td><td class="n">${r.news}</td><td class="n">${r.newEvents ? `<b class="hot">${r.newEvents}</b>` : 0}</td><td class="n">${Math.round(r.ms / 1000)} s</td></tr>`; }).join('')}
       </tbody></table></details>
     </div>`;
@@ -362,7 +398,7 @@
     const before = D.meta.lastRun;
     get('meta.json').then(m => {
       if (m && m.lastRun !== before) {
-        Promise.all([get('events.json'), get('profiles.json'), get('candidates.json')]).then(([e, p, cd]) => { D.meta = m; if (e) D.events = e; if (p) D.profiles = p; if (cd) D.cand = cd; note = t('r_fresh'); render(); });
+        Promise.all([get('events.json'), get('profiles.json'), get('candidates.json')]).then(([e, p, cd]) => { D.meta = m; if (e) D.events = clean(e); if (p) D.profiles = p; if (cd) D.cand = cd; note = t('r_fresh'); render(); });
       } else if (tries < 20) setTimeout(() => waitForData(tries + 1), 15000);
     });
   }
@@ -377,6 +413,8 @@
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-refresh]');
     if (b) { checkNow(b); return; }
+    const go = e.target.closest('tr[data-go]');
+    if (go && !e.target.closest('a')) { location.hash = go.dataset.go; return; }
     if (e.target.closest('#updBtn')) { panelOpen = !panelOpen; paintRobot(); return; }
     if (panelOpen && !e.target.closest('#updPanel')) { panelOpen = false; paintRobot(); }
   });
@@ -415,14 +453,10 @@
     document.getElementById('fo').onclick = () => { st.own = !st.own; render(); };
   }
 
-  const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
-  const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
-  const themeBtn = document.getElementById('themeBtn');
-  const paintTheme = () => { themeBtn.innerHTML = document.documentElement.dataset.theme === 'dark' ? SUN : MOON; };
-  themeBtn.addEventListener('click', () => {
-    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next; localStorage.setItem('radar-theme', next); paintTheme();
-  });
+  const paintTheme = () => document.querySelectorAll('[data-theme-set]').forEach(b => b.classList.toggle('on', b.dataset.themeSet === document.documentElement.dataset.theme));
+  document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', () => {
+    document.documentElement.dataset.theme = b.dataset.themeSet; localStorage.setItem('radar-theme', b.dataset.themeSet); paintTheme();
+  }));
   paintTheme();
 
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
@@ -432,13 +466,13 @@
 
   const get = f => fetch(`data/${f}?v=${Date.now()}`).then(r => (r.ok ? r.json() : null)).catch(() => null);
   Promise.all([get('events.json'), get('profiles.json'), get('competitors.json'), get('meta.json'), get('candidates.json')]).then(([e, p, c, m, cd]) => {
-    D = { events: e || [], profiles: p || {}, cfg: c || D.cfg, meta: m || {}, cand: cd || [] };
+    D = { events: clean(e), profiles: p || {}, cfg: c || D.cfg, meta: m || {}, cand: cd || [] };
     D.candStart = (cd || []).reduce((a, x) => (!a || x.firstSeen < a ? x.firstSeen : a), '');
     render();
     loadStatus();
   });
   // Refresh data every 10 minutes while the page is open.
   setInterval(() => Promise.all([get('events.json'), get('profiles.json'), get('meta.json'), get('candidates.json')]).then(([e, p, m, cd]) => {
-    if (e) D.events = e; if (p) D.profiles = p; if (m) D.meta = m; if (cd) D.cand = cd; render();
+    if (e) D.events = clean(e); if (p) D.profiles = p; if (m) D.meta = m; if (cd) D.cand = cd; render();
   }), 600000);
 })();
