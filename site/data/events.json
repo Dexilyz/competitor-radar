@@ -1,5 +1,37 @@
 [
  {
+  "id": "e7e7f421b002",
+  "ts": "2026-12-02T04:41:55.573Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Gogo Village put up a new banner: Kids Workshop",
+   "ru": "Gogo Village повесил новый баннер: Kids Workshop"
+  },
+  "url": "https://gogovillage.ae/",
+  "key": "imghttps://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp,https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg,https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
+  "image": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp"
+ },
+ {
+  "id": "45cd40f7295e",
+  "ts": "2026-12-02T04:41:55.573Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: Eid Al Etihad Mubarak 🇦🇪\nWarm wishes to all our families, friends and partners from everyone at Kids",
+   "ru": "Kids Zone повесил новый баннер: Eid Al Etihad Mubarak 🇦🇪\nWarm wishes to all our families, friends and partners from everyone at Kids"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941310608_18656164951060780_4335373708487018092_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=moiLFHgCBC0Q7kNvwGtD6XS&_nc_oc=AdpEwjqTs0GRIX6BtbetXynBUmwLLOwk5BwTf9ZHJyFWbdLmFcqOV9znjKzDJQjX61c&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dB-1uD0U8V1rrpbBENIBng&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVmUOglrgycRgMT1PBcUxUWpfPdD4ial0s9e_hehEPyHQ&oe=6B158281",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/941310608_18656164951060780_4335373708487018092_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=moiLFHgCBC0Q7kNvwGtD6XS&_nc_oc=AdpEwjqTs0GRIX6BtbetXynBUmwLLOwk5BwTf9ZHJyFWbdLmFcqOV9znjKzDJQjX61c&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=dB-1uD0U8V1rrpbBENIBng&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVmUOglrgycRgMT1PBcUxUWpfPdD4ial0s9e_hehEPyHQ&oe=6B158281"
+ },
+ {
   "id": "d6b33ecece09",
   "ts": "2026-12-01T17:49:43.621Z",
   "competitor": "bounce",
@@ -2072,6 +2104,23 @@
   ]
  },
  {
+  "id": "69710b804848",
+  "ts": "2026-12-01T06:45:23.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "UAE's First Destination M&S Foodhall Is Now Open Dubai Festival City Mall - MENAFN.com",
+   "ru": "UAE's First Destination M&S Foodhall Is Now Open Dubai Festival City Mall - MENAFN.com"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0RzeWZEQjMyMGd1SVJ6WWM1cWhOS2VrUnk4YjM0elVOdVVvWS04anl0RTQtdy1ZVDhHeDRzdGotV2VBcnhEMjVWRy1PQnRfel9PeW5oby1hUFNnVHkwOXJPTHBMakN3VlBWaGNIUHRjYkU2X1BZRjdOY1dZbGRTUXRqcUtjV2Vibk8yYXdDaV9yZUs2cG5CRTlSM3J1NG00Y1BB?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY0RzeWZEQjMyMGd1SVJ6WWM1cWhOS2VrUnk4YjM0elVOdVVvWS04anl0RTQtdy1ZVDhHeDRzdGotV2VBcnhEMjVWRy1PQnRfel9PeW5oby1hUFNnVHkwOXJPTHBMakN3VlBWaGNIUHRjYkU2X1BZRjdOY1dZbGRTUXRqcUtjV2Vibk8yYXdDaV9yZUs2cG5CRTlSM3J1NG00Y1BB?oc=5",
+  "source": "MENAFN.com",
+  "lang": "en"
+ },
+ {
   "id": "4f76e010df11",
   "ts": "2026-12-01T04:06:05.188Z",
   "competitor": "adventureisland",
@@ -2496,6 +2545,23 @@
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGp1RU5Bbk1jUkgzODgySzJTaXVlZkF4UXVtNGlINDJfQTlDS2s3N2kyemdYMld4UkpHN1ZlUUFaSU9xNURCZ2JFRmNLby1OdHAxTEU1ejBUMGctbVh3NE5ab0g4b21ZbGpOa3JMcjk5RmJ2ZEVPUktBRnA5Q1YwVENKOFdBWnpqN05zT0xFdnZCMXM?oc=5",
   "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGp1RU5Bbk1jUkgzODgySzJTaXVlZkF4UXVtNGlINDJfQTlDS2s3N2kyemdYMld4UkpHN1ZlUUFaSU9xNURCZ2JFRmNLby1OdHAxTEU1ejBUMGctbVh3NE5ab0g4b21ZbGpOa3JMcjk5RmJ2ZEVPUktBRnA5Q1YwVENKOFdBWnpqN05zT0xFdnZCMXM?oc=5",
   "source": "What's On",
+  "lang": "en"
+ },
+ {
+  "id": "43261c0302b6",
+  "ts": "2026-10-12T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "New restaurants, cinema and shops: Ibn Battuta Mall expands amid ‘dying’ claims - Khaleej Times",
+   "ru": "New restaurants, cinema and shops: Ibn Battuta Mall expands amid ‘dying’ claims - Khaleej Times"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjl3WnJnaGVjdXRXMS03Z3h3QzQwcHBOZ0RpUmJQM1ZucERNVjN4VThZQjNvS0pWX21UNzBEenVIN0Ytbm1tc0J6UElwWkZZTUZBRWc5WExubE1CZ2h1MGpTQTFiaV9OSDlZcFprVFZrMU1yUjNhQldaRldUc2pQN3pKR2FTYmxOZE5QNko1UEhaTGxZaUpXeXBMbTNsaUk?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNjl3WnJnaGVjdXRXMS03Z3h3QzQwcHBOZ0RpUmJQM1ZucERNVjN4VThZQjNvS0pWX21UNzBEenVIN0Ytbm1tc0J6UElwWkZZTUZBRWc5WExubE1CZ2h1MGpTQTFiaV9OSDlZcFprVFZrMU1yUjNhQldaRldUc2pQN3pKR2FTYmxOZE5QNko1UEhaTGxZaUpXeXBMbTNsaUk?oc=5",
+  "source": "Khaleej Times",
   "lang": "en"
  },
  {

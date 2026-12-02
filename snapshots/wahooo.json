@@ -1,45 +1,6 @@
 {
- "checkedAt": "2026-12-01T17:49:43.621Z",
- "pages": {
-  "https://wahooo.com/lander": {
-   "ok": true,
-   "url": "https://wahooo.com/lander",
-   "title": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "WAHOOO.COM"
-   ]
-  },
-  "https://wahooo.com": {
-   "ok": true,
-   "url": "https://wahooo.com",
-   "title": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "WAHOOO.COM"
-   ]
-  }
- },
+ "checkedAt": "2026-12-02T04:41:55.573Z",
+ "pages": {},
  "social": {},
- "allPaths": [],
- "owner": "",
- "home": "https://wahooo.com/lander",
- "images": [],
- "ogImage": "",
- "logo": "",
- "icon": "data:,",
- "sitemap": {
-  "https://wahooo.com/lander": ""
- },
- "seen": {
-  "prices": [],
-  "offers": [],
-  "headings": [
-   "wahooocom"
-  ]
- }
+ "allPaths": []
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:49:43.621Z",
+ "checkedAt": "2026-12-02T04:41:55.573Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -30,19 +30,15 @@
   "https://playactivate.com/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/birthday-parties",
-   "title": "Access denied | playactivate.com used Cloudflare to restrict access | playactivate.com | Cloudflare",
-   "description": "",
+   "title": "Birthday Parties | Activate Games",
+   "description": "Throw an unforgettable birthday party at Activate Games. Our team plans the games and party space — you bring the cake. Book online or host a large group.",
    "prices": {},
    "offers": {},
-   "headings": [
-    "Error 1015",
-    "You are being rate limited",
-    "What happened?"
-   ]
+   "headings": []
   }
  },
  "social": {
-  "youtube": "https://www.youtube.com/s/player/b485e332/www-widgetapi.vflset/www-widgetapi.js",
+  "youtube": "https://www.youtube.com/s/player/e7620c75/www-widgetapi.vflset/www-widgetapi.js",
   "instagram": "https://instagram.com/activategames",
   "tiktok": "https://tiktok.com/@activategames",
   "facebook": "https://facebook.com/activategames"

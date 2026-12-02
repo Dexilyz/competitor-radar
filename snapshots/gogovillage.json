@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T17:49:43.621Z",
+ "checkedAt": "2026-12-02T04:41:55.573Z",
  "pages": {
   "https://gogovillage.ae/": {
    "ok": true,
@@ -11,10 +11,23 @@
    "headings": [
     "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
     "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
+    "VILLAGERS ACCESS",
+    "KIDS BIRTHDAY PARTY",
+    "KIDS WORKSHOP",
+    "CAFE",
+    "TODDLERS ACCESS",
     "KIDS' BIRTHDAY PACKAGES",
     "UPCOMING EVENTS!",
     "WHY FAMILIES LOVE US!",
     "MORE THAN AN INDOOR PLAYGROUND",
+    "ICE SKATING EXPERIENCES",
+    "LAVA DANCE",
+    "PRIVATE HALL HIRE",
+    "MOMS MEETUPS(SOON)",
+    "GOGO FUN FESTIVAL",
+    "BARSHA PARK & RIPE MARKET",
+    "SCHOOL TRIPS & TIE-UPS",
+    "SUMMER CAMPS",
     "WHAT PARENTS SAY ABOUT US",
     "PLAN YOUR VISIT",
     "THE GOGO JOURNAL",
@@ -33,9 +46,9 @@
    "offers": {},
    "headings": [
     "Summer Camp",
-    "SUMMER CAMP IN DUBAI",
-    "(AGES 3–9)",
-    "8 WEEKS OF THEMED SUMMER CAMP ACTIVITIES",
+    "Summer Camp in Dubai",
+    "(Ages 3–9)",
+    "8 Weeks of Themed Summer Camp Activities",
     "Weekly Themes",
     "Workshops & Learning Sessions",
     "Group Games & Social Play",
@@ -43,13 +56,13 @@
     "Creative Sessions",
     "Structured Play",
     "Daily Schedule (9 AM – 2 PM)",
-    "WHY PARENTS CHOOSE OUR SUMMER CAMP IN DUBAI",
+    "Why Parents Choose Our Summer Camp IN DUBAI",
     "REAL-WORLD LEARNING EXPERIENCE",
-    "BOOK YOUR SUMMER CAMP IN DUBAI TODAY",
-    "FREQUENTLY ASKED QUESTION (FAQS)",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Book Your Summer Camp in Dubai Today",
+    "Frequently Asked Question (FAQs)",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/kids-birthday-packages": {
@@ -415,10 +428,10 @@
     "Toddler Halloween Party on 18 October",
     "Book Your Child’s Spot",
     "Related Posts",
-    "Leave a Reply",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Leave a Reply Cancel reply",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/category/events": {
@@ -461,10 +474,10 @@
     "Halloween Costumes for Toddlers",
     "Book Your Child’s Spot",
     "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/halloween-party-at-gogo-village": {
@@ -488,10 +501,10 @@
     "Book Your Child’s Spot",
     "Final Thoughts",
     "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/category/kids-halloween-party": {
@@ -505,9 +518,9 @@
     "Category: Kids Halloween Party",
     "Halloween Party at Gogo Village",
     "Toddlers Halloween Party 2026 at Gogo Village",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   }
  },
@@ -548,6 +561,11 @@
  "home": "https://gogovillage.ae/",
  "images": [
   {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
+   "w": 1600
+  },
+  {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
    "alt": "Mommy Wellness at Gogo Village",
    "w": 2204
@@ -568,16 +586,6 @@
    "w": 1600
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
-   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
-   "w": 1600
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
-   "alt": "Toddlers Access",
-   "w": 1276
-  },
-  {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
    "alt": "Villagers Access",
    "w": 1278
@@ -588,24 +596,29 @@
    "w": 1280
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/light-birthday-cake-decorated-with-white-flowers-background-restaurant_11zon-scaled.webp",
-   "alt": "Gold and pink themed kids birthday party decoration in Dubai featuring elegant balloon setup and party backdrop.",
-   "w": 2560
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
+   "alt": "Kids Workshop",
+   "w": 1280
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/bp6.jpg",
-   "alt": "Unicorn themed kids birthday party decoration at Gogo Village in Dubai with pastel balloons and magical party setup.",
-   "w": 600
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg",
+   "alt": "Cafe",
+   "w": 1280
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/sweet-beautiful-cake-other-sweets-child-s-birthday_11zon-scaled.webp",
-   "alt": "beautiful-kids-birthday-party-decoration-dubai",
-   "w": 2560
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
+   "alt": "Toddlers Access",
+   "w": 1276
   },
   {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg",
    "alt": "Cars themed outdoor kids birthday party in Dubai with custom decorations and character-inspired setup.",
    "w": 956
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
+   "alt": "truck-theme-kids-birthday-party-dubai-gogo-village",
+   "w": 1600
   }
  ],
  "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
