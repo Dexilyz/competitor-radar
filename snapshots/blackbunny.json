@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T04:41:55.573Z",
+ "checkedAt": "2026-12-03T05:08:34.850Z",
  "pages": {
   "https://www.blackbunny.ae/": {
    "ok": true,
@@ -77,10 +77,10 @@
       65
      ]
     },
-    "pool table": {
-     "label": "Pool Table",
+    "wall climbing": {
+     "label": "Wall Climbing",
      "prices": [
-      49
+      59
      ]
     }
    },
@@ -98,7 +98,7 @@
     "Recharge",
     "Soft Play",
     "Bowling",
-    "Pool Table"
+    "Wall Climbing"
    ]
   },
   "https://www.blackbunny.ae/events": {
