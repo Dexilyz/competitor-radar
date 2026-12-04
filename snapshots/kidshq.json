@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T06:00:26.034Z",
+ "checkedAt": "2026-12-04T14:57:23.683Z",
  "pages": {
   "https://kidshq.ae/": {
    "ok": true,
@@ -45,15 +45,15 @@
    "headings": [
     "Best Kids Play Area for Kids In Al-Barsha, Dubai | Indoor Soft Play",
     "KIDS HQ - BEST SOFT PLAY AREA IN DUBAI",
-    "🥳 ALL DAY FUN 🎉",
-    "KIDS BIRTHDAY PACKAGES 🎁",
+    "ALL DAY FUN",
+    "KIDS BIRTHDAY PACKAGES",
     "SILVER SPARKLE",
     "WEEKDAYS",
     "WEEKENDS",
     "GOLDEN JOY",
     "PLATINUM CELEBRATION",
-    "BEST PALS 🙌🏽",
-    "ENTRY TICKETS 🔥",
+    "BEST PALS",
+    "ENTRY TICKETS",
     "GENERAL PASS",
     "AED 89",
     "FULL-DAY PASS",
@@ -62,7 +62,7 @@
     "AED 299",
     "DROP-OFF",
     "AED 105",
-    "HAPPY CUSTOMER = HAPPY US 💜",
+    "HAPPY CUSTOMER = HAPPY US",
     "KIDS PLAY AREA IN AL-BARSHA, DUBAI",
     "Unforgettable Birthday Parties and Fun-Filled Camps"
    ]
@@ -236,8 +236,8 @@
    "headings": [
     "Come celebrate your birthdays",
     "HOST UNFORGETTABLE BIRTHDAYS AT KIDS HQ",
-    "BIRTHDAY PACKAGES",
-    "SILVER SPARKLE​",
+    "BIRTHDAY PACKAGES 🎁",
+    "SILVER SPARKLE",
     "WEEKDAYS",
     "WEEKENDS",
     "GOLDEN JOY",
@@ -319,9 +319,9 @@
     "Creative Kids Birthday Party Venue Ideas",
     "Why Choose Kids HQ for Your Child’s Birthday?",
     "Book Your Kids Birthday Venue Today!",
-    "HAPPY CUSTOMER = HAPPY US",
+    "HAPPY CUSTOMER = HAPPY US 💜",
     "FAQ'S",
-    "LET’S TALK"
+    "Let’s Talk"
    ]
   },
   "https://kidshq.ae/camps": {
@@ -336,9 +336,9 @@
     "NEW CAMP COMING SOON",
     "Term Break Camp 2026 in Dubai",
     "Why Choose Kids HQ for Term Break Camp?",
-    "BOOK NOW",
-    "MEMORIES",
-    "HAPPY CUSTOMER = HAPPY US",
+    "☎️ BOOK NOW 🤙",
+    "MEMORIES 👀",
+    "HAPPY CUSTOMER = HAPPY US 💜",
     "CAMPS FOR KIDS IN DUBAI",
     "KIDS CAMPS IN AL BARSHA"
    ]
@@ -397,6 +397,7 @@
   }
  },
  "social": {
+  "youtube": "https://www.youtube.com/s/player/4478f82b/www-widgetapi.vflset/www-widgetapi.js",
   "facebook": "https://www.facebook.com/kidshq",
   "instagram": "https://www.instagram.com/kidshquae"
  },
@@ -691,7 +692,10 @@
    "what activities can kids enjoy at winter camps",
    "how much do winter camps in dubai cost",
    "what should parents expect from a winter camp",
-   "comments are closed"
+   "comments are closed",
+   "birthday packages ",
+   " book now ",
+   "memories "
   ]
  }
 }

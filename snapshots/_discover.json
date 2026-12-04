@@ -436,12 +436,13 @@
   {
    "key": "way/174272268",
    "name": "Adhari Park",
+   "nameLocal": "منتزه عذاري",
    "kind": "theme_park",
    "country": "Bahrain",
    "city": "",
    "mall": "",
    "website": "https://adharipark.com.bh/",
-   "lat": 26.1984639,
+   "lat": 26.1983789,
    "lon": 50.5458024,
    "firstSeen": "2026-12-01T17:49:43.621Z",
    "map": "https://www.openstreetmap.org/way/174272268"
@@ -977,5 +978,5 @@
   }
  ],
  "newsDone": true,
- "checkedAt": "2026-12-04T06:00:26.034Z"
+ "checkedAt": "2026-12-04T14:57:23.683Z"
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T06:00:26.034Z",
+ "checkedAt": "2026-12-04T14:57:23.683Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -25,7 +25,11 @@
    "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
    "prices": {},
    "offers": {},
-   "headings": []
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to trust falls"
+   ]
   },
   "https://playactivate.com/birthday-parties": {
    "ok": true,
@@ -34,7 +38,15 @@
    "description": "Throw an unforgettable birthday party at Activate Games. Our team plans the games and party space — you bring the cake. Book online or host a large group.",
    "prices": {},
    "offers": {},
-   "headings": []
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information"
+   ]
   }
  },
  "social": {
