@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T05:08:34.850Z",
+ "checkedAt": "2026-12-04T06:00:26.034Z",
  "pages": {
   "https://www.booboolaand.com/": {
    "ok": true,
@@ -90,7 +90,10 @@
     "Whimsical Celebration",
     "Legendary Celebration",
     "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration"
+    "The Lil’ Royal’s Celebration",
+    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
+    "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
+    "Frequently asked questions"
    ]
   },
   "https://www.booboolaand.com/multi-visit-pass": {
@@ -139,6 +142,7 @@
     "5 Visits",
     "10 Visits",
     "20 Visits",
+    "Why Families Love the MVP",
     "Frequently Asked Questions",
     "Multi-Visit Pass Terms",
     "1. Pass Entitlements",
@@ -158,13 +162,13 @@
     "child ticket 315years": {
      "label": "Child Ticket (3-15years)",
      "prices": [
-      199
+      249
      ]
     },
     "toddler ticket 12years": {
      "label": "Toddler Ticket (1-2years)",
      "prices": [
-      139
+      189
      ]
     },
     "each": {

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T05:08:34.850Z",
+ "checkedAt": "2026-12-04T06:00:26.034Z",
  "pages": {
   "https://kidshq.ae/": {
    "ok": true,
@@ -45,15 +45,15 @@
    "headings": [
     "Best Kids Play Area for Kids In Al-Barsha, Dubai | Indoor Soft Play",
     "KIDS HQ - BEST SOFT PLAY AREA IN DUBAI",
-    "ALL DAY FUN",
-    "KIDS BIRTHDAY PACKAGES",
-    "SILVER SPARKLE​",
+    "🥳 ALL DAY FUN 🎉",
+    "KIDS BIRTHDAY PACKAGES 🎁",
+    "SILVER SPARKLE",
     "WEEKDAYS",
     "WEEKENDS",
     "GOLDEN JOY",
     "PLATINUM CELEBRATION",
-    "BEST PALS",
-    "ENTRY TICKETS",
+    "BEST PALS 🙌🏽",
+    "ENTRY TICKETS 🔥",
     "GENERAL PASS",
     "AED 89",
     "FULL-DAY PASS",
@@ -62,7 +62,7 @@
     "AED 299",
     "DROP-OFF",
     "AED 105",
-    "HAPPY CUSTOMER = HAPPY US",
+    "HAPPY CUSTOMER = HAPPY US 💜",
     "KIDS PLAY AREA IN AL-BARSHA, DUBAI",
     "Unforgettable Birthday Parties and Fun-Filled Camps"
    ]
@@ -361,10 +361,36 @@
    "url": "https://kidshq.ae/best-winter-camps-dubai-2026",
    "title": "Best Winter Camps in Dubai 2026: Activities & Prices",
    "description": "Explore the best winter camps for kids in Dubai 2026. Compare activities, ages, timings and prices, and discover Kids HQ's indoor holiday camp.",
-   "prices": {},
+   "prices": {
+    "la folie 25 290  vat 0  vat": {
+     "label": "La Folie 2.5– 290 + VAT 0 + VAT",
+     "prices": [
+      12,
+      1.35
+     ]
+    },
+    "star sport camps 418 from at some venues 0 for all three weeks": {
+     "label": "Star Sport Camps 4–18 From at some venues; 0 for all three weeks",
+     "prices": [
+      200,
+      850,
+      2.25
+     ]
+    }
+   },
    "offers": {},
    "headings": [
     "BEST WINTER CAMPS FOR KIDS IN DUBAI: ACTIVITIES, PRICES & WHAT TO EXPECT",
+    "WHY ENROL YOUR CHILD IN A WINTER CAMP IN DUBAI?",
+    "WHAT ARE THE BEST WINTER CAMPS FOR KIDS IN DUBAI?",
+    "KIDS HQ, AL BARSHA 2: INDOOR PLAY AND CREATIVE ACTIVITIES",
+    "LA FOLIE WINTER CAMP",
+    "STAR SPORT CAMPS",
+    "GREEN GRASS NURSERY WINTER CAMP",
+    "WHAT ACTIVITIES CAN KIDS ENJOY AT WINTER CAMPS?",
+    "HOW MUCH DO WINTER CAMPS IN DUBAI COST?",
+    "WHAT SHOULD PARENTS EXPECT FROM A WINTER CAMP?",
+    "COMMENTS ARE CLOSED",
     "ARCHIVES",
     "CATEGORIES"
    ]
@@ -372,7 +398,6 @@
  },
  "social": {
   "facebook": "https://www.facebook.com/kidshq",
-  "youtube": "https://www.youtube.com/s/player/21c1f4b5/www-widgetapi.vflset/www-widgetapi.js",
   "instagram": "https://www.instagram.com/kidshquae"
  },
  "allPaths": [
@@ -393,39 +418,19 @@
  "home": "https://kidshq.ae/",
  "images": [
   {
-   "src": "https://kidshq.ae/wp-content/uploads/2023/12/Asset-1.png",
+   "src": "https://cdn-ileomnc.nitrocdn.com/NtbghOupgdHIwcMiUAgWOquEuKPgsmmC/assets/images/optimized/rev-05681b4/kidshq.ae/wp-content/uploads/2023/12/Asset-1.png",
    "alt": "",
    "w": 776
   },
   {
-   "src": "https://kidshq.aajoyland.com/wp-content/uploads/2024/06/Asset-1.webp",
-   "alt": "Asset 1",
-   "w": 776
-  },
-  {
-   "src": "https://kidshq.ae/wp-content/uploads/2024/06/about.png",
+   "src": "https://cdn-ileomnc.nitrocdn.com/NtbghOupgdHIwcMiUAgWOquEuKPgsmmC/assets/images/optimized/rev-05681b4/kidshq.ae/wp-content/uploads/2024/06/about.png",
    "alt": "",
    "w": 700
-  },
-  {
-   "src": "https://kidshq.ae/wp-content/uploads/2024/05/tickets.png",
-   "alt": "",
-   "w": 512
-  },
-  {
-   "src": "https://kidshq.ae/wp-content/uploads/2024/05/plane-tickets.png",
-   "alt": "",
-   "w": 512
-  },
-  {
-   "src": "https://kidshq.aajoyland.com/wp-content/uploads/2022/01/New-Project.png",
-   "alt": "Mekhri Jumabaeva",
-   "w": 500
   }
  ],
  "ogImage": "https://kidshq.ae/wp-content/uploads/2025/07/DSC04784-scaled.jpg",
- "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
- "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
+ "logo": "https://cdn-ileomnc.nitrocdn.com/NtbghOupgdHIwcMiUAgWOquEuKPgsmmC/assets/images/optimized/rev-05681b4/kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
+ "icon": "https://cdn-ileomnc.nitrocdn.com/NtbghOupgdHIwcMiUAgWOquEuKPgsmmC/assets/images/optimized/rev-05681b4/kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
  "sitemap": {
   "https://kidshq.ae/blog/": "2026-11-26T08:09:52+00:00",
   "https://kidshq.ae/why-soft-play-areas-are-the-perfect-venue-for-birthday-parties/": "2024-07-10T17:27:57+00:00",
@@ -547,7 +552,9 @@
    "veggie pizza",
    "thai red panang chicken curry  rice",
    "tikka chicken  rice",
-   "prices depend on a few things how many kids youre inviting minimum 10 which package you go"
+   "prices depend on a few things how many kids youre inviting minimum 10 which package you go",
+   "la folie 25 290  vat 0  vat",
+   "star sport camps 418 from at some venues 0 for all three weeks"
   ],
   "offers": [
    "host an unforgettable kids birthday at kids hq with multiple theme decor and unlimited fun",
@@ -669,7 +676,22 @@
    "latest news",
    "archives",
    "categories",
-   "best winter camps for kids in dubai activities prices  what to expect"
+   "best winter camps for kids in dubai activities prices  what to expect",
+   " all day fun ",
+   "kids birthday packages ",
+   "best pals ",
+   "entry tickets ",
+   "happy customer  happy us ",
+   "why enrol your child in a winter camp in dubai",
+   "what are the best winter camps for kids in dubai",
+   "kids hq al barsha 2 indoor play and creative activities",
+   "la folie winter camp",
+   "star sport camps",
+   "green grass nursery winter camp",
+   "what activities can kids enjoy at winter camps",
+   "how much do winter camps in dubai cost",
+   "what should parents expect from a winter camp",
+   "comments are closed"
   ]
  }
 }
