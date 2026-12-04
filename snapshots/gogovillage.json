@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T14:57:23.683Z",
+ "checkedAt": "2026-12-04T22:33:45.626Z",
  "pages": {
   "https://gogovillage.ae/": {
    "ok": true,
@@ -11,23 +11,10 @@
    "headings": [
     "DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!",
     "EXPLORE OUR EXCITING KIDS ACTIVITIES !",
-    "VILLAGERS ACCESS",
-    "KIDS BIRTHDAY PARTY",
-    "KIDS WORKSHOP",
-    "CAFE",
-    "TODDLERS ACCESS",
     "KIDS' BIRTHDAY PACKAGES",
     "UPCOMING EVENTS!",
     "WHY FAMILIES LOVE US!",
     "MORE THAN AN INDOOR PLAYGROUND",
-    "ICE SKATING EXPERIENCES",
-    "LAVA DANCE",
-    "PRIVATE HALL HIRE",
-    "MOMS MEETUPS(SOON)",
-    "GOGO FUN FESTIVAL",
-    "BARSHA PARK & RIPE MARKET",
-    "SCHOOL TRIPS & TIE-UPS",
-    "SUMMER CAMPS",
     "WHAT PARENTS SAY ABOUT US",
     "PLAN YOUR VISIT",
     "THE GOGO JOURNAL",
@@ -401,10 +388,10 @@
    "offers": {},
    "headings": [
     "Blog",
-    "The Gogo Journal",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "THE GOGO JOURNAL",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/gogo-winter-camp-dubai-2026": {
@@ -474,10 +461,10 @@
     "Flexible Winter Camp Packages for Parents",
     "Book Your Child’s Winter Camp Spot",
     "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/category/events": {
@@ -499,9 +486,9 @@
     "Gogo Summer Camp Dubai",
     "Eid Creative Play Pass at Gogo Village",
     "Eid Al Adha 4 Hour Fun Pass at Gogo Village",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/kids-halloween-party-at-gogo-village": {
@@ -618,11 +605,6 @@
  "home": "https://gogovillage.ae/",
  "images": [
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
-   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
-   "w": 1600
-  },
-  {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/12/Gogo_Winter_Camp_2000x647.webp",
    "alt": "Gogo_Winter_Camp_2000x647",
    "w": 2000
@@ -643,6 +625,16 @@
    "w": 1600
   },
   {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
+   "alt": "Toddlers Access",
+   "w": 1276
+  },
+  {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
    "alt": "Villagers Access",
    "w": 1278
@@ -653,29 +645,24 @@
    "w": 1280
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
-   "alt": "Kids Workshop",
-   "w": 1280
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/light-birthday-cake-decorated-with-white-flowers-background-restaurant_11zon-scaled.webp",
+   "alt": "Gold and pink themed kids birthday party decoration in Dubai featuring elegant balloon setup and party backdrop.",
+   "w": 2560
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg",
-   "alt": "Cafe",
-   "w": 1280
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/bp6.jpg",
+   "alt": "Unicorn themed kids birthday party decoration at Gogo Village in Dubai with pastel balloons and magical party setup.",
+   "w": 600
   },
   {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
-   "alt": "Toddlers Access",
-   "w": 1276
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/sweet-beautiful-cake-other-sweets-child-s-birthday_11zon-scaled.webp",
+   "alt": "beautiful-kids-birthday-party-decoration-dubai",
+   "w": 2560
   },
   {
    "src": "https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg",
    "alt": "Cars themed outdoor kids birthday party in Dubai with custom decorations and character-inspired setup.",
    "w": 956
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
-   "alt": "truck-theme-kids-birthday-party-dubai-gogo-village",
-   "w": 1600
   }
  ],
  "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",

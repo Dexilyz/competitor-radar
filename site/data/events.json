@@ -1,5 +1,32 @@
 [
  {
+  "id": "143798f8255a",
+  "ts": "2026-12-04T22:33:45.626Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "site_pages",
+  "importance": 70,
+  "title": {
+   "en": "10 new pages on Zamania's site: /, main 2, zamania whatsapp, privacy policy, contacts, workshops",
+   "ru": "На сайте Zamania 10 нов. страниц: /, main 2, zamania whatsapp, privacy policy, contacts, workshops"
+  },
+  "url": "https://zamania.ae/",
+  "key": "https://zamania.ae/|https://zamania.ae/main-2/|https://zamania.ae/zamania-whatsapp/|https://zamania.ae/privacy_policy/|https://zamania.ae/contacts/|https://zamania.ae/workshops/",
+  "pages": [
+   "https://zamania.ae/",
+   "https://zamania.ae/main-2/",
+   "https://zamania.ae/zamania-whatsapp/",
+   "https://zamania.ae/privacy_policy/",
+   "https://zamania.ae/contacts/",
+   "https://zamania.ae/workshops/",
+   "https://zamania.ae/ticketsandbooking/",
+   "https://zamania.ae/restaurant/",
+   "https://zamania.ae/kids-park/",
+   "https://zamania.ae/bestparty/"
+  ]
+ },
+ {
   "id": "f9f72b5ef4a8",
   "ts": "2026-12-04T14:57:23.683Z",
   "competitor": "olioli",
@@ -229,6 +256,23 @@
    "https://booking.zamania.ae/book/leo-loona/yas-mall",
    "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain"
   ]
+ },
+ {
+  "id": "95df24286410",
+  "ts": "2026-12-04T12:37:53.000Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Doha Has A New Winter Picnic With Cinema, Kids Zone & You Can Enjoy It For Just QAR10 - Curly Tales",
+   "ru": "Doha Has A New Winter Picnic With Cinema, Kids Zone & You Can Enjoy It For Just QAR10 - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOG1qVV85cWMwVnZXZHFNRTdleFJfdUtjLTBqcTFiN1FsclcwVXVpYVNFN29xSXhuc29pY2VVYnNFdmVwVGluZkVCMGFZSlowbGZzX3VQYUFIb2dxdm9BcjM5cUdpNnVRVmYxV2JETEVRekZiN3BRV2w0WmpFQ1lXdFRUTTE5U09yeXF6aEdZeDcxeWVjNWUzT0NSQ05jdFRGSlhZRHFPTWVCMVhLaVRfZVFmV3JoQlpTWDNMczFVRGVRSGxaV3NZ0gHMAUFVX3lxTE9lMUl4Q1ZUdC0zZGRSc0dxSGdlU29FYl95dWJlSEtwQkdTaVIwZGl3eGJDVlFHdmh5WVY2TXBMLXI5WUF4MzQyS0NRSXgtUVFKam1hS2tUVG9DQllzdmd4RXpHd1JnR0Z5eHN5Yjk4NHpqdDdXeWIzWmZ3UEVxdTFTNTU0NktjbkhmaVUwd2pUYzA1X2NaUHhMWElYamluVHo3UTZRdGtDM1QxUUtWYTByeXpXcXdNX0V1dmhydWUtek8xc2ZvYmFPenFCWg?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOG1qVV85cWMwVnZXZHFNRTdleFJfdUtjLTBqcTFiN1FsclcwVXVpYVNFN29xSXhuc29pY2VVYnNFdmVwVGluZkVCMGFZSlowbGZzX3VQYUFIb2dxdm9BcjM5cUdpNnVRVmYxV2JETEVRekZiN3BRV2w0WmpFQ1lXdFRUTTE5U09yeXF6aEdZeDcxeWVjNWUzT0NSQ05jdFRGSlhZRHFPTWVCMVhLaVRfZVFmV3JoQlpTWDNMczFVRGVRSGxaV3NZ0gHMAUFVX3lxTE9lMUl4Q1ZUdC0zZGRSc0dxSGdlU29FYl95dWJlSEtwQkdTaVIwZGl3eGJDVlFHdmh5WVY2TXBMLXI5WUF4MzQyS0NRSXgtUVFKam1hS2tUVG9DQllzdmd4RXpHd1JnR0Z5eHN5Yjk4NHpqdDdXeWIzWmZ3UEVxdTFTNTU0NktjbkhmaVUwd2pUYzA1X2NaUHhMWElYamluVHo3UTZRdGtDM1QxUUtWYTByeXpXcXdNX0V1dmhydWUtek8xc2ZvYmFPenFCWg?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
  },
  {
   "id": "8af1eac54b3c",
@@ -2793,6 +2837,23 @@
   "lang": "en"
  },
  {
+  "id": "5a3402c232b3",
+  "ts": "2026-11-27T11:43:13.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Farms to visit in the UAE for a fun family day out - Time Out Dubai",
+   "ru": "Farms to visit in the UAE for a fun family day out - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iaVQ2bnZiUFVxVlVkTy1fNk9EVFVIbTZYT3FWeHhRUGZTQVZ2d29HUTNKUWpHWHBnMUpCZmpTSkdMel9aRzZEZ2diOHpkTFNQSzU2UEJDTEtiWU5qT0txQU1POUN3eDBoVFRRdzAwRjB1cDdOei1XNjNn?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iaVQ2bnZiUFVxVlVkTy1fNk9EVFVIbTZYT3FWeHhRUGZTQVZ2d29HUTNKUWpHWHBnMUpCZmpTSkdMel9aRzZEZ2diOHpkTFNQSzU2UEJDTEtiWU5qT0txQU1POUN3eDBoVFRRdzAwRjB1cDdOei1XNjNn?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
   "id": "222eeee88a55",
   "ts": "2026-11-25T05:52:34.000Z",
   "competitor": "_market",
@@ -2963,6 +3024,23 @@
   "lang": "en"
  },
  {
+  "id": "c1922942ad20",
+  "ts": "2026-10-24T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "From Pool Parties To Kids’ Friendly Fun: 8 Halloween Events In Abu Dhabi To Enjoy This Year - Curly Tales",
+   "ru": "From Pool Parties To Kids’ Friendly Fun: 8 Halloween Events In Abu Dhabi To Enjoy This Year - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVk4yX3ZaRTh2SmJhT2pnTDZ0QW94MlBXRngtWTZWLTE5VGFNaTFzZEoxeThjZXoyVzdGbFU3Wmx0eU1ud0c3a0p2TnVBUDFhLXlNcDkwbF93RkNGaTNVbllobEo5VDI0eEEyQ2VybFQ2cGtmSDBNOWt6MUVvQlpYcTJBRkpMb2VfRlVja240QlBhQm5QVHNZR3NsbzJuVkJYdzdJMmhqM01tRnBXOE1aYUpTZ2QxRHo2UnppM2RORXgtQVRMRTVxV1E1UzA5WVQ40gHWAUFVX3lxTE1kOXVoRkJGZ1RRR2pIT0FNMzE4bEM3VjBEYlcwUXlnWWlIaXlVWjI5Ti0yc2l4elZHcmVrRFczWkJzMEh1b0I5alNCVUpRajNyNTczTXFaWExIYlN0YlF5ZnBJbWNxSUxMSXJwUnUySmxjbVRKTHZOT1hGVlVRdmdOVnZ6QVRQcXBNaVRwUVFuZ3RFblVoZUJyY2JOZEpzaWxneUxJRDYtOGM0TFI0NUp2S2c0RzZFZi1NeTkxZmQ4N0ljMy1yVUZDNmt3ODBNdndHMTdGZnc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVk4yX3ZaRTh2SmJhT2pnTDZ0QW94MlBXRngtWTZWLTE5VGFNaTFzZEoxeThjZXoyVzdGbFU3Wmx0eU1ud0c3a0p2TnVBUDFhLXlNcDkwbF93RkNGaTNVbllobEo5VDI0eEEyQ2VybFQ2cGtmSDBNOWt6MUVvQlpYcTJBRkpMb2VfRlVja240QlBhQm5QVHNZR3NsbzJuVkJYdzdJMmhqM01tRnBXOE1aYUpTZ2QxRHo2UnppM2RORXgtQVRMRTVxV1E1UzA5WVQ40gHWAUFVX3lxTE1kOXVoRkJGZ1RRR2pIT0FNMzE4bEM3VjBEYlcwUXlnWWlIaXlVWjI5Ti0yc2l4elZHcmVrRFczWkJzMEh1b0I5alNCVUpRajNyNTczTXFaWExIYlN0YlF5ZnBJbWNxSUxMSXJwUnUySmxjbVRKTHZOT1hGVlVRdmdOVnZ6QVRQcXBNaVRwUVFuZ3RFblVoZUJyY2JOZEpzaWxneUxJRDYtOGM0TFI0NUp2S2c0RzZFZi1NeTkxZmQ4N0ljMy1yVUZDNmt3ODBNdndHMTdGZnc?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
   "id": "7de3a6ecdbe4",
   "ts": "2026-10-24T07:00:00.000Z",
   "competitor": "_market",
@@ -2977,6 +3055,23 @@
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFdYRmNCbWpBTk8tYW5LZEJEWnozaU1xcTRYeDFXVzB4bWFVLXhoNy1paWVvOXZBOFBjaFhqM2NsWjNQblNKQjhpSUVWZ2tzem1vc1NoOUMwbEYtYjJxU1p5WEhzcGtTbG1hZGc4MG1IaEp3bTJRZGU5Z0ZoeWJjRE1UdFBMM3ZaOHl4czhaUC1qODhHVnIzS2N2dDFOTlE?oc=5",
   "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFdYRmNCbWpBTk8tYW5LZEJEWnozaU1xcTRYeDFXVzB4bWFVLXhoNy1paWVvOXZBOFBjaFhqM2NsWjNQblNKQjhpSUVWZ2tzem1vc1NoOUMwbEYtYjJxU1p5WEhzcGtTbG1hZGc4MG1IaEp3bTJRZGU5Z0ZoeWJjRE1UdFBMM3ZaOHl4czhaUC1qODhHVnIzS2N2dDFOTlE?oc=5",
   "source": "News of Bahrain",
+  "lang": "en"
+ },
+ {
+  "id": "ff88904d593a",
+  "ts": "2026-10-23T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Hungry for a hit? noon Food has a Spotify playlist for every craving - Time Out Dubai",
+   "ru": "Hungry for a hit? noon Food has a Spotify playlist for every craving - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTVjbWZ3QTcwUnh2OXBUXzl3b05SX1BFSktWV25ZWGl6QUNZRzRLTkNqSEIza0xFeWZBbC1rVGZxYzNCSHE3UWdyeEhoUXNBdkhzR1NkbGhSbktKTktVam9oclJXdmVFYjVGV2ZRcVBmSkZHMG9mTzZhcnFhai1PZmt1VGI3bzZpS0toQTRxY3lZWWh4X3U5S0h0aVN2NE84bEdz?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTVjbWZ3QTcwUnh2OXBUXzl3b05SX1BFSktWV25ZWGl6QUNZRzRLTkNqSEIza0xFeWZBbC1rVGZxYzNCSHE3UWdyeEhoUXNBdkhzR1NkbGhSbktKTktVam9oclJXdmVFYjVGV2ZRcVBmSkZHMG9mTzZhcnFhai1PZmt1VGI3bzZpS0toQTRxY3lZWWh4X3U5S0h0aVN2NE84bEdz?oc=5",
+  "source": "Time Out Dubai",
   "lang": "en"
  },
  {
