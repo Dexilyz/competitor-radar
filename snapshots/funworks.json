@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T14:26:41.898Z",
+ "checkedAt": "2026-12-05T22:20:46.826Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -229,12 +229,14 @@
   "https://funworks.ae/en-ae/attractions/play-area": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/play-area",
-   "title": "Application error: a client-side exception has occurred",
+   "title": "",
    "description": "",
    "prices": {},
    "offers": {},
    "headings": [
-    "Application error: a client-side exception has occurred (see the browser console for more information).",
+    "Explore",
+    "Play",
+    "Help",
     "Country",
     "Follow us"
    ]

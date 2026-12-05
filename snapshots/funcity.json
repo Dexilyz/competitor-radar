@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T14:26:41.898Z",
+ "checkedAt": "2026-12-05T22:20:46.826Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -35,9 +35,9 @@
     "Our Attractions",
     "Let’s make your birthday party Funtastic!",
     "Great Savings At Funcity",
+    "Funday Tuesday",
     "Play Membership",
     "Double Deal",
-    "Funday Tuesday",
     "The Fun Journal",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
@@ -170,10 +170,18 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/birthdays",
    "title": "Kids Birthday Party Packages in UAE | Fun City",
-   "description": "Celebrate with Fun City&#x27;s kids&#x27; birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
+   "description": "Celebrate with Fun City's kids' birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
    "prices": {},
    "offers": {},
-   "headings": []
+   "headings": [
+    "Your Shopping Cart",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
   },
   "https://funcityarabia.com/en-ae/attractions/play-area": {
    "ok": true,
