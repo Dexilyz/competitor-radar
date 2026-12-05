@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T04:26:17.875Z",
+ "checkedAt": "2026-12-05T14:26:41.898Z",
  "pages": {
   "https://kidshq.ae/": {
    "ok": true,
@@ -352,6 +352,16 @@
    "offers": {},
    "headings": [
     "LATEST NEWS",
+    "BEST SCHOOL FIELD TRIP ACTIVITIES IN DUBAI FOR PRESCHOOL AND PRIMARY STUDENTS",
+    "BEST WINTER CAMPS FOR KIDS IN DUBAI: ACTIVITIES, PRICES & WHAT TO EXPECT",
+    "BEST UAE NATIONAL DAY ACTIVITIES FOR KIDS IN DUBAI 2026",
+    "HOW TO ARRANGE A KIDS’ BIRTHDAY PARTY IN DUBAI?",
+    "HOW MUCH PHYSICAL ACTIVITY DO KIDS NEED AFTER SCHOOL?",
+    "WHERE TO TAKE KIDS FOR HALLOWEEN IN DUBAI: FAMILY-FRIENDLY SPOOKY EXPERIENCES",
+    "ARE INDOOR PLAY AREAS GOOD FOR OLDER KIDS? ACTIVITIES BEYOND SOFT PLAY",
+    "AFTER-SCHOOL ACTIVITIES IN DUBAI: HOW TO KEEP KIDS ACTIVE AND ENGAGED",
+    "HOW MUCH DOES AN INDOOR PLAY AREA COST IN DUBAI? A PARENT’S GUIDE",
+    "TODDLER-FRIENDLY PLAY AREAS IN DUBAI: A PARENT’S GUIDE",
     "ARCHIVES",
     "CATEGORIES"
    ]
@@ -361,10 +371,36 @@
    "url": "https://kidshq.ae/best-winter-camps-dubai-2026",
    "title": "Best Winter Camps in Dubai 2026: Activities & Prices",
    "description": "Explore the best winter camps for kids in Dubai 2026. Compare activities, ages, timings and prices, and discover Kids HQ's indoor holiday camp.",
-   "prices": {},
+   "prices": {
+    "la folie 25 290  vat 0  vat": {
+     "label": "La Folie 2.5– 290 + VAT 0 + VAT",
+     "prices": [
+      12,
+      1.35
+     ]
+    },
+    "star sport camps 418 from at some venues 0 for all three weeks": {
+     "label": "Star Sport Camps 4–18 From at some venues; 0 for all three weeks",
+     "prices": [
+      200,
+      850,
+      2.25
+     ]
+    }
+   },
    "offers": {},
    "headings": [
     "BEST WINTER CAMPS FOR KIDS IN DUBAI: ACTIVITIES, PRICES & WHAT TO EXPECT",
+    "WHY ENROL YOUR CHILD IN A WINTER CAMP IN DUBAI?",
+    "WHAT ARE THE BEST WINTER CAMPS FOR KIDS IN DUBAI?",
+    "KIDS HQ, AL BARSHA 2: INDOOR PLAY AND CREATIVE ACTIVITIES",
+    "LA FOLIE WINTER CAMP",
+    "STAR SPORT CAMPS",
+    "GREEN GRASS NURSERY WINTER CAMP",
+    "WHAT ACTIVITIES CAN KIDS ENJOY AT WINTER CAMPS?",
+    "HOW MUCH DO WINTER CAMPS IN DUBAI COST?",
+    "WHAT SHOULD PARENTS EXPECT FROM A WINTER CAMP?",
+    "COMMENTS ARE CLOSED",
     "ARCHIVES",
     "CATEGORIES"
    ]
@@ -669,7 +705,16 @@
    "comments are closed",
    "birthday packages ",
    " book now ",
-   "memories "
+   "memories ",
+   "best school field trip activities in dubai for preschool and primary students",
+   "best uae national day activities for kids in dubai 2026",
+   "how to arrange a kids birthday party in dubai",
+   "how much physical activity do kids need after school",
+   "where to take kids for halloween in dubai familyfriendly spooky experiences",
+   "are indoor play areas good for older kids activities beyond soft play",
+   "afterschool activities in dubai how to keep kids active and engaged",
+   "how much does an indoor play area cost in dubai a parents guide",
+   "toddlerfriendly play areas in dubai a parents guide"
   ]
  }
 }

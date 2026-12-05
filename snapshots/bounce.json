@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T04:26:17.875Z",
+ "checkedAt": "2026-12-05T14:26:41.898Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -24,7 +24,6 @@
     "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
    },
    "headings": [
-    "BOUNCE, THE OG TRAMPOLINE PARK",
     "JUMPONTHESEOFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
@@ -110,6 +109,7 @@
    },
    "headings": [
     "OFFERS AND PRICING",
+    "JUMP ON THESE OFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
@@ -150,6 +150,12 @@
      "prices": [
       115
      ]
+    },
+    "minimum spend of 0 per booking": {
+     "label": "Minimum spend of 0 per booking.",
+     "prices": [
+      1.15
+     ]
     }
    },
    "offers": {
@@ -158,13 +164,15 @@
    },
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
+    "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
-    "TERMS & CONDITIONS"
+    "LOCK IN YOUR PARTY PACKAGE",
+    "TERMS & CONDITIONS",
+    "HAVE MORE QUESTIONS?"
    ]
   },
   "https://bounce.ae/parties-events/ladies-night": {
@@ -192,7 +200,6 @@
    "offers": {},
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
-    "14TH - 29TH NOVEMBER",
     "FIND A MASTERCLASS NEAR YOU",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
@@ -211,6 +218,8 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
+    "LET'S MAKE IT HAPPEN!",
+    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -223,10 +232,12 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "TURN IT UP AT TRICK NIGHT",
     "TRICK NIGHT UNFILTERED",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
+    "OWN THE NIGHT",
     "WHAT THE FREESTYLERS HAVE TO SAY"
    ]
   },
@@ -235,9 +246,27 @@
    "url": "https://bounce.ae/programs-activities/holiday-camp",
    "title": "Holiday Camp in Dubai, Abu Dhabi & Sharjah | BOUNCE",
    "description": "School's out? BOUNCE holiday camp for every break. Summer, winter and mid-term. Active, social days for kids across Dubai, Abu Dhabi & Sharjah",
-   "prices": {},
+   "prices": {
+    "half day full day": {
+     "label": "Half Day: Full Day:",
+     "prices": [
+      210,
+      300
+     ]
+    },
+    "half day full day ": {
+     "label": "Half Day: Full Day: .",
+     "prices": [
+      840,
+      1100
+     ]
+    }
+   },
    "offers": {},
    "headings": [
+    "WINTER CAMP DATES",
+    "TIMINGS",
+    "PRICING",
     "THE BEST HOLIDAY CAMP IN THE UAE",
     "CHOOSE YOUR CAMP",
     "SUMMER CAMP",
@@ -245,9 +274,8 @@
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "EPIC CAMP HIGHLIGHTS",
-    "EXHAUSTED CAMPERS, HAPPY PARENTS",
-    "HAVE MORE QUESTIONS?"
+    "SCHOOL'S OUT. CAMP'S IN.",
+    "EXHAUSTED CAMPERS, HAPPY PARENTS"
    ]
   },
   "https://bounce.ae/book-now": {
@@ -668,7 +696,8 @@
    "epic parties made mini",
    "choose your camp",
    "winter camp",
-   "jumpontheseminibounceeventsoffers"
+   "jumpontheseminibounceeventsoffers",
+   "birthday party packages"
   ]
  }
 }
