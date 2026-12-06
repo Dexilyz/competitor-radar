@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-06T03:59:50.163Z",
- "newEvents": 2,
+ "lastRun": "2026-12-06T13:37:28.595Z",
+ "newEvents": 8,
  "candidates": 63,
  "discover": {
-  "map": 144,
-  "news": 165,
+  "map": null,
+  "news": 160,
   "newEvents": 0
  },
- "totalEvents": 225,
- "durationSec": 305,
+ "totalEvents": 233,
+ "durationSec": 115,
  "report": {
   "explorers": {
-   "ms": 668,
+   "ms": 676,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -23,7 +23,7 @@
    "newEvents": 0
   },
   "kidzania": {
-   "ms": 11200,
+   "ms": 13889,
    "site": true,
    "reachable": true,
    "pages": 4,
@@ -35,7 +35,7 @@
    "newEvents": 0
   },
   "woohoo": {
-   "ms": 367,
+   "ms": 372,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -47,31 +47,19 @@
    "newEvents": 0
   },
   "funcity": {
-   "ms": 30920,
+   "ms": 22920,
    "site": true,
    "reachable": true,
    "pages": 11,
-   "prices": 10,
-   "offers": 1,
+   "prices": 16,
+   "offers": 2,
    "news": 10,
    "sitemap": 1,
    "shot": false,
    "newEvents": 0
   },
-  "magicplanet": {
-   "ms": 31480,
-   "site": true,
-   "reachable": false,
-   "pages": 0,
-   "prices": 0,
-   "offers": 0,
-   "news": 10,
-   "sitemap": 0,
-   "shot": true,
-   "newEvents": 0
-  },
   "adventureisland": {
-   "ms": 5792,
+   "ms": 4511,
    "site": true,
    "reachable": false,
    "pages": 0,
@@ -82,44 +70,20 @@
    "shot": false,
    "newEvents": 0
   },
-  "olioli": {
-   "ms": 44586,
+  "magicplanet": {
+   "ms": 34154,
    "site": true,
-   "reachable": true,
-   "pages": 11,
-   "prices": 16,
-   "offers": 10,
-   "news": 10,
-   "sitemap": 128,
-   "shot": false,
-   "newEvents": 0
-  },
-  "bounce": {
-   "ms": 44637,
-   "site": true,
-   "reachable": true,
-   "pages": 11,
-   "prices": 11,
-   "offers": 3,
-   "news": 19,
-   "sitemap": 136,
-   "shot": false,
-   "newEvents": 1
-  },
-  "activate": {
-   "ms": 9042,
-   "site": true,
-   "reachable": true,
-   "pages": 3,
+   "reachable": false,
+   "pages": 0,
    "prices": 0,
    "offers": 0,
-   "news": 22,
+   "news": 10,
    "sitemap": 0,
-   "shot": false,
+   "shot": true,
    "newEvents": 0
   },
   "airmaniax": {
-   "ms": 45515,
+   "ms": 42424,
    "site": true,
    "reachable": true,
    "pages": 11,
@@ -130,8 +94,44 @@
    "shot": false,
    "newEvents": 0
   },
+  "activate": {
+   "ms": 9095,
+   "site": true,
+   "reachable": true,
+   "pages": 3,
+   "prices": 0,
+   "offers": 0,
+   "news": 21,
+   "sitemap": 0,
+   "shot": false,
+   "newEvents": 0
+  },
+  "bounce": {
+   "ms": 44931,
+   "site": true,
+   "reachable": true,
+   "pages": 11,
+   "prices": 11,
+   "offers": 3,
+   "news": 21,
+   "sitemap": 136,
+   "shot": false,
+   "newEvents": 0
+  },
+  "olioli": {
+   "ms": 46063,
+   "site": true,
+   "reachable": true,
+   "pages": 11,
+   "prices": 16,
+   "offers": 10,
+   "news": 10,
+   "sitemap": 128,
+   "shot": false,
+   "newEvents": 0
+  },
   "houseofhype": {
-   "ms": 226,
+   "ms": 312,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -143,7 +143,7 @@
    "newEvents": 0
   },
   "sparkys": {
-   "ms": 193,
+   "ms": 317,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -155,7 +155,7 @@
    "newEvents": 0
   },
   "cheekymonkeys": {
-   "ms": 204,
+   "ms": 240,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -167,7 +167,7 @@
    "newEvents": 0
   },
   "missionplay": {
-   "ms": 5283,
+   "ms": 4445,
    "site": true,
    "reachable": true,
    "pages": 1,
@@ -179,7 +179,7 @@
    "newEvents": 0
   },
   "gogovillage": {
-   "ms": 41086,
+   "ms": 36977,
    "site": true,
    "reachable": true,
    "pages": 11,
@@ -188,10 +188,10 @@
    "news": 8,
    "sitemap": 55,
    "shot": false,
-   "newEvents": 1
+   "newEvents": 0
   },
   "kidoos": {
-   "ms": 203,
+   "ms": 196,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -203,7 +203,7 @@
    "newEvents": 0
   },
   "zeal": {
-   "ms": 237,
+   "ms": 213,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -215,7 +215,7 @@
    "newEvents": 0
   },
   "kidzfactory": {
-   "ms": 226,
+   "ms": 252,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -227,7 +227,7 @@
    "newEvents": 0
   },
   "wahooo": {
-   "ms": 207,
+   "ms": 337,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -239,7 +239,7 @@
    "newEvents": 0
   },
   "adventurehq": {
-   "ms": 23496,
+   "ms": 25118,
    "site": true,
    "reachable": true,
    "pages": 2,
@@ -251,7 +251,7 @@
    "newEvents": 0
   },
   "funscape": {
-   "ms": 187,
+   "ms": 211,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -263,7 +263,7 @@
    "newEvents": 0
   },
   "adventurehub": {
-   "ms": 212,
+   "ms": 258,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -275,7 +275,7 @@
    "newEvents": 0
   },
   "hawa": {
-   "ms": 193,
+   "ms": 197,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -287,7 +287,7 @@
    "newEvents": 0
   },
   "yellowsubmarine": {
-   "ms": 258,
+   "ms": 248,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -299,7 +299,7 @@
    "newEvents": 0
   },
   "yabeela": {
-   "ms": 4914,
+   "ms": 4254,
    "site": true,
    "reachable": true,
    "pages": 1,
@@ -311,19 +311,19 @@
    "newEvents": 0
   },
   "blackbunny": {
-   "ms": 18039,
+   "ms": 18876,
    "site": true,
    "reachable": true,
    "pages": 4,
-   "prices": 9,
+   "prices": 8,
    "offers": 0,
    "news": 10,
    "sitemap": 30,
    "shot": false,
-   "newEvents": 0
+   "newEvents": 1
   },
   "funworks": {
-   "ms": 18455,
+   "ms": 17912,
    "site": true,
    "reachable": true,
    "pages": 11,
@@ -334,32 +334,32 @@
    "shot": false,
    "newEvents": 0
   },
-  "locobear": {
-   "ms": 26459,
+  "thehood": {
+   "ms": 12253,
    "site": true,
    "reachable": true,
-   "pages": 8,
-   "prices": 5,
-   "offers": 5,
-   "news": 0,
-   "sitemap": 32,
+   "pages": 7,
+   "prices": 6,
+   "offers": 0,
+   "news": 22,
+   "sitemap": 327,
    "shot": false,
    "newEvents": 0
   },
   "booboolaand": {
-   "ms": 32633,
+   "ms": 32125,
    "site": true,
    "reachable": true,
    "pages": 10,
    "prices": 17,
    "offers": 1,
-   "news": 22,
+   "news": 19,
    "sitemap": 70,
    "shot": false,
    "newEvents": 0
   },
   "orangewheels": {
-   "ms": 222,
+   "ms": 231,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -371,31 +371,31 @@
    "newEvents": 0
   },
   "madcap": {
-   "ms": 341,
+   "ms": 229,
    "site": false,
    "reachable": null,
    "pages": 0,
    "prices": 0,
    "offers": 0,
-   "news": 0,
+   "news": 4,
    "sitemap": 0,
    "shot": false,
-   "newEvents": 0
+   "newEvents": 1
   },
   "kidszone": {
-   "ms": 25702,
+   "ms": 24536,
    "site": true,
    "reachable": true,
    "pages": 11,
    "prices": 45,
    "offers": 16,
-   "news": 24,
+   "news": 25,
    "sitemap": 66,
    "shot": false,
-   "newEvents": 0
+   "newEvents": 1
   },
   "snowad": {
-   "ms": 272,
+   "ms": 319,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -406,32 +406,20 @@
    "shot": false,
    "newEvents": 0
   },
-  "thehood": {
-   "ms": 23176,
+  "locobear": {
+   "ms": 29118,
    "site": true,
    "reachable": true,
-   "pages": 7,
-   "prices": 10,
-   "offers": 1,
-   "news": 21,
-   "sitemap": 327,
-   "shot": false,
-   "newEvents": 0
-  },
-  "theblast": {
-   "ms": 4216,
-   "site": true,
-   "reachable": true,
-   "pages": 1,
-   "prices": 0,
-   "offers": 0,
-   "news": 47,
-   "sitemap": 1,
+   "pages": 8,
+   "prices": 5,
+   "offers": 5,
+   "news": 10,
+   "sitemap": 32,
    "shot": false,
    "newEvents": 0
   },
   "madpark": {
-   "ms": 210,
+   "ms": 240,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -442,20 +430,8 @@
    "shot": false,
    "newEvents": 0
   },
-  "abracadabra": {
-   "ms": 6489,
-   "site": true,
-   "reachable": true,
-   "pages": 3,
-   "prices": 13,
-   "offers": 4,
-   "news": 4,
-   "sitemap": 22,
-   "shot": false,
-   "newEvents": 0
-  },
   "play360": {
-   "ms": 163,
+   "ms": 187,
    "site": false,
    "reachable": null,
    "pages": 0,
@@ -466,8 +442,32 @@
    "shot": false,
    "newEvents": 0
   },
+  "abracadabra": {
+   "ms": 6611,
+   "site": true,
+   "reachable": true,
+   "pages": 3,
+   "prices": 13,
+   "offers": 4,
+   "news": 4,
+   "sitemap": 22,
+   "shot": false,
+   "newEvents": 0
+  },
+  "theblast": {
+   "ms": 4020,
+   "site": true,
+   "reachable": true,
+   "pages": 1,
+   "prices": 0,
+   "offers": 0,
+   "news": 47,
+   "sitemap": 1,
+   "shot": false,
+   "newEvents": 0
+  },
   "kidshq": {
-   "ms": 26441,
+   "ms": 25278,
    "site": true,
    "reachable": true,
    "pages": 5,
@@ -479,7 +479,7 @@
    "newEvents": 0
   },
   "fabyland": {
-   "ms": 45598,
+   "ms": 45647,
    "site": true,
    "reachable": false,
    "pages": 0,
@@ -490,38 +490,38 @@
    "shot": false,
    "newEvents": 0
   },
-  "zamania": {
-   "ms": 12825,
+  "popinandplay": {
+   "ms": 17067,
    "site": true,
    "reachable": true,
-   "pages": 4,
+   "pages": 7,
+   "prices": 10,
+   "offers": 1,
+   "news": 10,
+   "sitemap": 119,
+   "shot": false,
+   "newEvents": 5
+  },
+  "zamania": {
+   "ms": 15791,
+   "site": true,
+   "reachable": true,
+   "pages": 3,
    "prices": 6,
-   "offers": 2,
+   "offers": 1,
    "news": 6,
    "sitemap": 10,
    "shot": false,
    "newEvents": 0
   },
-  "popinandplay": {
-   "ms": 19389,
-   "site": true,
-   "reachable": true,
-   "pages": 7,
-   "prices": 9,
-   "offers": 0,
-   "news": 10,
-   "sitemap": 119,
-   "shot": false,
-   "newEvents": 0
-  },
   "leoloona": {
-   "ms": 40482,
+   "ms": 26815,
    "site": true,
    "reachable": true,
    "pages": 10,
    "prices": 14,
    "offers": 14,
-   "news": 0,
+   "news": 4,
    "sitemap": 0,
    "shot": false,
    "newEvents": 0

@@ -1,5 +1,141 @@
 [
  {
+  "id": "a335339b923a",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Black Bunny's site: hello world",
+   "ru": "На сайте Black Bunny 1 нов. страниц: hello world"
+  },
+  "url": "https://www.blackbunny.ae/hello-world/",
+  "key": "https://www.blackbunny.ae/hello-world/",
+  "pages": [
+   "https://www.blackbunny.ae/hello-world/"
+  ]
+ },
+ {
+  "id": "59dcabcc424e",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: A gentle first step towards school.\nOur Ready for School Playgroup is for little ones aged 16 months",
+   "ru": "Kids Zone повесил новый баннер: A gentle first step towards school.\nOur Ready for School Playgroup is for little ones aged 16 months"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943749231_18657167785060780_9195501649673324024_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jMyBhAOOtlEQ7kNvwHRRsFO&_nc_oc=AdodTgzHYJI0GE1nEJCpsp4lExfOfnoyfgWesRHbV2xZXyuBj4nGdzxPfZxTg2zdlBQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=foSXKb_hrX1eniZHq4WruQ&_nc_tpa=Q5bMBQIv0Ielu8G13fB3-fiI1K_C-K9kGpaG_hij6vQUQ5jYQzL_aiZh_PCMDSCIQtvkmvokWDDJZsYm8Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXnjy1gaqJvzNnelui_m1c05sVPUEpKMIWKSYdnKQbS8A&oe=6B1B4C84",
+  "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943749231_18657167785060780_9195501649673324024_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=jMyBhAOOtlEQ7kNvwHRRsFO&_nc_oc=AdodTgzHYJI0GE1nEJCpsp4lExfOfnoyfgWesRHbV2xZXyuBj4nGdzxPfZxTg2zdlBQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=foSXKb_hrX1eniZHq4WruQ&_nc_tpa=Q5bMBQIv0Ielu8G13fB3-fiI1K_C-K9kGpaG_hij6vQUQ5jYQzL_aiZh_PCMDSCIQtvkmvokWDDJZsYm8Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXnjy1gaqJvzNnelui_m1c05sVPUEpKMIWKSYdnKQbS8A&oe=6B1B4C84"
+ },
+ {
+  "id": "4d04b8e5492c",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Pop In and Play edited 1 page: promotions news pop in play",
+   "ru": "Pop In and Play обновил 1 стр.: promotions news pop in play"
+  },
+  "url": "https://popinandplay.com/promotions-news-pop-in-play/",
+  "key": "https://popinandplay.com/promotions-news-pop-in-play/2026-12-06T09:35:21+00:00",
+  "pages": [
+   "https://popinandplay.com/promotions-news-pop-in-play/"
+  ]
+ },
+ {
+  "id": "0dcaae6c9c72",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Pop In and Play listed a new price: when booked in advance AED 100 (+1 more)",
+   "ru": "Pop In and Play: новая цена — when booked in advance 100 AED (ещё 1)"
+  },
+  "url": "https://popinandplay.com/promotions-news-pop-in-play",
+  "key": "https://popinandplay.com/promotions-news-pop-in-playwhen booked in advance,dec 1423  daily 57 pm",
+  "items": [
+   {
+    "label": "when booked in advance",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Dec 14–23 | Daily, 5–7 PM",
+    "prices": [
+     99
+    ]
+   }
+  ],
+  "where": "Pop In & Play Promotions"
+ },
+ {
+  "id": "1c48cec7256b",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "promo",
+  "importance": 75,
+  "title": {
+   "en": "Pop In and Play started a promotion: Book online & get 10% OFF!",
+   "ru": "Pop In and Play запустил акцию: Book online & get 10% OFF!"
+  },
+  "url": "https://popinandplay.com/promotions-news-pop-in-play",
+  "key": "https://popinandplay.com/promotions-news-pop-in-playpromobook online  get 10 off",
+  "items": [
+   "Book online & get 10% OFF!"
+  ],
+  "where": "Pop In & Play Promotions"
+ },
+ {
+  "id": "c523d36cd5f2",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Pop In and Play added on Pop In & Play Promotions: Christmas Magic Party!, Santa’s Grotto!",
+   "ru": "Pop In and Play добавил на «Pop In & Play Promotions»: Christmas Magic Party!, Santa’s Grotto!"
+  },
+  "url": "https://popinandplay.com/promotions-news-pop-in-play",
+  "key": "https://popinandplay.com/promotions-news-pop-in-playChristmas Magic Party!,Santa’s Grotto!",
+  "items": [
+   "Christmas Magic Party!",
+   "Santa’s Grotto!"
+  ]
+ },
+ {
+  "id": "97d79de93e5d",
+  "ts": "2026-12-06T13:37:28.595Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Pop In and Play put up a new banner",
+   "ru": "Pop In and Play повесил новый баннер"
+  },
+  "url": "https://popinandplay.com/",
+  "key": "imghttps://popinandplay.com/wp-content/uploads/2026/12/christmas-party-in-abu-dhabi.webp,https://popinandplay.com/wp-content/uploads/2026/12/Santas-Grotto-ABU-DHABI.webp,https://popinandplay.com/wp-content/uploads/2023/07/4-of-209-scaled.webp",
+  "image": "https://popinandplay.com/wp-content/uploads/2026/12/christmas-party-in-abu-dhabi.webp"
+ },
+ {
   "id": "bff8197b0563",
   "ts": "2026-12-06T03:59:50.163Z",
   "competitor": "bounce",
@@ -3765,6 +3901,23 @@
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDZCTDF6TGpwbnZWcWNrMGF5dnpfZ3FfZXZUMVdLMDNCY2ppdHU1WXlxclo3VGwxMmNvdmJIZUR3QVRSSDBzeEsxSFNORkpFb3czc0Fza0pnZ0FZV0I5RUVOVEZTdmVnTGhpUldHd0VvRDJuYTg4NEthcktRVEJFVHhZODRsNlNYTkx2RU8xaU1td9IBogFBVV95cUxQbkVwai1GWHpPa29BVmxST0tsdF90eXBPTWZrbGxpcXc4Wk5DNHpIQmQxTEp4NUNMN2ZHMm1ZbE83ZDJrS2FaOUdJMTc1eE9OaGhsWEs4S1dOdmJaT0prNm1ubV91NzN6d0F2Tk1ySFhRTkpnbzF5a2lqQkNhdmFJQnJvVFZGU3h6Um5FU0pYeExMZm4xTGUtcGFCc2V5djFiTnc?oc=5",
   "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDZCTDF6TGpwbnZWcWNrMGF5dnpfZ3FfZXZUMVdLMDNCY2ppdHU1WXlxclo3VGwxMmNvdmJIZUR3QVRSSDBzeEsxSFNORkpFb3czc0Fza0pnZ0FZV0I5RUVOVEZTdmVnTGhpUldHd0VvRDJuYTg4NEthcktRVEJFVHhZODRsNlNYTkx2RU8xaU1td9IBogFBVV95cUxQbkVwai1GWHpPa29BVmxST0tsdF90eXBPTWZrbGxpcXc4Wk5DNHpIQmQxTEp4NUNMN2ZHMm1ZbE83ZDJrS2FaOUdJMTc1eE9OaGhsWEs4S1dOdmJaT0prNm1ubV91NzN6d0F2Tk1ySFhRTkpnbzF5a2lqQkNhdmFJQnJvVFZGU3h6Um5FU0pYeExMZm4xTGUtcGFCc2V5djFiTnc?oc=5",
   "source": "Gulf News",
+  "lang": "en"
+ },
+ {
+  "id": "7793edc57eda",
+  "ts": "2026-09-10T07:00:00.000Z",
+  "competitor": "madcap",
+  "name": "Madcap",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Carabao Cup: Chelsea score four goals in 12 minutes as Blues blow Leeds away 6-3 in madcap cup tie - LBC",
+   "ru": "Carabao Cup: Chelsea score four goals in 12 minutes as Blues blow Leeds away 6-3 in madcap cup tie - LBC"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpMThXNmlCRjd5Q0Y1NjA3Y3dTZmpJX1FmYXlLOW5JbTR1VlZDUXo5M3VUZUFvZk9OUmdzVEI5ZXZtdkdGQWhvRFRxM2hYSUdHVUtzYk9vYm5ubU5JS0R3TU4wYmZaN2RZX2NjamhqTURrSlcxQ0NIOUVB?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpMThXNmlCRjd5Q0Y1NjA3Y3dTZmpJX1FmYXlLOW5JbTR1VlZDUXo5M3VUZUFvZk9OUmdzVEI5ZXZtdkdGQWhvRFRxM2hYSUdHVUtzYk9vYm5ubU5JS0R3TU4wYmZaN2RZX2NjamhqTURrSlcxQ0NIOUVB?oc=5",
+  "source": "LBC",
   "lang": "en"
  },
  {

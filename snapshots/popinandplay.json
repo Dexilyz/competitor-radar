@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T03:59:50.163Z",
+ "checkedAt": "2026-12-06T13:37:28.595Z",
  "pages": {
   "https://popinandplay.com/": {
    "ok": true,
@@ -80,8 +80,8 @@
    "title": "Pop In & Play Promotions",
    "description": "Stay updated on Pop In & Play promotions in Abu Dhabi, featuring exciting offers and special deals for LEGO® fun and kids' activities",
    "prices": {
-    "when booked online in advance": {
-     "label": "when booked online in advance",
+    "when booked in advance": {
+     "label": "when booked in advance",
      "prices": [
       100
      ]
@@ -92,6 +92,12 @@
       120
      ]
     },
+    "dec 1423  daily 57 pm": {
+     "label": "Dec 14–23 | Daily, 5–7 PM",
+     "prices": [
+      99
+     ]
+    },
     "package up to 10 kids  2 hours exclusive party time  endless fun for": {
      "label": "Package: Up to 10 kids | 2 hours exclusive party time | Endless fun for",
      "prices": [
@@ -99,11 +105,14 @@
      ]
     }
    },
-   "offers": {},
+   "offers": {
+    "book online  get 10 off": "Book online & get 10% OFF!"
+   },
    "headings": [
     "OUR PROMOTIONS",
     "OFFERS AND DEALS",
-    "National Day Party!",
+    "Christmas Magic Party!",
+    "Santa’s Grotto!",
     "Day Play!",
     "Exclusive Party Room",
     "2 hours for the price of 1 every Monday & Tuesday",
@@ -202,9 +211,14 @@
    "w": 1000
   },
   {
-   "src": "https://popinandplay.com/wp-content/uploads/2026/11/UAE-National-Day-Pop-Party.webp",
+   "src": "https://popinandplay.com/wp-content/uploads/2026/12/christmas-party-in-abu-dhabi.webp",
    "alt": "",
-   "w": 1854
+   "w": 1224
+  },
+  {
+   "src": "https://popinandplay.com/wp-content/uploads/2026/12/Santas-Grotto-ABU-DHABI.webp",
+   "alt": "",
+   "w": 1224
   },
   {
    "src": "https://popinandplay.com/wp-content/uploads/2026/09/website-playday-banner-scaled.webp",
@@ -232,12 +246,12 @@
    "w": 1186
   },
   {
-   "src": "https://popinandplay.com/wp-content/uploads/2023/07/4-of-209-scaled.jpg",
+   "src": "https://popinandplay.com/wp-content/uploads/2023/07/4-of-209-scaled.webp",
    "alt": "",
-   "w": 2560
+   "w": 1920
   }
  ],
- "ogImage": "https://popinandplay.com/wp-content/uploads/2023/05/DSC_3985-2-scaled.jpg",
+ "ogImage": "https://popinandplay.com/wp-content/uploads/2023/05/DSC_3985-2-scaled.webp",
  "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
  "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
  "sitemap": {
@@ -340,7 +354,7 @@
   "https://popinandplay.com/how-to-plan-kids-birthday-party/": "2026-11-24T06:14:13+00:00",
   "https://popinandplay.com/birthday-party-theme-ideas/": "2026-12-05T12:19:55+00:00",
   "https://popinandplay.com/kids-play-area-offers/": "2026-12-05T12:40:15+00:00",
-  "https://popinandplay.com/": "2026-11-25T14:05:46+00:00",
+  "https://popinandplay.com/": "2026-12-06T09:35:33+00:00",
   "https://popinandplay.com/cart/": "2023-06-09T15:52:31+00:00",
   "https://popinandplay.com/checkout/": "2023-06-09T15:52:31+00:00",
   "https://popinandplay.com/my-account/": "2023-06-09T15:52:31+00:00",
@@ -354,7 +368,7 @@
   "https://popinandplay.com/shop/": "2026-09-29T12:37:29+00:00",
   "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi/": "2026-10-05T14:45:16+00:00",
   "https://popinandplay.com/gallery/": "2026-10-07T12:41:20+00:00",
-  "https://popinandplay.com/promotions-news-pop-in-play/": "2026-11-25T14:13:09+00:00",
+  "https://popinandplay.com/promotions-news-pop-in-play/": "2026-12-06T09:35:21+00:00",
   "https://popinandplay.com/location/yas-mall/": "2026-10-13T13:02:09+00:00",
   "https://popinandplay.com/location/wtc-mall/": "2026-10-13T13:02:21+00:00",
   "https://popinandplay.com/location/deerfields-mall/": "2026-10-16T08:09:44+00:00",
@@ -371,9 +385,13 @@
    "package up to 10 kids  2 hours exclusive party time  endless fun for",
    "from",
    "a supervised play area abu dhabi parents can trust lets children aged 5 and above stay wit",
-   "the best things to do in yas mall with kids are lego building at pop in  play soft play at"
+   "the best things to do in yas mall with kids are lego building at pop in  play soft play at",
+   "when booked in advance",
+   "dec 1423  daily 57 pm"
   ],
-  "offers": [],
+  "offers": [
+   "book online  get 10 off"
+  ],
   "headings": [
    "brick building activities for kids",
    "play is just the beginning",
@@ -409,7 +427,9 @@
    "day play explained supervised play packages for busy parents",
    "things to do in yas mall with kids play eat  explore",
    "best kids activity deals  offers in abu dhabi for new year vacation",
-   "12 birthday party theme ideas for 2027 sorted by age and budget"
+   "12 birthday party theme ideas for 2027 sorted by age and budget",
+   "christmas magic party",
+   "santas grotto"
   ]
  }
 }
