@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T13:37:28.595Z",
+ "checkedAt": "2026-12-06T21:56:05.129Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -45,12 +45,6 @@
       300
      ]
     },
-    "double deal": {
-     "label": "Double Deal!",
-     "prices": [
-      360
-     ]
-    },
     "level up the fun 26 plays for": {
      "label": "Level up the fun: 26 plays for",
      "prices": [
@@ -67,7 +61,6 @@
     "Play Membership - Renewal",
     "Winter Special!",
     "AED 300 + 150",
-    "Double Deal!",
     "EXPLORE A WORLD OF ACTIVE PLAY.",
     "Let’s make your birthday party FUNTASTIC!",
     "The fun continues!",
@@ -316,6 +309,11 @@
   },
   {
    "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300%3Aq-20%2Cbl-6",
+   "alt": "Play Membership - Renewal",
+   "w": 586
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300",
    "alt": "Play Membership - Renewal",
    "w": 586
   },

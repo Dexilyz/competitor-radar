@@ -1,5 +1,23 @@
 [
  {
+  "id": "393be57dae0b",
+  "ts": "2026-12-06T21:56:05.129Z",
+  "competitor": "blackbunny",
+  "name": "Black Bunny",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Black Bunny's site: sitemap",
+   "ru": "На сайте Black Bunny 1 нов. страниц: sitemap"
+  },
+  "url": "https://www.blackbunny.ae/sitemap.html",
+  "key": "https://www.blackbunny.ae/sitemap.html",
+  "pages": [
+   "https://www.blackbunny.ae/sitemap.html"
+  ]
+ },
+ {
   "id": "a335339b923a",
   "ts": "2026-12-06T13:37:28.595Z",
   "competitor": "blackbunny",
