@@ -1,5 +1,39 @@
 [
  {
+  "id": "bff8197b0563",
+  "ts": "2026-12-06T03:59:50.163Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Birthday Party Packages: CAKE AND FREESTYLE VIBES",
+   "ru": "Bounce добавил на «Birthday Party Packages»: CAKE AND FREESTYLE VIBES"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesCAKE AND FREESTYLE VIBES",
+  "items": [
+   "CAKE AND FREESTYLE VIBES"
+  ]
+ },
+ {
+  "id": "0a2160ddcc22",
+  "ts": "2026-12-06T03:59:50.163Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Gogo Village put up a new banner: Kids Workshop",
+   "ru": "Gogo Village повесил новый баннер: Kids Workshop"
+  },
+  "url": "https://gogovillage.ae/",
+  "key": "imghttps://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp,https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg,https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
+  "image": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp"
+ },
+ {
   "id": "10ad8a9f43de",
   "ts": "2026-12-05T22:20:46.826Z",
   "competitor": "kidszone",
