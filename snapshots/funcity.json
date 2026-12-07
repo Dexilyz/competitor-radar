@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T21:56:05.129Z",
+ "checkedAt": "2026-12-07T03:33:26.218Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -52,57 +52,10 @@
    "url": "https://funcityarabia.com/en-ae/packages",
    "title": "Kids Play Packages & Deals in UAE | Fun City",
    "description": "Explore kids' play packages and exclusive deals at Fun City UAE. Enjoy play credits, Funday Tuesday offers and Playzone fun. Shop online and save!",
-   "prices": {
-    "fun made easy 12 plays at ": {
-     "label": "Fun made easy: 12 plays at .",
-     "prices": [
-      120
-     ]
-    },
-    "level up the fun 19 plays for just ": {
-     "label": "Level up the fun: 19 plays for just .",
-     "prices": [
-      163
-     ]
-    },
-    "more joy in every tap 26 plays for ": {
-     "label": "More joy in every tap: 26 plays for .",
-     "prices": [
-      204
-     ]
-    },
-    "ultimate fun boost 40 plays for": {
-     "label": "Ultimate fun boost: 40 plays for",
-     "prices": [
-      288
-     ]
-    },
-    "will be charged for replacement of lost or damaged card": {
-     "label": "will be charged for replacement of lost or damaged card.",
-     "prices": [
-      5
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
     "Your Shopping Cart",
-    "Exclusive Online Packages For You",
-    "Play Packages",
-    "12 Plays",
-    "120.00",
-    "Winter Special!",
-    "163.00",
-    "204.00",
-    "288.00",
-    "Funday Tuesday Packages",
-    "AED 120 + 30",
-    "AED 300 + 150",
-    "300.00",
-    "AED 175 + 75",
-    "175.00",
-    "Playzone",
-    "Play Membership - Renewal",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -170,63 +123,10 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/birthdays",
    "title": "Kids Birthday Party Packages in UAE | Fun City",
-   "description": "Celebrate with Fun City's kids' birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
-   "prices": {
-    "mon  thur": {
-     "label": "(Mon - Thur)",
-     "prices": [
-      55
-     ]
-    },
-    "with food": {
-     "label": "with Food",
-     "prices": [
-      65
-     ]
-    },
-    "fri  sun": {
-     "label": "(Fri - Sun)",
-     "prices": [
-      65
-     ]
-    },
-    "fun party package": {
-     "label": "Fun Party Package",
-     "prices": [
-      99
-     ]
-    },
-    "wow party packages": {
-     "label": "Wow Party Packages",
-     "prices": [
-      149
-     ]
-    },
-    "epic party packages": {
-     "label": "Epic Party Packages",
-     "prices": [
-      199
-     ]
-    }
-   },
-   "offers": {
-    "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Make Every Birthday Special With Us!",
-    "Our Birthday Packages",
-    "Awesome Party Package",
-    "Fun Party Package",
-    "Wow Party Packages",
-    "Epic Party Packages",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
+   "description": "Celebrate with Fun City&#x27;s kids&#x27; birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
+   "prices": {},
+   "offers": {},
+   "headings": []
   },
   "https://funcityarabia.com/en-ae/attractions/play-area": {
    "ok": true,
