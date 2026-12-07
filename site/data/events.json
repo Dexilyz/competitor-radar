@@ -1,5 +1,159 @@
 [
  {
+  "id": "a7e1ff345730",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Adventure HQ: Garmin - Explore Without Limits, GIANT Talon 4/29 Mountain Bike",
+   "ru": "Adventure HQ добавил на «Adventure HQ»: Garmin - Explore Without Limits, GIANT Talon 4/29 Mountain Bike"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/Garmin - Explore Without Limits,GIANT Talon 4/29 Mountain Bike",
+  "items": [
+   "Garmin - Explore Without Limits",
+   "GIANT Talon 4/29 Mountain Bike"
+  ]
+ },
+ {
+  "id": "f4f27851fe2b",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "site_pages",
+  "importance": 59,
+  "title": {
+   "en": "2 new pages on Gogo Village's site: christmas kids party dubai 2026, kids christmas party dubai 2026",
+   "ru": "На сайте Gogo Village 2 нов. страниц: christmas kids party dubai 2026, kids christmas party dubai 2026"
+  },
+  "url": "https://gogovillage.ae/christmas-kids-party-dubai-2026/",
+  "key": "https://gogovillage.ae/christmas-kids-party-dubai-2026/|https://gogovillage.ae/kids-christmas-party-dubai-2026/",
+  "pages": [
+   "https://gogovillage.ae/christmas-kids-party-dubai-2026/",
+   "https://gogovillage.ae/kids-christmas-party-dubai-2026/"
+  ]
+ },
+ {
+  "id": "894553262dca",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_page",
+  "importance": 60,
+  "title": {
+   "en": "Gogo Village added a new page: Christmas Party Dubai 2026 for Kids",
+   "ru": "Gogo Village добавил новую страницу: Christmas Party Dubai 2026 for Kids"
+  },
+  "url": "https://gogovillage.ae/christmas-kids-party-dubai-2026",
+  "key": "https://gogovillage.ae/christmas-kids-party-dubai-2026"
+ },
+ {
+  "id": "d8931491efe0",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Gogo Village added on Events: Christmas Party at Gogo Village – 2026",
+   "ru": "Gogo Village добавил на «Events»: Christmas Party at Gogo Village – 2026"
+  },
+  "url": "https://gogovillage.ae/category/events",
+  "key": "https://gogovillage.ae/category/eventsChristmas Party at Gogo Village – 2026",
+  "items": [
+   "Christmas Party at Gogo Village – 2026"
+  ]
+ },
+ {
+  "id": "8268f380448d",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "funworks",
+  "name": "Fun Works",
+  "own": false,
+  "type": "site_pages",
+  "importance": 70,
+  "title": {
+   "en": "12 new pages on Fun Works's site: storelocator, air park, play area, big rides, kiddie rides, video games",
+   "ru": "На сайте Fun Works 12 нов. страниц: storelocator, air park, play area, big rides, kiddie rides, video games"
+  },
+  "url": "https://funworks.ae/en-ae/storelocator",
+  "key": "https://funworks.ae/en-ae/storelocator|https://funworks.ae/en-ae/attractions/air-park|https://funworks.ae/en-ae/attractions/play-area|https://funworks.ae/en-ae/attractions/big-rides|https://funworks.ae/en-ae/attractions/kiddie-rides|https://funworks.ae/en-ae/attractions/video-games",
+  "pages": [
+   "https://funworks.ae/en-ae/storelocator",
+   "https://funworks.ae/en-ae/attractions/air-park",
+   "https://funworks.ae/en-ae/attractions/play-area",
+   "https://funworks.ae/en-ae/attractions/big-rides",
+   "https://funworks.ae/en-ae/attractions/kiddie-rides",
+   "https://funworks.ae/en-ae/attractions/video-games",
+   "https://funworks.ae/en-ae/attractions/redemption-and-novelty",
+   "https://funworks.ae/en-ae/attractions/balls-and-walls",
+   "https://funworks.ae/en-ae/promotions/funday-tuesday",
+   "https://funworks.ae/en-ae/promotions/play-membership",
+   "https://funworks.ae/en-ae/page/play-by-the-rules",
+   "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy"
+  ]
+ },
+ {
+  "id": "790a17642a79",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Boo Boo Laand's site: best play area for kids in dubai",
+   "ru": "На сайте Boo Boo Laand 1 нов. страниц: best play area for kids in dubai"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai/",
+  "key": "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai/",
+  "pages": [
+   "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai/"
+  ]
+ },
+ {
+  "id": "79cc8ed7717d",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Loco Bear edited 1 page: price",
+   "ru": "Loco Bear обновил 1 стр.: price"
+  },
+  "url": "https://locobear.ae/price/",
+  "key": "https://locobear.ae/price/2026-12-07T12:09:37+00:00",
+  "pages": [
+   "https://locobear.ae/price/"
+  ]
+ },
+ {
+  "id": "acfb05aa5e86",
+  "ts": "2026-12-07T15:31:28.729Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Loco Bear added on Indoor Entertainment & Adventure Park in Dubai: GO LOCO WINTER CAMP",
+   "ru": "Loco Bear добавил на «Indoor Entertainment & Adventure Park in Dubai»: GO LOCO WINTER CAMP"
+  },
+  "url": "https://locobear.ae/",
+  "key": "https://locobear.ae/GO LOCO WINTER CAMP",
+  "items": [
+   "GO LOCO WINTER CAMP"
+  ]
+ },
+ {
   "id": "46808e860b42",
   "ts": "2026-12-07T03:33:26.218Z",
   "competitor": "booboolaand",

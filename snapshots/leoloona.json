@@ -1,419 +1,201 @@
 {
- "checkedAt": "2026-12-07T03:33:26.218Z",
+ "checkedAt": "2026-12-07T15:31:28.729Z",
  "pages": {
-  "https://leoloona.ae/": {
+  "https://booking.zamania.ae/book/leo-loona?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent": {
    "ok": true,
-   "url": "https://leoloona.ae/",
-   "title": "Best Indoor Kids Play Area in Dubai & Abu Dhabi | Leo&Loona",
-   "description": "Leo&Loona offers a fun indoor kids play area and children’s park in Dubai & Abu Dhabi with soft play zones, birthday parties, and a family restaurant.",
+   "url": "https://booking.zamania.ae/book/leo-loona?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
+   "title": "Leo & Loona | Buy Tickets Online",
+   "description": "Book Leo & Loona tickets online — Premium indoor family park. Pick your location and date and pay securely.",
    "prices": {},
    "offers": {},
    "headings": [
-    "Arrange an unforgettable birthday party for your children at Leo&Loona",
-    "Leo&Loona Kids Park",
-    "Kids' Parties",
-    "Workshops",
-    "Restaurant",
-    "Want to book a birthday?",
-    "Birthday enquiry?",
-    "Our Yas Mall branch",
-    "Our Dubai Festival City Branch",
-    "Our Dalma Mall Branch",
-    "Our Bahrain Branch",
-    "What Parents Say About The Park",
-    "Contact Us",
-    "UAE. DUBAI",
-    "UAE. ABU DHABI",
-    "BAHRAIN. MANAMA",
-    "Frequently asked questions",
-    "Menu",
-    "Book your visit in 1 click"
+    "PICK YOUR LOCATION"
    ]
   },
-  "https://leoloona.ae/kids-birthday-party": {
+  "https://booking.zamania.ae/book/leo-loona/dalma-mall": {
    "ok": true,
-   "url": "https://leoloona.ae/kids-birthday-party",
-   "title": "Kids Birthday Party in Dubai & Abu Dhabi | Leo&Loona",
-   "description": "Plan an unforgettable kids birthday party in Dubai & Abu Dhabi. VIP party room, 30+ attractions & a dedicated host — see what's included today!",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Make Every Kids Birthday Party a Happy Adventure at Leo&Loona",
-    "Why Parents Choose Leo&Loona for Kids Birthday Parties",
-    "FUN GAMES",
-    "DELICIOUS FOOD",
-    "NEXT-GEN ANIMATION",
-    "MULTIMEDIA EXPERIENCES",
-    "Inside a Leo&Loona Kids Birthday Party",
-    "Exciting Birthday Party Packages for Every Little Star!",
-    "Leo&Loona Dubai",
-    "Leo&Loona Yas Mall",
-    "Leo&Loona Dalma Mall",
-    "Leo&Loona Bahrain",
-    "Frequently Asked Questions",
-    "1. What makes Leo&Loona great for hosting a kids birthday party?",
-    "2. Why choose Leo&Loona for a kids birthday party?",
-    "3. Do you have affordable kids birthday party packages at Leo&Loona?",
-    "4. What kind of activities do kids enjoy at Leo&Loona birthday parties?",
-    "5. Can I host a birthday party for kids at Leo&Loona in both Dubai and Abu Dhabi?",
-    "6. How do I book a kids birthday party at Leo&Loona?",
-    "Ready to Celebrate?",
-    "Parents & Kids Love Birthdays at Leo&Loona",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/packages-dubai": {
-   "ok": true,
-   "url": "https://leoloona.ae/packages-dubai",
-   "title": "Birthday Party Packages Dubai | From 2500 AED | Leo&Loona",
-   "description": "Celebrate big with our Explorer, Hero & Star birthday party packages in Dubai. VIP party rooms, 10+ games, mascot visit & more. Packages from AED 2,500.",
+   "url": "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+   "title": "Buy Leo & Loona Dalma Mall Tickets",
+   "description": "Book Leo & Loona Dalma Mall tickets online — choose your date and pay securely for a full day or 2-hour visit.",
    "prices": {
-    "per child": {
-     "label": "per child",
-     "prices": [
-      250
-     ]
-    },
-    "from for 10 children": {
-     "label": "From for 10 children",
-     "prices": [
-      2500
-     ]
-    }
-   },
-   "offers": {
-    "unlimited park access for all kids": "Unlimited park access for all kids",
-    "membership program 13612 month with unlimited visits": "Membership program 1-3-6-12 Month with unlimited visits"
-   },
-   "headings": [
-    "Birthday Party Packages Dubai",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/packages-yasmall": {
-   "ok": true,
-   "url": "https://leoloona.ae/packages-yasmall",
-   "title": "Birthday Party Packages Abu Dhabi | From 1850 | Leo&Loona",
-   "description": "Celebrate your child’s big day with Leo & Loona’s birthday party packages in Abu Dhabi! Fun games, themed decor, VIP rooms & delicious meals at Yas Mall.",
-   "prices": {
-    "weekdays per child": {
-     "label": "Weekdays: per child",
-     "prices": [
-      185
-     ]
-    },
-    "weekends per child": {
-     "label": "Weekends: per child",
-     "prices": [
-      232
-     ]
-    }
-   },
-   "offers": {
-    "unlimited park access for all kids": "Unlimited park access for all kids",
-    "membership program 13612 month with unlimited visits": "Membership program 1-3-6-12 Month with unlimited visits"
-   },
-   "headings": [
-    "Birthday Party Packages Abu Dhabi",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/packages-dalma": {
-   "ok": true,
-   "url": "https://leoloona.ae/packages-dalma",
-   "title": "Birthday Party Packages - Dalma Mall | Leo&Loona Kids Park",
-   "description": "Plan the perfect kids' celebration with Leo&Loona’s birthday party packages at Dalma Mall! Enjoy VIP rooms, fun games, tasty meals & themed parties.",
-   "prices": {
-    "weekdays per child": {
-     "label": "Weekdays: per child",
-     "prices": [
-      159
-     ]
-    },
-    "weekends per child": {
-     "label": "Weekends: per child",
-     "prices": [
-      189
-     ]
-    },
-    "from for 10 children": {
-     "label": "From for 10 children",
-     "prices": [
-      1590
-     ]
-    }
-   },
-   "offers": {
-    "unlimited park access for all kids": "Unlimited park access for all kids",
-    "membership program 13612 month with unlimited visits": "Membership program 1-3-6-12 Month with unlimited visits"
-   },
-   "headings": [
-    "Birthday Packages",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/party": {
-   "ok": true,
-   "url": "https://leoloona.ae/party",
-   "title": "Best Indoor Kids Birthday Party Venue in Dubai | Leo&Loona",
-   "description": "Make birthdays extra special at Leo&Loona, Dubai’s indoor kids party venue with private celebrations, engaging activities, themed decor, and play zones.",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Indoor Kids’ Party Venues Across the UAE & Bahrain For Every Occasion",
-    "All type of kids' events",
-    "Birthday parties",
-    "School trips",
-    "Corporate visits (bulk tickets)",
-    "What awaits your children?",
-    "Attractions and entertainment",
-    "Professional animators",
-    "Workshops",
-    "Our Dubai Festival City Branch",
-    "Our Yas Mall branch",
-    "Our Dalma Mall branch",
-    "Our Bahrain branch",
-    "Is your Child's Birthday Coming Soon?",
-    "What Parents Say About The Park",
-    "Want to book a birthday?",
-    "Birthday enquiry?",
-    "Menu",
-    "Book the room",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/price-yasmall": {
-   "ok": true,
-   "url": "https://leoloona.ae/price-yasmall",
-   "title": "Tickets Abu Dhabi - Leo&Loona Kids Park",
-   "description": "",
-   "prices": {
-    "unlimited day": {
-     "label": "UNLIMITED day:",
-     "prices": [
-      199
-     ]
-    },
-    "two hours": {
-     "label": "Two Hours:",
-     "prices": [
-      159
-     ]
-    },
-    "2hour to unlimited day": {
-     "label": "2-Hour to UNLIMITED -Day:",
-     "prices": [
-      50
-     ]
-    }
-   },
-   "offers": {
-    "unlimited day 199 aed": "UNLIMITED day: 199 AED",
-    "2hour to unlimited day aed 50": "2-Hour to UNLIMITED -Day: AED 50",
-    "unlimited day 249 aed": "UNLIMITED Day: 249 AED",
-    "discounts  50 off for kids below 1yearold and people of determination upon provision of of": "Discounts: * 50% off for kids below 1-year-old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass"
-   },
-   "headings": [
-    "Pricing",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
-   ]
-  },
-  "https://leoloona.ae/price-dalma": {
-   "ok": true,
-   "url": "https://leoloona.ae/price-dalma",
-   "title": "Dalma Price - Leo&Loona Kids Park",
-   "description": "",
-   "prices": {
-    "unlimited day": {
-     "label": "Unlimited Day:",
+    "monthu": {
+     "label": "(mon-thu)",
      "prices": [
       129
      ]
+    },
+    "frisun national holidays": {
+     "label": "(fri-sun, national holidays)",
+     "prices": [
+      149
+     ]
     }
    },
    "offers": {
-    "unlimited day 129 aed": "Unlimited Day: 129 AED",
-    "unlimited day 149 aed": "Unlimited Day: 149 AED",
-    " 50 off for kids below 1 year old and people of determination upon provision of official d": "* 50% off for kids below 1 year old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass"
+    "unlimited day pass": "unlimited day pass"
    },
    "headings": [
-    "Pricing",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
+    "Dalma Mall"
    ]
   },
-  "https://leoloona.ae/price-dubai": {
+  "https://booking.zamania.ae/book/leo-loona/festival-city-mall": {
    "ok": true,
-   "url": "https://leoloona.ae/price-dubai",
-   "title": "Admission Prices for Kids Park in Dubai - Leo&Loona",
-   "description": "Check our pricing options for Leo&Loona, offering great value for a day of family fun in Dubai.",
+   "url": "https://booking.zamania.ae/book/leo-loona/festival-city-mall",
+   "title": "Buy Leo & Loona Festival City Mall Tickets",
+   "description": "Book Leo & Loona Festival City Mall tickets online — choose your date and pay securely for a full day or 2-hour visit.",
    "prices": {
-    "unlimited day": {
-     "label": "UNLIMITED day:",
+    "monthu": {
+     "label": "(mon-thu)",
      "prices": [
       179
      ]
     },
-    "two hours": {
-     "label": "Two hours:",
+    "frisun national holidays": {
+     "label": "(fri-sun, national holidays)",
      "prices": [
-      149
+      229
      ]
     },
-    "2hour to unlimited day": {
-     "label": "2-Hour to UNLIMITED -Day:",
+    "flexible 10 days monfri": {
+     "label": "Flexible 10 days (mon-fri)",
      "prices": [
-      40
+      1680
+     ]
+    },
+    "fixed week monfri": {
+     "label": "Fixed week (mon-fri)",
+     "prices": [
+      850
+     ]
+    },
+    "single day monfri": {
+     "label": "Single day (mon-fri)",
+     "prices": [
+      219
+     ]
+    },
+    "full break monfri": {
+     "label": "Full break (mon-fri)",
+     "prices": [
+      2225
+     ]
+    },
+    "flexible 5 days monfri": {
+     "label": "Flexible 5 days (mon-fri)",
+     "prices": [
+      910
      ]
     }
    },
    "offers": {
-    "unlimited day 179 aed": "UNLIMITED day: 179 AED",
-    "2hour to unlimited day 40 aed": "2-Hour to UNLIMITED -Day: 40 AED",
-    "unlimited day 229 aed": "UNLIMITED day: 229 AED",
-    "2hour to unlimited day 70 aed": "2-Hour to UNLIMITED -Day: 70 AED",
-    " 50 off for kids below 2 years old and people of determination upon provision of official ": "* 50% off for kids below 2 years old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass"
+    "unlimited day pass": "unlimited day pass",
+    "special offers": "SPECIAL OFFERS"
    },
    "headings": [
-    "Pricing",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
+    "Festival City Mall"
    ]
   },
-  "https://leoloona.ae/parks": {
+  "https://booking.zamania.ae/book/leo-loona/yas-mall": {
    "ok": true,
-   "url": "https://leoloona.ae/parks",
-   "title": "Parks - Leo&Loona Kids Park",
-   "description": "",
-   "prices": {},
-   "offers": {},
+   "url": "https://booking.zamania.ae/book/leo-loona/yas-mall",
+   "title": "Buy Leo & Loona Yas Mall Tickets",
+   "description": "Book Leo & Loona Yas Mall tickets online — choose your date and pay securely for a full day or 2-hour visit.",
+   "prices": {
+    "monthu": {
+     "label": "(mon-thu)",
+     "prices": [
+      199
+     ]
+    },
+    "frisun national holidays": {
+     "label": "(fri-sun, national holidays)",
+     "prices": [
+      249
+     ]
+    }
+   },
+   "offers": {
+    "unlimited day pass": "unlimited day pass"
+   },
    "headings": [
-    "Our Parks",
-    "26+ parks",
-    "35 000",
-    "800 000",
-    "What Parents Say About The Park",
-    "Contact Us",
-    "UAE. DUBAI",
-    "UAE. ABU DHABI",
-    "BAHRAIN. MANAMA",
-    "Menu",
-    "Birthday enquiry?",
-    "Book your visit in 1 click"
+    "Yas Mall"
+   ]
+  },
+  "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain": {
+   "ok": true,
+   "url": "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain",
+   "title": "Buy Leo & Loona Avenues Mall Bahrain Tickets",
+   "description": "Book Leo & Loona Avenues Mall Bahrain tickets online — choose your date and pay securely for a full day or 2-hour visit.",
+   "prices": {},
+   "offers": {
+    "unlimited day pass": "unlimited day pass",
+    "special offers": "SPECIAL OFFERS"
+   },
+   "headings": [
+    "Avenues Mall, Bahrain"
    ]
   }
  },
- "social": {
-  "instagram": "https://www.instagram.com/leo.loona",
-  "facebook": "https://www.facebook.com/leo.loona.dubai",
-  "tiktok": "https://www.tiktok.com/@leoandloona",
-  "youtube": "https://www.youtube.com/@LeoLoona"
- },
+ "social": {},
  "allPaths": [
-  "https://leoloona.ae/about-us",
-  "https://leoloona.ae/contacts",
-  "https://leoloona.ae/dalma",
-  "https://leoloona.ae/dubai",
-  "https://leoloona.ae/faq",
-  "https://leoloona.ae/invest",
-  "https://leoloona.ae/kids-birthday-party",
-  "https://leoloona.ae/packages-dalma",
-  "https://leoloona.ae/packages-dubai",
-  "https://leoloona.ae/packages-yasmall",
-  "https://leoloona.ae/parks",
-  "https://leoloona.ae/party",
-  "https://leoloona.ae/price-dalma",
-  "https://leoloona.ae/price-dubai",
-  "https://leoloona.ae/price-yasmall",
-  "https://leoloona.ae/privacy-policy",
-  "https://leoloona.ae/restaurant-dalma",
-  "https://leoloona.ae/restaurant-dubai",
-  "https://leoloona.ae/restaurant-yasmall",
-  "https://leoloona.ae/reviews",
-  "https://leoloona.ae/whatsapp",
-  "https://leoloona.ae/workshops",
-  "https://leoloona.ae/yasmall"
+  "https://booking.zamania.ae",
+  "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain",
+  "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+  "https://booking.zamania.ae/book/leo-loona/festival-city-mall",
+  "https://booking.zamania.ae/book/leo-loona/yas-mall",
+  "https://booking.zamania.ae/privacy",
+  "https://booking.zamania.ae/terms",
+  "https://booking.zamania.ae/waiver"
  ],
  "owner": "",
- "home": "https://leoloona.ae/",
+ "home": "https://booking.zamania.ae/book/leo-loona?utm_source=main_site&utm_medium=redirect&utm_campaign=website_redirect&utm_content=25_percent",
  "images": [
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2023/11/insta-1.svg",
+   "src": "https://booking.zamania.ae/_next/static/media/leoloona_left.2l5s-qya3w7xx.webp",
    "alt": "",
-   "w": 600
+   "w": 900
   },
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2024/12/fac.png",
+   "src": "https://booking.zamania.ae/_next/static/media/leoloona_right.1emnka1p4hqx4.webp",
    "alt": "",
-   "w": 600
+   "w": 900
   },
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2025/01/tik.png",
-   "alt": "",
-   "w": 600
+   "src": "https://booking.zamania.ae/_next/static/media/dalma.36b9zquo4poe0.webp",
+   "alt": "Dalma Mall",
+   "w": 1200
   },
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2025/01/youtube.png",
-   "alt": "",
-   "w": 600
+   "src": "https://booking.zamania.ae/_next/static/media/festival-city.3w_twh2_b_c8g.webp",
+   "alt": "Festival City Mall",
+   "w": 700
   },
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2024/12/qv.png",
-   "alt": "",
-   "w": 600
+   "src": "https://booking.zamania.ae/_next/static/media/generic.1j2x8y630or7z.webp",
+   "alt": "Yas Mall",
+   "w": 700
   },
   {
-   "src": "https://leoloona.ae/wp-content/uploads/2025/05/wathap2.png",
-   "alt": "",
-   "w": 600
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2023/11/headerphone.svg",
-   "alt": "",
-   "w": 1149
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2026/09/kidspark-1.png",
-   "alt": "",
-   "w": 1387
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2025/08/rounded-in-photoretrica.png",
-   "alt": "",
-   "w": 1024
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2026/01/rounded-in-photoretrica.png",
-   "alt": "",
-   "w": 2480
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2026/09/party-_1_-1.png",
-   "alt": "",
-   "w": 1923
-  },
-  {
-   "src": "https://leoloona.ae/wp-content/uploads/2026/09/loona_workshops-1.png",
-   "alt": "",
-   "w": 2162
+   "src": "https://booking.zamania.ae/_next/static/media/avenues-bahrain.2c5z-afks8n1z.webp",
+   "alt": "Avenues Mall, Bahrain",
+   "w": 700
   }
  ],
  "ogImage": "",
- "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
- "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
- "sitemap": null,
+ "logo": "https://booking.zamania.ae/_next/static/media/logo.2sb_cv5mqyiq5.webp",
+ "icon": "https://booking.zamania.ae/icons/universal-icon.png",
+ "sitemap": {
+  "https://booking.zamania.ae/": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/zamania": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/zamania/ibn-battuta-mall": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/hello-park": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/hello-park/festival-city-mall": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/leo-loona": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/leo-loona/dalma-mall": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/leo-loona/festival-city-mall": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/leo-loona/yas-mall": "2026-12-07T12:45:53.690Z",
+  "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain": "2026-12-07T12:45:53.690Z"
+ },
  "seen": {
   "prices": [
    "per child",
@@ -424,7 +206,12 @@
    "two hours",
    "2hour to unlimited day",
    "monthu",
-   "frisun national holidays"
+   "frisun national holidays",
+   "flexible 10 days monfri",
+   "fixed week monfri",
+   "single day monfri",
+   "full break monfri",
+   "flexible 5 days monfri"
   ],
   "offers": [
    "unlimited park access for all kids",
@@ -505,7 +292,8 @@
    "pick your location",
    "dalma mall",
    "yas mall",
-   "avenues mall bahrain"
+   "avenues mall bahrain",
+   "festival city mall"
   ]
  }
 }

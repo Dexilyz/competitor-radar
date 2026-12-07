@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T03:33:26.218Z",
+ "checkedAt": "2026-12-07T15:31:28.729Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -30,6 +30,7 @@
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
     "BIG ENERGY... AND NON STOP MOVES!",
+    "EPIC PARTIES, FREESTYLE VIBES",
     "Jump In. Level Up. Repeat.",
     "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
     "HOLIDAY CAMP.... GOOD TIMES!",
@@ -47,6 +48,16 @@
    "offers": {},
    "headings": [
     "FIND YOUR NEAREST SOCIAL",
+    "FESTIVAL CITY MALL, DUBAI",
+    "AL QUOZ, DUBAI",
+    "MINIBOUNCE SPRINGS SOUK, DUBAI",
+    "KHALIFA CITY, ABU DHABI",
+    "MINIBOUNCE MOTOR CITY, DUBAI",
+    "MINIBOUNCE ARABIAN CENTER, DUBAI",
+    "MARINA MALL, ABU DHABI",
+    "MINIBOUNCE DALMA MALL, ABU DHABI",
+    "MINIBOUNCE REEM MALL, ABU DHABI",
+    "ALJADA, SHARJAH",
     "GET READY FOR MORE | BOUNCE ACTION!"
    ]
   },
@@ -103,14 +114,12 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
-    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "2 HOURS COMBO 🇦🇪",
-    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -122,6 +131,8 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "TEAM BUILDINGS THAT BRING IT",
+    "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
@@ -159,8 +170,10 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
-    "TERMS & CONDITIONS"
+    "TERMS & CONDITIONS",
+    "HAVE MORE QUESTIONS?"
    ]
   },
   "https://bounce.ae/parties-events/ladies-night": {
@@ -171,9 +184,11 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
     "BRING YOUR BESTIES",
+    "READY TO RULE LADIES NIGHT AT BOUNCE?",
     "DON'T MISS OUT!",
     "WHAT THE GIRLS HAVE TO SAY"
    ]
@@ -186,8 +201,9 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "MASTERCLASS WITH LEGENDS AT BOUNCE",
-    "14TH - 29TH NOVEMBER",
+    "TRAIN WITH LEGENDS",
+    "NEXT-LEVEL TRICKS",
+    "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
@@ -219,9 +235,11 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
+    "OWN THE NIGHT",
     "WHAT THE FREESTYLERS HAVE TO SAY"
    ]
   },
@@ -230,9 +248,28 @@
    "url": "https://bounce.ae/programs-activities/holiday-camp",
    "title": "Holiday Camp in Dubai, Abu Dhabi & Sharjah | BOUNCE",
    "description": "School's out? BOUNCE holiday camp for every break. Summer, winter and mid-term. Active, social days for kids across Dubai, Abu Dhabi & Sharjah",
-   "prices": {},
+   "prices": {
+    "half day full day": {
+     "label": "Half Day: Full Day:",
+     "prices": [
+      210,
+      300
+     ]
+    },
+    "half day full day ": {
+     "label": "Half Day: Full Day: .",
+     "prices": [
+      840,
+      1100
+     ]
+    }
+   },
    "offers": {},
    "headings": [
+    "HOLIDAY CAMPS IN DUBAI, ABU DHABI & SHARJAH",
+    "WINTER CAMP DATES",
+    "TIMINGS",
+    "PRICING",
     "THE BEST HOLIDAY CAMP IN THE UAE",
     "SUMMER CAMP",
     "MID-TERM CAMPS",
@@ -248,7 +285,9 @@
     "MINIBOUNCE DALMA MALL, ABU DHABI",
     "MINIBOUNCE REEM MALL, ABU DHABI",
     "ALJADA, SHARJAH",
-    "EXHAUSTED CAMPERS, HAPPY PARENTS"
+    "SCHOOL'S OUT. CAMP'S IN.",
+    "EXHAUSTED CAMPERS, HAPPY PARENTS",
+    "HAVE MORE QUESTIONS?"
    ]
   },
   "https://bounce.ae/book-now": {

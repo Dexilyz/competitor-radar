@@ -1,30 +1,25 @@
 {
- "checkedAt": "2026-12-07T03:33:26.218Z",
+ "checkedAt": "2026-12-07T15:31:28.729Z",
  "pages": {
-  "https://www.magicplanetmena.com/regions": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/regions",
-   "title": "Magic Planet UAE - Games, Indoor Rides, Attractions",
-   "description": "Enjoy a day out with family or friends at Magic Planet. Explore our games, indoor rides, attractions and more! Find out more online.",
-   "prices": {},
-   "offers": {},
-   "headings": []
-  },
-  "https://www.magicplanetmena.com": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com",
-   "title": "Magic Planet UAE - Games, Indoor Rides, Attractions",
-   "description": "Enjoy a day out with family or friends at Magic Planet. Explore our games, indoor rides, attractions and more! Find out more online.",
-   "prices": {},
-   "offers": {},
-   "headings": []
+  "https://www.magicplanetmena.com/": {
+   "ok": false,
+   "url": "https://www.magicplanetmena.com/",
+   "status": 403,
+   "error": "blocked"
   }
  },
  "social": {},
  "allPaths": [],
+ "owner": "",
+ "home": "https://www.magicplanetmena.com/",
  "images": [],
  "ogImage": "",
  "logo": "",
  "icon": "",
- "home": "https://www.magicplanetmena.com/regions"
+ "sitemap": null,
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "headings": []
+ }
 }
