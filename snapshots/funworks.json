@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T15:31:28.729Z",
+ "checkedAt": "2026-12-08T05:06:11.148Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -84,9 +84,9 @@
     "Redemption & Novelty games",
     "Video Games",
     "Air Park",
-    "Kiddie Rides",
     "Play Area",
     "Big Rides",
+    "Kiddie Rides",
     "Balls & Walls",
     "Explore",
     "Play",
@@ -145,7 +145,7 @@
     "see available stores": {
      "label": "See Available Stores",
      "prices": [
-      99
+      149
      ]
     }
    },
@@ -155,15 +155,15 @@
    "headings": [
     "Celebrate birthday Party with us",
     "Our Birthday Packages",
-    "Air Park - Fun Party Package",
-    "AED 99",
     "Air Park - Wow Party Package",
     "AED 149",
-    "Air Park - Epic Party Package",
-    "AED 199",
     "Fun Party Package",
-    "Wow Party Package",
+    "AED 99",
     "Epic Party Package",
+    "AED 199",
+    "Wow Party Package",
+    "Air Park - Fun Party Package",
+    "Air Park - Epic Party Package",
     "Explore",
     "Play",
     "Help",
@@ -203,22 +203,6 @@
     "Follow us"
    ]
   },
-  "https://funworks.ae/en-ae/attractions/kiddie-rides": {
-   "ok": true,
-   "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
-   "title": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Kiddie Rides",
-    "Explore",
-    "Play",
-    "Help",
-    "Country",
-    "Follow us"
-   ]
-  },
   "https://funworks.ae/en-ae/attractions/play-area": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/play-area",
@@ -241,6 +225,22 @@
    "offers": {},
    "headings": [
     "Big Rides",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/attractions/kiddie-rides": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
+   "title": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Kiddie Rides",
     "Explore",
     "Play",
     "Help",

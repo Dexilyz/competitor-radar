@@ -1,5 +1,82 @@
 [
  {
+  "id": "fad2f6576a9e",
+  "ts": "2026-12-08T05:06:11.148Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Fun City put up a new banner: Video Games",
+   "ru": "Fun City повесил новый баннер: Video Games"
+  },
+  "url": "https://funcityarabia.com/en-ae",
+  "key": "imghttps://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
+  "image": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg"
+ },
+ {
+  "id": "2bd0f636a0b5",
+  "ts": "2026-12-08T05:06:11.148Z",
+  "competitor": "funworks",
+  "name": "Fun Works",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Fun Works raised ticket prices: See Available Stores AED 99 → 149",
+   "ru": "Fun Works поднял цены на билеты: See Available Stores 99 → 149 AED"
+  },
+  "url": "https://funworks.ae/en-ae/birthdays",
+  "key": "https://funworks.ae/en-ae/birthdays[{\"label\":\"See Available Stores\",\"from\":99,\"to\":149}]",
+  "changes": [
+   {
+    "label": "See Available Stores",
+    "from": 99,
+    "to": 149
+   }
+  ],
+  "where": "/en-ae/birthdays"
+ },
+ {
+  "id": "4109516d888f",
+  "ts": "2026-12-08T05:06:11.148Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on The Hood's site: your pregnancy journey what to expect and how to prepare",
+   "ru": "На сайте The Hood 1 нов. страниц: your pregnancy journey what to expect and how to prepare"
+  },
+  "url": "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare/",
+  "key": "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare/",
+  "pages": [
+   "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare/"
+  ]
+ },
+ {
+  "id": "83dec8b8f598",
+  "ts": "2026-12-08T05:06:11.148Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "The Hood edited 3 pages: events, babys first foods getting started with solids 🥑, every sunday of the month emergency paediatric first aid home safety tips",
+   "ru": "The Hood обновил 3 стр.: events, babys first foods getting started with solids 🥑, every sunday of the month emergency paediatric first aid home safety tips"
+  },
+  "url": "https://thehood.ae/events/",
+  "key": "https://thehood.ae/events/2026-12-07T06:54:57+00:00|https://thehood.ae/event/babys-first-foods-getting-started-with-solids-%f0%9f%a5%91/2026-12-07T04:43:58+00:00|https://thehood.ae/event/every-sunday-of-the-month-emergency-paediatric-first-aid-home-safety-tips/2026-12-07T06:02:36+00:00",
+  "pages": [
+   "https://thehood.ae/events/",
+   "https://thehood.ae/event/babys-first-foods-getting-started-with-solids-%f0%9f%a5%91/",
+   "https://thehood.ae/event/every-sunday-of-the-month-emergency-paediatric-first-aid-home-safety-tips/"
+  ]
+ },
+ {
   "id": "a7e1ff345730",
   "ts": "2026-12-07T15:31:28.729Z",
   "competitor": "adventurehq",
@@ -4091,6 +4168,23 @@
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXJTQzNLZ19XUlI2WDZ1NUY3WW9TdzV5am9MckRVZkludWhIdFZ3SU9jSll3V3pNSUpBa2tjZEVYSC1sLUtfSS1WejR3MGJWOC1Bb09ralpIMWZ2cjF4eTFkR29kMEdMd2FSbmtGMTNleHBtTEowYkNBY3R3N1BJT2dndl9uU05GZXRZZGVkdFg2Zw?oc=5",
   "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXJTQzNLZ19XUlI2WDZ1NUY3WW9TdzV5am9MckRVZkludWhIdFZ3SU9jSll3V3pNSUpBa2tjZEVYSC1sLUtfSS1WejR3MGJWOC1Bb09ralpIMWZ2cjF4eTFkR29kMEdMd2FSbmtGMTNleHBtTEowYkNBY3R3N1BJT2dndl9uU05GZXRZZGVkdFg2Zw?oc=5",
   "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "fe8aefd775e9",
+  "ts": "2026-09-17T07:00:00.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "KidZania India Brings Back Open House for Adults At Delhi NCR - EventFAQs",
+   "ru": "KidZania India Brings Back Open House for Adults At Delhi NCR - EventFAQs"
+  },
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdF96b2RJYzNrRmNlRXB0YnJucElzMUEtMThBT01mSlhrbFVhcVJReS1QZXQ3ejBDSFpra1o1eF9YdWI1eEMxNHF3R0RqdXlEbFNzWlVVWTVDRkt6NS1sbVBxaEw1VlNDcUx4cXgyZ2tVZnNIdkRPa1BaQ1dCSXFUd2xMamIwQzFObnNEUFFRdi0yWXFJVnVwdmY2T2lYWGM?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdF96b2RJYzNrRmNlRXB0YnJucElzMUEtMThBT01mSlhrbFVhcVJReS1QZXQ3ejBDSFpra1o1eF9YdWI1eEMxNHF3R0RqdXlEbFNzWlVVWTVDRkt6NS1sbVBxaEw1VlNDcUx4cXgyZ2tVZnNIdkRPa1BaQ1dCSXFUd2xMamIwQzFObnNEUFFRdi0yWXFJVnVwdmY2T2lYWGM?oc=5",
+  "source": "EventFAQs",
   "lang": "en"
  },
  {
