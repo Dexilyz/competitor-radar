@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T05:06:11.148Z",
+ "checkedAt": "2026-12-08T16:48:35.625Z",
  "pages": {
   "https://www.abracadabra.ae/": {
    "ok": true,
@@ -49,7 +49,7 @@
     "2HR PASS AED 199",
     "ALL-DAY PASS AED 249",
     "ALL-INCLUSIVE PASS AED 349",
-    "BOOK NOW"
+    "OUR REGULAR SESSION TICKETS"
    ]
   },
   "https://www.abracadabra.ae/party": {
@@ -127,11 +127,31 @@
      "prices": [
       129
      ]
+    },
+    "addons are not included": {
+     "label": "Add-ons are not included",
+     "prices": [
+      3.18
+     ]
+    },
+    "10 discount creative zone portal party package abracadabra camp abra bites": {
+     "label": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+     "prices": [
+      3.49
+     ]
+    },
+    "20 discount creative zone portal party package abracadabra camp abra bites": {
+     "label": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+     "prices": [
+      5.49
+     ]
     }
    },
    "offers": {
     "winter unlimited": "Winter Unlimited",
-    "unlimited play for the day": "Unlimited play for the day"
+    "unlimited play for the day": "Unlimited play for the day",
+    "10 discount creative zone portal party package abracadabra camp abra bites": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+    "20 discount creative zone portal party package abracadabra camp abra bites": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
    },
    "headings": [
     "Winter of Wonder",
@@ -152,27 +172,31 @@
     "19-24 December 2026",
     "2-6 December 2026",
     "14-31 December 2026",
-    "Book Now",
     "All-Inclusive Pass",
     "Play, create, explore and enjoy it all العب ابتكر استكشف استمتع",
     "Above 100cm: AED 349",
     "Below 100cm: AED 299",
-    "Inclusions: Free socks 2x Portal access 2x activity in creative zone",
+    "Inclusions: Free socks 2x Portal access 2x activity in creative zone 2 adults free",
     "All-Day Pass",
     "Because the fun shouldn't have a timer لان المتعة لا يجب ان تكون محدودة بوقت",
     "Above 100cm: AED 249",
     "Below 100cm: AED 199",
-    "Inclusions: Free socks 1x Portal access",
+    "Inclusions: Free socks 1x Portal access 2 adults free",
     "2 Hours Soft Play",
     "Perfect for a quick dose of adventure and play مثالية لقضاء وقت ممتع مليء بالمغامرة واللعب",
     "Above 100cm: AED 199",
     "Below 100cm: AED 159",
     "Toddlers: AED 129",
-    "Inclusions: Free socks",
+    "Inclusions: Free socks 2 adults free",
     "OUR REGULAR SESSION TICKETS",
-    "MVP 10",
+    "MVP 20",
     "Minimum of 2 hours play session per person",
-    "multi visit pass",
+    "MVP 15",
+    "MVP 10",
+    "Abra's Magic Pass",
+    "AED 3,499",
+    "Dabra's Magic Pass",
+    "AED 5,499",
     "Location",
     "Find Our Playground",
     "FAQ",
@@ -209,6 +233,11 @@
    "src": "https://static.wixstatic.com/media/1669b2_36711e14841c4a33978d84151fa62f3b~mv2.avif/v1/fill/w_518,h_345,fp_0.38_0.35,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/rainbow%20net%20with%20kids.avif",
    "alt": "rainbow net with kids.avif",
    "w": 518
+  },
+  {
+   "src": "https://static.wixstatic.com/media/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png/v1/fill/w_1112,h_692,al_c,q_90,enc_avif,quality_auto/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png",
+   "alt": "Scherm­afbeelding 2026-06-29 om 21.39.46.png",
+   "w": 1112
   }
  ],
  "ogImage": "https://static.wixstatic.com/media/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg",
@@ -218,25 +247,25 @@
   "https://www.abracadabra.ae/post/why-play-based-learning-works": "2025-04-17",
   "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day": "2025-04-17",
   "https://www.abracadabra.ae/post/support-child-development": "2025-04-17",
-  "https://www.abracadabra.ae/blog": "2026-11-29",
-  "https://www.abracadabra.ae/blog/categories/development": "2026-05-14",
-  "https://www.abracadabra.ae/blog/categories/daycare": "2026-05-14",
-  "https://www.abracadabra.ae/blog/categories/parent-guide": "2026-05-14",
+  "https://www.abracadabra.ae/blog": "2026-12-08",
+  "https://www.abracadabra.ae/blog/categories/development": "2026-12-05",
+  "https://www.abracadabra.ae/blog/categories/daycare": "2026-12-05",
+  "https://www.abracadabra.ae/blog/categories/parent-guide": "2026-12-05",
   "https://www.abracadabra.ae/menu?menu=dinner-menu": "2026-05-26",
   "https://www.abracadabra.ae/pricing-plans/list": "2026-06-02",
-  "https://www.abracadabra.ae/tickets": "2026-11-29",
-  "https://www.abracadabra.ae/terms-and-policies": "2026-11-29",
-  "https://www.abracadabra.ae/abra-bites": "2026-11-29",
-  "https://www.abracadabra.ae/menu-1": "2026-11-29",
-  "https://www.abracadabra.ae/abra-and-dabra": "2026-11-29",
-  "https://www.abracadabra.ae/immerse": "2026-11-29",
-  "https://www.abracadabra.ae/create": "2026-11-29",
-  "https://www.abracadabra.ae/menu": "2026-11-29",
-  "https://www.abracadabra.ae/play": "2026-11-29",
-  "https://www.abracadabra.ae/party": "2026-11-29",
-  "https://www.abracadabra.ae/faq": "2026-11-29",
-  "https://www.abracadabra.ae/online-ordering": "2026-11-29",
-  "https://www.abracadabra.ae": "2026-11-29"
+  "https://www.abracadabra.ae/menu-1": "2026-12-08",
+  "https://www.abracadabra.ae/play": "2026-12-08",
+  "https://www.abracadabra.ae/online-ordering": "2026-12-08",
+  "https://www.abracadabra.ae/immerse": "2026-12-08",
+  "https://www.abracadabra.ae/party": "2026-12-08",
+  "https://www.abracadabra.ae": "2026-12-08",
+  "https://www.abracadabra.ae/menu": "2026-12-08",
+  "https://www.abracadabra.ae/terms-and-policies": "2026-12-08",
+  "https://www.abracadabra.ae/tickets": "2026-12-08",
+  "https://www.abracadabra.ae/abra-bites": "2026-12-08",
+  "https://www.abracadabra.ae/create": "2026-12-08",
+  "https://www.abracadabra.ae/abra-and-dabra": "2026-12-08",
+  "https://www.abracadabra.ae/faq": "2026-12-08"
  },
  "seen": {
   "prices": [
@@ -252,13 +281,18 @@
    "below 100cm  above 100cm",
    "above 100cm",
    "below 100cm",
-   "toddlers"
+   "toddlers",
+   "addons are not included",
+   "10 discount creative zone portal party package abracadabra camp abra bites",
+   "20 discount creative zone portal party package abracadabra camp abra bites"
   ],
   "offers": [
    "unlimited indoor soft play access",
    "unlimited free play",
    "winter unlimited",
-   "unlimited play for the day"
+   "unlimited play for the day",
+   "10 discount creative zone portal party package abracadabra camp abra bites",
+   "20 discount creative zone portal party package abracadabra camp abra bites"
   ],
   "headings": [
    "the magic is within you we built the world around it",
@@ -314,7 +348,16 @@
    "find our playground",
    "faq",
    "frequently asked questions",
-   "explore abracadabra"
+   "explore abracadabra",
+   "inclusions free socks 2x portal access 2x activity in creative zone 2 adults free",
+   "inclusions free socks 1x portal access 2 adults free",
+   "inclusions free socks 2 adults free",
+   "mvp 20",
+   "mvp 15",
+   "abras magic pass",
+   "aed 3499",
+   "dabras magic pass",
+   "aed 5499"
   ]
  }
 }

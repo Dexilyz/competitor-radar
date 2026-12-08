@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T05:06:11.148Z",
+ "checkedAt": "2026-12-08T16:48:35.625Z",
  "pages": {
   "https://thehood.ae/": {
    "ok": true,
@@ -158,6 +158,7 @@
    "offers": {},
    "headings": [
     "BLOG",
+    "Potty Training Tips Dubai: A Parent’s Guide",
     "Pop-Up Space in Dubai: A Guide for Small Brands",
     "Christmas Party Venue in Dubai: A Family Guide",
     "Year-End Office Party Venue in Dubai: A Small Team Guide (Up to 50 Guests)",
@@ -165,8 +166,7 @@
     "Winter Camp in Dubai 2026: A Parent’s Guide to the December School Break",
     "Private Gathering Spaces in Dubai for Groups Under 20",
     "Pregnancy Yoga in Dubai: Benefits, Safe Poses and Where to Find Classes",
-    "Postnatal Support in Dubai: What Help Is Available for New Moms",
-    "How to Choose a Family-Friendly Event Venue in Dubai for Parents and Children"
+    "Postnatal Support in Dubai: What Help Is Available for New Moms"
    ]
   },
   "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare": {
@@ -423,7 +423,7 @@
   "https://thehood.ae/mamahood-app/": "2024-10-24T10:10:06+00:00",
   "https://thehood.ae/events-management/": "2025-02-07T05:06:21+00:00",
   "https://thehood.ae/contact-us/": "2025-03-06T07:11:10+00:00",
-  "https://thehood.ae/events/": "2026-12-07T06:54:57+00:00",
+  "https://thehood.ae/events/": "2026-12-08T12:59:41+00:00",
   "https://thehood.ae/event-space/": "2026-05-12T04:47:13+00:00",
   "https://thehood.ae/play-area/": "2026-10-09T06:12:31+00:00",
   "https://thehood.ae/event/mommy-time-workshop-with-mirna/": "2024-10-25T08:29:15+00:00",
@@ -630,7 +630,6 @@
   "https://thehood.ae/event/bump-to-baby-your-pregnancy-journey-and-your-babys-first-six-weeks/": "2026-10-28T11:56:00+00:00",
   "https://thehood.ae/event/little-hands-studio-sensory-play-term-play-explore-grow/": "2026-11-03T06:53:36+00:00",
   "https://thehood.ae/event/zumbini-with-sam-november-music-movement-sessions-for-little-ones-%f0%9f%8e%b6/": "2026-11-03T07:56:47+00:00",
-  "https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8/": "2026-11-09T04:11:17+00:00",
   "https://thehood.ae/event/winter-woodland-play-afternoon-with-evergreen-early-learning-centre-%f0%9f%8c%b2%e2%9d%84%ef%b8%8f/": "2026-11-10T05:10:04+00:00",
   "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf/": "2026-11-17T06:52:02+00:00",
   "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2/": "2026-11-17T06:53:43+00:00",
@@ -645,7 +644,8 @@
   "https://thehood.ae/event/newborn-care-from-day-one-%f0%9f%91%b6/": "2026-12-01T06:58:56+00:00",
   "https://thehood.ae/event/babys-first-foods-getting-started-with-solids-%f0%9f%a5%91/": "2026-12-07T04:43:58+00:00",
   "https://thehood.ae/event/every-sunday-of-the-month-emergency-paediatric-first-aid-home-safety-tips/": "2026-12-07T06:02:36+00:00",
-  "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare/": "2026-12-07T06:54:57+00:00"
+  "https://thehood.ae/event/your-pregnancy-journey-what-to-expect-and-how-to-prepare/": "2026-12-07T06:54:57+00:00",
+  "https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8/": "2026-12-08T12:59:41+00:00"
  },
  "seen": {
   "prices": [
@@ -750,7 +750,8 @@
    "venue",
    "newborn care and beyond understanding nurturing and breastfeeding your baby",
    "mamahood  medcare topic to be confirmed",
-   "your pregnancy journey what to expect and how to prepare"
+   "your pregnancy journey what to expect and how to prepare",
+   "potty training tips dubai a parents guide"
   ]
  }
 }

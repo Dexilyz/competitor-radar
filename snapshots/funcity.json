@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T05:06:11.148Z",
+ "checkedAt": "2026-12-08T16:48:35.625Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -52,9 +52,57 @@
    "url": "https://funcityarabia.com/en-ae/packages",
    "title": "Kids Play Packages & Deals in UAE | Fun City",
    "description": "Explore kids' play packages and exclusive deals at Fun City UAE. Enjoy play credits, Funday Tuesday offers and Playzone fun. Shop online and save!",
-   "prices": {},
+   "prices": {
+    "fun made easy 12 plays at ": {
+     "label": "Fun made easy: 12 plays at .",
+     "prices": [
+      120
+     ]
+    },
+    "level up the fun 19 plays for just ": {
+     "label": "Level up the fun: 19 plays for just .",
+     "prices": [
+      163
+     ]
+    },
+    "more joy in every tap 26 plays for ": {
+     "label": "More joy in every tap: 26 plays for .",
+     "prices": [
+      204
+     ]
+    },
+    "ultimate fun boost 40 plays for": {
+     "label": "Ultimate fun boost: 40 plays for",
+     "prices": [
+      288
+     ]
+    },
+    "will be charged for replacement of lost or damaged card": {
+     "label": "will be charged for replacement of lost or damaged card.",
+     "prices": [
+      5
+     ]
+    }
+   },
    "offers": {},
    "headings": [
+    "Your Shopping Cart",
+    "Exclusive Online Packages For You",
+    "Play Packages",
+    "12 Plays",
+    "120.00",
+    "Winter Special!",
+    "163.00",
+    "204.00",
+    "288.00",
+    "Funday Tuesday Packages",
+    "AED 120 + 30",
+    "AED 300 + 150",
+    "300.00",
+    "AED 175 + 75",
+    "175.00",
+    "Playzone",
+    "Play Membership - Renewal",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -412,7 +460,26 @@
  "logo": "https://funcityarabia.com/images/fc-logo.svg",
  "icon": "https://funcityarabia.com/apple-touch-icon.png",
  "sitemap": {
-  "https://funcityarabia.com/": "2026-12-01T13:40:58.997Z"
+  "https://funcityarabia.com/en-ae": "",
+  "https://funcityarabia.com/en-ae/packages": "",
+  "https://funcityarabia.com/en-ae/attractions": "",
+  "https://funcityarabia.com/en-ae/birthdays": "",
+  "https://funcityarabia.com/en-ae/promotions": "",
+  "https://funcityarabia.com/en-ae/storelocator": "",
+  "https://funcityarabia.com/en-ae/attractions/play-area": "",
+  "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty": "",
+  "https://funcityarabia.com/en-ae/attractions/balls-and-walls": "",
+  "https://funcityarabia.com/en-ae/attractions/big-rides": "",
+  "https://funcityarabia.com/en-ae/attractions/kiddie-rides": "",
+  "https://funcityarabia.com/en-ae/attractions/video-games": "",
+  "https://funcityarabia.com/en-ae/promotions/funday-tuesday": "",
+  "https://funcityarabia.com/en-ae/promotions/play-membership": "",
+  "https://funcityarabia.com/en-ae/blogs/whats-new": "",
+  "https://funcityarabia.com/en-ae/about": "",
+  "https://funcityarabia.com/en-ae/contact": "",
+  "https://funcityarabia.com/en-ae/page/mombassador": "",
+  "https://funcityarabia.com/en-ae/page/share-a-toy": "",
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy": ""
  },
  "seen": {
   "prices": [

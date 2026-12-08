@@ -1,5 +1,278 @@
 [
  {
+  "id": "9f72634bf6d0",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "site_pages",
+  "importance": 70,
+  "title": {
+   "en": "20 new pages on Fun City's site: en ae, packages, attractions, birthdays, promotions, storelocator",
+   "ru": "На сайте Fun City 20 нов. страниц: en ae, packages, attractions, birthdays, promotions, storelocator"
+  },
+  "url": "https://funcityarabia.com/en-ae",
+  "key": "https://funcityarabia.com/en-ae|https://funcityarabia.com/en-ae/packages|https://funcityarabia.com/en-ae/attractions|https://funcityarabia.com/en-ae/birthdays|https://funcityarabia.com/en-ae/promotions|https://funcityarabia.com/en-ae/storelocator",
+  "pages": [
+   "https://funcityarabia.com/en-ae",
+   "https://funcityarabia.com/en-ae/packages",
+   "https://funcityarabia.com/en-ae/attractions",
+   "https://funcityarabia.com/en-ae/birthdays",
+   "https://funcityarabia.com/en-ae/promotions",
+   "https://funcityarabia.com/en-ae/storelocator",
+   "https://funcityarabia.com/en-ae/attractions/play-area",
+   "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
+   "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
+   "https://funcityarabia.com/en-ae/attractions/big-rides",
+   "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
+   "https://funcityarabia.com/en-ae/attractions/video-games"
+  ]
+ },
+ {
+  "id": "42afffff6581",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Gogo Village put up a new banner: Cafe",
+   "ru": "Gogo Village повесил новый баннер: Cafe"
+  },
+  "url": "https://gogovillage.ae/",
+  "key": "imghttps://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg,https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg,https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
+  "image": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg"
+ },
+ {
+  "id": "cf51ed71d216",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: Save the dates: December at Kids Zone 🎄\n\nOur Christmas Party with Santa on Saturday 19 December (4 t",
+   "ru": "Kids Zone повесил новый баннер: Save the dates: December at Kids Zone 🎄\n\nOur Christmas Party with Santa on Saturday 19 December (4 t"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/950731621_18657609085060780_289645125524269871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nuWtgYMb0ZEQ7kNvwFtrzqV&_nc_oc=AdrhIzvNlihXGA0l17NMou9dy_EIPcUhoiExT9qKh3_Y79gL7Y_yAPEZhe4aPdOSGHA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jmwa6J71LGFzRsmfjNKzTg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUUZOoS2M2zWuwIPQNcnM-JfMDuY5LKH3gPgMJn6dJZxA&oe=6B1DF36C",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/950731621_18657609085060780_289645125524269871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nuWtgYMb0ZEQ7kNvwFtrzqV&_nc_oc=AdrhIzvNlihXGA0l17NMou9dy_EIPcUhoiExT9qKh3_Y79gL7Y_yAPEZhe4aPdOSGHA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jmwa6J71LGFzRsmfjNKzTg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUUZOoS2M2zWuwIPQNcnM-JfMDuY5LKH3gPgMJn6dJZxA&oe=6B1DF36C"
+ },
+ {
+  "id": "cdf8cb7ed92e",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "The Hood edited 2 pages: events, art workshop drawing creative expression 🎨",
+   "ru": "The Hood обновил 2 стр.: events, art workshop drawing creative expression 🎨"
+  },
+  "url": "https://thehood.ae/events/",
+  "key": "https://thehood.ae/events/2026-12-08T12:59:41+00:00|https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8/2026-12-08T12:59:41+00:00",
+  "pages": [
+   "https://thehood.ae/events/",
+   "https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8/"
+  ]
+ },
+ {
+  "id": "c8f99c7d5186",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "The Hood added on The Hood Blog: Potty Training Tips Dubai: A Parent’s Guide",
+   "ru": "The Hood добавил на «The Hood Blog»: Potty Training Tips Dubai: A Parent’s Guide"
+  },
+  "url": "https://thehood.ae/blog",
+  "key": "https://thehood.ae/blogPotty Training Tips Dubai: A Parent’s Guide",
+  "items": [
+   "Potty Training Tips Dubai: A Parent’s Guide"
+  ]
+ },
+ {
+  "id": "2a33098f068e",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Abracadabra edited 6 pages: blog, development, daycare, parent guide, party, tickets",
+   "ru": "Abracadabra обновил 6 стр.: blog, development, daycare, parent guide, party, tickets"
+  },
+  "url": "https://www.abracadabra.ae/blog",
+  "key": "https://www.abracadabra.ae/blog2026-12-08|https://www.abracadabra.ae/blog/categories/development2026-12-05|https://www.abracadabra.ae/blog/categories/daycare2026-12-05|https://www.abracadabra.ae/blog/categories/parent-guide2026-12-05|https://www.abracadabra.ae/party2026-12-08|https://www.abracadabra.ae/tickets2026-12-08",
+  "pages": [
+   "https://www.abracadabra.ae/blog",
+   "https://www.abracadabra.ae/blog/categories/development",
+   "https://www.abracadabra.ae/blog/categories/daycare",
+   "https://www.abracadabra.ae/blog/categories/parent-guide",
+   "https://www.abracadabra.ae/party",
+   "https://www.abracadabra.ae/tickets"
+  ]
+ },
+ {
+  "id": "bf599492faf2",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Abracadabra listed a new price: Add-ons are not included AED 3.18 (+2 more)",
+   "ru": "Abracadabra: новая цена — Add-ons are not included 3.18 AED (ещё 2)"
+  },
+  "url": "https://www.abracadabra.ae/tickets",
+  "key": "https://www.abracadabra.ae/ticketsaddons are not included,10 discount creative zone portal party package abracadabra camp abra bites,20 discount creative zone portal party package abracadabra camp abra bites",
+  "items": [
+   {
+    "label": "Add-ons are not included",
+    "prices": [
+     3.18
+    ]
+   },
+   {
+    "label": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+    "prices": [
+     3.49
+    ]
+   },
+   {
+    "label": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+    "prices": [
+     5.49
+    ]
+   }
+  ],
+  "where": "Abracadabra"
+ },
+ {
+  "id": "4207e79ca780",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "promo",
+  "importance": 75,
+  "title": {
+   "en": "Abracadabra started a promotion: 10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+   "ru": "Abracadabra запустил акцию: 10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
+  },
+  "url": "https://www.abracadabra.ae/tickets",
+  "key": "https://www.abracadabra.ae/ticketspromo10 discount creative zone portal party package abracadabra camp abra bites,20 discount creative zone portal party package abracadabra camp abra bites",
+  "items": [
+   "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+   "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
+  ],
+  "where": "Abracadabra"
+ },
+ {
+  "id": "02ab9584e580",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Abracadabra added on Abracadabra: Inclusions: Free socks 2x Portal access 2x activity in creative zone 2 adults free, Inclusions: Free socks 1x Portal access 2 adults free, Inclusions: Free socks 2 adults free",
+   "ru": "Abracadabra добавил на «Abracadabra»: Inclusions: Free socks 2x Portal access 2x activity in creative zone 2 adults free, Inclusions: Free socks 1x Portal access 2 adults free, Inclusions: Free socks 2 adults free"
+  },
+  "url": "https://www.abracadabra.ae/tickets",
+  "key": "https://www.abracadabra.ae/ticketsInclusions: Free socks 2x Portal access 2x activity in creative zone 2 adults free,Inclusions: Free socks 1x Portal access 2 adults free,Inclusions: Free socks 2 adults free,MVP 20,MVP 15,Abra's Magic Pass,AED 3,499,Dabra's Magic Pass,AED 5,499",
+  "items": [
+   "Inclusions: Free socks 2x Portal access 2x activity in creative zone 2 adults free",
+   "Inclusions: Free socks 1x Portal access 2 adults free",
+   "Inclusions: Free socks 2 adults free",
+   "MVP 20",
+   "MVP 15",
+   "Abra's Magic Pass",
+   "AED 3,499",
+   "Dabra's Magic Pass",
+   "AED 5,499"
+  ]
+ },
+ {
+  "id": "344de76da1fb",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Abracadabra put up a new banner: Scherm­afbeelding 2026-06-29 om 21.39.46.png",
+   "ru": "Abracadabra повесил новый баннер: Scherm­afbeelding 2026-06-29 om 21.39.46.png"
+  },
+  "url": "https://www.abracadabra.ae/",
+  "key": "imghttps://static.wixstatic.com/media/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png/v1/fill/w_1112,h_692,al_c,q_90,enc_avif,quality_auto/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png",
+  "image": "https://static.wixstatic.com/media/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png/v1/fill/w_1112,h_692,al_c,q_90,enc_avif,quality_auto/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png"
+ },
+ {
+  "id": "6dc8ba3eeed6",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Pop In and Play's site: indoor play area abu dhabi",
+   "ru": "На сайте Pop In and Play 1 нов. страниц: indoor play area abu dhabi"
+  },
+  "url": "https://popinandplay.com/indoor-play-area-abu-dhabi/",
+  "key": "https://popinandplay.com/indoor-play-area-abu-dhabi/",
+  "pages": [
+   "https://popinandplay.com/indoor-play-area-abu-dhabi/"
+  ]
+ },
+ {
+  "id": "d76d7c246be8",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Pop In and Play edited 1 page: news pop in play",
+   "ru": "Pop In and Play обновил 1 стр.: news pop in play"
+  },
+  "url": "https://popinandplay.com/news-pop-in-play/",
+  "key": "https://popinandplay.com/news-pop-in-play/2026-12-08T15:09:13+00:00",
+  "pages": [
+   "https://popinandplay.com/news-pop-in-play/"
+  ]
+ },
+ {
+  "id": "578b095a03a2",
+  "ts": "2026-12-08T16:48:35.625Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Pop In and Play added on Pop In & Play: Indoor Play Area Abu Dhabi: What Parents Should Look for Before Choosing a Play Centre",
+   "ru": "Pop In and Play добавил на «Pop In & Play»: Indoor Play Area Abu Dhabi: What Parents Should Look for Before Choosing a Play Centre"
+  },
+  "url": "https://popinandplay.com/news-pop-in-play",
+  "key": "https://popinandplay.com/news-pop-in-playIndoor Play Area Abu Dhabi: What Parents Should Look for Before Choosing a Play Centre",
+  "items": [
+   "Indoor Play Area Abu Dhabi: What Parents Should Look for Before Choosing a Play Centre"
+  ]
+ },
+ {
   "id": "fad2f6576a9e",
   "ts": "2026-12-08T05:06:11.148Z",
   "competitor": "funcity",
@@ -299,6 +572,23 @@
   "pages": [
    "https://www.blackbunny.ae/sitemap.html"
   ]
+ },
+ {
+  "id": "e03f2ce2fa88",
+  "ts": "2026-12-06T20:26:50.000Z",
+  "competitor": "kidzania",
+  "name": "KidZania",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Investing in Future Minds: Cleopatra Group Brings Next-Gen \"KidZania 5.0\" to Grand West Mall in Sheikh Zayed - Sada Elbalad English",
+   "ru": "Investing in Future Minds: Cleopatra Group Brings Next-Gen \"KidZania 5.0\" to Grand West Mall in Sheikh Zayed - Sada Elbalad English"
+  },
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzZaZ2hQZl9DR0ljY3hwYWpZQ3dQWUlETnJFalN6VHM5NkJhNVY1S0lrX3QxdVpwN2RpdUlRc3l5TmlJU09wOXk0Z3ZyOVVMbU53bTNBNkVDOGpURzh3alg1TmUwUVVDTmJIeG5YREZkRllEN1ViV1hnNDlmRWxiZkZmOWtmWmNRdzA3dExWYzBjVVNkZlV0Tkh2b0pzNEdSUVBqSlhpNE5jTHoxaG0wOUlnYjhSZEdNaWdNM0tn?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzZaZ2hQZl9DR0ljY3hwYWpZQ3dQWUlETnJFalN6VHM5NkJhNVY1S0lrX3QxdVpwN2RpdUlRc3l5TmlJU09wOXk0Z3ZyOVVMbU53bTNBNkVDOGpURzh3alg1TmUwUVVDTmJIeG5YREZkRllEN1ViV1hnNDlmRWxiZkZmOWtmWmNRdzA3dExWYzBjVVNkZlV0Tkh2b0pzNEdSUVBqSlhpNE5jTHoxaG0wOUlnYjhSZEdNaWdNM0tn?oc=5",
+  "source": "Sada Elbalad English",
+  "lang": "en"
  },
  {
   "id": "a335339b923a",
@@ -4239,6 +4529,23 @@
   "lang": "en"
  },
  {
+  "id": "c8ddf7d3af3a",
+  "ts": "2026-08-12T07:00:00.000Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Abracadabra! Dinner is served at The Magic Table, Dubai - AV Magazine",
+   "ru": "Abracadabra! Dinner is served at The Magic Table, Dubai - AV Magazine"
+  },
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVk2bExDaWJZNi1mVE9rS083MjBOYnlPSmJWTzBxeGtQc0E0SVd4cnp3ajdoLW4zbzhpZUxtMG9HSzFYZDVTbktKYVRDTUVKWUYweXRGQkllMmVNMXhWaG1NUkl6YUFlMlFVYW9JUTJKVUlHRGdPX1lfZlNDdWhSQldERW1oX3BzRXFURkJzSkdWMDExNU1zaHZmV3Nid2tySHA5TU5sVQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVk2bExDaWJZNi1mVE9rS083MjBOYnlPSmJWTzBxeGtQc0E0SVd4cnp3ajdoLW4zbzhpZUxtMG9HSzFYZDVTbktKYVRDTUVKWUYweXRGQkllMmVNMXhWaG1NUkl6YUFlMlFVYW9JUTJKVUlHRGdPX1lfZlNDdWhSQldERW1oX3BzRXFURkJzSkdWMDExNU1zaHZmV3Nid2tySHA5TU5sVQ?oc=5",
+  "source": "AV Magazine",
+  "lang": "en"
+ },
+ {
   "id": "fdf8b0f9691c",
   "ts": "2026-07-30T07:00:00.000Z",
   "competitor": "snowad",
@@ -4253,6 +4560,23 @@
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVRZVEpOMmQyY1BGSkgzem9yVHY4b2U2Rk51eDl2V0JnRGdJV3ZhSmJMSmg0d1U5VE94Rko4ZTFYX2tQTmhlaXRDYjd3UjJ6OVppVUhlNEtHTFpuZ0l6VEpXeGZLZVI5R2tCbHgtMkR5bGtIbEJqbEt0bTd3SXdiSEVndmVoY3ZyelktNTNDTXQteS0xNmdUc3RIejg?oc=5",
   "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVRZVEpOMmQyY1BGSkgzem9yVHY4b2U2Rk51eDl2V0JnRGdJV3ZhSmJMSmg0d1U5VE94Rko4ZTFYX2tQTmhlaXRDYjd3UjJ6OVppVUhlNEtHTFpuZ0l6VEpXeGZLZVI5R2tCbHgtMkR5bGtIbEJqbEt0bTd3SXdiSEVndmVoY3ZyelktNTNDTXQteS0xNmdUc3RIejg?oc=5",
   "source": "Time Out Abu Dhabi",
+  "lang": "en"
+ },
+ {
+  "id": "e3d39fd6bdf8",
+  "ts": "2026-07-29T07:00:00.000Z",
+  "competitor": "theblast",
+  "name": "The Blast",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "After the quake came the blast: Inside Japan's shopping mall disaster - Gulf Daily News (Bahrain)",
+   "ru": "After the quake came the blast: Inside Japan's shopping mall disaster - Gulf Daily News (Bahrain)"
+  },
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVNBT0R3NkNRS1phYVlnUWkwakYyeUxnSlhiMzN0S0s5dndZYm1tTVRHMWlYMVdMTDRYZ3MtakxKb3M4WXRZOFA1Wm9NT3Zzb20telotNk5rNlRLQTczOXNQVDFPdDNjTEVPOTBuWU8wVkhxNm4yWTVsaEJpeV8xaVlSMXVidjNSU3JvRnBqNHBjQ2lYZkRnZVlQUW5adGVfZUw2MkJBRWNLeXJ0MWc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVNBT0R3NkNRS1phYVlnUWkwakYyeUxnSlhiMzN0S0s5dndZYm1tTVRHMWlYMVdMTDRYZ3MtakxKb3M4WXRZOFA1Wm9NT3Zzb20telotNk5rNlRLQTczOXNQVDFPdDNjTEVPOTBuWU8wVkhxNm4yWTVsaEJpeV8xaVlSMXVidjNSU3JvRnBqNHBjQ2lYZkRnZVlQUW5adGVfZUw2MkJBRWNLeXJ0MWc?oc=5",
+  "source": "Gulf Daily News (Bahrain)",
   "lang": "en"
  },
  {
