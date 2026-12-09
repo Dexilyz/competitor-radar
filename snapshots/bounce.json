@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T16:48:35.625Z",
+ "checkedAt": "2026-12-09T02:42:05.900Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -24,12 +24,14 @@
     "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
    },
    "headings": [
-    "JUMP ON THESE OFFERS!",
+    "BOUNCE, THE OG TRAMPOLINE PARK",
+    "JUMPONTHESEOFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
     "BIG ENERGY... AND NON STOP MOVES!",
+    "EPIC PARTIES, FREESTYLE VIBES",
     "Jump In. Level Up. Repeat.",
     "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
     "HOLIDAY CAMP.... GOOD TIMES!",
@@ -108,6 +110,7 @@
    },
    "headings": [
     "OFFERS AND PRICING",
+    "JUMP ON THESE OFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
@@ -130,9 +133,8 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "PARTIES AND EVENTS WITH MORE VIBES",
-    "TEAM BUILDINGS THAT BRING IT",
-    "LADIES NIGHT VIBES",
+    "UNFORGETTABLE BIRTHDAY PARTIES",
+    "EPIC PARTIES MADE MINI",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
@@ -202,7 +204,6 @@
    "offers": {},
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
-    "14TH - 29TH NOVEMBER",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -210,8 +211,11 @@
     "ROBERT VILARASAU",
     "SANTIAGO FERRARI",
     "SAMUEL CASTRO ROA",
+    "WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
+    "TRAIN WITH LEGENDS",
+    "NEXT-LEVEL TRICKS",
+    "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
-    "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
    ]
@@ -229,6 +233,8 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
+    "LET'S MAKE IT HAPPEN!",
+    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -242,7 +248,6 @@
    "offers": {},
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
-    "TRICK NIGHT UNFILTERED",
     "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
@@ -256,34 +261,17 @@
    "url": "https://bounce.ae/programs-activities/holiday-camp",
    "title": "Holiday Camp in Dubai, Abu Dhabi & Sharjah | BOUNCE",
    "description": "School's out? BOUNCE holiday camp for every break. Summer, winter and mid-term. Active, social days for kids across Dubai, Abu Dhabi & Sharjah",
-   "prices": {
-    "half day full day": {
-     "label": "Half Day: Full Day:",
-     "prices": [
-      210,
-      300
-     ]
-    },
-    "half day full day ": {
-     "label": "Half Day: Full Day: .",
-     "prices": [
-      840,
-      1100
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
-    "HOLIDAY CAMPS IN DUBAI, ABU DHABI & SHARJAH",
-    "WINTER CAMP DATES",
-    "TIMINGS",
-    "PRICING",
     "THE BEST HOLIDAY CAMP IN THE UAE",
     "SUMMER CAMP",
+    "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
+    "WHY OUR CAMPS ARE LEGENDARY",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "EPIC CAMP HIGHLIGHTS",
+    "SCHOOL'S OUT. CAMP'S IN.",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -386,6 +374,11 @@
   {
    "src": "https://bounce.ae/wp-content/uploads/2025/07/NATIONAL-DAY_OFFER-PAGE_BANNER.jpg",
    "alt": "",
+   "w": 1000
+  },
+  {
+   "src": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_EID-HOLIDAY-SPECIAL.jpg",
+   "alt": "girl holding ICEE at bounce",
    "w": 1000
   },
   {

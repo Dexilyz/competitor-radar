@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T16:48:35.625Z",
+ "checkedAt": "2026-12-09T02:42:05.900Z",
  "pages": {
   "https://playactivate.com/": {
    "ok": true,
@@ -25,7 +25,11 @@
    "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
    "prices": {},
    "offers": {},
-   "headings": []
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to trust falls"
+   ]
   },
   "https://playactivate.com/birthday-parties": {
    "ok": true,
@@ -38,7 +42,7 @@
   }
  },
  "social": {
-  "youtube": "https://www.youtube.com/s/player/4478f82b/www-widgetapi.vflset/www-widgetapi.js",
+  "youtube": "https://www.youtube.com/s/player/65ba00d2/www-widgetapi.vflset/www-widgetapi.js",
   "instagram": "https://instagram.com/activategames",
   "tiktok": "https://tiktok.com/@activategames",
   "facebook": "https://facebook.com/activategames"

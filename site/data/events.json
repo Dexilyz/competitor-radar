@@ -1,5 +1,57 @@
 [
  {
+  "id": "120c0c5cbe46",
+  "ts": "2026-12-09T02:42:05.900Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Bounce put up a new banner: girl holding ICEE at bounce",
+   "ru": "Bounce повесил новый баннер: girl holding ICEE at bounce"
+  },
+  "url": "https://bounce.ae/",
+  "key": "imghttps://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_EID-HOLIDAY-SPECIAL.jpg",
+  "image": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_EID-HOLIDAY-SPECIAL.jpg"
+ },
+ {
+  "id": "70d71cd73171",
+  "ts": "2026-12-09T02:42:05.900Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on The Hood's site: potty training tips dubai",
+   "ru": "На сайте The Hood 1 нов. страниц: potty training tips dubai"
+  },
+  "url": "https://thehood.ae/blog/potty-training-tips-dubai/",
+  "key": "https://thehood.ae/blog/potty-training-tips-dubai/",
+  "pages": [
+   "https://thehood.ae/blog/potty-training-tips-dubai/"
+  ]
+ },
+ {
+  "id": "3f0bd64dbb43",
+  "ts": "2026-12-09T02:42:05.900Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "The Hood edited 1 page: blog",
+   "ru": "The Hood обновил 1 стр.: blog"
+  },
+  "url": "https://thehood.ae/blog/",
+  "key": "https://thehood.ae/blog/2026-12-08T11:30:11+00:00",
+  "pages": [
+   "https://thehood.ae/blog/"
+  ]
+ },
+ {
   "id": "9f72634bf6d0",
   "ts": "2026-12-08T16:48:35.625Z",
   "competitor": "funcity",
@@ -3761,6 +3813,23 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5fa0VyanM1SlFESm9hLVpLVlFJME02SU02S2V6azZNcF9SMEt5b1BkVDB6WXFmZGNSSWJrMnF0VEo3YnUtN1JOX2VvQWdVOHBtaWt4Y0p3czNWTkdyY1k3aGxiYXFaSUgxYTVQZGFwSEJFaEZCVUM3cXVtRXo5YUZodU5RYlZQVnZtazQzTmdyRUFqME9sN0hzOG1WYUNiaTN4R25FX0VPTG5VTWc?oc=5",
   "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5fa0VyanM1SlFESm9hLVpLVlFJME02SU02S2V6azZNcF9SMEt5b1BkVDB6WXFmZGNSSWJrMnF0VEo3YnUtN1JOX2VvQWdVOHBtaWt4Y0p3czNWTkdyY1k3aGxiYXFaSUgxYTVQZGFwSEJFaEZCVUM3cXVtRXo5YUZodU5RYlZQVnZtazQzTmdyRUFqME9sN0hzOG1WYUNiaTN4R25FX0VPTG5VTWc?oc=5",
   "source": "South Coast Register",
+  "lang": "en"
+ },
+ {
+  "id": "6fae21503462",
+  "ts": "2026-11-24T07:29:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Home Box debuts new retail concept and brand iIdentity at Ibn Battuta Mall - Zawya",
+   "ru": "Home Box debuts new retail concept and brand iIdentity at Ibn Battuta Mall - Zawya"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzRyVkcyaVZTUk5SY3c4d1l1c1RndVI1OGdTN0paTUJ3Nk9TeVZqMXBTRU5vcUdTd21JSWMwd29uYVBVNWhNM01Rd1B6SW5DXzFCNjk0TWNZbEs0WU94SWxzWDhzNzk5VFhtLW9ySVRTQ0hWR3V0LS1WLUxUY0tOTE5QS1pSVG44amZwaTFMMm1nTTliTGZianNjSXAtNXowWm9teW5ZeTRKSWc1eUFhUEZwWUVPYnF0OWhZMzNseG1JakFWN0xWM1ZWQm00TmIwWVE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzRyVkcyaVZTUk5SY3c4d1l1c1RndVI1OGdTN0paTUJ3Nk9TeVZqMXBTRU5vcUdTd21JSWMwd29uYVBVNWhNM01Rd1B6SW5DXzFCNjk0TWNZbEs0WU94SWxzWDhzNzk5VFhtLW9ySVRTQ0hWR3V0LS1WLUxUY0tOTE5QS1pSVG44amZwaTFMMm1nTTliTGZianNjSXAtNXowWm9teW5ZeTRKSWc1eUFhUEZwWUVPYnF0OWhZMzNseG1JakFWN0xWM1ZWQm00TmIwWVE?oc=5",
+  "source": "Zawya",
   "lang": "en"
  },
  {

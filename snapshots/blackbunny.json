@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-08T16:48:35.625Z",
+ "checkedAt": "2026-12-09T02:42:05.900Z",
  "pages": {
   "https://www.blackbunny.ae/": {
    "ok": true,
@@ -50,37 +50,28 @@
       189
      ]
     },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
     "pool table": {
      "label": "Pool Table",
      "prices": [
       49
      ]
     },
-    "soft play": {
-     "label": "Soft Play",
-     "prices": [
-      85,
-      160
-     ]
-    },
-    "recharge": {
-     "label": "Recharge",
-     "prices": [
-      275,
-      4.97
-     ]
-    },
-    "price range through 5": {
-     "label": "Price range: through 5",
-     "prices": [
-      275,
-      4.97
-     ]
-    },
     "bowling": {
      "label": "Bowling",
      "prices": [
       65
+     ]
+    },
+    "wall climbing": {
+     "label": "Wall Climbing",
+     "prices": [
+      59
      ]
     }
    },
@@ -95,10 +86,10 @@
     "How long can I jump?",
     "Can adults join kids on trampolines?",
     "Related products",
+    "Go Kart",
     "Pool Table",
-    "Soft Play",
-    "Recharge",
-    "Bowling"
+    "Bowling",
+    "Wall Climbing"
    ]
   },
   "https://www.blackbunny.ae/events": {
