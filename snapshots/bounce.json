@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-09T02:42:05.900Z",
+ "checkedAt": "2026-12-09T16:54:34.539Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -12,17 +12,9 @@
      "prices": [
       150
      ]
-    },
-    "national day offer 2 people get 2 hours of jump time for  limited time only": {
-     "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
-     "prices": [
-      250
-     ]
     }
    },
-   "offers": {
-    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
-   },
+   "offers": {},
    "headings": [
     "BOUNCE, THE OG TRAMPOLINE PARK",
     "JUMPONTHESEOFFERS!",
@@ -74,12 +66,6 @@
       150
      ]
     },
-    "national day offer 2 people get 2 hours of jump time for  limited time only": {
-     "label": "National Day Offer! 2 people get 2 hours of jump time for . Limited time only.",
-     "prices": [
-      250
-     ]
-    },
     "pass": {
      "label": "PASS",
      "prices": [
@@ -105,9 +91,7 @@
      ]
     }
    },
-   "offers": {
-    "national day offer 2 people get 2 hours of jump time for aed 250 limited time only": "National Day Offer! 2 people get 2 hours of jump time for AED 250. Limited time only."
-   },
+   "offers": {},
    "headings": [
     "OFFERS AND PRICING",
     "JUMP ON THESE OFFERS!",
@@ -133,8 +117,7 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "UNFORGETTABLE BIRTHDAY PARTIES",
-    "EPIC PARTIES MADE MINI",
+    "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
@@ -145,8 +128,8 @@
   "https://bounce.ae/parties-events/parties": {
    "ok": true,
    "url": "https://bounce.ae/parties-events/parties",
-   "title": "Birthday Party Packages | Fully hosted, Zero Stress | BOUNCE",
-   "description": "A birthday party kids will absolutely love, packed with jumping, games, and big smiles, fully hosted package so parents can relax and enjoy.",
+   "title": "Kids Birthday Party Packages Dubai | Fully hosted at BOUNCE",
+   "description": "A birthday party kids will absolutely love, packed with jumping, games, and big smiles, fully hosted packages so parents can relax and enjoy.",
    "prices": {
     "prices shown are per kid": {
      "label": "Prices shown are per kid",
@@ -172,8 +155,8 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
-    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -204,6 +187,7 @@
    "offers": {},
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
+    "14TH - 29TH NOVEMBER",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -211,11 +195,8 @@
     "ROBERT VILARASAU",
     "SANTIAGO FERRARI",
     "SAMUEL CASTRO ROA",
-    "WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
-    "TRAIN WITH LEGENDS",
-    "NEXT-LEVEL TRICKS",
-    "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
+    "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
    ]
@@ -233,9 +214,6 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
-    "LET'S MAKE IT HAPPEN!",
-    "WORK HARD, BOUNCE HARDER",
-    "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
   },
@@ -247,8 +225,6 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "TURN IT UP AT TRICK NIGHT",
-    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -266,12 +242,19 @@
    "headings": [
     "THE BEST HOLIDAY CAMP IN THE UAE",
     "SUMMER CAMP",
-    "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "SCHOOL'S OUT. CAMP'S IN.",
+    "FESTIVAL CITY MALL, DUBAI",
+    "AL QUOZ, DUBAI",
+    "MINIBOUNCE SPRINGS SOUK, DUBAI",
+    "KHALIFA CITY, ABU DHABI",
+    "MINIBOUNCE MOTOR CITY, DUBAI",
+    "MINIBOUNCE ARABIAN CENTER, DUBAI",
+    "MARINA MALL, ABU DHABI",
+    "MINIBOUNCE DALMA MALL, ABU DHABI",
+    "MINIBOUNCE REEM MALL, ABU DHABI",
+    "ALJADA, SHARJAH",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -409,7 +392,8 @@
   "https://bounce.ae/blog/bounce-holiday-camp-vs-staying-home-what-your-kids-actually-want/": "2026-11-18T14:26:43+00:00",
   "https://bounce.ae/blog/best-indoor-summer-activity-uae/": "2026-11-18T14:26:52+00:00",
   "https://bounce.ae/blog/health-benefits-of-trampolining-for-kids/": "2026-11-18T14:27:02+00:00",
-  "https://bounce.ae/": "2026-10-08T07:54:41+00:00",
+  "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing/": "2026-12-09T10:54:27+00:00",
+  "https://bounce.ae/": "2026-12-09T08:53:31+00:00",
   "https://bounce.ae/ar/": "2026-05-14T13:46:53+04:00",
   "https://bounce.ae/bounce-parties-booklet/": "2025-07-31T11:16:10+00:00",
   "https://bounce.ae/offers-and-pricing/summer-offer/": "2025-07-31T11:26:43+00:00",
@@ -528,7 +512,6 @@
   "https://bounce.ae/ar/parties-events/ladies-night/": "2026-11-24T11:23:47+00:00",
   "https://bounce.ae/about-us/careers/": "2026-11-25T08:55:06+00:00",
   "https://bounce.ae/ar/about-us/careers/": "2026-11-25T08:56:42+00:00",
-  "https://bounce.ae/parties-events/parties/": "2026-11-26T10:16:02+00:00",
   "https://bounce.ae/ar/minibounce/minibounce-parties/": "2026-11-26T11:06:18+00:00",
   "https://bounce.ae/parties-events/birthday-parties-sharjah/": "2026-11-26T11:14:11+00:00",
   "https://bounce.ae/parties-events/birthday-parties-abu-dhabi/": "2026-11-26T11:15:44+00:00",
@@ -536,7 +519,8 @@
   "https://bounce.ae/minibounce/minibounce-parties/": "2026-11-30T13:11:58+00:00",
   "https://bounce.ae/programs-activities/holiday-camp/": "2026-12-01T06:07:49+00:00",
   "https://bounce.ae/unfiltered/": "2026-12-01T06:51:42+00:00",
-  "https://bounce.ae/ar/unfiltered/": "2026-12-01T07:45:57+00:00"
+  "https://bounce.ae/ar/unfiltered/": "2026-12-01T07:45:57+00:00",
+  "https://bounce.ae/parties-events/parties/": "2026-12-09T15:39:56+00:00"
  },
  "seen": {
   "prices": [

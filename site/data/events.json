@@ -1,5 +1,137 @@
 [
  {
+  "id": "b2c33e1cdaca",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Fun City put up a new banner: Kiddie Rides",
+   "ru": "Fun City повесил новый баннер: Kiddie Rides"
+  },
+  "url": "https://funcityarabia.com/en-ae",
+  "key": "imghttps://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
+  "image": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg"
+ },
+ {
+  "id": "2e28c6201b0b",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Bounce's site: how to plan an unforgettable company team outing",
+   "ru": "На сайте Bounce 1 нов. страниц: how to plan an unforgettable company team outing"
+  },
+  "url": "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing/",
+  "key": "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing/",
+  "pages": [
+   "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing/"
+  ]
+ },
+ {
+  "id": "6c5f988f80f3",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Bounce edited 1 page: parties",
+   "ru": "Bounce обновил 1 стр.: parties"
+  },
+  "url": "https://bounce.ae/parties-events/parties/",
+  "key": "https://bounce.ae/parties-events/parties/2026-12-09T15:39:56+00:00",
+  "pages": [
+   "https://bounce.ae/parties-events/parties/"
+  ]
+ },
+ {
+  "id": "da9755690e2b",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Boo Boo Laand's site: character themed birthday party ideas dubai",
+   "ru": "На сайте Boo Boo Laand 1 нов. страниц: character themed birthday party ideas dubai"
+  },
+  "url": "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai/",
+  "key": "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai/",
+  "pages": [
+   "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai/"
+  ]
+ },
+ {
+  "id": "7212d4e96e42",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Kids Zone's site: is an indoor playground business worth it in the uae",
+   "ru": "На сайте Kids Zone 1 нов. страниц: is an indoor playground business worth it in the uae"
+  },
+  "url": "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae/",
+  "key": "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae/",
+  "pages": [
+   "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae/"
+  ]
+ },
+ {
+  "id": "90d3c7b36e2a",
+  "ts": "2026-12-09T16:54:34.539Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Leo & Loona edited 10 pages: /, zamania, ibn battuta mall, hello park, festival city mall, leo loona",
+   "ru": "Leo & Loona обновил 10 стр.: /, zamania, ibn battuta mall, hello park, festival city mall, leo loona"
+  },
+  "url": "https://booking.zamania.ae/",
+  "key": "https://booking.zamania.ae/2026-12-09T16:38:19.758Z|https://booking.zamania.ae/book/zamania2026-12-09T16:38:19.758Z|https://booking.zamania.ae/book/zamania/ibn-battuta-mall2026-12-09T16:38:19.758Z|https://booking.zamania.ae/book/hello-park2026-12-09T16:38:19.758Z|https://booking.zamania.ae/book/hello-park/festival-city-mall2026-12-09T16:38:19.758Z|https://booking.zamania.ae/book/leo-loona2026-12-09T16:38:19.758Z",
+  "pages": [
+   "https://booking.zamania.ae/",
+   "https://booking.zamania.ae/book/zamania",
+   "https://booking.zamania.ae/book/zamania/ibn-battuta-mall",
+   "https://booking.zamania.ae/book/hello-park",
+   "https://booking.zamania.ae/book/hello-park/festival-city-mall",
+   "https://booking.zamania.ae/book/leo-loona",
+   "https://booking.zamania.ae/book/leo-loona/dalma-mall",
+   "https://booking.zamania.ae/book/leo-loona/festival-city-mall",
+   "https://booking.zamania.ae/book/leo-loona/yas-mall",
+   "https://booking.zamania.ae/book/leo-loona/avenues-mall-bahrain"
+  ]
+ },
+ {
+  "id": "1083955339d6",
+  "ts": "2026-12-09T12:22:52.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "LEGOLAND Dubai Is Going All Out for Christmas With Festive Snow, Elf Hunts, LEGO Santa and Magical Family Staycations - Gulfbuzz",
+   "ru": "LEGOLAND Dubai Is Going All Out for Christmas With Festive Snow, Elf Hunts, LEGO Santa and Magical Family Staycations - Gulfbuzz"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWDBqMTlOekRpR29vRDlNUHZmYTMtOXVxZHo5VE5EODE5NTJBa0hta2tzTlZ2LVFmaWZLdnRDa0xNSlQ1bTlZLWcwUjVnS3Fnb1BCX21QRXNSZnhLbzBj?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWDBqMTlOekRpR29vRDlNUHZmYTMtOXVxZHo5VE5EODE5NTJBa0hta2tzTlZ2LVFmaWZLdnRDa0xNSlQ1bTlZLWcwUjVnS3Fnb1BCX21QRXNSZnhLbzBj?oc=5",
+  "source": "Gulfbuzz",
+  "lang": "en"
+ },
+ {
   "id": "120c0c5cbe46",
   "ts": "2026-12-09T02:42:05.900Z",
   "competitor": "bounce",
@@ -4034,6 +4166,23 @@
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTVjbWZ3QTcwUnh2OXBUXzl3b05SX1BFSktWV25ZWGl6QUNZRzRLTkNqSEIza0xFeWZBbC1rVGZxYzNCSHE3UWdyeEhoUXNBdkhzR1NkbGhSbktKTktVam9oclJXdmVFYjVGV2ZRcVBmSkZHMG9mTzZhcnFhai1PZmt1VGI3bzZpS0toQTRxY3lZWWh4X3U5S0h0aVN2NE84bEdz?oc=5",
   "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTVjbWZ3QTcwUnh2OXBUXzl3b05SX1BFSktWV25ZWGl6QUNZRzRLTkNqSEIza0xFeWZBbC1rVGZxYzNCSHE3UWdyeEhoUXNBdkhzR1NkbGhSbktKTktVam9oclJXdmVFYjVGV2ZRcVBmSkZHMG9mTzZhcnFhai1PZmt1VGI3bzZpS0toQTRxY3lZWWh4X3U5S0h0aVN2NE84bEdz?oc=5",
   "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "e208e51dda62",
+  "ts": "2026-10-21T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "UFC stars hit Yas Mall for open workouts - thenationalnews.com",
+   "ru": "UFC stars hit Yas Mall for open workouts - thenationalnews.com"
+  },
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTE1MaXdURHRZZ0dyN2lhM0F3WnhVbHJPODdkU2s4eWI0N3hlcWZHMmN1cTJnM0ZNT2lENXFGOFlSZ1NKUjZCWjJnQW8zQ1hROHM5dlkwNFZ6NzRkQkYzUEF3cHlvY2RaWUREcjlEUFR5c2tWUEpVR3EtRUtFVTRlNkVuNEYxeDJidWtwQ2Z1SmJnUQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTE1MaXdURHRZZ0dyN2lhM0F3WnhVbHJPODdkU2s4eWI0N3hlcWZHMmN1cTJnM0ZNT2lENXFGOFlSZ1NKUjZCWjJnQW8zQ1hROHM5dlkwNFZ6NzRkQkYzUEF3cHlvY2RaWUREcjlEUFR5c2tWUEpVR3EtRUtFVTRlNkVuNEYxeDJidWtwQ2Z1SmJnUQ?oc=5",
+  "source": "thenationalnews.com",
   "lang": "en"
  },
  {

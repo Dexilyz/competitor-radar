@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-09T02:42:05.900Z",
+ "checkedAt": "2026-12-09T16:54:34.539Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -203,6 +203,22 @@
     "Follow us"
    ]
   },
+  "https://funworks.ae/en-ae/attractions/kiddie-rides": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
+   "title": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Kiddie Rides",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
   "https://funworks.ae/en-ae/attractions/play-area": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/play-area",
@@ -225,22 +241,6 @@
    "offers": {},
    "headings": [
     "Big Rides",
-    "Explore",
-    "Play",
-    "Help",
-    "Country",
-    "Follow us"
-   ]
-  },
-  "https://funworks.ae/en-ae/attractions/kiddie-rides": {
-   "ok": true,
-   "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
-   "title": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Kiddie Rides",
     "Explore",
     "Play",
     "Help",
