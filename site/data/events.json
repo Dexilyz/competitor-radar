@@ -1,5 +1,150 @@
 [
  {
+  "id": "9e0b2e00a339",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Bounce added on Kids Birthday Party Packages Dubai: PARTY PROS, ALL-IN PACKAGES, ALL-STAR HOSTS",
+   "ru": "Bounce добавил на «Kids Birthday Party Packages Dubai»: PARTY PROS, ALL-IN PACKAGES, ALL-STAR HOSTS"
+  },
+  "url": "https://bounce.ae/parties-events/parties",
+  "key": "https://bounce.ae/parties-events/partiesPARTY PROS,ALL-IN PACKAGES,ALL-STAR HOSTS",
+  "items": [
+   "PARTY PROS",
+   "ALL-IN PACKAGES",
+   "ALL-STAR HOSTS"
+  ]
+ },
+ {
+  "id": "8459339e36c1",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Adventure HQ raised ticket prices: 5.00 AED 2.44 → 2.99",
+   "ru": "Adventure HQ поднял цены на билеты: 5.00 2.44 → 2.99 AED"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/[{\"label\":\"5.00\",\"from\":2.44,\"to\":2.99}]",
+  "changes": [
+   {
+    "label": "5.00",
+    "from": 2.44,
+    "to": 2.99
+   }
+  ],
+  "where": "Adventure HQ"
+ },
+ {
+  "id": "13508e58cf6b",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Adventure HQ: Trespass Miran Active Hybrid Gilet Women's Insulated Vest - Miran - Active Hybrid Gilet, Regatta Geo Softshell Trouser Men's Waterproof Hiking Pants - Ash, EcoFlow DELTA 3 Classic Portable Power Station",
+   "ru": "Adventure HQ добавил на «Adventure HQ»: Trespass Miran Active Hybrid Gilet Women's Insulated Vest - Miran - Active Hybrid Gilet, Regatta Geo Softshell Trouser Men's Waterproof Hiking Pants - Ash, EcoFlow DELTA 3 Classic Portable Power Station"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/Trespass Miran Active Hybrid Gilet Women's Insulated Vest - Miran - Active Hybrid Gilet,Regatta Geo Softshell Trouser Men's Waterproof Hiking Pants - Ash,EcoFlow DELTA 3 Classic Portable Power Station,BMC Teammachine SLR THREE Carbon Road Bike - Black,BMC Teammachine SLR THREE Road Bike - Black, Small,BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Small,BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Large,BMC Teammachine SLR TWO Road Bike - Neon Red, Medium,BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Medium,BMC Teammachine SLR TWO Carbon Road Bike - Neon Red,SCOTT Contrail 30 Hardtail Mountain Bike - Arctic Green",
+  "items": [
+   "Trespass Miran Active Hybrid Gilet Women's Insulated Vest - Miran - Active Hybrid Gilet",
+   "Regatta Geo Softshell Trouser Men's Waterproof Hiking Pants - Ash",
+   "EcoFlow DELTA 3 Classic Portable Power Station",
+   "BMC Teammachine SLR THREE Carbon Road Bike - Black",
+   "BMC Teammachine SLR THREE Road Bike - Black, Small",
+   "BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Small",
+   "BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Large",
+   "BMC Teammachine SLR TWO Road Bike - Neon Red, Medium",
+   "BMC Teammachine SLR 01 SEVEN Road Bike - Carbon/White, Medium",
+   "BMC Teammachine SLR TWO Carbon Road Bike - Neon Red",
+   "SCOTT Contrail 30 Hardtail Mountain Bike - Arctic Green"
+  ]
+ },
+ {
+  "id": "ad8d4baed62a",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Adventure HQ may be opening somewhere new: /products/bmc-teammachine-slr-01-seven-road-bike-carbon-white-small, /products/bmc-teammachine-slr-three-road-bike-black-small, /products/cannondale-quick-3-hybrid-bike-spruce-green-small, /products/cannondale-quick-4-hybrid-bike-storm-cloud-small, /products/polygon-strattos-7-road-bike-black-small, /products/spartan-dolomite-alloy-700c-hybrid-bike-aubergine-small, /products/spartan-platinum-700c-step-through-city-bike-blush-pink, /products/spartan-platinum-700c-step-through-city-bike-flint-grey, /products/spartan-platinum-700c-step-through-city-bike-moss-green",
+   "ru": "Adventure HQ, похоже, открывает новое место: /products/bmc-teammachine-slr-01-seven-road-bike-carbon-white-small, /products/bmc-teammachine-slr-three-road-bike-black-small, /products/cannondale-quick-3-hybrid-bike-spruce-green-small, /products/cannondale-quick-4-hybrid-bike-storm-cloud-small, /products/polygon-strattos-7-road-bike-black-small, /products/spartan-dolomite-alloy-700c-hybrid-bike-aubergine-small, /products/spartan-platinum-700c-step-through-city-bike-blush-pink, /products/spartan-platinum-700c-step-through-city-bike-flint-grey, /products/spartan-platinum-700c-step-through-city-bike-moss-green"
+  },
+  "url": "https://adventurehq.ae/products/bmc-teammachine-slr-01-seven-road-bike-carbon-white-small",
+  "key": "https://adventurehq.ae/products/bmc-teammachine-slr-01-seven-road-bike-carbon-white-small,https://adventurehq.ae/products/bmc-teammachine-slr-three-road-bike-black-small,https://adventurehq.ae/products/cannondale-quick-3-hybrid-bike-spruce-green-small,https://adventurehq.ae/products/cannondale-quick-4-hybrid-bike-storm-cloud-small,https://adventurehq.ae/products/polygon-strattos-7-road-bike-black-small,https://adventurehq.ae/products/spartan-dolomite-alloy-700c-hybrid-bike-aubergine-small,https://adventurehq.ae/products/spartan-platinum-700c-step-through-city-bike-blush-pink,https://adventurehq.ae/products/spartan-platinum-700c-step-through-city-bike-flint-grey,https://adventurehq.ae/products/spartan-platinum-700c-step-through-city-bike-moss-green"
+ },
+ {
+  "id": "0ceb16d9f73e",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "funworks",
+  "name": "Fun Works",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Fun Works cut ticket prices: See Available Stores AED 149 → 99",
+   "ru": "Fun Works снизил цены на билеты: See Available Stores 149 → 99 AED"
+  },
+  "url": "https://funworks.ae/en-ae/birthdays",
+  "key": "https://funworks.ae/en-ae/birthdays[{\"label\":\"See Available Stores\",\"from\":149,\"to\":99}]",
+  "changes": [
+   {
+    "label": "See Available Stores",
+    "from": 149,
+    "to": 99
+   }
+  ],
+  "where": "/en-ae/birthdays"
+ },
+ {
+  "id": "25cf16ffadb0",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Kids Zone's site: workshop ideas for parents how to pick the right one",
+   "ru": "На сайте Kids Zone 1 нов. страниц: workshop ideas for parents how to pick the right one"
+  },
+  "url": "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one/",
+  "key": "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one/",
+  "pages": [
+   "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one/"
+  ]
+ },
+ {
+  "id": "444d1704b2f8",
+  "ts": "2026-12-10T06:55:55.695Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "site_pages",
+  "importance": 57,
+  "title": {
+   "en": "1 new page on Loco Bear's site: campus goes loco brochure",
+   "ru": "На сайте Loco Bear 1 нов. страниц: campus goes loco brochure"
+  },
+  "url": "https://locobear.ae/campus-goes-loco-brochure/",
+  "key": "https://locobear.ae/campus-goes-loco-brochure/",
+  "pages": [
+   "https://locobear.ae/campus-goes-loco-brochure/"
+  ]
+ },
+ {
   "id": "b2c33e1cdaca",
   "ts": "2026-12-09T16:54:34.539Z",
   "competitor": "funcity",

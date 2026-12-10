@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-09T16:54:34.539Z",
+ "checkedAt": "2026-12-10T06:55:55.695Z",
  "pages": {
   "https://gogovillage.ae/": {
    "ok": true,
@@ -70,163 +70,16 @@
    "url": "https://gogovillage.ae/kids-birthday-packages",
    "title": "Kids Indoor Birthday Party Venues in Dubai | Gogo Village",
    "description": "Celebrate your child’s special day at Gogo Village with kids indoor birthday party packages in Dubai, including themed parties, interactive play areas, decorations, and exciting add-ons.",
-   "prices": {
-    "weekday": {
-     "label": "Weekday",
-     "prices": [
-      100
-     ]
-    },
-    "weekend": {
-     "label": "Weekend",
-     "prices": [
-      120
-     ]
-    },
-    "extra kids meal ": {
-     "label": "Extra kids meal: .",
-     "prices": [
-      50
-     ]
-    },
-    "nonrefundable deposit required": {
-     "label": "non-refundable deposit required.",
-     "prices": [
-      750
-     ]
-    },
-    "grip socks required  if purchased": {
-     "label": "Grip socks required ( if purchased).",
-     "prices": [
-      10
-     ]
-    },
-    "face painting 15 kids": {
-     "label": "Face Painting (15 kids)",
-     "prices": [
-      400
-     ]
-    },
-    "extra face painting per kid": {
-     "label": "Extra Face Painting (per kid)",
-     "prices": [
-      25
-     ]
-    },
-    "goodie bags starts at": {
-     "label": "Goodie Bags Starts at",
-     "prices": [
-      30
-     ]
-    },
-    "customised piñata": {
-     "label": "Customised Piñata",
-     "prices": [
-      200
-     ]
-    },
-    "clown show": {
-     "label": "Clown Show",
-     "prices": [
-      700
-     ]
-    },
-    "magic show": {
-     "label": "Magic Show",
-     "prices": [
-      700
-     ]
-    },
-    "mini science experiment": {
-     "label": "Mini Science Experiment",
-     "prices": [
-      700
-     ]
-    },
-    "welcome board": {
-     "label": "Welcome Board",
-     "prices": [
-      250
-     ]
-    },
-    "popcorn machine 1 hr": {
-     "label": "Popcorn Machine (1 hr)",
-     "prices": [
-      400
-     ]
-    },
-    "cotton candy machine": {
-     "label": "Cotton Candy Machine",
-     "prices": [
-      400
-     ]
-    },
-    "character appearance": {
-     "label": "Character Appearance",
-     "prices": [
-      300
-     ]
-    },
-    "snow  bubble machine": {
-     "label": "Snow / Bubble Machine",
-     "prices": [
-      350
-     ]
-    },
-    "cutout character": {
-     "label": "Cut-out Character",
-     "prices": [
-      300
-     ]
-    },
-    "welcome board  balloons": {
-     "label": "Welcome Board + Balloons",
-     "prices": [
-      500
-     ]
-    },
-    "photography 1 hour": {
-     "label": "Photography (1 hour)",
-     "prices": [
-      350
-     ]
-    },
-    "corkage fee": {
-     "label": "Corkage Fee",
-     "prices": [
-      100
-     ]
-    },
-    "extra decoration starts at": {
-     "label": "Extra Decoration Starts at",
-     "prices": [
-      500
-     ]
-    },
-    "yes we have budgetfriendly options starting from per child": {
-     "label": "Yes, we have budget-friendly options starting from per child.",
-     "prices": [
-      100
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "headings": [
-    "Kids Birthday Party in Dubai",
-    "How It Works",
+    "KIDS BIRTHDAY PARTY IN DUBAI",
+    "HOW IT WORKS",
     "01 / Choose your date.",
     "02 / Pick Your Birthday Party Package.",
     "03 / Customize Your Celebration.",
     "04 / Arrive & celebrate — we manage the flow",
-    "BIRTHDAY PARTY PACKAGES IN DUBAI",
-    "Add ons & T&C",
-    "WHY CHOOSE GOGO VILLAGE",
-    "Some Our Previous Celebration",
-    "Frequently Asked Question (FAQs)",
-    "Book Your Kids Birthday Party in Dubai Today",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "BIRTHDAY PARTY PACKAGES IN DUBAI"
    ]
   },
   "https://gogovillage.ae/outdoor-birthday-party": {
@@ -235,20 +88,14 @@
    "title": "Kids Outdoor Birthday Party Packages in Dubai | Gogo Village",
    "description": "Outdoor birthday party in Dubai with themed décor, bouncy castles, games and full setup. Stress-free kids party setup at your chosen location by Gogo Village.",
    "prices": {
-    "deliverysetup fee dubai": {
-     "label": "Delivery/Setup fee (Dubai):",
-     "prices": [
-      300
-     ]
-    },
-    "weekdays 0": {
-     "label": "Weekdays 0",
+    "weekdays": {
+     "label": "WEEKDAYS",
      "prices": [
       1.9
      ]
     },
-    "weekends 0": {
-     "label": "Weekends 0",
+    "weekends": {
+     "label": "WEEKENDS",
      "prices": [
       2.1
      ]
@@ -358,22 +205,22 @@
    },
    "offers": {},
    "headings": [
-    "Outdoor Birthday Party",
+    "OUTDOOR BIRTHDAY PARTY",
     "Perfect for",
-    "How It Works",
+    "HOW IT WORKS",
     "01/ Choose your date & location",
     "02/ Select your setup & package",
     "03/ We bring the fun & manage rest",
-    "Outdoor Party Packages",
+    "OUTDOOR PARTY PACKAGES",
     "Silver Package",
     "Gold Package",
     "Platinum Package",
     "Diamond Package",
-    "Add ons & T&C",
+    "ADD ONS & T&C",
     "Add-Ons",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/events": {
@@ -440,10 +287,10 @@
     "Looking for More Winter Holiday Activities?",
     "Book Your Child’s Spot",
     "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/category/events": {
@@ -537,10 +384,10 @@
     "Flexible Winter Camp Packages for Parents",
     "Book Your Child’s Winter Camp Spot",
     "Related Posts",
-    "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
    ]
   },
   "https://gogovillage.ae/kids-halloween-party-at-gogo-village": {
