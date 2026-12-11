@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T06:55:55.695Z",
+ "checkedAt": "2026-12-11T00:16:34.265Z",
  "pages": {
   "https://www.abracadabra.ae/": {
    "ok": true,
@@ -7,39 +7,46 @@
    "title": "Abracadabra - Home",
    "description": "",
    "prices": {
-    "12 time 360 immersive dome access": {
-     "label": "1-2 time 360° Immersive Dome access",
-     "prices": [
-      49
-     ]
-    },
-    "12 activities": {
-     "label": "1-2 activities*",
-     "prices": [
-      49
-     ]
-    },
-    "2hr pass": {
-     "label": "2HR PASS",
+    "above 100cm": {
+     "label": "Above 100cm:",
      "prices": [
       199
      ]
     },
-    "allday pass": {
-     "label": "ALL-DAY PASS",
+    "below 100cm": {
+     "label": "Below 100cm:",
      "prices": [
-      249
+      159
      ]
     },
-    "allinclusive pass": {
-     "label": "ALL-INCLUSIVE PASS",
+    "toddlers": {
+     "label": "Toddlers:",
      "prices": [
-      349
+      129
+     ]
+    },
+    "addons are not included": {
+     "label": "Add-ons are not included",
+     "prices": [
+      1.79
+     ]
+    },
+    "10 discount creative zone portal party package abracadabra camp abra bites": {
+     "label": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+     "prices": [
+      3.49
+     ]
+    },
+    "20 discount creative zone portal party package abracadabra camp abra bites": {
+     "label": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+     "prices": [
+      5.49
      ]
     }
    },
    "offers": {
-    "unlimited indoor soft play access": "Unlimited indoor soft play access."
+    "10 discount creative zone portal party package abracadabra camp abra bites": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
+    "20 discount creative zone portal party package abracadabra camp abra bites": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
    },
    "headings": [
     "The magic is within you! We built the world around it.",
@@ -49,6 +56,7 @@
     "2HR PASS AED 199",
     "ALL-DAY PASS AED 249",
     "ALL-INCLUSIVE PASS AED 349",
+    "our regular session tickets",
     "OUR REGULAR SESSION TICKETS"
    ]
   },
@@ -233,39 +241,34 @@
    "src": "https://static.wixstatic.com/media/1669b2_36711e14841c4a33978d84151fa62f3b~mv2.avif/v1/fill/w_518,h_345,fp_0.38_0.35,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/rainbow%20net%20with%20kids.avif",
    "alt": "rainbow net with kids.avif",
    "w": 518
-  },
-  {
-   "src": "https://static.wixstatic.com/media/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png/v1/fill/w_1112,h_692,al_c,q_90,enc_avif,quality_auto/1ae557_849e61d0384f42cbb007d59f3d92e3ff~mv2.png",
-   "alt": "Scherm­afbeelding 2026-06-29 om 21.39.46.png",
-   "w": 1112
   }
  ],
  "ogImage": "https://static.wixstatic.com/media/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg",
  "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
  "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
  "sitemap": {
+  "https://www.abracadabra.ae/menu?menu=dinner-menu": "2026-05-26",
   "https://www.abracadabra.ae/post/why-play-based-learning-works": "2025-04-17",
   "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day": "2025-04-17",
   "https://www.abracadabra.ae/post/support-child-development": "2025-04-17",
-  "https://www.abracadabra.ae/blog": "2026-12-08",
+  "https://www.abracadabra.ae/blog": "2026-12-10",
   "https://www.abracadabra.ae/blog/categories/development": "2026-12-05",
   "https://www.abracadabra.ae/blog/categories/daycare": "2026-12-05",
   "https://www.abracadabra.ae/blog/categories/parent-guide": "2026-12-05",
-  "https://www.abracadabra.ae/menu?menu=dinner-menu": "2026-05-26",
   "https://www.abracadabra.ae/pricing-plans/list": "2026-06-02",
-  "https://www.abracadabra.ae/menu": "2026-12-08",
-  "https://www.abracadabra.ae": "2026-12-08",
-  "https://www.abracadabra.ae/party": "2026-12-08",
-  "https://www.abracadabra.ae/faq": "2026-12-08",
-  "https://www.abracadabra.ae/create": "2026-12-08",
-  "https://www.abracadabra.ae/terms-and-policies": "2026-12-08",
-  "https://www.abracadabra.ae/immerse": "2026-12-08",
-  "https://www.abracadabra.ae/abra-and-dabra": "2026-12-08",
-  "https://www.abracadabra.ae/online-ordering": "2026-12-08",
-  "https://www.abracadabra.ae/tickets": "2026-12-08",
-  "https://www.abracadabra.ae/play": "2026-12-08",
-  "https://www.abracadabra.ae/menu-1": "2026-12-08",
-  "https://www.abracadabra.ae/abra-bites": "2026-12-08"
+  "https://www.abracadabra.ae/play": "2026-12-10",
+  "https://www.abracadabra.ae/create": "2026-12-10",
+  "https://www.abracadabra.ae/tickets": "2026-12-10",
+  "https://www.abracadabra.ae/terms-and-policies": "2026-12-10",
+  "https://www.abracadabra.ae/menu-1": "2026-12-10",
+  "https://www.abracadabra.ae/menu": "2026-12-10",
+  "https://www.abracadabra.ae/abra-bites": "2026-12-10",
+  "https://www.abracadabra.ae/online-ordering": "2026-12-10",
+  "https://www.abracadabra.ae/party": "2026-12-10",
+  "https://www.abracadabra.ae": "2026-12-10",
+  "https://www.abracadabra.ae/faq": "2026-12-10",
+  "https://www.abracadabra.ae/immerse": "2026-12-10",
+  "https://www.abracadabra.ae/abra-and-dabra": "2026-12-10"
  },
  "seen": {
   "prices": [

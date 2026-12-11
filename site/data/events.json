@@ -1,5 +1,204 @@
 [
  {
+  "id": "bce28cc24b51",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "site_pages",
+  "importance": 70,
+  "title": {
+   "en": "8 new pages on OliOli's site: wonderscape, unforgettable summers, olioli family pass, glowtopia, book wonderscape, book olioli family pass",
+   "ru": "На сайте OliOli 8 нов. страниц: wonderscape, unforgettable summers, olioli family pass, glowtopia, book wonderscape, book olioli family pass"
+  },
+  "url": "https://olioli.ae/wonderscape/",
+  "key": "https://olioli.ae/wonderscape/|https://olioli.ae/unforgettable-summers/|https://olioli.ae/olioli-family-pass/|https://olioli.ae/glowtopia/|https://olioli.ae/book-wonderscape/|https://olioli.ae/book-olioli-family-pass/",
+  "pages": [
+   "https://olioli.ae/wonderscape/",
+   "https://olioli.ae/unforgettable-summers/",
+   "https://olioli.ae/olioli-family-pass/",
+   "https://olioli.ae/glowtopia/",
+   "https://olioli.ae/book-wonderscape/",
+   "https://olioli.ae/book-olioli-family-pass/",
+   "https://olioli.ae/midterm-camps/",
+   "https://olioli.ae/family-festival/"
+  ]
+ },
+ {
+  "id": "0439adb144ea",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "OliOli edited 17 pages: summer camps week4, spring camps week7, memberszone mess fest, book slime, book motm, book mess fest",
+   "ru": "OliOli обновил 17 стр.: summer camps week4, spring camps week7, memberszone mess fest, book slime, book motm, book mess fest"
+  },
+  "url": "https://olioli.ae/summer-camps-week4/",
+  "key": "https://olioli.ae/summer-camps-week4/2026-12-10T08:47:18+00:00|https://olioli.ae/spring-camps-week7/2026-12-10T08:46:13+00:00|https://olioli.ae/memberszone-mess-fest/2026-12-10T08:43:34+00:00|https://olioli.ae/book-slime/2026-12-10T08:41:18+00:00|https://olioli.ae/book-motm/2026-12-10T08:40:57+00:00|https://olioli.ae/book-mess-fest/2026-12-10T08:40:48+00:00",
+  "pages": [
+   "https://olioli.ae/summer-camps-week4/",
+   "https://olioli.ae/spring-camps-week7/",
+   "https://olioli.ae/memberszone-mess-fest/",
+   "https://olioli.ae/book-slime/",
+   "https://olioli.ae/book-motm/",
+   "https://olioli.ae/book-mess-fest/",
+   "https://olioli.ae/book-halloween/",
+   "https://olioli.ae/book-dino-quest/",
+   "https://olioli.ae/half-term-camps/",
+   "https://olioli.ae/spring-camps/",
+   "https://olioli.ae/winter-camps/",
+   "https://olioli.ae/birthdays/"
+  ]
+ },
+ {
+  "id": "88a0950849b3",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_content",
+  "importance": 55,
+  "title": {
+   "en": "Adventure HQ added on Adventure HQ: GARMIN Vivosmart 5 Large - Black, Cannondale Quick 4 Hybrid Bike - Storm Cloud, Small, Cannondale Quick 3 Hybrid Bike - Spruce Green, Small",
+   "ru": "Adventure HQ добавил на «Adventure HQ»: GARMIN Vivosmart 5 Large - Black, Cannondale Quick 4 Hybrid Bike - Storm Cloud, Small, Cannondale Quick 3 Hybrid Bike - Spruce Green, Small"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/GARMIN Vivosmart 5 Large - Black,Cannondale Quick 4 Hybrid Bike - Storm Cloud, Small,Cannondale Quick 3 Hybrid Bike - Spruce Green, Small,Cannondale Quick 3 Hybrid Bike - Spruce Green, Medium",
+  "items": [
+   "GARMIN Vivosmart 5 Large - Black",
+   "Cannondale Quick 4 Hybrid Bike - Storm Cloud, Small",
+   "Cannondale Quick 3 Hybrid Bike - Spruce Green, Small",
+   "Cannondale Quick 3 Hybrid Bike - Spruce Green, Medium"
+  ]
+ },
+ {
+  "id": "1d30800063dd",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: Planning a birthday in Dubai? Come and see 🎉\nYour theme set up before the guests arrive, games, musi",
+   "ru": "Kids Zone повесил новый баннер: Planning a birthday in Dubai? Come and see 🎉\nYour theme set up before the guests arrive, games, musi"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952267257_18658317193060780_7857547198386109233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aDKA_OKWIXYQ7kNvwGLBR-e&_nc_oc=AdrUaY1Qm_6GZeCHdHDo3CrJ3fB6VgZ-gJ6KXJKAxyO52zvizqYj-c_mrxnwmm6ICDs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qdnfHIDgclwkhXO51r8eww&_nc_tpa=Q5bMBQIbva7RKaQjNNg8H3Ne9efs0apSMk_FwGLZwufM58XNfHAXKL_WGqKaBeFAwA3GD_EjTNoeXOzhvw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHgoR5dm2z_RJZE-cBAXlNZ-xMPbxwOsOheG-lEQ0gGQ&oe=6B212903",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952267257_18658317193060780_7857547198386109233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aDKA_OKWIXYQ7kNvwGLBR-e&_nc_oc=AdrUaY1Qm_6GZeCHdHDo3CrJ3fB6VgZ-gJ6KXJKAxyO52zvizqYj-c_mrxnwmm6ICDs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=qdnfHIDgclwkhXO51r8eww&_nc_tpa=Q5bMBQIbva7RKaQjNNg8H3Ne9efs0apSMk_FwGLZwufM58XNfHAXKL_WGqKaBeFAwA3GD_EjTNoeXOzhvw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHgoR5dm2z_RJZE-cBAXlNZ-xMPbxwOsOheG-lEQ0gGQ&oe=6B212903"
+ },
+ {
+  "id": "4c71d642648a",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Loco Bear edited 1 page: campus goes loco brochure",
+   "ru": "Loco Bear обновил 1 стр.: campus goes loco brochure"
+  },
+  "url": "https://locobear.ae/campus-goes-loco-brochure/",
+  "key": "https://locobear.ae/campus-goes-loco-brochure/2026-12-10T12:31:19+00:00",
+  "pages": [
+   "https://locobear.ae/campus-goes-loco-brochure/"
+  ]
+ },
+ {
+  "id": "2163938e3457",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "The Hood edited 2 pages: events, 🌿 paddington park pop up at the hood🌿 2",
+   "ru": "The Hood обновил 2 стр.: events, 🌿 paddington park pop up at the hood🌿 2"
+  },
+  "url": "https://thehood.ae/events/",
+  "key": "https://thehood.ae/events/2026-12-10T13:30:54+00:00|https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2/2026-12-10T13:30:54+00:00",
+  "pages": [
+   "https://thehood.ae/events/",
+   "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2/"
+  ]
+ },
+ {
+  "id": "feffbe1ca3a5",
+  "ts": "2026-12-11T00:16:34.265Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Abracadabra edited 3 pages: blog, tickets, party",
+   "ru": "Abracadabra обновил 3 стр.: blog, tickets, party"
+  },
+  "url": "https://www.abracadabra.ae/blog",
+  "key": "https://www.abracadabra.ae/blog2026-12-10|https://www.abracadabra.ae/tickets2026-12-10|https://www.abracadabra.ae/party2026-12-10",
+  "pages": [
+   "https://www.abracadabra.ae/blog",
+   "https://www.abracadabra.ae/tickets",
+   "https://www.abracadabra.ae/party"
+  ]
+ },
+ {
+  "id": "e39b34a9f600",
+  "ts": "2026-12-10T11:15:42.000Z",
+  "competitor": "explorers",
+  "name": "Explorers",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Winter Adventures Await: Discover Exciting Winter Camps At Explorers, Ski Dubai, And Snow Abu Dhabi - MENAFN.com",
+   "ru": "Winter Adventures Await: Discover Exciting Winter Camps At Explorers, Ski Dubai, And Snow Abu Dhabi - MENAFN.com"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFcycjVFc1lUeDlVYllHVjNsUW9UVFhDa1hGV05NQ3N0S0FSRk5VejFsb3NsdE5GZVZLUlhxdFhOQ2p2MGFNRE5TcndVYkxQX1lsTUFsSlhsZnZZVWJnRGRNMEdUbWxyVHF3NUM3RDlMZnF2LXlCdDRRaXdFU1JSWDdpV3J2U2ZXbzhaOUs5cklyc2JWWWNKMWhPQTc4VmZoN2EtRi1EcXdURzJ2bGJINGdOVENiUnRaaWtqdUJzQ2NrVi1z?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFcycjVFc1lUeDlVYllHVjNsUW9UVFhDa1hGV05NQ3N0S0FSRk5VejFsb3NsdE5GZVZLUlhxdFhOQ2p2MGFNRE5TcndVYkxQX1lsTUFsSlhsZnZZVWJnRGRNMEdUbWxyVHF3NUM3RDlMZnF2LXlCdDRRaXdFU1JSWDdpV3J2U2ZXbzhaOUs5cklyc2JWWWNKMWhPQTc4VmZoN2EtRi1EcXdURzJ2bGJINGdOVENiUnRaaWtqdUJzQ2NrVi1z?oc=5",
+  "source": "MENAFN.com",
+  "lang": "en"
+ },
+ {
+  "id": "4132b6770225",
+  "ts": "2026-12-10T11:04:48.000Z",
+  "competitor": "explorers",
+  "name": "Explorers",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business",
+   "ru": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business"
+  },
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmlkaldxeFZDUkNfT1pud1dmdlJtMzVfUy1fUmYzdHlyVmhuZFlJQVBjVEppVFpheXo1YmRYNllrTnBtM3M4NnZsZHhiT09BYS0ySlZzUG1INk8tR1pockl0RjczTjFVRGVQV0dWWUpiQ0stYzdGU0YteFJUenN5TmFlbGJVb0Q3Y0FIakVtRjh6S3ZleVd2OFdZdC1YNTllcFZiZXlmTVN6UEZBWVJjVC1MQXdHNXExTGs4cQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmlkaldxeFZDUkNfT1pud1dmdlJtMzVfUy1fUmYzdHlyVmhuZFlJQVBjVEppVFpheXo1YmRYNllrTnBtM3M4NnZsZHhiT09BYS0ySlZzUG1INk8tR1pockl0RjczTjFVRGVQV0dWWUpiQ0stYzdGU0YteFJUenN5TmFlbGJVb0Q3Y0FIakVtRjh6S3ZleVd2OFdZdC1YNTllcFZiZXlmTVN6UEZBWVJjVC1MQXdHNXExTGs4cQ?oc=5",
+  "source": "Gulf Business",
+  "lang": "en"
+ },
+ {
+  "id": "460ff517e9b5",
+  "ts": "2026-12-10T11:03:52.000Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business",
+   "ru": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business"
+  },
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYVlUQTNKWWt3RjRoTXV3eXZ5MVV1OUNMaThiQUplYjZGZzk3ZUh1QXR0YzNqZDBNcHNpMlFrNFVweWZRQTl5S2NFZkVYNGJQV09XWHZJUHBzZl9QcFhCLXVQSUpBUlFVYXhIal9UMHc0Vkg5YmRBZ3VncW83Q1F3N01hbXEyUlg2YVZvOXFPekxiNmF4YTNFMEhraGo1Mk1abmhhVnhuM1pmMDQ2aUZTYUhwUE40aEFieHdQWGdn?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYVlUQTNKWWt3RjRoTXV3eXZ5MVV1OUNMaThiQUplYjZGZzk3ZUh1QXR0YzNqZDBNcHNpMlFrNFVweWZRQTl5S2NFZkVYNGJQV09XWHZJUHBzZl9QcFhCLXVQSUpBUlFVYXhIal9UMHc0Vkg5YmRBZ3VncW83Q1F3N01hbXEyUlg2YVZvOXFPekxiNmF4YTNFMEhraGo1Mk1abmhhVnhuM1pmMDQ2aUZTYUhwUE40aEFieHdQWGdn?oc=5",
+  "source": "Gulf Business",
+  "lang": "en"
+ },
+ {
   "id": "9e0b2e00a339",
   "ts": "2026-12-10T06:55:55.695Z",
   "competitor": "bounce",
@@ -4072,6 +4271,23 @@
   },
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iaVQ2bnZiUFVxVlVkTy1fNk9EVFVIbTZYT3FWeHhRUGZTQVZ2d29HUTNKUWpHWHBnMUpCZmpTSkdMel9aRzZEZ2diOHpkTFNQSzU2UEJDTEtiWU5qT0txQU1POUN3eDBoVFRRdzAwRjB1cDdOei1XNjNn?oc=5",
   "key": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iaVQ2bnZiUFVxVlVkTy1fNk9EVFVIbTZYT3FWeHhRUGZTQVZ2d29HUTNKUWpHWHBnMUpCZmpTSkdMel9aRzZEZ2diOHpkTFNQSzU2UEJDTEtiWU5qT0txQU1POUN3eDBoVFRRdzAwRjB1cDdOei1XNjNn?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "405b39fe2a6a",
+  "ts": "2026-11-26T08:00:00.000Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "House of Hype is packed with festive things to do this Christmas - Time Out Dubai",
+   "ru": "House of Hype is packed with festive things to do this Christmas - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGJJU01IazhiSHpadHVQVFhUajJBbVNlVmNFTDVSVHNkMVNmTW5qWndzbnVWOGczZDZYTWxXYjFIc2RaTGlrQXQ2dUhHbGkwYTJpVExrWWFEbGU3b1FNbkwtNVVpZjF3SkR3cEhzTDg2RjFKUHBVaENnbFAtTU55ZFl5amhRTWVFWTVtY3JTcVFMcUxGNEFwMlE2UnhSYTZkWGVCNGln?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGJJU01IazhiSHpadHVQVFhUajJBbVNlVmNFTDVSVHNkMVNmTW5qWndzbnVWOGczZDZYTWxXYjFIc2RaTGlrQXQ2dUhHbGkwYTJpVExrWWFEbGU3b1FNbkwtNVVpZjF3SkR3cEhzTDg2RjFKUHBVaENnbFAtTU55ZFl5amhRTWVFWTVtY3JTcVFMcUxGNEFwMlE2UnhSYTZkWGVCNGln?oc=5",
   "source": "Time Out Dubai",
   "lang": "en"
  },

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T06:55:55.695Z",
+ "checkedAt": "2026-12-11T00:16:34.265Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
@@ -45,6 +45,12 @@
       300
      ]
     },
+    "double deal": {
+     "label": "Double Deal!",
+     "prices": [
+      360
+     ]
+    },
     "level up the fun 26 plays for": {
      "label": "Level up the fun: 26 plays for",
      "prices": [
@@ -61,6 +67,7 @@
     "Play Membership - Renewal",
     "Winter Special!",
     "AED 300 + 150",
+    "Double Deal!",
     "EXPLORE A WORLD OF ACTIVE PLAY.",
     "Let’s make your birthday party FUNTASTIC!",
     "The fun continues!",
@@ -288,32 +295,7 @@
    "w": 800
   },
   {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_web_banners_nov-2026_en_V_n9zSVdo.jpg?tr=h-600%2Cw-1600",
-   "alt": "",
-   "w": 1600
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_mob_banners_nov-2026_en__3__2jLCTJEyT.jpg?tr=h-800%2Cw-800%3Aq-10%2Cbl-6",
-   "alt": "",
-   "w": 800
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/fb_fw_tr_triple-deal-launch_web_banners_nov-2026_en_V_n9zSVdo.jpg?tr=h-600%2Cw-1600%3Aq-10%2Cbl-6",
-   "alt": "",
-   "w": 1600
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_fw_web-banner_shukran_sept-2026_en_pwPWMYUi23.jpg?tr=h-600%2Cw-1600%3Aq-10%2Cbl-6",
-   "alt": "",
-   "w": 1600
-  },
-  {
    "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300%3Aq-20%2Cbl-6",
-   "alt": "Play Membership - Renewal",
-   "w": 586
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300",
    "alt": "Play Membership - Renewal",
    "w": 586
   },

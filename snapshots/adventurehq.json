@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T06:55:55.695Z",
+ "checkedAt": "2026-12-11T00:16:34.265Z",
  "pages": {
   "https://adventurehq.ae/": {
    "ok": true,
@@ -13,22 +13,10 @@
       2.99
      ]
     },
-    "720": {
-     "label": "7.20",
-     "prices": [
-      10.88
-     ]
-    },
     "900": {
      "label": "9.00",
      "prices": [
       4.88
-     ]
-    },
-    "920": {
-     "label": "9.20",
-     "prices": [
-      3.19
      ]
     },
     "950": {
@@ -156,23 +144,20 @@
     "GARMIN Fenix 8 Amoled Sapphire Carbon Gray 51mm",
     "GARMIN Venu X1 Titanium Case Back",
     "Garmin Venu 4 - 45 Mm- Slate Bezel With Black Silicone Band",
-    "Garmin Marq Adventurer Gen 2",
     "GARMIN Quatix 8 Amoled",
     "GARMIN Forerunner 970 Titanium With French Gray - Indigo Band",
     "GARMIN Fenix 8 Pro Amoled- Titanium 47MM",
     "GARMIN Edge 1050 Bundle",
+    "GARMIN Vivosmart 5 Large - Black",
     "EcoFlow - Stay Powered, Stay Ready.",
     "EcoFlow RIVER 3 Max Portable Power Station 600 Watts",
-    "ECOFLOW Glacier Portable Refrigerator 120W",
     "ECOFLOW 800W Alternator Charger",
     "EcoFlow DELTA 3 Classic Portable Power Station",
     "EcoFlow Delta 3 Plus 1024Wh Portable Power Station | 1800W Output | 500W Solar | 56-Min Charge",
     "EcoFlow Delta 3 1024Wh Portable Power Station | 1800W Output | 56-Min Fast Charge | 10ms UPS",
-    "EcoFlow River 2 Max 512Wh Portable Power Station | 500W Output | 60-Minute Fast Charge | Solar Generator",
     "ECOFLOW River 2 Pro Portable Power Station 800W",
     "EcoFlow Alternator Charger Plus 1000W",
     "EcoFlow River 3 Plus 286Wh Portable Power Station | 600W Output | 10ms UPS | Solar Generator",
-    "EcoFlow Delta 3 Max 2048Wh Portable Power Station | 3000W Output | 68-Min Fast Charge | Expandable to 10kWh",
     "Find Your Perfect Ride",
     "BMC Teammachine SLR THREE Carbon Road Bike - Black",
     "BMC Teammachine SLR THREE Road Bike - Black, Small",
@@ -189,7 +174,10 @@
     "REID Bikes Impact 24-inch Kids' Mountain Bike, Orange",
     "REID Bikes Tract 1 Mountain Bike Green, Large - 9-speed",
     "REID Bikes Tract 1 Mountain Bike, Green, Large - 9-speed",
-    "REID Bikes MTB Elite 29-inch Mountain Bike, Silver, Large"
+    "REID Bikes MTB Elite 29-inch Mountain Bike, Silver, Large",
+    "Cannondale Quick 4 Hybrid Bike - Storm Cloud, Small",
+    "Cannondale Quick 3 Hybrid Bike - Spruce Green, Small",
+    "Cannondale Quick 3 Hybrid Bike - Spruce Green, Medium"
    ]
   },
   "https://adventurehq.ae/pages/adventurezone": {
@@ -637,10 +625,7 @@
   "https://adventurehq.ae/products/ecoflow-800w-alternator-charger",
   "https://adventurehq.ae/products/ecoflow-delta-3-1024wh-portable-power-station-1800w-output-56-min-fast-charge-10ms-ups",
   "https://adventurehq.ae/products/ecoflow-delta-3-classic-portable-power-station",
-  "https://adventurehq.ae/products/ecoflow-delta-3-max-2048wh-portable-power-station-3000w-output-68-min-fast-charge-expandable-to-10kwh",
   "https://adventurehq.ae/products/ecoflow-delta-3-plus-1024wh-portable-power-station-1800w-output-500w-solar-56-min-charge",
-  "https://adventurehq.ae/products/ecoflow-glacier-portable-refrigerator-120w",
-  "https://adventurehq.ae/products/ecoflow-river-2-max-512wh-portable-power-station-500w-output-60-minute-fast-charge-solar-generator",
   "https://adventurehq.ae/products/ecoflow-river-2-pro-portable-power-station-800w",
   "https://adventurehq.ae/products/ecoflow-river-3-max-ef-river300max-std",
   "https://adventurehq.ae/products/ecoflow-river-3-plus-286wh-portable-power-station-600w-output-10ms-ups-solar-generator",
@@ -658,11 +643,11 @@
   "https://adventurehq.ae/products/garmin-forerunner-970-titanium-with-french-gray-indigo-band",
   "https://adventurehq.ae/products/garmin-instinct-3-45-mm-amoled-black-with-bolt-blueblack-silicone-band-010-02936-03-bol",
   "https://adventurehq.ae/products/garmin-instinct-3-50-mm-amoled-black-with-blackbolt-blue-silicone-band-010-03020-03-bla",
-  "https://adventurehq.ae/products/garmin-marq-adventurer-gen-2-010-03393-31-blk",
   "https://adventurehq.ae/products/garmin-quatix-8-amoled",
   "https://adventurehq.ae/products/garmin-venu-4-41-mm-slate-bezel-with-black-silicone-band-010-03013-02-bla",
   "https://adventurehq.ae/products/garmin-venu-4-45-mm-slate-bezel-with-black-silicone-band-010-03014-00-bla",
   "https://adventurehq.ae/products/garmin-venu-x1-titanium-case-back",
+  "https://adventurehq.ae/products/garmin-vivosmart-5-black",
   "https://adventurehq.ae/products/giant-talon-4-29-hardtail-mountain-bike-black-large",
   "https://adventurehq.ae/products/gopro-hero-12-black",
   "https://adventurehq.ae/products/gopro-hero-13-black-creator-edition",
@@ -703,6 +688,7 @@
   "https://adventurehq.ae/products/reid-bikes-mtb-elite-29-1248542348-silver",
   "https://adventurehq.ae/products/reid-bikes-tract-1-1248406948-grn",
   "https://adventurehq.ae/products/reid-bikes-tract-2-1248406943-green",
+  "https://adventurehq.ae/products/salewa-wildfire-nxt-mid-gtx-mens-waterproof-approach-shoe",
   "https://adventurehq.ae/products/salomon-mens-x-ultra-4-wide-gtx",
   "https://adventurehq.ae/products/salomon-womens-quest-4-gtx-w-slate",
   "https://adventurehq.ae/products/salomon-womens-sspeedcross-6-w",
@@ -722,7 +708,6 @@
   "https://adventurehq.ae/products/spartan-ridgeline-alloy-29-mountain-bike-obsidian-black",
   "https://adventurehq.ae/products/strattos-7-aifpx28s7d5mg1-black",
   "https://adventurehq.ae/products/strattos-s7x-a-aibpx28s7x6lg1-blue",
-  "https://adventurehq.ae/products/thermowave-originals-womens-thermal-base-layer-pants-black",
   "https://adventurehq.ae/products/tnf-mens-altamesa-501",
   "https://adventurehq.ae/products/tnf-mens-box-nse-regular-short-1",
   "https://adventurehq.ae/products/tre-kids-briar-jkt-mcjkratr0015-black",
@@ -1093,7 +1078,11 @@
    "bmc teammachine slr two road bike  neon red medium",
    "bmc teammachine slr 01 seven road bike  carbonwhite medium",
    "bmc teammachine slr two carbon road bike  neon red",
-   "scott contrail 30 hardtail mountain bike  arctic green"
+   "scott contrail 30 hardtail mountain bike  arctic green",
+   "garmin vivosmart 5 large  black",
+   "cannondale quick 4 hybrid bike  storm cloud small",
+   "cannondale quick 3 hybrid bike  spruce green small",
+   "cannondale quick 3 hybrid bike  spruce green medium"
   ]
  }
 }
