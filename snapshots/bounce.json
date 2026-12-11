@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T00:16:34.265Z",
+ "checkedAt": "2026-12-11T10:50:08.342Z",
  "pages": {
   "https://bounce.ae/": {
    "ok": true,
@@ -17,7 +17,7 @@
    "offers": {},
    "headings": [
     "BOUNCE, THE OG TRAMPOLINE PARK",
-    "JUMPONTHESEOFFERS!",
+    "JUMP ON THESE OFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
@@ -27,7 +27,7 @@
     "Jump In. Level Up. Repeat.",
     "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
     "HOLIDAY CAMP.... GOOD TIMES!",
-    "CATCH US ON OUR FEED",
+    "Catch Us on Our Feed",
     "WHAT THE BOUNCE FANS HAVE TO SAY",
     "READY TO JUMP IN?"
    ]
@@ -94,6 +94,7 @@
    "offers": {},
    "headings": [
     "OFFERS AND PRICING",
+    "JUMP ON THESE OFFERS!",
     "2 HOURS + ICEE 🥤",
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
@@ -116,8 +117,10 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "PARTIES AND EVENTS WITH MORE VIBES",
     "TEAM BUILDINGS THAT BRING IT",
     "LADIES NIGHT VIBES",
+    "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
     "NO BORING BITS",
@@ -135,12 +138,6 @@
      "prices": [
       115
      ]
-    },
-    "minimum spend of 0 per booking": {
-     "label": "Minimum spend of 0 per booking.",
-     "prices": [
-      1.15
-     ]
     }
    },
    "offers": {
@@ -155,7 +152,6 @@
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
     "GET A CALL BACK",
-    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -168,7 +164,6 @@
    "prices": {},
    "offers": {},
    "headings": [
-    "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
     "BRING YOUR BESTIES",
@@ -184,7 +179,17 @@
    "prices": {},
    "offers": {},
    "headings": [
+    "14TH - 29TH NOVEMBER",
+    "MEET THE WORLD-CLASS GYMNASTS",
+    "LUCAS SANTOS",
+    "MELANIA RODRIGUEZ",
+    "PEDRO FERREIRA",
+    "PIERRE GOUZOU",
+    "ROBERT VILARASAU",
+    "SANTIAGO FERRARI",
+    "SAMUEL CASTRO ROA",
     "FIND A MASTERCLASS NEAR YOU",
+    "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
    ]
@@ -202,6 +207,7 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
+    "LET'S MAKE IT HAPPEN!",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -215,6 +221,7 @@
    "offers": {},
    "headings": [
     "TRICK NIGHT UNFILTERED",
+    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -245,6 +252,7 @@
    },
    "offers": {},
    "headings": [
+    "HOLIDAY CAMPS IN DUBAI, ABU DHABI & SHARJAH",
     "WINTER CAMP DATES",
     "TIMINGS",
     "PRICING",
@@ -253,7 +261,6 @@
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "SCHOOL'S OUT. CAMP'S IN.",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -392,8 +399,8 @@
   "https://bounce.ae/blog/best-indoor-summer-activity-uae/": "2026-11-18T14:26:52+00:00",
   "https://bounce.ae/blog/health-benefits-of-trampolining-for-kids/": "2026-11-18T14:27:02+00:00",
   "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing/": "2026-12-09T10:54:27+00:00",
-  "https://bounce.ae/": "2026-12-09T08:53:31+00:00",
-  "https://bounce.ae/ar/": "2026-05-14T13:46:53+04:00",
+  "https://bounce.ae/": "2026-12-11T05:33:27+00:00",
+  "https://bounce.ae/ar/": "2026-12-11T09:34:04+04:00",
   "https://bounce.ae/bounce-parties-booklet/": "2025-07-31T11:16:10+00:00",
   "https://bounce.ae/offers-and-pricing/summer-offer/": "2025-07-31T11:26:43+00:00",
   "https://bounce.ae/parties-events/special-events/": "2025-07-31T11:27:23+00:00",
@@ -467,7 +474,6 @@
   "https://bounce.ae/book-now/reem-mall-abu-dhabi/": "2026-06-29T09:13:46+00:00",
   "https://bounce.ae/locations/springs-souk-dubai/": "2026-07-01T05:51:53+00:00",
   "https://bounce.ae/ar/locations/springs-souk-dubai/": "2026-07-01T05:54:47+00:00",
-  "https://bounce.ae/locations/alquoz-dubai/": "2026-07-08T07:02:53+00:00",
   "https://bounce.ae/parties-events/": "2026-07-10T07:12:12+00:00",
   "https://bounce.ae/programs-activities/summer-camp/": "2026-07-10T16:08:53+00:00",
   "https://bounce.ae/book-now/arabian-center-dubai/": "2026-07-17T13:20:00+00:00",
@@ -519,7 +525,8 @@
   "https://bounce.ae/programs-activities/holiday-camp/": "2026-12-01T06:07:49+00:00",
   "https://bounce.ae/unfiltered/": "2026-12-01T06:51:42+00:00",
   "https://bounce.ae/ar/unfiltered/": "2026-12-01T07:45:57+00:00",
-  "https://bounce.ae/parties-events/parties/": "2026-12-09T15:39:56+00:00"
+  "https://bounce.ae/parties-events/parties/": "2026-12-09T15:39:56+00:00",
+  "https://bounce.ae/locations/alquoz-dubai/": "2026-12-11T05:37:30+00:00"
  },
  "seen": {
   "prices": [

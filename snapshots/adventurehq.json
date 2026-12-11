@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T00:16:34.265Z",
+ "checkedAt": "2026-12-11T10:50:08.342Z",
  "pages": {
   "https://adventurehq.ae/": {
    "ok": true,
@@ -7,16 +7,40 @@
    "title": "Adventure HQ - Outdoor Gear, Equipment, and Experiences",
    "description": "Shop online at Adventure HQ UAE. We offer a wide range of outdoor gear, equipment, & unforgettable experiences. Find everything you need for your next adventure. Visit now!",
    "prices": {
+    "200": {
+     "label": "2.00",
+     "prices": [
+      1.55
+     ]
+    },
     "500": {
      "label": "5.00",
      "prices": [
       2.99
      ]
     },
+    "700": {
+     "label": "7.00",
+     "prices": [
+      1.23
+     ]
+    },
+    "800": {
+     "label": "8.00",
+     "prices": [
+      1.65
+     ]
+    },
     "900": {
      "label": "9.00",
      "prices": [
       4.88
+     ]
+    },
+    "920": {
+     "label": "9.20",
+     "prices": [
+      1.19
      ]
     },
     "950": {
@@ -767,7 +791,9 @@
    "price",
    "price 000",
    "price ",
-   "price 700"
+   "price 700",
+   "200",
+   "700"
   ],
   "offers": [
    "garmin payday sale  upto 40 off"

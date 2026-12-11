@@ -1,5 +1,134 @@
 [
  {
+  "id": "7ffeb84a55be",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "olioli",
+  "name": "OliOli",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "OliOli edited 1 page: half term camps",
+   "ru": "OliOli обновил 1 стр.: half term camps"
+  },
+  "url": "https://olioli.ae/half-term-camps/",
+  "key": "https://olioli.ae/half-term-camps/2026-12-11T08:48:49+00:00",
+  "pages": [
+   "https://olioli.ae/half-term-camps/"
+  ]
+ },
+ {
+  "id": "fb57cf00eb07",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "Bounce edited 1 page: alquoz dubai",
+   "ru": "Bounce обновил 1 стр.: alquoz dubai"
+  },
+  "url": "https://bounce.ae/locations/alquoz-dubai/",
+  "key": "https://bounce.ae/locations/alquoz-dubai/2026-12-11T05:37:30+00:00",
+  "pages": [
+   "https://bounce.ae/locations/alquoz-dubai/"
+  ]
+ },
+ {
+  "id": "45e9b2e80ce8",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Adventure HQ listed a new price: 2.00 AED 1.55 (+1 more)",
+   "ru": "Adventure HQ: новая цена — 2.00 1.55 AED (ещё 1)"
+  },
+  "url": "https://adventurehq.ae/",
+  "key": "https://adventurehq.ae/200,700",
+  "items": [
+   {
+    "label": "2.00",
+    "prices": [
+     1.55
+    ]
+   },
+   {
+    "label": "7.00",
+    "prices": [
+     1.23
+    ]
+   }
+  ],
+  "where": "Adventure HQ"
+ },
+ {
+  "id": "c67d60e58dac",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_banner",
+  "importance": 45,
+  "title": {
+   "en": "Kids Zone put up a new banner: Dubai Mall day with the little ones? 🛍️\nThey play at Kids Zone and burn off all that energy. You sho",
+   "ru": "Kids Zone повесил новый баннер: Dubai Mall day with the little ones? 🛍️\nThey play at Kids Zone and burn off all that energy. You sho"
+  },
+  "url": "https://www.kidszone.ae/",
+  "key": "imghttps://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958331289_18658724404060780_5416925492446735832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0Oj0Nhdh8S0Q7kNvwEptbLw&_nc_oc=Adoytzf7yjjwOKrfkY29w3NXioCrLgibjNno2pENie8xIcLpiv3qfmHx_Fn_ropFQic&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQLI4HApbv2KgkzHVCr39LS_U6ZQqch54tOzUpROiRL80k7nD22lDu7UK9fMBwyoQ_miDL4QYwFVdA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUtj27F9jTvxMyNO9icmusmJNFBmDAktQlK2gf1yX-WMg&oe=6B21A58B",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958331289_18658724404060780_5416925492446735832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0Oj0Nhdh8S0Q7kNvwEptbLw&_nc_oc=Adoytzf7yjjwOKrfkY29w3NXioCrLgibjNno2pENie8xIcLpiv3qfmHx_Fn_ropFQic&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQLI4HApbv2KgkzHVCr39LS_U6ZQqch54tOzUpROiRL80k7nD22lDu7UK9fMBwyoQ_miDL4QYwFVdA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUtj27F9jTvxMyNO9icmusmJNFBmDAktQlK2gf1yX-WMg&oe=6B21A58B"
+ },
+ {
+  "id": "f2723c7dfbce",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "site_edit",
+  "importance": 45,
+  "title": {
+   "en": "The Hood edited 2 pages: events, 🌿 paddington park pop up at the hood🌿 2",
+   "ru": "The Hood обновил 2 стр.: events, 🌿 paddington park pop up at the hood🌿 2"
+  },
+  "url": "https://thehood.ae/events/",
+  "key": "https://thehood.ae/events/2026-12-11T05:38:05+00:00|https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2/2026-12-11T05:38:05+00:00",
+  "pages": [
+   "https://thehood.ae/events/",
+   "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2/"
+  ]
+ },
+ {
+  "id": "72c1de5688c2",
+  "ts": "2026-12-11T10:50:08.342Z",
+  "competitor": "zamania",
+  "name": "Zamania",
+  "own": true,
+  "type": "site_pages",
+  "importance": 70,
+  "title": {
+   "en": "11 new pages on Zamania's site: /, restaurant, ticketsandbooking, workshops, contacts, privacy policy",
+   "ru": "На сайте Zamania 11 нов. страниц: /, restaurant, ticketsandbooking, workshops, contacts, privacy policy"
+  },
+  "url": "https://zamania.ae/",
+  "key": "https://zamania.ae/|https://zamania.ae/restaurant/|https://zamania.ae/ticketsandbooking/|https://zamania.ae/workshops/|https://zamania.ae/contacts/|https://zamania.ae/privacy-policy/",
+  "pages": [
+   "https://zamania.ae/",
+   "https://zamania.ae/restaurant/",
+   "https://zamania.ae/ticketsandbooking/",
+   "https://zamania.ae/workshops/",
+   "https://zamania.ae/contacts/",
+   "https://zamania.ae/privacy-policy/",
+   "https://zamania.ae/privacy/",
+   "https://zamania.ae/main-2/",
+   "https://zamania.ae/zamania-whatsapp/",
+   "https://zamania.ae/kids-park/",
+   "https://zamania.ae/bestparty/"
+  ]
+ },
+ {
   "id": "bce28cc24b51",
   "ts": "2026-12-11T00:16:34.265Z",
   "competitor": "olioli",
@@ -146,6 +275,23 @@
    "https://www.abracadabra.ae/tickets",
    "https://www.abracadabra.ae/party"
   ]
+ },
+ {
+  "id": "4b4be2c2eb21",
+  "ts": "2026-12-10T20:29:54.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Middle Eastern play centre brand opening first Abu Dhabi location - https://www.amusementsandattractions.com/",
+   "ru": "Middle Eastern play centre brand opening first Abu Dhabi location - https://www.amusementsandattractions.com/"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVZVaGtUTEcwd2h3YmhFTVRXLTEyc1JOWno2THRoLXlTM3Q2TXBWemg1ZVNVSXRNeS1zaV9Ta3lUTnFMWjFNY2h5QUszSG84bGdVZmNpYUFZeE80bVl5M0ZhYXUtVENwQ1pSRm5PSDh0U2JJejNvcnlrRWZmbkxSa09yTlFKRUJhN21fVFVuOUI2QXZYeUNDOTdMQ2YxbzFCcmVXcUctSHhKdXp5bnJNUnVCUG95d2NLZndiOGRyS3o?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVZVaGtUTEcwd2h3YmhFTVRXLTEyc1JOWno2THRoLXlTM3Q2TXBWemg1ZVNVSXRNeS1zaV9Ta3lUTnFMWjFNY2h5QUszSG84bGdVZmNpYUFZeE80bVl5M0ZhYXUtVENwQ1pSRm5PSDh0U2JJejNvcnlrRWZmbkxSa09yTlFKRUJhN21fVFVuOUI2QXZYeUNDOTdMQ2YxbzFCcmVXcUctSHhKdXp5bnJNUnVCUG95d2NLZndiOGRyS3o?oc=5",
+  "source": "https://www.amusementsandattractions.com/",
+  "lang": "en"
  },
  {
   "id": "e39b34a9f600",
