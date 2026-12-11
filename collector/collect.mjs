@@ -14,7 +14,8 @@ const SNAP = path.join(ROOT, 'snapshots');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const NOW = new Date().toISOString();
 const MAX_EVENTS = 1500;
-const MAX_SUBPAGES = 10;
+const MAX_PAGES = Number(process.env.MAX_PAGES || 40);
+const SITE_BUDGET_MS = Number(process.env.SITE_BUDGET_S || 240) * 1000;
 const NEWS_FIRST_RUN_DAYS = 60;
 
 const SUBPAGE_RE = /(price|pricing|ticket|book|package|pass|offer|promo|deal|membership|location|branch|park|venue|attraction|ride|zone|birthday|party|news|blog|event|opening|camp|whats-on|what-s-on)/i;
@@ -36,13 +37,49 @@ async function writeJson(file, obj) {
 }
 
 // ---------- page loading ----------
+// Runs inside the page: clicks every tab, accordion, FAQ and "show more", then returns the text that was
+// hidden (closed tabs, collapsed panels) so prices for weekdays/weekends, packages and FAQs are read too.
+const EXPAND = async () => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const BLOCK = /^(P|DIV|LI|H[1-6]|TR|BR|SECTION|ARTICLE|UL|OL|TD|TH|DT|DD|TABLE|HEADER|FOOTER)$/;
+  const txt = el => { let s = ''; for (const n of el.childNodes) { if (n.nodeType === 3) s += n.textContent; else if (n.nodeType === 1 && !/^(SCRIPT|STYLE|NOSCRIPT|SVG)$/.test(n.tagName)) { const b = BLOCK.test(n.tagName); s += (b ? '\n' : '') + txt(n) + (b ? '\n' : ' '); } } return s; };
+  document.querySelectorAll('details:not([open])').forEach(d => { d.open = true; });
+  const WORD = /^(read more|view more|see more|show more|load more|more|view all|see all|show all|details|more info|learn more|faq|prices?|tickets?|packages?|weekdays?|weekends?|kids?|adults?|toddlers?|members?|annual|monthly|day pass|birthday|parties|offers?|deals?|timings?|opening hours|\+)$/i;
+  const NO = /(book|buy|add to|cart|checkout|sign|log ?in|register|subscribe|submit|send|pay|close|accept|reject|cookie|whatsapp|call|chat|enquir|inquir|apply|download|menu|search|language|english|عربي)/i;
+  const seen = new Set();
+  let clicks = 0;
+  const cands = [...document.querySelectorAll('[role=tab],[aria-expanded="false"],[aria-controls],summary,[data-toggle],[data-bs-toggle],.accordion-button,.accordion-header,.accordion-title,.elementor-tab-title,.e-n-tab-title,.faq-question,.tab,.tabs li,button')];
+  for (const el of cands) {
+    if (clicks >= 45) break;
+    if (el.closest('header, nav, footer, form, [role=dialog]')) continue;
+    const a = el.closest('a[href]');
+    if (a && !/^(#|javascript:)/.test(a.getAttribute('href') || '')) continue;
+    const t = (el.innerText || '').trim().replace(/\s+/g, ' ');
+    if (!t || t.length > 60 || NO.test(t)) continue;
+    const cls = String(el.className || '');
+    const toggle = el.matches('[role=tab],[aria-expanded],[aria-controls],summary,[data-toggle],[data-bs-toggle]') || /(accord|tab|toggle|collaps|faq|expand|more)/i.test(cls) || WORD.test(t);
+    if (!toggle) continue;
+    const r = el.getBoundingClientRect();
+    if (!r.width || !r.height) continue;
+    const key = el.tagName + t;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    try { el.click(); clicks++; await sleep(160); } catch {}
+  }
+  await sleep(400);
+  const hidden = [...document.querySelectorAll('[role=tabpanel],.tab-pane,.tab-content > *,.accordion-collapse,.accordion-content,.accordion-body,.elementor-tab-content,.e-n-tabs-content > *,.collapse,[hidden],details,.faq-answer')]
+    .filter(e => !e.offsetParent).map(e => txt(e).replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim()).filter(Boolean);
+  return [...new Set(hidden)].join('\n').slice(0, 60000);
+};
 let browser = null;
 let browserP = null;
 function getBrowser() {
   if (!browserP) browserP = (async () => {
     try {
       const { chromium } = await import('playwright');
-      browser = await chromium.launch({ headless: true });
+      // Real Google Chrome first: some sites (Magic Planet, Snow Abu Dhabi) refuse the bundled test browser.
+      try { browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--disable-blink-features=AutomationControlled'] }); }
+      catch { browser = await chromium.launch({ headless: true, args: ['--disable-blink-features=AutomationControlled'] }); }
     } catch (e) {
       console.warn('Playwright unavailable, falling back to plain fetch:', e.message.split('\n')[0]);
       browser = false;
@@ -57,15 +94,24 @@ async function loadWithBrowser(url, opts = {}) {
   if (!b) return null;
   const ctx = await b.newContext({ userAgent: UA, locale: 'en-US', viewport: { width: 1280, height: 800 } });
   const page = await ctx.newPage();
+  ctx.on('page', p => { if (p !== page) p.close().catch(() => {}); });
   // Sub-pages only need text: skip pictures, video and fonts so they load fast.
   if (opts.light) await page.route('**/*', r => (['image', 'media', 'font'].includes(r.request().resourceType()) ? r.abort() : r.continue()));
   try {
-    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: opts.light ? 25000 : 35000 });
+    const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: opts.light ? 30000 : 40000 });
     await page.addStyleTag({ content: '*{animation-duration:0s!important;transition:none!important}' }).catch(() => {});
-    await page.waitForTimeout(opts.light ? 1200 : 2200);
-    // Scroll once so lazy blocks render.
-    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)).catch(() => {});
+    await page.waitForTimeout(opts.light ? 1500 : 2500);
+    // Scroll down in steps so lazy blocks render.
+    await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 900) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } }).catch(() => {});
     await page.waitForTimeout(opts.light ? 300 : 700);
+    // Open everything that hides content: tabs, accordions, FAQ, "show more", weekday/weekend price switches.
+    // Clicks that would leave the page (links, booking, forms) are skipped.
+    const startUrl = page.url();
+    let expanded = '';
+    try {
+      expanded = await page.evaluate(EXPAND);
+    } catch { /* a click navigated away; keep what we have */ }
+    if (page.url() !== startUrl) { await page.goto(startUrl, { waitUntil: 'domcontentloaded', timeout: 20000 }).catch(() => {}); expanded = ''; }
     const data = await page.evaluate(() => {
       const q = s => Array.from(document.querySelectorAll(s));
       return {
@@ -73,6 +119,7 @@ async function loadWithBrowser(url, opts = {}) {
         description: document.querySelector('meta[name="description"]')?.content || '',
         text: document.body ? document.body.innerText : '',
         html: document.documentElement.outerHTML,
+        h1: (document.querySelector('h1')?.innerText || '').trim().slice(0, 140),
         headings: q('h1,h2,h3').map(h => h.innerText).filter(Boolean),
         links: q('a[href]').map(a => ({ href: a.href, text: a.innerText })),
         ogImage: document.querySelector('meta[property="og:image"]')?.content || '',
@@ -82,6 +129,7 @@ async function loadWithBrowser(url, opts = {}) {
           .map(i => ({ src: i.currentSrc || i.src, alt: (i.alt || '').trim().slice(0, 120), w: i.naturalWidth })),
       };
     });
+    if (expanded) data.text = (data.text || '') + '\n' + expanded;
     // No picture of a captcha, a block page or a page that has not painted yet.
     const badShot = (data.text || '').trim().length < 150 || /(captcha|verify you are human|are you a robot|access denied|just a moment|checking your browser|attention required)/i.test(data.title + ' ' + (data.text || '').slice(0, 600));
     if (opts.shot && !badShot) {
@@ -129,7 +177,7 @@ async function load(url, opts) {
 }
 
 // ---------- extraction ----------
-function extractPrices(text) {
+export function extractPrices(text) {
   const lines = text.split('\n').map(clean).filter(Boolean);
   const out = {};
   let prevLabel = '';
@@ -139,8 +187,11 @@ function extractPrices(text) {
       if (line.length < 90) prevLabel = line;
       continue;
     }
-    let label = clean(line.replace(PRICE_RE, ' ').replace(/[|•·:\-–]+$/g, ''));
-    if (label.length < 4) label = prevLabel;
+    let label = clean(line.replace(PRICE_RE, ' ').replace(/^[|•·:\-–\s]+|[|•·:\-–\s]+$/g, ''));
+    // "PAY 350", "From 200", "/Per player 30": the name of the thing is on the line above
+    const generic = /^(\/?\s*per\b|pay|from|only|now|price|starting|starts|was|save|for|each|total|\/)/i.test(label) || label.replace(/[^\p{L}]/gu, '').length < 4;
+    if (generic && prevLabel) label = clean(prevLabel + (label.replace(/[^\p{L}]/gu, '').length ? ' — ' + label.replace(/^\/\s*/, '') : ''));
+    else if (generic) label = '';
     if (!label) continue;
     if (label.length > 110) label = label.slice(0, 110) + '…';
     const key = norm(label);
@@ -158,6 +209,33 @@ function extractOffers(text) {
     const k = norm(line);
     if (k && !out[k]) out[k] = line;
     if (Object.keys(out).length >= 25) break;
+  }
+  return out;
+}
+
+// Lines that carry a date or a date range: "27 Nov – 3 Dec", "until 31 December", "from 1st Dec", "12.12–14.12".
+const MON = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t|tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\b\\.?';
+const DATE_RE = new RegExp([
+  `\\b\\d{1,2}(?:st|nd|rd|th)?(?:\\s*(?:-|–|—|to|&|and)\\s*\\d{1,2}(?:st|nd|rd|th)?)?\\s+(?:of\\s+)?${MON}(?:\\s*(?:-|–|—|to)\\s*\\d{1,2}(?:st|nd|rd|th)?\\s+${MON})?(?:,?\\s+20\\d\\d)?`,
+  `\\b${MON}\\s+\\d{1,2}(?:st|nd|rd|th)?(?:\\s*(?:-|–|—|to)\\s*(?:${MON}\\s+)?\\d{1,2}(?:st|nd|rd|th)?)?(?:,?\\s+20\\d\\d)?`,
+  `\\b\\d{1,2}[./]\\d{1,2}(?:[./]20\\d\\d)?\\s*(?:-|–|—|to)\\s*\\d{1,2}[./]\\d{1,2}(?:[./]20\\d\\d)?`,
+].join('|'), 'gi');
+const DATE_SKIP = /(©|copyright|all rights|posted on|published|terms|privacy|cookie|opening hours|open daily|\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s*(-|–|to)\s*(mon|tue|wed|thu|fri|sat|sun))/i;
+export function extractDates(text) {
+  const out = {};
+  let prev = '';
+  for (const raw of text.split('\n')) {
+    const line = clean(raw);
+    if (!line) continue;
+    const m = line.length < 260 && !DATE_SKIP.test(line) ? line.match(DATE_RE) : null;
+    if (!m) { if (line.length > 6 && line.length < 120) prev = line; continue; }
+    const when = clean(m[0]);
+    let what = clean(line.replace(DATE_RE, ' ').replace(/^[\s:|•·,\-–]+|[\s:|•·,\-–]+$/g, ''));
+    if (what.replace(/[^\p{L}]/gu, '').length < 6) what = prev;
+    if (!what || what.length < 6) continue;
+    const k = norm(what + ' ' + when);
+    if (!out[k]) out[k] = { what: what.slice(0, 160), when };
+    if (Object.keys(out).length >= 40) break;
   }
   return out;
 }
@@ -210,121 +288,108 @@ function ev(comp, type, importance, en, ru, extra = {}) {
 const fmt = n => (Number.isInteger(n) ? String(n) : n.toFixed(2));
 const pageName = p => clean(p.title || '').split(/[|\-–]/)[0].trim() || new URL(p.url).pathname;
 
+const okLabel = l => l && l.length >= 4 && l.length <= 80 && /\p{L}{3}/u.test(l) && !/^(see|view|select|choose|available|store|stores|from|starting|price|prices|total|subtotal|vat|tax|qty|quantity)\b/i.test(l);
+const okPriceVal = n => n >= 15 && n <= 5000;
+const LOC_RE = /(location|branch|mall|opening|new-park|venue|abu-dhabi|sharjah|ajman|al-ain|ras-al-khaimah|riyadh|jeddah|doha|bahrain|kuwait|muscat)/i;
+const LOC_SKIP = /(product|collection|shop|cart|hour|contact|faq|privacy|terms|career|blog|news|tag|category|author)/i;
+
 function diffPages(comp, prev, cur) {
   // Everything ever seen on this site, so content that flickers between runs is not "new" twice.
-  const mem = { prices: new Set(prev.seen?.prices || []), offers: new Set(prev.seen?.offers || []), headings: new Set(prev.seen?.headings || []) };
+  const mem = { prices: new Set(prev.seen?.prices || []), offers: new Set(prev.seen?.offers || []), dates: new Set(prev.seen?.dates || []) };
   for (const p of Object.values(prev.pages || {})) if (p.ok) {
     Object.keys(p.prices || {}).forEach(k => mem.prices.add(k));
     Object.keys(p.offers || {}).forEach(k => mem.offers.add(k));
-    (p.headings || []).forEach(h => mem.headings.add(norm(h)));
+    Object.keys(p.dates || {}).forEach(k => mem.dates.add(k));
   }
-  const seenTitles = new Set();
+  // knownUrls exists only after the first full-site run; before that this run is the baseline.
+  const knownUrls = new Set(prev.knownUrls || []);
   const events = [];
-  for (const [url, page] of Object.entries(cur.pages)) {
-    const old = prev.pages?.[url];
+  const first = !prev.checkedAt;
+  if (!first) for (const [url, page] of Object.entries(cur.pages)) {
     if (!page.ok) continue;
-    if (!old) {
-      const known = new Set((prev.allPaths || []).map(u => u.replace(/^http:/, "https:")));
-      const ttl = pageName(page);
-      if (known.size && !known.has(url) && !/error|not found|404/i.test(ttl) && !seenTitles.has(ttl)) {
-        seenTitles.add(ttl);
-        events.push(ev(comp, 'new_page', 60,
-          `${comp.name} added a new page: ${pageName(page)}`,
-          `${comp.name} добавил новую страницу: ${pageName(page)}`, { url, key: url }));
-      }
-      continue;
-    }
-    if (!old.ok) continue;
-    // Prices
-    const changes = [];
-    for (const [k, p] of Object.entries(page.prices)) {
-      const o = old.prices[k];
-      if (o && o.prices[0] !== p.prices[0]) changes.push({ label: p.label, from: o.prices[0], to: p.prices[0] });
-    }
-    const added = Object.keys(page.prices).filter(k => !old.prices[k] && !mem.prices.has(k));
-    const removed = Object.keys(old.prices).filter(k => !page.prices[k]);
     const where = pageName(page);
-    if (changes.length) {
-      const up = changes.filter(c => c.to > c.from).length;
-      const verbEn = up === changes.length ? 'raised' : up === 0 ? 'cut' : 'changed';
-      const verbRu = up === changes.length ? 'поднял' : up === 0 ? 'снизил' : 'поменял';
-      const c0 = changes[0];
-      events.push(ev(comp, 'price_change', 100,
-        `${comp.name} ${verbEn} ticket prices: ${c0.label} AED ${fmt(c0.from)} → ${fmt(c0.to)}${changes.length > 1 ? ` and ${changes.length - 1} more` : ''}`,
-        `${comp.name} ${verbRu} цены на билеты: ${c0.label} ${fmt(c0.from)} → ${fmt(c0.to)} AED${changes.length > 1 ? ` и ещё ${changes.length - 1}` : ''}`,
-        { url, key: url + JSON.stringify(changes), changes, where }));
-    }
-    if (added.length && added.length <= 12) {
-      const first = page.prices[added[0]];
-      events.push(ev(comp, 'new_offer', 70,
-        `${comp.name} listed a new price: ${first.label} AED ${fmt(first.prices[0])}${added.length > 1 ? ` (+${added.length - 1} more)` : ''}`,
-        `${comp.name}: новая цена — ${first.label} ${fmt(first.prices[0])} AED${added.length > 1 ? ` (ещё ${added.length - 1})` : ''}`,
-        { url, key: url + added.join(), items: added.map(k => page.prices[k]), where }));
-    }
-    if (false && removed.length) { // removals are mostly page hiccups — not reported
-      const first = old.prices[removed[0]];
-      events.push(ev(comp, 'offer_removed', 40,
-        `${comp.name} removed a price: ${first.label}${removed.length > 1 ? ` (+${removed.length - 1} more)` : ''}`,
-        `${comp.name} убрал цену: ${first.label}${removed.length > 1 ? ` (ещё ${removed.length - 1})` : ''}`,
-        { url, key: url + 'rm' + removed.join(), items: removed.map(k => old.prices[k]), where }));
-    }
-    // Promotions
-    if (old.offers) {
-      const nOff = Object.keys(page.offers || {}).filter(k => !old.offers[k] && !mem.offers.has(k));
-      if (nOff.length && nOff.length <= 8) {
-        const first = page.offers[nOff[0]];
-        events.push(ev(comp, 'promo', 75,
-          `${comp.name} started a promotion: ${first}`,
-          `${comp.name} запустил акцию: ${first}`,
-          { url, key: url + 'promo' + nOff.join(), items: nOff.map(k => page.offers[k]), where }));
+    const old = prev.pages?.[url];
+    const prices = Object.entries(page.prices || {}).filter(([, v]) => okLabel(v.label) && okPriceVal(v.prices[0]));
+    const dates = Object.entries(page.dates || {});
+    // A page we have never seen: tell what is on it (prices, dates), not just that it exists.
+    if (!old && knownUrls.size && !knownUrls.has(url) && !/error|not found|404/i.test(page.title || '')) {
+      const useful = SUBPAGE_RE.test(url) || prices.length || dates.length;
+      if (useful) {
+        const head = page.h1 || where;
+        const det = [prices.slice(0, 3).map(([, v]) => `${v.label} ${fmt(v.prices[0])} AED`).join(', '), dates.slice(0, 2).map(([, d]) => `${d.what}: ${d.when}`).join('; ')].filter(Boolean).join(' · ');
+        events.push(ev(comp, 'new_page', 65,
+          `${comp.name} published a new page: ${head}${det ? ' — ' + det : ''}`,
+          `${comp.name} выложил новую страницу «${head}»${det ? ' — ' + det : ''}`,
+          { url, key: url, where, when: dates[0]?.[1].when, items: prices.slice(0, 6).map(([, v]) => v) }));
       }
     }
-    // Headings = new attractions, zones, promos
-    const oldH = new Set([...old.headings.map(norm), ...mem.headings]);
-    const JUNK = /^(access denied|error \d|attention required|just a moment|you are being rate limited|403 forbidden|page not found|leave a reply|related posts?|recent posts?|comments?|share this|categories|tags|search|menu|cart|newsletter|subscribe|follow us|contact us|get in touch|connect with us|get a call back)/i;
-    const newH = page.headings.filter(h => h.length > 3 && h.length < 120 && !JUNK.test(h.trim()) && !oldH.has(norm(h)));
-    if (newH.length > 15) {
-      events.push(ev(comp, 'redesign', 50,
-        `${comp.name} redesigned ${where}`,
-        `${comp.name} переделал страницу «${where}»`, { url, key: url + 'redesign' + newH.length }));
-    } else if (newH.length) {
-      events.push(ev(comp, 'new_content', 55,
-        `${comp.name} added on ${where}: ${newH.slice(0, 3).join(', ')}`,
-        `${comp.name} добавил на «${where}»: ${newH.slice(0, 3).join(', ')}`,
-        { url, key: url + newH.join(), items: newH }));
+    // Prices that changed (same item, different number)
+    if (old?.ok) {
+      const changes = [];
+      for (const [k, v] of prices) {
+        const o = old.prices?.[k];
+        if (o && okPriceVal(o.prices[0]) && o.prices[0] !== v.prices[0] && Math.abs(o.prices[0] - v.prices[0]) / o.prices[0] < 3) changes.push({ label: v.label, from: o.prices[0], to: v.prices[0] });
+      }
+      if (changes.length) {
+        const up = changes.filter(c => c.to > c.from).length;
+        const verbEn = up === changes.length ? 'raised' : up === 0 ? 'cut' : 'changed';
+        const verbRu = up === changes.length ? 'поднял' : up === 0 ? 'снизил' : 'поменял';
+        const c0 = changes[0];
+        events.push(ev(comp, 'price_change', 100,
+          `${comp.name} ${verbEn} a price: ${c0.label} AED ${fmt(c0.from)} → ${fmt(c0.to)}${changes.length > 1 ? ` and ${changes.length - 1} more` : ''}`,
+          `${comp.name} ${verbRu} цену: ${c0.label} ${fmt(c0.from)} → ${fmt(c0.to)} AED${changes.length > 1 ? ` и ещё ${changes.length - 1}` : ''}`,
+          { url, key: url + JSON.stringify(changes), changes, where }));
+      }
+      const added = prices.filter(([k]) => !old.prices?.[k] && !mem.prices.has(k));
+      if (added.length && added.length <= 12) {
+        const f = added[0][1];
+        events.push(ev(comp, 'new_offer', 70,
+          `${comp.name} added a price: ${f.label} — AED ${fmt(f.prices[0])}${added.length > 1 ? ` (+${added.length - 1} more)` : ''}`,
+          `${comp.name}: новая цена — ${f.label}: ${fmt(f.prices[0])} AED${added.length > 1 ? ` (ещё ${added.length - 1})` : ''}`,
+          { url, key: url + added.map(x => x[0]).join(), items: added.map(x => x[1]), where }));
+      }
+      // Promotions
+      const nOff = old.offers ? Object.keys(page.offers || {}).filter(k => !old.offers[k] && !mem.offers.has(k)) : [];
+      if (nOff.length && nOff.length <= 8) {
+        const o = page.offers[nOff[0]];
+        const d = extractDates(o);
+        const when = Object.values(d)[0]?.when || dates[0]?.[1].when;
+        events.push(ev(comp, 'promo', 80,
+          `${comp.name} started a promotion: ${o}`,
+          `${comp.name} запустил акцию: ${o}`,
+          { url, key: url + 'promo' + nOff.join(), items: nOff.map(k => page.offers[k]), where, when }));
+      }
+      // Things announced for a date: camps, holiday tickets, shows, festivals.
+      const nDates = old.dates ? dates.filter(([k]) => !old.dates[k] && !mem.dates.has(k)) : [];
+      if (nDates.length && nDates.length <= 6) {
+        for (const [k, d] of nDates.slice(0, 3)) {
+          events.push(ev(comp, 'dated', 85,
+            `${comp.name}: ${d.what} — ${d.when}`,
+            `${comp.name}: ${d.what} — ${d.when}`,
+            { url, key: url + k, where, when: d.when }));
+        }
+      }
     }
   }
-  // New banners / photos on the home page
-  if (prev.images?.length && cur.images?.length) {
-    const before = new Set(prev.images.map(i => i.src.split('?')[0]));
-    const nImg = cur.images.filter(i => !before.has(i.src.split('?')[0]));
-    if (nImg.length && nImg.length <= 4) {
-      const alt = nImg.find(i => i.alt)?.alt;
-      events.push(ev(comp, 'new_banner', 45,
-        `${comp.name} put up a new banner${alt ? ': ' + alt : ''}`,
-        `${comp.name} повесил новый баннер${alt ? ': ' + alt : ''}`,
-        { url: cur.home, key: 'img' + nImg.map(i => i.src).join(), image: nImg[0].src }));
-    }
-  }
-  // New site sections (new park / location pages show up as new links)
-  if (prev.allPaths?.length && cur.allPaths?.length) {
-    const before = new Set(prev.allPaths);
-    const fresh = cur.allPaths.filter(p => !before.has(p) && /(location|branch|park|mall|opening|new|venue|city|abu-dhabi|sharjah|riyadh|jeddah|doha|bahrain|kuwait|muscat)/i.test(p));
-    if (fresh.length && fresh.length < 10) {
+  // New locations: new pages whose address says branch / mall / city.
+  if (!first && knownUrls.size) {
+    const fresh = Object.keys(cur.pages).filter(u => !knownUrls.has(u) && cur.pages[u].ok && LOC_RE.test(pathOf(u)) && !LOC_SKIP.test(pathOf(u)));
+    if (fresh.length && fresh.length < 6) {
+      const names = fresh.map(u => cur.pages[u].h1 || pageName(cur.pages[u]));
       events.push(ev(comp, 'new_location', 90,
-        `${comp.name} may be opening somewhere new: ${fresh.map(u => new URL(u).pathname).join(', ')}`,
-        `${comp.name}, похоже, открывает новое место: ${fresh.map(u => new URL(u).pathname).join(', ')}`,
+        `${comp.name} may be opening somewhere new: ${names.join(', ')}`,
+        `${comp.name}, похоже, открывает новое место: ${names.join(', ')}`,
         { url: fresh[0], key: fresh.join() }));
     }
   }
   for (const p of Object.values(cur.pages)) if (p.ok) {
     Object.keys(p.prices || {}).forEach(k => mem.prices.add(k));
     Object.keys(p.offers || {}).forEach(k => mem.offers.add(k));
-    (p.headings || []).forEach(h => mem.headings.add(norm(h)));
+    Object.keys(p.dates || {}).forEach(k => mem.dates.add(k));
   }
-  const cap = set => [...set].slice(-3000);
-  cur.seen = { prices: cap(mem.prices), offers: cap(mem.offers), headings: cap(mem.headings) };
-  // One event per text: the same form on five URLs is one change.
+  const cap = set => [...set].slice(-4000);
+  cur.seen = { prices: cap(mem.prices), offers: cap(mem.offers), dates: cap(mem.dates) };
+  // One event per text: the same block on five URLs is one change.
   const uniq = new Set();
   return events.filter(e => !uniq.has(e.title.en) && uniq.add(e.title.en));
 }
@@ -418,7 +483,18 @@ async function main() {
   const cfg = await readJson(path.join(ROOT, 'config', 'competitors.json'), null);
   const all = [...cfg.competitors, ...cfg.own];
   const eventsFile = path.join(DATA, 'events.json');
-  const existing = await readJson(eventsFile, []);
+  // Old noise is dropped: "added a heading", banners, sitemap edits, nonsense prices, shop products as "new places".
+  const keepEvent = e => {
+    if (['new_content', 'redesign', 'new_banner', 'site_pages', 'site_edit', 'offer_removed'].includes(e.type)) return false;
+    const c = all.find(x => x.id === e.competitor);
+    if (c?.noPrices && ['price_change', 'new_offer'].includes(e.type)) return false;
+    if (e.type === 'price_change') return (e.changes || []).some(x => okLabel(x.label) && okPriceVal(x.from) && okPriceVal(x.to));
+    if (e.type === 'new_offer') return (e.items || []).some(x => okLabel(x.label) && (x.prices || []).some(okPriceVal));
+    if (e.type === 'new_location') return !/(product|collection|shop|hour|contact|faq)/i.test(e.title?.en || '');
+    if (e.type === 'new_page') return !/(product|collection|cart|tag|author)/i.test(e.url || '');
+    return true;
+  };
+  const existing = (await readJson(eventsFile, [])).filter(keepEvent);
   const known = new Set(existing.map(e => e.id));
   const newsSeen = await readJson(path.join(SNAP, '_news_seen.json'), {});
   const firstNews = Object.keys(newsSeen).length === 0;
@@ -445,46 +521,78 @@ async function main() {
       const home = await load(comp.site, { shot: shotAge > 20 * 3600e3 ? shotFile : null });
       status.reachable = !!home.ok;
       if (home.ok) {
-        const sub = pickSubpages(home, home.finalUrl || comp.site);
-        const allPaths = sub.allPaths;
-        // shops with a kids zone: watch only the pages we list, not the whole catalogue
-        const picked = comp.noCrawl ? [] : sub.picked;
-        cur.allPaths = allPaths;
+        const base = home.finalUrl || comp.site;
+        const host = new URL(base).host.replace(/^www\./, '');
+        const inScope = u => {
+          let x; try { x = new URL(u); } catch { return null; }
+          if (x.host.replace(/^www\./, '') !== host) return null;
+          x.hash = ''; x.search = ''; x.protocol = 'https:';
+          const href = x.href.replace(/\/$/, '');
+          if (SKIP_RE.test(href) || /\/(wp-json|feed|xmlrpc|wp-admin|wp-content|cdn-cgi)\b/.test(href)) return null;
+          if (comp.scope && !comp.scope.some(p => x.pathname.startsWith(p))) return null;
+          return href;
+        };
         cur.social = extractSocial(home.html);
         cur.owner = extractCopyright(home.text);
-        cur.home = home.finalUrl || comp.site;
+        cur.home = base;
         cur.images = (home.images || []).filter((x, i, a) => a.findIndex(y => y.src === x.src) === i).slice(0, 12);
         cur.ogImage = home.ogImage || prev.ogImage || '';
         cur.logo = home.logo || prev.logo || '';
         cur.icon = home.icon || prev.icon || '';
-        const targets = [{ url: home.finalUrl || comp.site, data: home }, ...picked.map(p => ({ url: p.url }))];
-        for (const extra of comp.pages || []) if (!targets.find(t => t.url.replace(/\/$/, '') === extra.replace(/\/$/, ''))) targets.push({ url: extra });
-        // Sub-pages three at a time.
-        const loaded = new Map();
-        const rest = targets.filter(t => !t.data);
+        // The site's own list of pages first, so brand-new pages are always opened.
+        cur.sitemap = comp.noCrawl ? null : (await readSitemap(base) || prev.sitemap || null);
+        const known = new Set(prev.knownUrls || prev.allPaths || []);
+        const prevWatched = new Set(Object.keys(prev.pages || {}));
+        const queued = new Map(); // url -> priority (lower = sooner)
+        const prio = u => (!known.has(u) && known.size ? 0 : prevWatched.has(u) ? 1 : SUBPAGE_RE.test(u) ? 2 : 3) + Math.min(3, pathOf(u).split('/').length - 2) * 0.1;
+        const add = u => { const h = inScope(u); if (h && h !== base.replace(/\/$/, '') && !queued.has(h)) queued.set(h, prio(h)); };
+        if (!comp.noCrawl) {
+          (home.links || []).forEach(l => add(l.href));
+          Object.keys(cur.sitemap || {}).forEach(add);
+        }
+        for (const extra of comp.pages || []) queued.set(extra.replace(/\/$/, ''), -1);
+        const all = new Set([...known, ...queued.keys(), base.replace(/\/$/, '')]);
+        const pagesData = new Map([[base.replace(/\/$/, ''), home]]);
+        const started = Date.now();
+        const take = () => { let best = null; for (const [u, p] of queued) if (!pagesData.has(u) && (best === null || p < queued.get(best))) best = u; if (best) queued.delete(best); return best; };
         await Promise.all(Array.from({ length: 3 }, async () => {
-          while (rest.length) { const t = rest.shift(); loaded.set(t.url, await load(t.url, { light: true })); }
+          while (pagesData.size < MAX_PAGES && Date.now() - started < SITE_BUDGET_MS) {
+            const u = take();
+            if (!u) break;
+            pagesData.set(u, null);
+            const d = await load(u, { light: true });
+            pagesData.set(u, d);
+            if (d.ok && !comp.noCrawl) (d.links || []).forEach(l => { const h = inScope(l.href); if (h) { all.add(h); add(l.href); } });
+          }
         }));
-        for (const t of targets) {
-          const d = t.data || loaded.get(t.url);
+        for (const [url, d] of pagesData) {
+          if (!d) continue;
           // a block / rate-limit page is a failed load, not new content
           if (d.ok && /(access denied|error 10\d\d|you are being rate limited|attention required|just a moment\.\.\.)/i.test((d.title || '') + ' ' + (d.headings || []).slice(0, 3).join(' '))) { d.ok = false; d.error = 'blocked'; }
-          cur.pages[t.url] = d.ok ? {
-            ok: true, url: t.url, title: clean(d.title), description: clean(d.description),
-            prices: extractPrices(d.text || ''), offers: extractOffers(d.text || ''), headings: [...new Set((d.headings || []).map(clean))].slice(0, 120),
-          } : { ok: false, url: t.url, status: d.status, error: d.error || null };
+          cur.pages[url] = d.ok ? {
+            ok: true, url, title: clean(d.title), h1: clean(d.h1 || ''), description: clean(d.description),
+            prices: comp.noPrices ? {} : extractPrices(d.text || ''), offers: extractOffers(d.text || ''), dates: extractDates(d.text || ''),
+            headings: [...new Set((d.headings || []).map(clean))].slice(0, 60),
+          } : { ok: false, url, status: d.status, error: d.error || null };
           // keep the last good copy when a page fails, so a hiccup is not a "change"
-          if (!d.ok && prev.pages?.[t.url]?.ok) cur.pages[t.url] = prev.pages[t.url];
+          if (!d.ok && prev.pages?.[url]?.ok) cur.pages[url] = prev.pages[url];
         }
-        status.pagesWatched = Object.keys(cur.pages).length;
-        cur.sitemap = comp.noCrawl ? null : (await readSitemap(home.finalUrl || comp.site) || prev.sitemap || null);
-        if (prev.sitemap) fresh.push(...diffSitemap(comp, prev.sitemap, cur.sitemap));
+        // pages watched before but not reached this time: keep the old copy, so nothing "appears" next run
+        for (const [u, p] of Object.entries(prev.pages || {})) if (!cur.pages[u] && p.ok && all.has(u)) cur.pages[u] = p;
+        cur.allPaths = [...all].sort().slice(0, 3000);
+        status.pagesWatched = [...pagesData.values()].filter(d => d && d.ok).length;
+        status.pagesKnown = all.size;
         status.sitemapPages = cur.sitemap ? Object.keys(cur.sitemap).length : 0;
-        if (prev.checkedAt) fresh.push(...diffPages(comp, prev, cur));
-        else diffPages(comp, {}, cur);
+        cur.knownUrls = [...new Set([...known, ...Object.keys(cur.pages)])].slice(-5000);
+        const evs = diffPages(comp, prev, cur);
+        if (prev.checkedAt) fresh.push(...evs);
+        // known = only pages actually opened, so a page first seen as a link is still reported once opened
+        cur.knownUrls = [...new Set([...known, ...Object.keys(cur.pages)])].slice(-5000);
       } else {
         cur.pages = prev.pages || {};
         cur.allPaths = prev.allPaths || [];
+        cur.knownUrls = prev.knownUrls || prev.allPaths || [];
+        cur.seen = prev.seen;
         cur.social = prev.social || {};
         for (const k of ['images', 'ogImage', 'logo', 'icon', 'home', 'sitemap']) cur[k] = prev[k];
       }
@@ -513,7 +621,7 @@ async function main() {
 
     await writeJson(snapFile, cur);
     const prices = [];
-    for (const p of Object.values(cur.pages)) if (p.ok) for (const v of Object.values(p.prices)) prices.push({ ...v, url: p.url, page: pageName(p) });
+    for (const p of Object.values(cur.pages)) if (p.ok) for (const v of Object.values(p.prices)) if (okLabel(v.label) && okPriceVal(v.prices[0])) prices.push({ ...v, url: p.url, page: pageName(p) });
     profiles[comp.id] = {
       ...status,
       owner: cur.owner || null,
@@ -521,6 +629,8 @@ async function main() {
       pages: Object.values(cur.pages).map(p => ({ url: p.url, title: p.title || '', ok: p.ok })),
       prices: prices.slice(0, 80),
       offers: [...new Set(Object.values(cur.pages).filter(p => p.ok).flatMap(p => Object.values(p.offers || {})))].slice(0, 20),
+      dates: Object.values(Object.fromEntries(Object.values(cur.pages).filter(p => p.ok).flatMap(p => Object.entries(p.dates || {}).map(([k, d]) => [k, { ...d, url: p.url }])))).slice(0, 30),
+      pagesKnown: status.pagesKnown || 0,
       headings: [...new Set(Object.values(cur.pages).filter(p => p.ok).flatMap(p => p.headings || []))].filter(h => h.length > 3 && h.length < 80).slice(0, 40),
       images: (cur.images || []).slice(0, 8),
       ogImage: cur.ogImage || null,
@@ -556,7 +666,7 @@ async function main() {
   await writeJson(path.join(DATA, 'profiles.json'), { ...oldProfiles, ...profiles });
   await writeJson(path.join(DATA, 'competitors.json'), cfg);
   await writeJson(path.join(DATA, 'meta.json'), {
-    lastRun: NOW, newEvents: added.length, candidates: disc.candidates.length, discover: { map: disc.mapCount, news: disc.newsCount, newEvents: added.filter(e => e.competitor === '_market').length }, totalEvents: merged.length, durationSec: Math.round((Date.now() - started) / 1000),
+    lastRun: new Date().toISOString(), startedAt: NOW, newEvents: added.length, candidates: disc.candidates.length, discover: { map: disc.mapCount, news: disc.newsCount, newEvents: added.filter(e => e.competitor === '_market').length }, totalEvents: merged.length, durationSec: Math.round((Date.now() - started) / 1000),
     report: Object.fromEntries(Object.entries(report).map(([id, r]) => [id, { ...r, newEvents: added.filter(e => e.competitor === id).length }])),
   });
   await writeJson(path.join(SNAP, '_news_seen.json'), newsSeen);

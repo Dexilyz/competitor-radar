@@ -1,925 +1,971 @@
 {
-  "region": "UAE",
-  "competitors": [
+ "region": "UAE",
+ "competitors": [
+  {
+   "id": "olioli",
+   "name": "OliOli",
+   "category": {
+    "en": "Children's play museum",
+    "ru": "Детский музей-игровая"
+   },
+   "locations": [
+    "Al Quoz 1, Dubai"
+   ],
+   "site": "https://olioli.ae",
+   "pages": [
+    "https://olioli.ae"
+   ],
+   "fromPrice": 139,
+   "fromPriceNote": "2-hour pass (Gulf News, Jun 2026)",
+   "social": {
+    "instagram": "https://www.instagram.com/olioliuae",
+    "linkedin": "https://www.linkedin.com/company/olioliuae",
+    "facebook": "https://www.facebook.com/olioliuae",
+    "youtube": "https://youtube.com/@oliolichildrensmuseum3171"
+   },
+   "news": "\"OliOli\" Dubai",
+   "distinct": true,
+   "country": "UAE"
+  },
+  {
+   "id": "kidzania",
+   "name": "KidZania",
+   "operator": "Emaar Entertainment",
+   "category": {
+    "en": "Role-play city",
+    "ru": "Город профессий"
+   },
+   "locations": [
+    "The Dubai Mall",
+    "Yas Mall, Abu Dhabi"
+   ],
+   "site": "https://dubai.kidzania.com/en-ae",
+   "pages": [
+    "https://dubai.kidzania.com/en-ae"
+   ],
+   "fromPrice": 195,
+   "fromPriceNote": "Economy ticket, kids 4-16 (2026)",
+   "social": {
+    "instagram": "https://www.instagram.com/kidzaniaAE",
+    "facebook": "https://www.facebook.com/KidZaniaAE/",
+    "youtube": "https://www.youtube.com/c/EmaarEntertainmentDXB"
+   },
+   "news": "KidZania Dubai OR \"KidZania Abu Dhabi\"",
+   "distinct": true,
+   "country": "UAE"
+  },
+  {
+   "id": "magicplanet",
+   "name": "Magic Planet",
+   "operator": "Majid Al Futtaim",
+   "category": {
+    "en": "Arcade and rides in malls",
+    "ru": "Аркады и аттракционы в ТЦ"
+   },
+   "locations": [
+    "City Centre malls across the UAE",
+    "The Avenues, Bahrain",
+    "City Centre Bahrain"
+   ],
+   "site": "https://www.magicplanetmena.com/en-ae",
+   "pages": [
+    "https://www.magicplanetmena.com"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/magicplanetmena"
+   },
+   "news": "\"Magic Planet\" UAE",
+   "distinct": true,
+   "country": "UAE, Bahrain",
+   "fromPrice": 35,
+   "fromPriceNote": "Soft play 1 hour, Bahrain BHD 3.6",
+   "scope": [
+    "/en-ae",
+    "/en-bh"
+   ]
+  },
+  {
+   "id": "explorers",
+   "name": "Explorers",
+   "operator": "Majid Al Futtaim",
+   "category": {
+    "en": "Multi-level soft play",
+    "ru": "Многоуровневая мягкая игровая"
+   },
+   "locations": [
+    "City Centre Mirdif, Dubai"
+   ],
+   "social": {},
+   "news": "\"Explorers\" \"City Centre Mirdif\"",
+   "match": [
+    "Explorers"
+   ],
+   "country": "UAE"
+  },
+  {
+   "id": "funcity",
+   "name": "Fun City",
+   "category": {
+    "en": "Family entertainment centres",
+    "ru": "Семейные развлекательные центры"
+   },
+   "locations": [
+    "Malls across the UAE",
+    "Dalma Mall, Abu Dhabi"
+   ],
+   "site": "https://funcityarabia.com/en-ae",
+   "pages": [
+    "https://funcityarabia.com/en-ae"
+   ],
+   "social": {},
+   "news": "\"Fun City\" mall UAE",
+   "country": "UAE"
+  },
+  {
+   "id": "bounce",
+   "name": "Bounce",
+   "category": {
+    "en": "Trampoline park",
+    "ru": "Батутный парк"
+   },
+   "locations": [
+    "Al Quoz, Dubai",
+    "Marina Mall, Abu Dhabi"
+   ],
+   "site": "https://bounce.ae",
+   "pages": [
+    "https://bounce.ae"
+   ],
+   "fromPrice": 85,
+   "fromPriceNote": "1-hour pass (Gulf News, Jun 2026)",
+   "social": {
+    "instagram": "https://www.instagram.com/bouncemideast/",
+    "linkedin": "https://www.linkedin.com/company/bounce-middleeast",
+    "facebook": "https://www.facebook.com/bouncemideast/",
+    "tiktok": "https://www.tiktok.com/@bouncemideast",
+    "youtube": "https://www.youtube.com/@bounceme"
+   },
+   "news": "\"Bounce\" trampoline Dubai OR \"Bounce Middle East\"",
+   "country": "UAE"
+  },
+  {
+   "id": "airmaniax",
+   "name": "Air Maniax",
+   "category": {
+    "en": "Trampoline and adventure parks",
+    "ru": "Батуты и приключенческие парки"
+   },
+   "locations": [
+    "Al Quoz",
+    "Arabian Centre",
+    "Nad Al Sheba Mall",
+    "Mercato Mall",
+    "First Avenue",
+    "Motor City",
+    "Yas Mall",
+    "Marina Mall"
+   ],
+   "site": "https://airmaniax.com",
+   "pages": [
+    "https://airmaniax.com"
+   ],
+   "fromPrice": 120,
+   "fromPriceNote": "Gulf News, Jun 2026",
+   "social": {
+    "instagram": "https://www.instagram.com/airmaniax/",
+    "facebook": "https://www.facebook.com/airmaniax/",
+    "youtube": "https://www.youtube.com/@airmaniaxUAE"
+   },
+   "news": "\"Air Maniax\"",
+   "distinct": true,
+   "match": [
+    "Air Maniax",
+    "AirManiax"
+   ],
+   "country": "UAE"
+  },
+  {
+   "id": "woohoo",
+   "name": "Woo-Hoo",
+   "category": {
+    "en": "Indoor play and adventure",
+    "ru": "Крытый игровой центр"
+   },
+   "locations": [
+    "Al Quoz, Dubai"
+   ],
+   "pages": [],
+   "fromPrice": 139,
+   "fromPriceNote": "adult + child (Gulf News, Jun 2026)",
+   "social": {
+    "instagram": "https://www.instagram.com/woohoouae"
+   },
+   "news": "\"Woo-Hoo\" Dubai",
+   "match": [
+    "Woo-Hoo",
+    "WooHoo",
+    "Woo Hoo"
+   ],
+   "country": "UAE",
+   "site": "https://woo-hoo.ae"
+  },
+  {
+   "id": "gogovillage",
+   "name": "Gogo Village",
+   "category": {
+    "en": "Kids' adventure village",
+    "ru": "Детская деревня приключений"
+   },
+   "locations": [
+    "Al Quoz, Dubai"
+   ],
+   "site": "https://gogovillage.ae",
+   "pages": [
+    "https://gogovillage.ae"
+   ],
+   "fromPrice": 75,
+   "fromPriceNote": "Gulf News, Jun 2026",
+   "social": {
+    "instagram": "https://www.instagram.com/gogovillage/",
+    "linkedin": "http://linkedin.com/company/gogo-village/",
+    "facebook": "https://www.facebook.com/gogovillage",
+    "tiktok": "https://www.tiktok.com/@gogovillageuae",
+    "youtube": "https://www.youtube.com/@gogovillage"
+   },
+   "news": "\"Gogo Village\"",
+   "distinct": true,
+   "country": "UAE"
+  },
+  {
+   "id": "adventureisland",
+   "name": "Adventure Island",
+   "category": {
+    "en": "Indoor play centres",
+    "ru": "Крытые игровые центры"
+   },
+   "locations": [
+    "City Centre Deira",
+    "JBR"
+   ],
+   "site": "https://adventureisland.ae",
+   "pages": [
+    "https://adventureisland.ae"
+   ],
+   "fromPrice": 69,
+   "fromPriceNote": "ages 4-10 (Gulf News, Jun 2026)",
+   "social": {
+    "instagram": "https://www.instagram.com/adventure.island.ae/",
+    "tiktok": "https://www.tiktok.com/@adventure.island.ae"
+   },
+   "news": "\"Adventure Island\" Dubai",
+   "country": "UAE"
+  },
+  {
+   "id": "adventurehq",
+   "name": "Adventure HQ",
+   "category": {
+    "en": "Adventure park and outdoor store",
+    "ru": "Приключенческий парк и магазин"
+   },
+   "locations": [
+    "Dalma Mall, Abu Dhabi",
+    "Times Square Center, Dubai"
+   ],
+   "site": "https://adventurehq.ae",
+   "pages": [
+    "https://adventurehq.ae/pages/adventurezone"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/adventurehq/",
+    "facebook": "https://www.facebook.com/AdventureHQme/",
+    "tiktok": "https://www.tiktok.com/@adventurehqae",
+    "youtube": "https://www.youtube.com/user/AdventureHQ"
+   },
+   "news": "\"Adventure HQ\" UAE",
+   "distinct": true,
+   "country": "UAE",
+   "noCrawl": true,
+   "noPrices": true
+  },
+  {
+   "id": "activate",
+   "name": "Activate",
+   "operator": "Activate Games (Canada)",
+   "category": {
+    "en": "Interactive game rooms",
+    "ru": "Интерактивные игровые комнаты"
+   },
+   "locations": [
+    "City Centre Mirdif, Dubai"
+   ],
+   "site": "https://playactivate.com",
+   "pages": [
+    "https://playactivate.com"
+   ],
+   "social": {
+    "instagram": "https://instagram.com/activategames",
+    "facebook": "https://facebook.com/activategames",
+    "tiktok": "https://tiktok.com/@activategames"
+   },
+   "news": "\"Activate\" games Dubai",
+   "country": "UAE"
+  },
+  {
+   "id": "missionplay",
+   "name": "Mission: Play!",
+   "operator": "Mattel",
+   "category": {
+    "en": "Mattel active play park (watching its page on The Galleria site)",
+    "ru": "Активный парк Mattel (следим за его страницей на сайте The Galleria)"
+   },
+   "locations": [
+    "The Galleria Al Maryah Island, Abu Dhabi"
+   ],
+   "site": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
+   "pages": [],
+   "social": {},
+   "news": "\"Mission: Play\" Mattel Abu Dhabi",
+   "match": [
+    "Mission: Play",
+    "Mission Play"
+   ],
+   "country": "UAE",
+   "noCrawl": true
+  },
+  {
+   "id": "blackbunny",
+   "name": "Black Bunny",
+   "category": {
+    "en": "Gaming and adventure",
+    "ru": "Игры и приключения"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "site": "https://www.blackbunny.ae",
+   "pages": [
+    "https://www.blackbunny.ae"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/blackbunny.dxb",
+    "facebook": "https://www.facebook.com/blackbunny.in",
+    "youtube": "https://youtube.com/@blackbunnydubai"
+   },
+   "news": "\"Black Bunny\" Dubai",
+   "country": "UAE"
+  },
+  {
+   "id": "fabyland",
+   "name": "Fabyland",
+   "category": {
+    "en": "Family entertainment centres (own site offline, watching the mall page)",
+    "ru": "Семейные развлекательные центры (их сайт не работает, следим за страницей в ТЦ)"
+   },
+   "locations": [
+    "Nakheel Mall, Palm Jumeirah",
+    "Sharjah Central Mall",
+    "Silicon Central Mall",
+    "Dana Mall, Bahrain"
+   ],
+   "site": "https://nakheelmall.ae/en/shops/fabyland",
+   "pages": [
+    "https://fabyland.ae"
+   ],
+   "social": {},
+   "news": "Fabyland",
+   "distinct": true,
+   "country": "UAE, Bahrain",
+   "operator": "Fun World International",
+   "noCrawl": true
+  },
+  {
+   "id": "houseofhype",
+   "name": "House of Hype",
+   "category": {
+    "en": "Immersive experiences",
+    "ru": "Иммерсивные развлечения"
+   },
+   "locations": [
+    "The Dubai Mall"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/househype"
+   },
+   "news": "\"House of Hype\" Dubai",
+   "distinct": true,
+   "country": "UAE",
+   "fromPrice": 149,
+   "fromPriceNote": "Electric Carnival ticket (summer 2026)",
+   "site": "https://www.house-of-hype.com"
+  },
+  {
+   "id": "sparkys",
+   "name": "Sparky's",
+   "category": {
+    "en": "Family entertainment centres",
+    "ru": "Семейные развлекательные центры"
+   },
+   "locations": [
+    "The Galleria Al Maryah Island, Abu Dhabi"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/sparkysme"
+   },
+   "news": "\"Sparky's\" Abu Dhabi",
+   "match": [
+    "Sparky's",
+    "Sparkys"
+   ],
+   "country": "UAE",
+   "site": "https://ae.sparkysme.com"
+  },
+  {
+   "id": "cheekymonkeys",
+   "name": "Cheeky Monkeys",
+   "category": {
+    "en": "Soft play",
+    "ru": "Мягкие игровые"
+   },
+   "locations": [
+    "Etihad Mall",
+    "Arabian Ranches",
+    "Khalifa City, Abu Dhabi"
+   ],
+   "social": {},
+   "news": "\"Cheeky Monkeys\" UAE",
+   "country": "UAE",
+   "fromPrice": 70,
+   "fromPriceNote": "Arabian Ranches (Kidzapp)"
+  },
+  {
+   "id": "funworks",
+   "name": "Fun Works",
+   "category": {
+    "en": "Foam play park and tech lab",
+    "ru": "Поролоновый парк и техно-лаборатория"
+   },
+   "locations": [
+    "Yas Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Fun Works\" Yas Mall",
+   "site": "https://funworks.ae/en-ae",
+   "pages": [
+    "https://funworks.ae/en-ae"
+   ],
+   "match": [
+    "Fun Works",
+    "Funworks"
+   ],
+   "distinct": true
+  },
+  {
+   "id": "booboolaand",
+   "name": "Boo Boo Laand",
+   "category": {
+    "en": "Themed indoor play",
+    "ru": "Тематическая крытая игровая"
+   },
+   "locations": [
+    "The Dubai Mall"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Boo Boo Laand\"",
+   "site": "https://www.booboolaand.com",
+   "pages": [
+    "https://www.booboolaand.com"
+   ],
+   "match": [
+    "Boo Boo Laand",
+    "BooBoo Laand"
+   ],
+   "distinct": true
+  },
+  {
+   "id": "kidoos",
+   "name": "Kidoos",
+   "category": {
+    "en": "Interactive playground",
+    "ru": "Интерактивная игровая"
+   },
+   "locations": [
+    "Abu Dhabi Mall",
+    "Deerfields Mall",
+    "Dalma Mall"
+   ],
+   "country": "UAE",
+   "social": {
+    "instagram": "https://www.instagram.com/kidoos_uae"
+   },
+   "news": "Kidoos Abu Dhabi",
+   "distinct": true,
+   "site": "https://www.kidoos-uae.com"
+  },
+  {
+   "id": "zeal",
+   "name": "Zeal Entertainment",
+   "category": {
+    "en": "Bowling, VR and games",
+    "ru": "Боулинг, VR и игры"
+   },
+   "locations": [
+    "Dalma Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {
+    "instagram": "https://www.instagram.com/zealentertainmentcentre"
+   },
+   "news": "\"Zeal Entertainment\"",
+   "match": [
+    "Zeal"
+   ],
+   "site": "https://zealcentre.ae"
+  },
+  {
+   "id": "kidzfactory",
+   "name": "Kidz Factory",
+   "category": {
+    "en": "Art and hobby play area",
+    "ru": "Игровая для творчества"
+   },
+   "locations": [
+    "Dalma Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {
+    "instagram": "https://www.instagram.com/kidzfactoryuae"
+   },
+   "news": "\"Kidz Factory\" Abu Dhabi",
+   "distinct": true,
+   "site": "https://kidzfactory-uae.com"
+  },
+  {
+   "id": "wahooo",
+   "name": "Wahooo!",
+   "category": {
+    "en": "Indoor/outdoor waterpark (status unclear, site offline)",
+    "ru": "Аквапарк (сайт не работает, возможно закрыт)"
+   },
+   "locations": [
+    "City Centre Bahrain"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "Wahooo Bahrain",
+   "pages": [],
+   "operator": "Majid Al Futtaim",
+   "match": [
+    "Wahooo"
+   ],
+   "distinct": true
+  },
+  {
+   "id": "yabeela",
+   "name": "Yabeela",
+   "category": {
+    "en": "Largest indoor FEC in Bahrain",
+    "ru": "Самый большой крытый центр Бахрейна"
+   },
+   "locations": [
+    "Al Liwan, Hamala"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "Yabeela Bahrain",
+   "site": "https://yabeela.com",
+   "pages": [
+    "https://yabeela.com"
+   ],
+   "distinct": true
+  },
+  {
+   "id": "funscape",
+   "name": "Funscape",
+   "category": {
+    "en": "Family entertainment world",
+    "ru": "Семейный развлекательный центр"
+   },
+   "locations": [
+    "Mall of Dilmunia"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "Funscape Bahrain",
+   "distinct": true
+  },
+  {
+   "id": "adventurehub",
+   "name": "Adventure Hub",
+   "category": {
+    "en": "Active entertainment centre",
+    "ru": "Центр активных развлечений"
+   },
+   "locations": [
+    "Galleria Mall"
+   ],
+   "country": "Bahrain",
+   "social": {
+    "instagram": "https://www.instagram.com/adventurehubme"
+   },
+   "news": "\"Adventure Hub\" Bahrain",
+   "distinct": true
+  },
+  {
+   "id": "hawa",
+   "name": "Hawa (Seef Entertainment)",
+   "category": {
+    "en": "Soft play centre",
+    "ru": "Мягкая игровая"
+   },
+   "locations": [
+    "Souq Al Baraha, Diyar Al Muharraq"
+   ],
+   "country": "Bahrain",
+   "social": {
+    "instagram": "https://www.instagram.com/hawa.bahrain"
+   },
+   "news": "Hawa \"Seef Entertainment\"",
+   "match": [
+    "Hawa",
+    "Seef Entertainment"
+   ],
+   "distinct": true
+  },
+  {
+   "id": "yellowsubmarine",
+   "name": "Yellow Submarine",
+   "category": {
+    "en": "Kids play centre",
+    "ru": "Детская игровая"
+   },
+   "locations": [
+    "Wadi Al Sail Mall"
+   ],
+   "country": "Bahrain",
+   "social": {
+    "instagram": "https://www.instagram.com/yellowsubmarinebh"
+   },
+   "news": "\"Yellow Submarine\" Bahrain kids",
+   "match": [
+    "Yellow Submarine"
+   ]
+  },
+  {
+   "id": "locobear",
+   "name": "Loco Bear",
+   "category": {
+    "en": "Soft play and kids arcade",
+    "ru": "Мягкая игровая и детская аркада"
+   },
+   "locations": [
+    "Al Quoz, Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Loco Bear\" Dubai",
+   "distinct": true,
+   "site": "https://locobear.ae",
+   "pages": [
+    "https://locobear.ae"
+   ],
+   "fromPrice": 99,
+   "fromPriceNote": "60 min soft play (site, Jan 2026)"
+  },
+  {
+   "id": "kidszone",
+   "name": "Kids Zone",
+   "category": {
+    "en": "Indoor playground near Dubai Mall",
+    "ru": "Крытая игровая у Dubai Mall"
+   },
+   "locations": [
+    "Downtown Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Kids Zone\" Dubai",
+   "distinct": false,
+   "site": "https://www.kidszone.ae",
+   "pages": [
+    "https://www.kidszone.ae"
+   ],
+   "fromPrice": 100,
+   "fromPriceNote": "per hour, 3 zones (site)"
+  },
+  {
+   "id": "kidshq",
+   "name": "Kids HQ",
+   "category": {
+    "en": "Indoor play and parties",
+    "ru": "Крытая игровая и праздники"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Kids HQ\" Dubai",
+   "distinct": true,
+   "site": "https://kidshq.ae",
+   "pages": [
+    "https://kidshq.ae"
+   ]
+  },
+  {
+   "id": "thehood",
+   "name": "The Hood",
+   "category": {
+    "en": "Supervised indoor play",
+    "ru": "Игровая с присмотром"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"The Hood\" Dubai kids",
+   "distinct": false,
+   "site": "https://thehood.ae",
+   "pages": [
+    "https://thehood.ae"
+   ]
+  },
+  {
+   "id": "abracadabra",
+   "name": "Abracadabra",
+   "category": {
+    "en": "Soft play park",
+    "ru": "Мягкий игровой парк"
+   },
+   "locations": [
+    "Dubai"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "Abracadabra Dubai play",
+   "distinct": true,
+   "site": "https://www.abracadabra.ae",
+   "pages": [
+    "https://www.abracadabra.ae"
+   ],
+   "fromPrice": 199,
+   "fromPriceNote": "2-hour pass (Time Out, 2026)"
+  },
+  {
+   "id": "orangewheels",
+   "name": "Orange Wheels",
+   "category": {
+    "en": "Creative play and edutainment",
+    "ru": "Творческая игровая"
+   },
+   "locations": [
+    "Town Centre Jumeirah, Dubai",
+    "Al Wahda Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {
+    "instagram": "https://www.instagram.com/orangewheelsuae"
+   },
+   "news": "\"Orange Wheels\" Dubai OR \"Orange Wheels\" Abu Dhabi",
+   "distinct": true,
+   "match": [
+    "Orange Wheels"
+   ],
+   "site": "https://orangewheels.com/en"
+  },
+  {
+   "id": "madcap",
+   "name": "Madcap",
+   "category": {
+    "en": "Active play park",
+    "ru": "Активный игровой парк"
+   },
+   "locations": [
+    "Yas Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "Madcap \"Yas Mall\" OR Madcap \"Abu Dhabi\"",
+   "distinct": true,
+   "fromPrice": 68,
+   "fromPriceNote": "90-min play pass (listing, 2026)",
+   "match": [
+    "Madcap"
+   ]
+  },
+  {
+   "id": "popinandplay",
+   "name": "Pop In and Play",
+   "category": {
+    "en": "Mall play areas",
+    "ru": "Игровые в торговых центрах"
+   },
+   "locations": [
+    "Abu Dhabi malls"
+   ],
+   "country": "UAE",
+   "social": {},
+   "news": "\"Pop In and Play\"",
+   "distinct": true,
+   "site": "https://popinandplay.com",
+   "pages": [
+    "https://popinandplay.com"
+   ],
+   "fromPrice": 69,
+   "fromPriceNote": "first hour (site)"
+  },
+  {
+   "id": "snowad",
+   "name": "Snow Abu Dhabi",
+   "category": {
+    "en": "Indoor snow park",
+    "ru": "Крытый снежный парк"
+   },
+   "locations": [
+    "Reem Mall, Abu Dhabi"
+   ],
+   "country": "UAE",
+   "social": {
+    "instagram": "https://www.instagram.com/snowauh"
+   },
+   "news": "\"Snow Abu Dhabi\"",
+   "distinct": true,
+   "fromPrice": 165,
+   "fromPriceNote": "kids Snow Park pass (2025 guide)",
+   "operator": "Majid Al Futtaim",
+   "site": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+   "scope": [
+    "/en-ae/snow-abu-dhabi"
+   ]
+  },
+  {
+   "id": "theblast",
+   "name": "The Blast",
+   "category": {
+    "en": "Trampoline, maze and toddler park",
+    "ru": "Батуты, лабиринт и малышам"
+   },
+   "locations": [
+    "City Centre Bahrain, Seef"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "\"The Blast\" Bahrain",
+   "distinct": false,
+   "site": "https://theblastbh.com",
+   "pages": [
+    "https://theblastbh.com"
+   ],
+   "fromPrice": 64,
+   "fromPriceNote": "BHD 6.6 for 30 min",
+   "match": [
+    "The Blast"
+   ]
+  },
+  {
+   "id": "madpark",
+   "name": "Madpark",
+   "category": {
+    "en": "Kids adventure park",
+    "ru": "Детский парк приключений"
+   },
+   "locations": [
+    "Al Aali Mall, Seef"
+   ],
+   "country": "Bahrain",
+   "social": {},
+   "news": "Madpark Bahrain",
+   "distinct": true,
+   "fromPrice": 96,
+   "fromPriceNote": "BHD 9.9 per kid (Time Out Bahrain)"
+  },
+  {
+   "id": "play360",
+   "name": "360 Play",
+   "category": {
+    "en": "Indoor play centre",
+    "ru": "Крытый игровой центр"
+   },
+   "locations": [
+    "The Avenues, Bahrain"
+   ],
+   "country": "Bahrain",
+   "social": {
+    "instagram": "https://www.instagram.com/360play.me"
+   },
+   "news": "\"360 Play\" Bahrain",
+   "distinct": true,
+   "fromPrice": 54,
+   "fromPriceNote": "BHD 5.5 (listing ended Jun 2026)",
+   "match": [
+    "360 Play"
+   ],
+   "site": "https://360-play.me/bahrain",
+   "scope": [
+    "/bahrain"
+   ]
+  }
+ ],
+ "own": [
+  {
+   "id": "leoloona",
+   "name": "Leo & Loona",
+   "own": true,
+   "category": {
+    "en": "Our park",
+    "ru": "Наш парк"
+   },
+   "locations": [
+    "Dubai Festival City Mall",
+    "Yas Mall, Abu Dhabi",
+    "Dalma Mall, Abu Dhabi",
+    "Avenues Bahrain"
+   ],
+   "site": "https://leoloona.ae",
+   "pages": [],
+   "fromPrice": 149,
+   "fromPriceNote": "2-hour pass (Gulf News, Jun 2026)",
+   "social": {},
+   "news": "\"Leo & Loona\" OR \"Leo and Loona\"",
+   "distinct": true,
+   "match": [
+    "Leo & Loona",
+    "Leo and Loona",
+    "Leo&Loona"
+   ],
+   "country": "UAE, Bahrain",
+   "extraPrices": [
     {
-      "id": "olioli",
-      "name": "OliOli",
-      "category": {
-        "en": "Children's play museum",
-        "ru": "Детский музей-игровая"
-      },
-      "locations": [
-        "Al Quoz 1, Dubai"
-      ],
-      "site": "https://olioli.ae",
-      "pages": [
-        "https://olioli.ae"
-      ],
-      "fromPrice": 139,
-      "fromPriceNote": "2-hour pass (Gulf News, Jun 2026)",
-      "social": {
-        "instagram": "https://www.instagram.com/olioliuae",
-        "linkedin": "https://www.linkedin.com/company/olioliuae",
-        "facebook": "https://www.facebook.com/olioliuae",
-        "youtube": "https://youtube.com/@oliolichildrensmuseum3171"
-      },
-      "news": "\"OliOli\" Dubai",
-      "distinct": true,
-      "country": "UAE"
-    },
-    {
-      "id": "kidzania",
-      "name": "KidZania",
-      "operator": "Emaar Entertainment",
-      "category": {
-        "en": "Role-play city",
-        "ru": "Город профессий"
-      },
-      "locations": [
-        "The Dubai Mall",
-        "Yas Mall, Abu Dhabi"
-      ],
-      "site": "https://dubai.kidzania.com/en-ae",
-      "pages": [
-        "https://dubai.kidzania.com/en-ae"
-      ],
-      "fromPrice": 195,
-      "fromPriceNote": "Economy ticket, kids 4-16 (2026)",
-      "social": {
-        "instagram": "https://www.instagram.com/kidzaniaAE",
-        "facebook": "https://www.facebook.com/KidZaniaAE/",
-        "youtube": "https://www.youtube.com/c/EmaarEntertainmentDXB"
-      },
-      "news": "KidZania Dubai OR \"KidZania Abu Dhabi\"",
-      "distinct": true,
-      "country": "UAE"
-    },
-    {
-      "id": "magicplanet",
-      "name": "Magic Planet",
-      "operator": "Majid Al Futtaim",
-      "category": {
-        "en": "Arcade and rides in malls",
-        "ru": "Аркады и аттракционы в ТЦ"
-      },
-      "locations": [
-        "City Centre malls across the UAE",
-        "The Avenues, Bahrain",
-        "City Centre Bahrain"
-      ],
-      "site": "https://www.magicplanetmena.com",
-      "pages": [
-        "https://www.magicplanetmena.com"
-      ],
-      "social": {},
-      "news": "\"Magic Planet\" UAE",
-      "distinct": true,
-      "country": "UAE, Bahrain",
-      "fromPrice": 35,
-      "fromPriceNote": "Soft play 1 hour, Bahrain BHD 3.6"
-    },
-    {
-      "id": "explorers",
-      "name": "Explorers",
-      "operator": "Majid Al Futtaim",
-      "category": {
-        "en": "Multi-level soft play",
-        "ru": "Многоуровневая мягкая игровая"
-      },
-      "locations": [
-        "City Centre Mirdif, Dubai"
-      ],
-      "social": {},
-      "news": "\"Explorers\" \"City Centre Mirdif\"",
-      "match": [
-        "Explorers"
-      ],
-      "country": "UAE"
-    },
-    {
-      "id": "funcity",
-      "name": "Fun City",
-      "category": {
-        "en": "Family entertainment centres",
-        "ru": "Семейные развлекательные центры"
-      },
-      "locations": [
-        "Malls across the UAE",
-        "Dalma Mall, Abu Dhabi"
-      ],
-      "site": "https://funcityarabia.com/en-ae",
-      "pages": [
-        "https://funcityarabia.com/en-ae"
-      ],
-      "social": {},
-      "news": "\"Fun City\" mall UAE",
-      "country": "UAE"
-    },
-    {
-      "id": "bounce",
-      "name": "Bounce",
-      "category": {
-        "en": "Trampoline park",
-        "ru": "Батутный парк"
-      },
-      "locations": [
-        "Al Quoz, Dubai",
-        "Marina Mall, Abu Dhabi"
-      ],
-      "site": "https://bounce.ae",
-      "pages": [
-        "https://bounce.ae"
-      ],
-      "fromPrice": 85,
-      "fromPriceNote": "1-hour pass (Gulf News, Jun 2026)",
-      "social": {
-        "instagram": "https://www.instagram.com/bouncemideast/",
-        "linkedin": "https://www.linkedin.com/company/bounce-middleeast",
-        "facebook": "https://www.facebook.com/bouncemideast/",
-        "tiktok": "https://www.tiktok.com/@bouncemideast",
-        "youtube": "https://www.youtube.com/@bounceme"
-      },
-      "news": "\"Bounce\" trampoline Dubai OR \"Bounce Middle East\"",
-      "country": "UAE"
-    },
-    {
-      "id": "airmaniax",
-      "name": "Air Maniax",
-      "category": {
-        "en": "Trampoline and adventure parks",
-        "ru": "Батуты и приключенческие парки"
-      },
-      "locations": [
-        "Al Quoz",
-        "Arabian Centre",
-        "Nad Al Sheba Mall",
-        "Mercato Mall",
-        "First Avenue",
-        "Motor City",
-        "Yas Mall",
-        "Marina Mall"
-      ],
-      "site": "https://airmaniax.com",
-      "pages": [
-        "https://airmaniax.com"
-      ],
-      "fromPrice": 120,
-      "fromPriceNote": "Gulf News, Jun 2026",
-      "social": {
-        "instagram": "https://www.instagram.com/airmaniax/",
-        "facebook": "https://www.facebook.com/airmaniax/",
-        "youtube": "https://www.youtube.com/@airmaniaxUAE"
-      },
-      "news": "\"Air Maniax\"",
-      "distinct": true,
-      "match": [
-        "Air Maniax",
-        "AirManiax"
-      ],
-      "country": "UAE"
-    },
-    {
-      "id": "woohoo",
-      "name": "Woo-Hoo",
-      "category": {
-        "en": "Indoor play and adventure",
-        "ru": "Крытый игровой центр"
-      },
-      "locations": [
-        "Al Quoz, Dubai"
-      ],
-      "pages": [],
-      "fromPrice": 139,
-      "fromPriceNote": "adult + child (Gulf News, Jun 2026)",
-      "social": {},
-      "news": "\"Woo-Hoo\" Dubai",
-      "match": [
-        "Woo-Hoo",
-        "WooHoo",
-        "Woo Hoo"
-      ],
-      "country": "UAE"
-    },
-    {
-      "id": "gogovillage",
-      "name": "Gogo Village",
-      "category": {
-        "en": "Kids' adventure village",
-        "ru": "Детская деревня приключений"
-      },
-      "locations": [
-        "Al Quoz, Dubai"
-      ],
-      "site": "https://gogovillage.ae",
-      "pages": [
-        "https://gogovillage.ae"
-      ],
-      "fromPrice": 75,
-      "fromPriceNote": "Gulf News, Jun 2026",
-      "social": {
-        "instagram": "https://www.instagram.com/gogovillage/",
-        "linkedin": "http://linkedin.com/company/gogo-village/",
-        "facebook": "https://www.facebook.com/gogovillage",
-        "tiktok": "https://www.tiktok.com/@gogovillageuae",
-        "youtube": "https://www.youtube.com/@gogovillage"
-      },
-      "news": "\"Gogo Village\"",
-      "distinct": true,
-      "country": "UAE"
-    },
-    {
-      "id": "adventureisland",
-      "name": "Adventure Island",
-      "category": {
-        "en": "Indoor play centres",
-        "ru": "Крытые игровые центры"
-      },
-      "locations": [
-        "City Centre Deira",
-        "JBR"
-      ],
-      "site": "https://adventureisland.ae",
-      "pages": [
-        "https://adventureisland.ae"
-      ],
-      "fromPrice": 69,
-      "fromPriceNote": "ages 4-10 (Gulf News, Jun 2026)",
-      "social": {
-        "instagram": "https://www.instagram.com/adventure.island.ae/",
-        "tiktok": "https://www.tiktok.com/@adventure.island.ae"
-      },
-      "news": "\"Adventure Island\" Dubai",
-      "country": "UAE"
-    },
-    {
-      "id": "adventurehq",
-      "name": "Adventure HQ",
-      "category": {
-        "en": "Adventure park and outdoor store",
-        "ru": "Приключенческий парк и магазин"
-      },
-      "locations": [
-        "Dalma Mall, Abu Dhabi",
-        "Times Square Center, Dubai"
-      ],
-      "site": "https://adventurehq.ae",
-      "pages": [
-        "https://adventurehq.ae/pages/adventurezone"
-      ],
-      "social": {
-        "instagram": "https://www.instagram.com/adventurehq/",
-        "facebook": "https://www.facebook.com/AdventureHQme/",
-        "tiktok": "https://www.tiktok.com/@adventurehqae",
-        "youtube": "https://www.youtube.com/user/AdventureHQ"
-      },
-      "news": "\"Adventure HQ\" UAE",
-      "distinct": true,
-      "country": "UAE",
-      "noCrawl": true
-    },
-    {
-      "id": "activate",
-      "name": "Activate",
-      "operator": "Activate Games (Canada)",
-      "category": {
-        "en": "Interactive game rooms",
-        "ru": "Интерактивные игровые комнаты"
-      },
-      "locations": [
-        "City Centre Mirdif, Dubai"
-      ],
-      "site": "https://playactivate.com",
-      "pages": [
-        "https://playactivate.com"
-      ],
-      "social": {
-        "instagram": "https://instagram.com/activategames",
-        "facebook": "https://facebook.com/activategames",
-        "tiktok": "https://tiktok.com/@activategames"
-      },
-      "news": "\"Activate\" games Dubai",
-      "country": "UAE"
-    },
-    {
-      "id": "missionplay",
-      "name": "Mission: Play!",
-      "operator": "Mattel",
-      "category": {
-        "en": "Branded active play park",
-        "ru": "Игровой парк бренда Mattel"
-      },
-      "locations": [
-        "The Galleria Al Maryah Island, Abu Dhabi"
-      ],
-      "site": "https://missionplay.com",
-      "pages": [
-        "https://missionplay.com"
-      ],
-      "social": {},
-      "news": "\"Mission: Play\" Mattel Abu Dhabi",
-      "match": [
-        "Mission: Play",
-        "Mission Play"
-      ],
-      "country": "UAE"
-    },
-    {
-      "id": "blackbunny",
-      "name": "Black Bunny",
-      "category": {
-        "en": "Gaming and adventure",
-        "ru": "Игры и приключения"
-      },
-      "locations": [
-        "Dubai"
-      ],
-      "site": "https://www.blackbunny.ae",
-      "pages": [
-        "https://www.blackbunny.ae"
-      ],
-      "social": {
-        "instagram": "https://www.instagram.com/blackbunny.dxb",
-        "facebook": "https://www.facebook.com/blackbunny.in",
-        "youtube": "https://youtube.com/@blackbunnydubai"
-      },
-      "news": "\"Black Bunny\" Dubai",
-      "country": "UAE"
-    },
-    {
-      "id": "fabyland",
-      "name": "Fabyland",
-      "category": {
-        "en": "Family entertainment centres",
-        "ru": "Семейные развлекательные центры"
-      },
-      "locations": [
-        "Nakheel Mall, Palm Jumeirah",
-        "Sharjah Central Mall",
-        "Silicon Central Mall",
-        "Dana Mall, Bahrain"
-      ],
-      "site": "https://fabyland.ae",
-      "pages": [
-        "https://fabyland.ae"
-      ],
-      "social": {},
-      "news": "Fabyland",
-      "distinct": true,
-      "country": "UAE, Bahrain",
-      "operator": "Fun World International"
-    },
-    {
-      "id": "houseofhype",
-      "name": "House of Hype",
-      "category": {
-        "en": "Immersive experiences",
-        "ru": "Иммерсивные развлечения"
-      },
-      "locations": [
-        "The Dubai Mall"
-      ],
-      "social": {},
-      "news": "\"House of Hype\" Dubai",
-      "distinct": true,
-      "country": "UAE",
-      "fromPrice": 149,
-      "fromPriceNote": "Electric Carnival ticket (summer 2026)"
-    },
-    {
-      "id": "sparkys",
-      "name": "Sparky's",
-      "category": {
-        "en": "Family entertainment centres",
-        "ru": "Семейные развлекательные центры"
-      },
-      "locations": [
-        "The Galleria Al Maryah Island, Abu Dhabi"
-      ],
-      "social": {},
-      "news": "\"Sparky's\" Abu Dhabi",
-      "match": [
-        "Sparky's",
-        "Sparkys"
-      ],
-      "country": "UAE"
-    },
-    {
-      "id": "cheekymonkeys",
-      "name": "Cheeky Monkeys",
-      "category": {
-        "en": "Soft play",
-        "ru": "Мягкие игровые"
-      },
-      "locations": [
-        "Etihad Mall",
-        "Arabian Ranches",
-        "Khalifa City, Abu Dhabi"
-      ],
-      "social": {},
-      "news": "\"Cheeky Monkeys\" UAE",
-      "country": "UAE",
-      "fromPrice": 70,
-      "fromPriceNote": "Arabian Ranches (Kidzapp)"
-    },
-    {
-      "id": "funworks",
-      "name": "Fun Works",
-      "category": {
-        "en": "Foam play park and tech lab",
-        "ru": "Поролоновый парк и техно-лаборатория"
-      },
-      "locations": [
-        "Yas Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Fun Works\" Yas Mall",
-      "site": "https://funworks.ae/en-ae",
-      "pages": [
-        "https://funworks.ae/en-ae"
-      ],
-      "match": [
-        "Fun Works",
-        "Funworks"
-      ],
-      "distinct": true
-    },
-    {
-      "id": "booboolaand",
-      "name": "Boo Boo Laand",
-      "category": {
-        "en": "Themed indoor play",
-        "ru": "Тематическая крытая игровая"
-      },
-      "locations": [
-        "The Dubai Mall"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Boo Boo Laand\"",
-      "site": "https://www.booboolaand.com",
-      "pages": [
-        "https://www.booboolaand.com"
-      ],
-      "match": [
-        "Boo Boo Laand",
-        "BooBoo Laand"
-      ],
-      "distinct": true
-    },
-    {
-      "id": "kidoos",
-      "name": "Kidoos",
-      "category": {
-        "en": "Interactive playground",
-        "ru": "Интерактивная игровая"
-      },
-      "locations": [
-        "Abu Dhabi Mall",
-        "Deerfields Mall",
-        "Dalma Mall"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "Kidoos Abu Dhabi",
-      "distinct": true
-    },
-    {
-      "id": "zeal",
-      "name": "Zeal Entertainment",
-      "category": {
-        "en": "Bowling, VR and games",
-        "ru": "Боулинг, VR и игры"
-      },
-      "locations": [
-        "Dalma Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Zeal Entertainment\"",
-      "match": [
-        "Zeal"
-      ]
-    },
-    {
-      "id": "kidzfactory",
-      "name": "Kidz Factory",
-      "category": {
-        "en": "Art and hobby play area",
-        "ru": "Игровая для творчества"
-      },
-      "locations": [
-        "Dalma Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Kidz Factory\" Abu Dhabi",
-      "distinct": true
-    },
-    {
-      "id": "wahooo",
-      "name": "Wahooo!",
-      "category": {
-        "en": "Indoor/outdoor waterpark (status unclear, site offline)",
-        "ru": "Аквапарк (сайт не работает, возможно закрыт)"
-      },
-      "locations": [
-        "City Centre Bahrain"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "Wahooo Bahrain",
-      "pages": [],
-      "operator": "Majid Al Futtaim",
-      "match": [
-        "Wahooo"
-      ],
-      "distinct": true
-    },
-    {
-      "id": "yabeela",
-      "name": "Yabeela",
-      "category": {
-        "en": "Largest indoor FEC in Bahrain",
-        "ru": "Самый большой крытый центр Бахрейна"
-      },
-      "locations": [
-        "Al Liwan, Hamala"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "Yabeela Bahrain",
-      "site": "https://yabeela.com",
-      "pages": [
-        "https://yabeela.com"
-      ],
-      "distinct": true
-    },
-    {
-      "id": "funscape",
-      "name": "Funscape",
-      "category": {
-        "en": "Family entertainment world",
-        "ru": "Семейный развлекательный центр"
-      },
-      "locations": [
-        "Mall of Dilmunia"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "Funscape Bahrain",
-      "distinct": true
-    },
-    {
-      "id": "adventurehub",
-      "name": "Adventure Hub",
-      "category": {
-        "en": "Active entertainment centre",
-        "ru": "Центр активных развлечений"
-      },
-      "locations": [
-        "Galleria Mall"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "\"Adventure Hub\" Bahrain",
-      "distinct": true
-    },
-    {
-      "id": "hawa",
-      "name": "Hawa (Seef Entertainment)",
-      "category": {
-        "en": "Soft play centre",
-        "ru": "Мягкая игровая"
-      },
-      "locations": [
-        "Seef Mall"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "Hawa \"Seef Entertainment\"",
-      "match": [
-        "Hawa",
-        "Seef Entertainment"
-      ],
-      "distinct": true
-    },
-    {
-      "id": "yellowsubmarine",
-      "name": "Yellow Submarine",
-      "category": {
-        "en": "Kids play centre",
-        "ru": "Детская игровая"
-      },
-      "locations": [
-        "Wadi Al Sail Mall"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "\"Yellow Submarine\" Bahrain kids",
-      "match": [
-        "Yellow Submarine"
-      ]
-    },
-    {
-      "id": "locobear",
-      "name": "Loco Bear",
-      "category": {
-        "en": "Soft play and kids arcade",
-        "ru": "Мягкая игровая и детская аркада"
-      },
-      "locations": [
-        "Al Quoz, Dubai"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Loco Bear\" Dubai",
-      "distinct": true,
-      "site": "https://locobear.ae",
-      "pages": [
-        "https://locobear.ae"
-      ],
-      "fromPrice": 99,
-      "fromPriceNote": "60 min soft play (site, Jan 2026)"
-    },
-    {
-      "id": "kidszone",
-      "name": "Kids Zone",
-      "category": {
-        "en": "Indoor playground near Dubai Mall",
-        "ru": "Крытая игровая у Dubai Mall"
-      },
-      "locations": [
-        "Downtown Dubai"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Kids Zone\" Dubai",
-      "distinct": false,
-      "site": "https://www.kidszone.ae",
-      "pages": [
-        "https://www.kidszone.ae"
-      ],
-      "fromPrice": 100,
-      "fromPriceNote": "per hour, 3 zones (site)"
-    },
-    {
-      "id": "kidshq",
-      "name": "Kids HQ",
-      "category": {
-        "en": "Indoor play and parties",
-        "ru": "Крытая игровая и праздники"
-      },
-      "locations": [
-        "Dubai"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Kids HQ\" Dubai",
-      "distinct": true,
-      "site": "https://kidshq.ae",
-      "pages": [
-        "https://kidshq.ae"
-      ]
-    },
-    {
-      "id": "thehood",
-      "name": "The Hood",
-      "category": {
-        "en": "Supervised indoor play",
-        "ru": "Игровая с присмотром"
-      },
-      "locations": [
-        "Dubai"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"The Hood\" Dubai kids",
-      "distinct": false,
-      "site": "https://thehood.ae",
-      "pages": [
-        "https://thehood.ae"
-      ]
-    },
-    {
-      "id": "abracadabra",
-      "name": "Abracadabra",
-      "category": {
-        "en": "Soft play park",
-        "ru": "Мягкий игровой парк"
-      },
-      "locations": [
-        "Dubai"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "Abracadabra Dubai play",
-      "distinct": true,
-      "site": "https://www.abracadabra.ae",
-      "pages": [
-        "https://www.abracadabra.ae"
-      ],
-      "fromPrice": 199,
-      "fromPriceNote": "2-hour pass (Time Out, 2026)"
-    },
-    {
-      "id": "orangewheels",
-      "name": "Orange Wheels",
-      "category": {
-        "en": "Creative play and edutainment",
-        "ru": "Творческая игровая"
-      },
-      "locations": [
-        "Town Centre Jumeirah, Dubai",
-        "Al Wahda Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Orange Wheels\" Dubai OR \"Orange Wheels\" Abu Dhabi",
-      "distinct": true,
-      "match": [
-        "Orange Wheels"
-      ]
-    },
-    {
-      "id": "madcap",
-      "name": "Madcap",
-      "category": {
-        "en": "Active play park",
-        "ru": "Активный игровой парк"
-      },
-      "locations": [
-        "Yas Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "Madcap \"Yas Mall\" OR Madcap \"Abu Dhabi\"",
-      "distinct": true,
-      "fromPrice": 68,
-      "fromPriceNote": "90-min play pass (listing, 2026)",
-      "match": [
-        "Madcap"
-      ]
-    },
-    {
-      "id": "popinandplay",
-      "name": "Pop In and Play",
-      "category": {
-        "en": "Mall play areas",
-        "ru": "Игровые в торговых центрах"
-      },
-      "locations": [
-        "Abu Dhabi malls"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Pop In and Play\"",
-      "distinct": true,
-      "site": "https://popinandplay.com",
-      "pages": [
-        "https://popinandplay.com"
-      ],
-      "fromPrice": 69,
-      "fromPriceNote": "first hour (site)"
-    },
-    {
-      "id": "snowad",
-      "name": "Snow Abu Dhabi",
-      "category": {
-        "en": "Indoor snow park",
-        "ru": "Крытый снежный парк"
-      },
-      "locations": [
-        "Reem Mall, Abu Dhabi"
-      ],
-      "country": "UAE",
-      "social": {},
-      "news": "\"Snow Abu Dhabi\"",
-      "distinct": true,
-      "fromPrice": 165,
-      "fromPriceNote": "kids Snow Park pass (2025 guide)",
-      "operator": "Majid Al Futtaim"
-    },
-    {
-      "id": "theblast",
-      "name": "The Blast",
-      "category": {
-        "en": "Trampoline, maze and toddler park",
-        "ru": "Батуты, лабиринт и малышам"
-      },
-      "locations": [
-        "City Centre Bahrain, Seef"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "\"The Blast\" Bahrain",
-      "distinct": false,
-      "site": "https://theblastbh.com",
-      "pages": [
-        "https://theblastbh.com"
-      ],
-      "fromPrice": 64,
-      "fromPriceNote": "BHD 6.6 for 30 min",
-      "match": [
-        "The Blast"
-      ]
-    },
-    {
-      "id": "madpark",
-      "name": "Madpark",
-      "category": {
-        "en": "Kids adventure park",
-        "ru": "Детский парк приключений"
-      },
-      "locations": [
-        "Al Aali Mall, Seef"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "Madpark Bahrain",
-      "distinct": true,
-      "fromPrice": 96,
-      "fromPriceNote": "BHD 9.9 per kid (Time Out Bahrain)"
-    },
-    {
-      "id": "play360",
-      "name": "360 Play",
-      "category": {
-        "en": "Indoor play centre",
-        "ru": "Крытый игровой центр"
-      },
-      "locations": [
-        "The Avenues, Bahrain"
-      ],
-      "country": "Bahrain",
-      "social": {},
-      "news": "\"360 Play\" Bahrain",
-      "distinct": true,
-      "fromPrice": 54,
-      "fromPriceNote": "BHD 5.5 (listing ended Jun 2026)",
-      "match": [
-        "360 Play"
-      ]
+     "label": "Bahrain, 2 hours (BHD 14)",
+     "price": 136
     }
-  ],
-  "own": [
-    {
-      "id": "leoloona",
-      "name": "Leo & Loona",
-      "own": true,
-      "category": {
-        "en": "Our park",
-        "ru": "Наш парк"
-      },
-      "locations": [
-        "Dubai Festival City Mall",
-        "Yas Mall, Abu Dhabi",
-        "Dalma Mall, Abu Dhabi",
-        "Avenues Bahrain"
-      ],
-      "site": "https://leoloona.ae",
-      "pages": [],
-      "fromPrice": 149,
-      "fromPriceNote": "2-hour pass (Gulf News, Jun 2026)",
-      "social": {},
-      "news": "\"Leo & Loona\" OR \"Leo and Loona\"",
-      "distinct": true,
-      "match": [
-        "Leo & Loona",
-        "Leo and Loona",
-        "Leo&Loona"
-      ],
-      "country": "UAE, Bahrain",
-      "extraPrices": [
-        {
-          "label": "Bahrain, 2 hours (BHD 14)",
-          "price": 136
-        }
-      ]
-    },
-    {
-      "id": "zamania",
-      "name": "Zamania",
-      "own": true,
-      "category": {
-        "en": "Our park",
-        "ru": "Наш парк"
-      },
-      "locations": [
-        "Ibn Battuta Mall, Dubai"
-      ],
-      "site": "https://zamania.ae",
-      "pages": [
-        "https://zamania.ae"
-      ],
-      "social": {
-        "instagram": "https://www.instagram.com/zamania.ae",
-        "tiktok": "https://www.tiktok.com/@zamania.ae",
-        "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark"
-      },
-      "news": "Zamania Dubai",
-      "distinct": true,
-      "country": "UAE"
-    }
-  ]
+   ]
+  },
+  {
+   "id": "zamania",
+   "name": "Zamania",
+   "own": true,
+   "category": {
+    "en": "Our park",
+    "ru": "Наш парк"
+   },
+   "locations": [
+    "Ibn Battuta Mall, Dubai"
+   ],
+   "site": "https://zamania.ae",
+   "pages": [
+    "https://zamania.ae"
+   ],
+   "social": {
+    "instagram": "https://www.instagram.com/zamania.ae",
+    "tiktok": "https://www.tiktok.com/@zamania.ae",
+    "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark"
+   },
+   "news": "Zamania Dubai",
+   "distinct": true,
+   "country": "UAE"
+  }
+ ]
 }

@@ -1,0 +1,28 @@
+name: tick
+# GitHub runs "schedule" triggers only every few hours on small repos, so this keeps a clock:
+# it starts the robot once an hour, and before its own 6-hour limit it starts a fresh copy of itself.
+# The schedule below only restarts the clock if the chain ever breaks.
+on:
+  schedule:
+    - cron: '41 */5 * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+concurrency:
+  group: tick
+  cancel-in-progress: true
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start the robot every hour
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for i in 1 2 3 4 5; do
+            gh workflow run collect.yml -R "$REPO" --ref main || echo "could not start collect"
+            sleep 3600
+          done
+          gh workflow run tick.yml -R "$REPO" --ref main
