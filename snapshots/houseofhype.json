@@ -1,6 +1,860 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://www.house-of-hype.com": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com",
+   "title": "Best Dubai Attractions | House of Hype Dubai Mall Experience",
+   "h1": "Your Next Dubai Adventure Starts Here",
+   "description": "Explore one of the best Dubai attractions at House of Hype in Dubai Mall. Discover immersive worlds, live shows, and fun indoor things to do in Dubai.",
+   "prices": {},
+   "offers": {
+    "one ticket 25 worlds unlimited adventure": "One Ticket. 25 Worlds. Unlimited Adventure."
+   },
+   "dates": {
+    "winter wonderverse  click here for more info dec 4  jan 3": {
+     "what": "Winter Wonderverse • Click here for more info",
+     "when": "DEC 4 - JAN 3"
+    }
+   },
+   "headings": [
+    "Your Next Dubai Adventure Starts Here",
+    "One Ticket. 25 Worlds. Unlimited Adventure.",
+    "Explore 25+ Immersive Experiences",
+    "Satoshi's Laundromat",
+    "The Box",
+    "Starmakers",
+    "Omnipop",
+    "Simlandia",
+    "Electric Jungle",
+    "Kawaii Kave",
+    "Pixel Garden",
+    "What's New",
+    "Know before you go",
+    "Ready to step inside?",
+    "Find us easily in Dubai Mall",
+    "Location",
+    "Opening Hours",
+    "Contact Us"
+   ]
+  },
+  "https://www.house-of-hype.com/news": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news",
+   "title": "House of Hype News | Dubai Experiences, Events & Updates",
+   "h1": "Explore News, Events & Experiences",
+   "description": "Explore the latest news, events, and immersive experiences at House of Hype Dubai. Stay updated with what's new and discover exciting things to do.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore News, Events & Experiences",
+    "Everyone's Talking About House Of Hype In Dubai Mall & We Know Exactly Why!",
+    "Experience Creativity at the House of Hype-Dubai Mall",
+    "House of Hype lives up to the hype",
+    "House Of Hype - Dubai Mall Beautiful Immersive Wonderland",
+    "House of Hype Dubai review: a sensory overload worth experiencing",
+    "Step Inside Dubai’s House of Hype. The Ultimate Playground for the Digital Age.",
+    "House of Hype: The Ultimate Social Media Playground Opens in Dubai Mall",
+    "That’s so Dubai: The latest attraction you need to explore next",
+    "House of Hype review: Inside Dubai Mall’s vibrant and bizarre ‘social media-ready’ theme park",
+    "House of Hype: Dubai Mall gets a 100,000 sq ft digital amusement park",
+    "A Quirky Digital Entertainment Park With Over 100 Experiences Is Opening In Dubai Mall",
+    "House Of Hype To Open In February At Dubai Mall With 100 Experiences, Content Stages, Gaming & More"
+   ]
+  },
+  "https://www.house-of-hype.com/birthday": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/birthday",
+   "title": "Kids Birthday Party Packages in Dubai Mall | House of Hype",
+   "h1": "25+ Worlds",
+   "description": "Book an unforgettable kids birthday party at House of Hype, Dubai Mall. 25 immersive worlds, live character meet & greet, Secret Celebration Room. Packages from AED 250/child.",
+   "prices": {
+    "superstar package  per child": {
+     "label": "Superstar Package — per child",
+     "prices": [
+      250
+     ]
+    },
+    "ultimate party package  per child": {
+     "label": "Ultimate Party Package — per child",
+     "prices": [
+      350
+     ]
+    }
+   },
+   "offers": {
+    "free entry for nannies": "Free entry for Nannies"
+   },
+   "dates": {},
+   "headings": [
+    "25+ Worlds",
+    "One Epic Birthday",
+    "See Why Kids Love It",
+    "Not Just a Birthday Party",
+    "Choose Your Celebration",
+    "Superstar Package",
+    "Ultimate Party Package",
+    "The Birthday They'll Talk About All Year",
+    "Ready to Plan an Unforgettable Birthday?"
+   ]
+  },
+  "https://www.house-of-hype.com/blog": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog",
+   "title": "House of Hype Blog | Best Things to Do in Dubai & Dubai Mall Attractions",
+   "h1": "Explore Insights, Stories & Inspiration",
+   "description": "Explore the House of Hype Blog for the latest guides on things to do in Dubai, Dubai Mall attractions, immersive experiences, family activities, and more.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore Insights, Stories & Inspiration",
+    "Things to Do in Dubai",
+    "Things to Do in Dubai with Kids",
+    "Things to Do in Dubai Mall",
+    "Unique Things to Do in Dubai",
+    "Things to Do in Dubai for Couples",
+    "Things to Do in Dubai This Weekend",
+    "Indoor Things to Do in Dubai",
+    "7 Days in Dubai That Felt Like Living Inside a Dream",
+    "Dubai Mall Isn’t Just a Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why",
+   "title": "News",
+   "h1": "Everyone's Talking About House Of Hype In Dubai Mall & We Know Exactly Why!",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {
+    "entry ticket": {
+     "label": "Entry Ticket",
+     "prices": [
+      149
+     ]
+    },
+    "squad pass 4 people": {
+     "label": "Squad Pass (4 people)",
+     "prices": [
+      449
+     ]
+    },
+    "discover pass house of hype  aya": {
+     "label": "Discover Pass (House of Hype + AYA)",
+     "prices": [
+      225
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Everyone's Talking About House Of Hype In Dubai Mall & We Know Exactly Why!"
+   ]
+  },
+  "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall",
+   "title": "News",
+   "h1": "Experience Creativity at the House of Hype-Dubai Mall",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Experience Creativity at the House of Hype-Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype",
+   "title": "News",
+   "h1": "House of Hype lives up to the hype",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype lives up to the hype"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-beautiful-immersive-wonderland": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-beautiful-immersive-wonderland",
+   "title": "House of Hype Dubai Mall: A Beautiful Immersive Wonderland",
+   "h1": "House Of Hype - Dubai Mall Beautiful Immersive Wonderland",
+   "description": "Discover why House of Hype is one of the most exciting Dubai Mall attractions, offering immersive experiences, interactive entertainment, and unforgettable moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House Of Hype - Dubai Mall Beautiful Immersive Wonderland"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-review-a-sensory-overload-worth-experiencing": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-dubai-review-a-sensory-overload-worth-experiencing",
+   "title": "News",
+   "h1": "House of Hype Dubai review: a sensory overload worth experiencing",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype Dubai review: a sensory overload worth experiencing"
+   ]
+  },
+  "https://www.house-of-hype.com/news/step-inside-dubais-house-of-hype-the-ultimate-playground-for-the-digital-age": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/step-inside-dubais-house-of-hype-the-ultimate-playground-for-the-digital-age",
+   "title": "News",
+   "h1": "Step Inside Dubai’s House of Hype. The Ultimate Playground for the Digital Age.",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Step Inside Dubai’s House of Hype. The Ultimate Playground for the Digital Age."
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-the-ultimate-social-media-playground-opens-in-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-the-ultimate-social-media-playground-opens-in-dubai-mall",
+   "title": "News",
+   "h1": "House of Hype: The Ultimate Social Media Playground Opens in Dubai Mall",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype: The Ultimate Social Media Playground Opens in Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/thats-so-dubai-the-latest-attraction-you-need-to-explore-next": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+   "title": "News",
+   "h1": "That’s so Dubai: The latest attraction you need to explore next",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "That’s so Dubai: The latest attraction you need to explore next"
+   ]
+  },
+  "https://www.house-of-hype.com/news/inside-dubai-malls-vibrant-and-bizarre-social-media-ready-theme-park": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/inside-dubai-malls-vibrant-and-bizarre-social-media-ready-theme-park",
+   "title": "News",
+   "h1": "House of Hype review: Inside Dubai Mall’s vibrant and bizarre ‘social media-ready’ theme park",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype review: Inside Dubai Mall’s vibrant and bizarre ‘social media-ready’ theme park"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-get-a-100000-sqft-digital-amusement-park": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-get-a-100000-sqft-digital-amusement-park",
+   "title": "News",
+   "h1": "House of Hype: Dubai Mall gets a 100,000 sq ft digital amusement park",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {
+    "the general admission rates are  while for the hyperpass it would be ": {
+     "label": "The general admission rates are , while for the Hyperpass, it would be .",
+     "prices": [
+      149,
+      249
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype: Dubai Mall gets a 100,000 sq ft digital amusement park"
+   ]
+  },
+  "https://www.house-of-hype.com/news/a-quirky-digital-entertainment-park-with-over-100-experiences-is-opening-in-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/a-quirky-digital-entertainment-park-with-over-100-experiences-is-opening-in-dubai-mall",
+   "title": "News",
+   "h1": "A Quirky Digital Entertainment Park With Over 100 Experiences Is Opening In Dubai Mall",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "A Quirky Digital Entertainment Park With Over 100 Experiences Is Opening In Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-to-open-in-february-at-dubai-mall-with-100-experiences-content-stages-gaming-more": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-to-open-in-february-at-dubai-mall-with-100-experiences-content-stages-gaming-more",
+   "title": "News",
+   "h1": "House Of Hype To Open In February At Dubai Mall With 100 Experiences, Content Stages, Gaming & More",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {
+    "its certainly the it place for thrillseekers with the ticket priced at ": {
+     "label": "It’s certainly the ‘it’ place for thrill-seekers with the ticket priced at .",
+     "prices": [
+      149
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House Of Hype To Open In February At Dubai Mall With 100 Experiences, Content Stages, Gaming & More"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-a-new-era-of-entertainment-in-coming-to-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-a-new-era-of-entertainment-in-coming-to-dubai-mall",
+   "title": "News",
+   "h1": "House of Hype: a new era of entertainment in coming to Dubai Mall",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype: a new era of entertainment in coming to Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/immersive-attraction-house-of-hype-to-hit-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/immersive-attraction-house-of-hype-to-hit-dubai-mall",
+   "title": "News",
+   "h1": "Immersive attraction House of Hype to hit Dubai Mall",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Immersive attraction House of Hype to hit Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/house-of-hype-step-into-the-wonderverse-at-dubai-mall-this-february": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/house-of-hype-step-into-the-wonderverse-at-dubai-mall-this-february",
+   "title": "News",
+   "h1": "House of Hype: Step into the Wonderverse at Dubai Mall this February",
+   "description": "Latest news and updates from House of Hype Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "House of Hype: Step into the Wonderverse at Dubai Mall this February"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/things-to-do-in-dubai",
+   "title": "Things to Do in Dubai | Best Attractions & Experiences",
+   "h1": "Things to Do in Dubai",
+   "description": "Discover the best things to do in Dubai, from iconic attractions to unique immersive experiences. Explore top places, activities, and hidden gems.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Things to Do in Dubai"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-with-kids": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/things-to-do-in-dubai-with-kids",
+   "title": "Things to Do in Dubai with Kids | Family Activities & Fun",
+   "h1": "Things to Do in Dubai with Kids",
+   "description": "Explore the best things to do in Dubai with kids, including indoor activities, family attractions, and fun experiences for all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Things to Do in Dubai with Kids"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/things-to-do-in-dubai-mall",
+   "title": "Things to Do in Dubai Mall | Attractions & Activities",
+   "h1": "Things to Do in Dubai Mall",
+   "description": "Discover the top things to do in Dubai Mall, from entertainment and immersive experiences to family-friendly attractions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Things to Do in Dubai Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/unique-things-to-do-in-dubai": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/unique-things-to-do-in-dubai",
+   "title": "Unique Things to Do in Dubai | Hidden & Immersive Experiences",
+   "h1": "Unique Things to Do in Dubai",
+   "description": "Find unique things to do in Dubai, including immersive attractions, creative spaces, and unforgettable experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Unique Things to Do in Dubai"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-for-couples": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/things-to-do-in-dubai-for-couples",
+   "title": "Things to Do in Dubai for Couples | Date Ideas & Experiences",
+   "h1": "Things to Do in Dubai for Couples",
+   "description": "Discover romantic and fun things to do in Dubai for couples, from unique date ideas to interactive experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Things to Do in Dubai for Couples"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-this-weekend": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/things-to-do-in-dubai-this-weekend",
+   "title": "Things to Do in Dubai This Weekend | Events & Activities",
+   "h1": "Things to Do in Dubai This Weekend",
+   "description": "Looking for things to do in Dubai this weekend? Explore events, attractions, and fun experiences across the city.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Things to Do in Dubai This Weekend"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/indoor-things-to-do-in-dubai": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/indoor-things-to-do-in-dubai",
+   "title": "Indoor Things to Do in Dubai | Events & Activities",
+   "h1": "Indoor Things to Do in Dubai",
+   "description": "Looking for indoor things to do in Dubai? Explore events, attractions, and fun experiences across the city.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Indoor Things to Do in Dubai"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/7-days-in-dubai-that-felt-like-living-inside-a-dream": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/7-days-in-dubai-that-felt-like-living-inside-a-dream",
+   "title": "7 Days in Dubai That Felt Like Living Inside a Dream | My Experience",
+   "h1": "7 Days in Dubai That Felt Like Living Inside a Dream",
+   "description": "My experience in 7 Days in Dubai That Felt Like Living Inside a Dream",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "7 Days in Dubai That Felt Like Living Inside a Dream"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/dubai-mall-isnt-just-a-mall": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/dubai-mall-isnt-just-a-mall",
+   "title": "Dubai Mall Isn’t Just a Mall",
+   "h1": "Dubai Mall Isn’t Just a Mall",
+   "description": "looking for things to do in dubai mall? dubai mall isn't just a mall",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dubai Mall Isn’t Just a Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/news/Thats-so-dubai-the-latest-attraction-you-need-to-explore-next": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/Thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+   "title": "House of Hype",
+   "h1": "Page Not Found",
+   "description": "Explore the best places to visit in Dubai, including top attractions, fun things to do at Dubai Mall, and must-see spots for families, friends, and couples.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Page Not Found"
+   ]
+  },
+  "https://www.house-of-hype.com/news/birthday": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/news/birthday",
+   "title": "House of Hype",
+   "h1": "Page Not Found",
+   "description": "Explore the best places to visit in Dubai, including top attractions, fun things to do at Dubai Mall, and must-see spots for families, friends, and couples.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Page Not Found"
+   ]
+  },
+  "https://www.house-of-hype.com/blog/birthday": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/blog/birthday",
+   "title": "House of Hype",
+   "h1": "Page Not Found",
+   "description": "Explore the best places to visit in Dubai, including top attractions, fun things to do at Dubai Mall, and must-see spots for families, friends, and couples.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Page Not Found"
+   ]
+  },
+  "https://www.house-of-hype.com/about": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/about",
+   "title": "About House of Hype Dubai | Indoor Attractions in Dubai Mall",
+   "h1": "What is House of Hype?",
+   "description": "Learn about House of Hype Dubai, one of the most exciting indoor attractions in Dubai Mall featuring immersive experiences, live shows, and interactive entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What is House of Hype?"
+   ]
+  },
+  "https://www.house-of-hype.com/experiences": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/experiences",
+   "title": "Dubai Experiences | House of Hype Dubai Mall Attractions",
+   "h1": "Discover the Experiences",
+   "description": "Explore 100+ immersive Dubai experiences at House of Hype in Dubai Mall. Discover fun things to do in Dubai with interactive worlds, live shows, and unique attractions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Discover the Experiences",
+    "Bodegamart",
+    "Satoshi's Laundromat",
+    "The Box",
+    "Starmakers",
+    "Omnipop",
+    "Simlandia",
+    "Electric Jungle",
+    "Kawaii Kave",
+    "Pixel Garden",
+    "Hypercade",
+    "Drip Fits",
+    "Neon Dreams"
+   ]
+  },
+  "https://www.house-of-hype.com/faqs": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/faqs",
+   "title": "FAQs | House of Hype Dubai Mall Experience",
+   "h1": "Know before you go",
+   "description": "Find answers to frequently asked questions about House of Hype Dubai, including tickets, timings, entry requirements, bookings, and visitor information.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Know before you go"
+   ]
+  },
+  "https://www.house-of-hype.com/payment": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/payment",
+   "title": "Secure Payment | House of Hype Dubai",
+   "h1": "Choose Your Adventure",
+   "description": "Complete your House of Hype Dubai booking securely online. Enjoy a seamless payment experience and get ready for one of the most exciting attractions in Dubai Mall.",
+   "prices": {
+    "general admission": {
+     "label": "General Admission",
+     "prices": [
+      149
+     ]
+    },
+    "family pass": {
+     "label": "Family Pass",
+     "prices": [
+      449
+     ]
+    },
+    "discover pass": {
+     "label": "Discover Pass",
+     "prices": [
+      225
+     ]
+    },
+    "winter wonderverse": {
+     "label": "Winter Wonderverse",
+     "prices": [
+      149
+     ]
+    },
+    "the walkin price is ": {
+     "label": "The walk-in price is .",
+     "prices": [
+      149
+     ]
+    }
+   },
+   "offers": {
+    "one ticket unlimited access": "One ticket. Unlimited access.",
+    "limited time only": "Limited time only"
+   },
+   "dates": {},
+   "headings": [
+    "Choose Your Adventure",
+    "General Admission",
+    "AED 149",
+    "Full access ticket.",
+    "Family Pass",
+    "AED 449",
+    "Discover Pass",
+    "AED 225",
+    "Winter Wonderverse",
+    "Important Notes",
+    "The walk-in price is AED 149."
+   ]
+  },
+  "https://www.house-of-hype.com/winter-wonderverse": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/winter-wonderverse",
+   "title": "The Winter Wonderverse at House of Hype Dubai Mall | Tickets AED 149",
+   "h1": "",
+   "description": "The Winter Wonderverse at House of Hype, Dubai Mall - 25 immersive worlds, live parades & AI photo moments. Dec 4 2026 - Jan 3 2027. Tickets from AED 149.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "dubais most chaotic christmas party runs from  december 4 to january 3": {
+     "what": "Dubai’s most chaotic Christmas party runs from .",
+     "when": "December 4 to January 3"
+    }
+   },
+   "headings": []
+  },
+  "https://www.house-of-hype.com/terms": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/terms",
+   "title": "Terms & Conditions | House of Hype Dubai",
+   "h1": "Terms Of Use",
+   "description": "Review the terms and conditions for visiting House of Hype Dubai, including ticket policies, bookings, visitor guidelines, and usage terms.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Terms Of Use"
+   ]
+  },
+  "https://www.house-of-hype.com/privacy": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/privacy",
+   "title": "Privacy Policy | House of Hype Dubai",
+   "h1": "Privacy Policy",
+   "description": "Learn how House of Hype Dubai collects, uses, and protects your personal information. Read our privacy policy for details on data security and user rights.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
+   ]
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/p/DgZy3BgtmN1",
+  "tiktok": "https://www.tiktok.com/@houseofhype.dxb",
+  "facebook": "https://www.facebook.com/HouseOfHypeOfficial",
+  "youtube": "https://www.youtube.com/channel/UCHtcuDmkyUbZjMLeXmrWOSA"
+ },
+ "allPaths": [
+  "https://www.house-of-hype.com",
+  "https://www.house-of-hype.com/about",
+  "https://www.house-of-hype.com/birthday",
+  "https://www.house-of-hype.com/blog",
+  "https://www.house-of-hype.com/blog/7-days-in-dubai-that-felt-like-living-inside-a-dream",
+  "https://www.house-of-hype.com/blog/birthday",
+  "https://www.house-of-hype.com/blog/dubai-mall-isnt-just-a-mall",
+  "https://www.house-of-hype.com/blog/indoor-things-to-do-in-dubai",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-for-couples",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-mall",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-this-weekend",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-with-kids",
+  "https://www.house-of-hype.com/blog/unique-things-to-do-in-dubai",
+  "https://www.house-of-hype.com/experiences",
+  "https://www.house-of-hype.com/faqs",
+  "https://www.house-of-hype.com/news",
+  "https://www.house-of-hype.com/news/Thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+  "https://www.house-of-hype.com/news/a-quirky-digital-entertainment-park-with-over-100-experiences-is-opening-in-dubai-mall",
+  "https://www.house-of-hype.com/news/birthday",
+  "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why",
+  "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-a-new-era-of-entertainment-in-coming-to-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-beautiful-immersive-wonderland",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-get-a-100000-sqft-digital-amusement-park",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-review-a-sensory-overload-worth-experiencing",
+  "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype",
+  "https://www.house-of-hype.com/news/house-of-hype-step-into-the-wonderverse-at-dubai-mall-this-february",
+  "https://www.house-of-hype.com/news/house-of-hype-the-ultimate-social-media-playground-opens-in-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-to-open-in-february-at-dubai-mall-with-100-experiences-content-stages-gaming-more",
+  "https://www.house-of-hype.com/news/immersive-attraction-house-of-hype-to-hit-dubai-mall",
+  "https://www.house-of-hype.com/news/inside-dubai-malls-vibrant-and-bizarre-social-media-ready-theme-park",
+  "https://www.house-of-hype.com/news/step-inside-dubais-house-of-hype-the-ultimate-playground-for-the-digital-age",
+  "https://www.house-of-hype.com/news/thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+  "https://www.house-of-hype.com/payment",
+  "https://www.house-of-hype.com/privacy",
+  "https://www.house-of-hype.com/terms",
+  "https://www.house-of-hype.com/winter-wonderverse"
+ ],
+ "owner": "",
+ "home": "https://www.house-of-hype.com/",
+ "images": [
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Fsatoshi_41d7b0f7d9.jpg&w=1920&q=75",
+   "alt": "Satoshi's Laundromat",
+   "w": 511
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Fbox_e1652ee162.jpg&w=1920&q=75",
+   "alt": "The Box",
+   "w": 511
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Fstarmakers_cee86cbb30.png&w=1920&q=75",
+   "alt": "Starmakers",
+   "w": 511
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-dxb-website.s3.eu-west-1.amazonaws.com%2Fomnipop_f3548f269c.jpg&w=1920&q=75",
+   "alt": "Omnipop",
+   "w": 512
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Fsimlandia_fc0a69eafa.png&w=1920&q=75",
+   "alt": "Simlandia",
+   "w": 511
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Fkawaii_baa9ea148c.png&w=1920&q=75",
+   "alt": "Kawaii Kave",
+   "w": 510
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=%2Fimages%2Foffer%2Fwhatsnew_ww.png&w=1920&q=75&dpl=dpl_HdfdFe64YGvvvEFwiFhUSEiPDJMh",
+   "alt": "Dubai Mall entertainment events House of Hype new experiences",
+   "w": 1280
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DbkcX7UH8gb8Q7kNvwEqiFUD%26_nc_oc%3DAdo5-l8T5S09L-6KqNYARyZ_snU2hVUqRMQoNKjCACxqEWKG6YTvbAANGntGt-gSEl0%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DAy5oxDF-5BldEVRJPzLqjA%26_nc_tpa%3DQ5bMBQLxlKEmd3uyrpPMSK936ZtmGxTeaT4BQL826lqPy6V0EQGJonztbbvnp95p2ODnUMTC8SpcI1BY%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQVKrjP0jjfAkSIre8s66gtylBaE0WAGTlsdOF3ANd4TUw%26oe%3D6B21B4B0&w=1920&q=75",
+   "alt": "insta post",
+   "w": 800
+  },
+  {
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad6-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F931605608_18112333418627131_6005465259335730499_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DQVbhx-tIfvMQ7kNvwFXEIyq%26_nc_oc%3DAdoaiKUCEmx3_dzixHNvbdRltTDYt6MuZFK7rJtrkdwPInJ3E2BJOXnLW3DDvB6_ZaM%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad6-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DAy5oxDF-5BldEVRJPzLqjA%26_nc_tpa%3DQ5bMBQIYXQGSMNk-nB4c6aFzf3scfsRjka0OzA_vs2-1e4BUBcAW1vMKhKpBI9lOm_0FaiPHGoEBqew0%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQVFCqU5cKbeFG0trxxiSzaz8WTaomdyPQlBZ7mIOoBelw%26oe%3D6B219380&w=1920&q=75",
+   "alt": "insta post",
+   "w": 1066
+  }
+ ],
+ "ogImage": "https://www.house-of-hype.com/images/openGraph.png",
+ "logo": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Ffooter_Logo_2ff959b232.png&w=1920&q=75",
+ "icon": "https://www.house-of-hype.com/icon.ico",
+ "sitemap": {
+  "https://www.house-of-hype.com": "",
+  "https://www.house-of-hype.com/about": "",
+  "https://www.house-of-hype.com/experiences": "",
+  "https://www.house-of-hype.com/payment": "",
+  "https://www.house-of-hype.com/faqs": "",
+  "https://www.house-of-hype.com/news": "",
+  "https://www.house-of-hype.com/blog": "",
+  "https://www.house-of-hype.com/privacy": "",
+  "https://www.house-of-hype.com/terms": "",
+  "https://www.house-of-hype.com/winter-wonderverse": "2026-12-10T15:04:09.917Z",
+  "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why": "",
+  "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall": "",
+  "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype": "",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-beautiful-immersive-wonderland": "",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-review-a-sensory-overload-worth-experiencing": "",
+  "https://www.house-of-hype.com/news/step-inside-dubais-house-of-hype-the-ultimate-playground-for-the-digital-age": "",
+  "https://www.house-of-hype.com/news/house-of-hype-the-ultimate-social-media-playground-opens-in-dubai-mall": "",
+  "https://www.house-of-hype.com/news/thats-so-dubai-the-latest-attraction-you-need-to-explore-next": "",
+  "https://www.house-of-hype.com/news/inside-dubai-malls-vibrant-and-bizarre-social-media-ready-theme-park": "",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-get-a-100000-sqft-digital-amusement-park": "",
+  "https://www.house-of-hype.com/news/a-quirky-digital-entertainment-park-with-over-100-experiences-is-opening-in-dubai-mall": "",
+  "https://www.house-of-hype.com/news/house-of-hype-to-open-in-february-at-dubai-mall-with-100-experiences-content-stages-gaming-more": "",
+  "https://www.house-of-hype.com/news/house-of-hype-a-new-era-of-entertainment-in-coming-to-dubai-mall": "",
+  "https://www.house-of-hype.com/news/immersive-attraction-house-of-hype-to-hit-dubai-mall": "",
+  "https://www.house-of-hype.com/news/house-of-hype-step-into-the-wonderverse-at-dubai-mall-this-february": "",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai": "",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-with-kids": "",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-mall": "",
+  "https://www.house-of-hype.com/blog/unique-things-to-do-in-dubai": "",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-for-couples": "",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-this-weekend": "",
+  "https://www.house-of-hype.com/blog/indoor-things-to-do-in-dubai": "",
+  "https://www.house-of-hype.com/blog/7-days-in-dubai-that-felt-like-living-inside-a-dream": "",
+  "https://www.house-of-hype.com/blog/dubai-mall-isnt-just-a-mall": ""
+ },
+ "knownUrls": [
+  "https://www.house-of-hype.com",
+  "https://www.house-of-hype.com/news",
+  "https://www.house-of-hype.com/birthday",
+  "https://www.house-of-hype.com/blog",
+  "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why",
+  "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-beautiful-immersive-wonderland",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-review-a-sensory-overload-worth-experiencing",
+  "https://www.house-of-hype.com/news/step-inside-dubais-house-of-hype-the-ultimate-playground-for-the-digital-age",
+  "https://www.house-of-hype.com/news/house-of-hype-the-ultimate-social-media-playground-opens-in-dubai-mall",
+  "https://www.house-of-hype.com/news/thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+  "https://www.house-of-hype.com/news/inside-dubai-malls-vibrant-and-bizarre-social-media-ready-theme-park",
+  "https://www.house-of-hype.com/news/house-of-hype-dubai-mall-get-a-100000-sqft-digital-amusement-park",
+  "https://www.house-of-hype.com/news/a-quirky-digital-entertainment-park-with-over-100-experiences-is-opening-in-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-to-open-in-february-at-dubai-mall-with-100-experiences-content-stages-gaming-more",
+  "https://www.house-of-hype.com/news/house-of-hype-a-new-era-of-entertainment-in-coming-to-dubai-mall",
+  "https://www.house-of-hype.com/news/immersive-attraction-house-of-hype-to-hit-dubai-mall",
+  "https://www.house-of-hype.com/news/house-of-hype-step-into-the-wonderverse-at-dubai-mall-this-february",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-with-kids",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-mall",
+  "https://www.house-of-hype.com/blog/unique-things-to-do-in-dubai",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-for-couples",
+  "https://www.house-of-hype.com/blog/things-to-do-in-dubai-this-weekend",
+  "https://www.house-of-hype.com/blog/indoor-things-to-do-in-dubai",
+  "https://www.house-of-hype.com/blog/7-days-in-dubai-that-felt-like-living-inside-a-dream",
+  "https://www.house-of-hype.com/blog/dubai-mall-isnt-just-a-mall",
+  "https://www.house-of-hype.com/news/Thats-so-dubai-the-latest-attraction-you-need-to-explore-next",
+  "https://www.house-of-hype.com/news/birthday",
+  "https://www.house-of-hype.com/blog/birthday",
+  "https://www.house-of-hype.com/about",
+  "https://www.house-of-hype.com/experiences",
+  "https://www.house-of-hype.com/faqs",
+  "https://www.house-of-hype.com/payment",
+  "https://www.house-of-hype.com/winter-wonderverse",
+  "https://www.house-of-hype.com/terms",
+  "https://www.house-of-hype.com/privacy"
+ ],
+ "seen": {
+  "prices": [
+   "superstar package  per child",
+   "ultimate party package  per child",
+   "entry ticket",
+   "squad pass 4 people",
+   "discover pass house of hype  aya",
+   "the general admission rates are  while for the hyperpass it would be ",
+   "its certainly the it place for thrillseekers with the ticket priced at ",
+   "general admission",
+   "family pass",
+   "discover pass",
+   "winter wonderverse",
+   "the walkin price is "
+  ],
+  "offers": [
+   "one ticket 25 worlds unlimited adventure",
+   "free entry for nannies",
+   "one ticket unlimited access",
+   "limited time only"
+  ],
+  "dates": [
+   "winter wonderverse  click here for more info dec 4  jan 3",
+   "dubais most chaotic christmas party runs from  december 4 to january 3"
+  ]
+ }
 }

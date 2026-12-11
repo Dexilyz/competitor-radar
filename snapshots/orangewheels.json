@@ -1,6 +1,937 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://orangewheels.com/en": {
+   "ok": true,
+   "url": "https://orangewheels.com/en",
+   "title": "Orange Wheels | Best Indoor Play Area for Kids in UAE",
+   "h1": "",
+   "description": "UAE's favourite indoor play area for children aged 6 months to 8 years. Locations across the UAE — safe, screen-free fun with play zones, birthday parties & membership options.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We’re a magical place where children can Play, Discover, and Create while having fun",
+    "Experience Orange Wheels",
+    "Stay N Play",
+    "Orange Café",
+    "Playmates",
+    "Workshops",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/parties-events": {
+   "ok": true,
+   "url": "https://orangewheels.com/parties-events",
+   "title": "Best Kids Birthday Party Venue UAE | Orange Wheels",
+   "h1": "",
+   "description": "Looking for the perfect birthday party venue in UAE? Celebrate your child’s special day at Orange Wheels with themed decorations, exciting play areas, and fun-filled activities.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Celebrate Your Child's Birthday in Style!",
+    "Why Orange Wheels?",
+    "All-Inclusive Packages",
+    "Safe and Clean Play Areas",
+    "Themed Party Options",
+    "Dedicated Playmates",
+    "All Birthday Packages Include",
+    "Private party room reservation for one hour",
+    "Full access to Orange Wheels play zones for One Hour",
+    "Dedicated party host and entertainer to ensure the event runs smoothly",
+    "Customizable digital invitations for your guests",
+    "Children’s meal with juice",
+    "Cake cutting ceremony",
+    "One complimentary adult access per child",
+    "Themed Parties",
+    "Superhero Adventure",
+    "Princess Fantasy",
+    "Under the Sea",
+    "Jungle Safari",
+    "Space Odyssey",
+    "Carnival Extravaganza",
+    "Paw Patrol",
+    "What Our Guests Are Saying",
+    "Plan Your Party Today!",
+    "Frequently Asked Questions",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/membership": {
+   "ok": true,
+   "url": "https://orangewheels.com/membership",
+   "title": "Orange Club Membership | AED 739/Month | Orange Wheels",
+   "h1": "",
+   "description": "Join Orange Club for AED 739/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
+   "prices": {
+    "become a member for just month": {
+     "label": "Become a Member for Just /Month",
+     "prices": [
+      739
+     ]
+    },
+    "join orange club today for just month": {
+     "label": "Join Orange Club Today for Just /Month.",
+     "prices": [
+      739
+     ]
+    }
+   },
+   "offers": {
+    "15 discount on ultra birthday party package": "15% Discount on Ultra Birthday Party Package",
+    "10 discount on everything else": "10% Discount on Everything Else"
+   },
+   "dates": {},
+   "headings": [
+    "Unlock a World of Play with Orange Club Membership Plan",
+    "Become a Member for Just AED 739/Month",
+    "Daily Access: 2 hours Stay N Play",
+    "15% Discount on Ultra Birthday Party Package",
+    "10% Discount on Everything Else",
+    "Access to All Orange Wheels locations in the UAE (except Global Village branch)",
+    "Exclusive Discounts for Orange Club members",
+    "Access to Tinker Tots AM (A Developmental Program for Toddler-Guardian Engagement)",
+    "Access to 5PM Club (Daily Afterschool Programme for Curious Young Minds)",
+    "Why Orange Wheels Stands Out?",
+    "Bringing the Outdoors Indoors",
+    "Safe and Clean Environment",
+    "Highly Trained Playmates",
+    "Creative Workshops",
+    "Educational and Fun Activities",
+    "Community and Connection Focused",
+    "Orange Café",
+    "Unique Play Areas",
+    "What Our Guests Are Saying",
+    "How to Get Started?",
+    "Fill Out The Form",
+    "Connect With Our Team",
+    "Get Your Membership Card",
+    "Enjoy Endless Fun!",
+    "Frequently Asked Questions",
+    "Give Your Child the Gift of Daily Fun and Exclusive Savings!",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/promotions": {
+   "ok": true,
+   "url": "https://orangewheels.com/promotions",
+   "title": "Promotions | Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Latest Promotions",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/pages/winter-camp": {
+   "ok": true,
+   "url": "https://orangewheels.com/pages/winter-camp",
+   "title": "Wheely's Winter Studio | Winter Camp 2026 | Orange Wheels UAE",
+   "h1": "",
+   "description": "A 3-week winter camp for ages 3–10 across Abu Dhabi, Dubai and Sharjah. 14 Dec – 1 Jan. 15% early-bird until 6 Dec.",
+   "prices": {
+    "camp packages  pricing  1 day": {
+     "label": "Camp Packages & Pricing — 1 Day",
+     "prices": [
+      199
+     ]
+    },
+    "special rate of at al ain tower al mamsha and jbr meals are not included": {
+     "label": "Special rate of at Al Ain Tower, Al Mamsha, and JBR. Meals are not included.",
+     "prices": [
+      169
+     ]
+    },
+    "5 days": {
+     "label": "5 Days",
+     "prices": [
+      859
+     ]
+    },
+    "full 3 weeks 9": {
+     "label": "Full 3 Weeks: 9",
+     "prices": [
+      2.34
+     ]
+    }
+   },
+   "offers": {
+    "register between 18 november and 6 december and enjoy 15 off your camp booking": "Register between 18 November and 6 December and enjoy 15% OFF your camp booking!"
+   },
+   "dates": {
+    "winter camp for ages 310   wheely has never seen snow so your child is going to show him 1": {
+     "what": "Winter camp for ages 3–10 · · Wheely has never seen snow, so your child is going to show him.",
+     "when": "14 December – 1 January"
+    },
+    "earlybird pricing ends  and each location takes a limited group 6 december": {
+     "what": "Early-bird pricing ends , and each location takes a limited group.",
+     "when": "6 December"
+    },
+    "register between and and enjoy 15 off your camp booking 18 november": {
+     "what": "Register between and and enjoy 15% OFF your camp booking!",
+     "when": "18 November"
+    }
+   },
+   "headings": [
+    "Wheely's Winter Studio",
+    "Camp Details",
+    "Locations",
+    "Pricing",
+    "Wheely's still looking for his winter team.",
+    "Three weeks. Three winter missions.",
+    "Week 1 · Winter Scientist",
+    "Week 2 · Winter Architects",
+    "Week 3 · Winter Adventurers",
+    "Graduation · Official Winter Expert",
+    "What comes home with them",
+    "A winter poncho they designed",
+    "Cloud slime and mini icebergs",
+    "Their piece of the winter world",
+    "Official Winter Expert certificate",
+    "Questions parents ask us",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/membership": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/membership",
+   "title": "Orange Club Membership | AED 739/Month | Orange Wheels",
+   "h1": "",
+   "description": "Join Orange Club for AED 739/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
+   "prices": {
+    "become a member for just month": {
+     "label": "Become a Member for Just /Month",
+     "prices": [
+      739
+     ]
+    },
+    "join orange club today for just month": {
+     "label": "Join Orange Club Today for Just /Month.",
+     "prices": [
+      739
+     ]
+    }
+   },
+   "offers": {
+    "15 discount on ultra birthday party package": "15% Discount on Ultra Birthday Party Package",
+    "10 discount on everything else": "10% Discount on Everything Else"
+   },
+   "dates": {},
+   "headings": [
+    "Unlock a World of Play with Orange Club Membership Plan",
+    "Become a Member for Just AED 739/Month",
+    "Daily Access: 2 hours Stay N Play",
+    "15% Discount on Ultra Birthday Party Package",
+    "10% Discount on Everything Else",
+    "Access to All Orange Wheels locations in the UAE (except Global Village branch)",
+    "Exclusive Discounts for Orange Club members",
+    "Access to Tinker Tots AM (A Developmental Program for Toddler-Guardian Engagement)",
+    "Access to 5PM Club (Daily Afterschool Programme for Curious Young Minds)",
+    "Why Orange Wheels Stands Out?",
+    "Bringing the Outdoors Indoors",
+    "Safe and Clean Environment",
+    "Highly Trained Playmates",
+    "Creative Workshops",
+    "Educational and Fun Activities",
+    "Community and Connection Focused",
+    "Orange Café",
+    "Unique Play Areas",
+    "What Our Guests Are Saying",
+    "How to Get Started?",
+    "Fill Out The Form",
+    "Connect With Our Team",
+    "Get Your Membership Card",
+    "Enjoy Endless Fun!",
+    "Frequently Asked Questions",
+    "Give Your Child the Gift of Daily Fun and Exclusive Savings!",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/promotions/half-price-tuesday": {
+   "ok": false,
+   "url": "https://orangewheels.com/promotions/half-price-tuesday",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/promotions/partner-offers": {
+   "ok": true,
+   "url": "https://orangewheels.com/promotions/partner-offers",
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {
+    "monthly membership offer  instead of 739 orange club  climbing memberships": {
+     "label": "Monthly Membership offer - Instead of 739 (Orange Club / Climbing Memberships)",
+     "prices": [
+      439
+     ]
+    },
+    "monthly membership offer  instead of 739": {
+     "label": "Monthly Membership offer - Instead of 739",
+     "prices": [
+      439
+     ]
+    },
+    "monthly membership offer instead of 739": {
+     "label": "Monthly Membership offer: instead of 739",
+     "prices": [
+      389
+     ]
+    },
+    "13 adcb touchpoints offer customers  for 1 touchpoint": {
+     "label": "13 ADCB TouchPoints Offer Customers — for 1 TouchPoint",
+     "prices": [
+      0.01
+     ]
+    },
+    " 1 mile": {
+     "label": "= 1 MILE",
+     "prices": [
+      3
+     ]
+    }
+   },
+   "offers": {
+    "20 off on stay n play  drop n shop and workshop": "20% Off on Stay N' Play & Drop N' Shop, and Workshop",
+    "15 off on orange ultra package birthday party": "15% off on Orange Ultra Package Birthday Party",
+    "15 off on selected fb": "15% off on selected F&B",
+    "20 off on stay n play workshop": "20% Off on Stay N' Play, Workshop",
+    "10 off on orange ultra package birthday party": "10% Off on Orange Ultra Package Birthday Party",
+    "10 off on selected fb": "10% Off on selected F&B",
+    "10 off on retail items": "10% Off on Retail Items",
+    "20 off on any stay n play drop n shop workshop": "20% Off on any Stay n Play, Drop n Shop, Workshop",
+    "20 offon orange ultra package birthday party": "20% offon Orange Ultra Package Birthday Party",
+    "25 off on any stay n play drop n shop workshop": "25% Off on any Stay n Play, Drop n Shop, Workshop",
+    "20 off on orange ultra package birthday party": "20% off on Orange Ultra Package Birthday Party",
+    "20 off on stay n play  drop n shop": "20% Off on Stay N' Play & Drop N' Shop",
+    "15 off on fb": "15% off on F&B",
+    "15 off on any stay n play drop n shop workshop": "15% Off on any Stay n Play, Drop n Shop, Workshop",
+    "20 discount on monthly membership": "20% Discount on Monthly Membership",
+    "15 discount on orange ultra package birthday parties": "15% Discount on Orange Ultra Package Birthday Parties",
+    "15 discount on orange ultra package birthday party monfri": "15% Discount on Orange Ultra Package Birthday Party (Mon-Fri)",
+    "10 off on orange ultra package birthday party monfri": "10% Off on Orange Ultra Package Birthday Party (Mon-Fri)",
+    "note there will be a 20 discount on stay n play standard rate for adv members who do not i": "Note: There will be a 20% discount on Stay n Play (standard rate) for ADV+ members who do not include access to OW",
+    "15 off on stay n play drop n shop workshop": "15% Off on Stay n Play, Drop n Shop, Workshop",
+    "stay n play  20 off": "Stay N Play - 20% Off",
+    "drop  shop half  full day 20 off": "Drop & Shop (Half & Full Day)- 20% Off",
+    "15 off on birthday parties monday  friday": "15% off on Birthday Parties (Monday – Friday)",
+    " entertainer bogo stay n play  2 hours": "• Entertainer BOGO Stay N Play – 2 hours",
+    " entertainer bogo drop n shop  2 hours": "• Entertainer BOGO Drop N Shop – 2 hours"
+   },
+   "dates": {
+    "show valid emirates platinum card everyone has emirates platinum 17 april 2027": {
+     "what": "Show valid Emirates Platinum Card Everyone has Emirates Platinum",
+     "when": "17 April 2027"
+    },
+    "show adcb issued debit or credit card 31 jan 2027": {
+     "what": "Show ADCB issued Debit or Credit Card",
+     "when": "31 Jan 2027"
+    },
+    "show dib debitcredit card and use for payment na 28 feb 2027": {
+     "what": "Show DIB Debit/Credit Card and use for payment NA",
+     "when": "28 Feb 2027"
+    },
+    "show dib employee id na 28 feb 2027": {
+     "what": "Show DIB Employee ID NA",
+     "when": "28 Feb 2027"
+    },
+    "show valid fazaa card na 27 april 2027": {
+     "what": "Show valid Fazaa Card NA",
+     "when": "27 April 2027"
+    },
+    "show valid esaad card na 17 april 2027": {
+     "what": "Show valid Esaad Card NA",
+     "when": "17 April 2027"
+    },
+    "show emirates nbd issued debit or credit card and use for payment na 2 june 2027": {
+     "what": "Show Emirates NBD issued Debit or Credit Card and use for payment NA",
+     "when": "2 June 2027"
+    },
+    "show emirates nbd employee id na 2 june 2027": {
+     "what": "Show Emirates NBD Employee ID NA",
+     "when": "2 June 2027"
+    },
+    "show adib issued debit or credit card and use for payment na 17 april 2027": {
+     "what": "Show ADIB issued Debit or Credit Card and use for payment NA",
+     "when": "17 April 2027"
+    },
+    "show adib employee id na 17 april 2027": {
+     "what": "Show ADIB Employee ID NA",
+     "when": "17 April 2027"
+    },
+    "show etihad employee id na 25 april 2027": {
+     "what": "Show Etihad Employee ID NA",
+     "when": "25 April 2027"
+    },
+    "payment on citibank credit cards and debit cards only na 27 april 2027": {
+     "what": "Payment on Citibank Credit Cards and Debit Cards only NA",
+     "when": "27 April 2027"
+    },
+    "use any adcb touchpoints credit  debit cards except simplylife etihad and lulu cards na 6 ": {
+     "what": "Use any ADCB TouchPoints Credit & Debit Cards (except Simplylife, Etihad and Lulu Cards) NA",
+     "when": "6 May 2027"
+    },
+    "show voucher on gems rewards app gems schools customers and staff 7 may 2027": {
+     "what": "Show Voucher on GEMS Rewards App GEMS Schools Customers and Staff",
+     "when": "7 May 2027"
+    },
+    "show skywards everyday app na 21 may 2027": {
+     "what": "Show Skywards Everyday App NA",
+     "when": "21 May 2027"
+    },
+    "provide laka gift card or show laka gift card app na 21 may 2027": {
+     "what": "Provide Laka Gift Card or show Laka Gift Card App NA",
+     "when": "21 May 2027"
+    },
+    "show privilegeplus rewards app na 21 may 2027": {
+     "what": "Show PrivilegePLUS Rewards App NA",
+     "when": "21 May 2027"
+    },
+    "show adv membership app na 4 june 2027": {
+     "what": "Show ADV+ Membership App NA",
+     "when": "4 June 2027"
+    },
+    "show valid isic card na 17 june 2027": {
+     "what": "Show valid ISIC Card NA",
+     "when": "17 June 2027"
+    },
+    "guestscustomers must present the andaz the palm key card or voucher to avail the offer na ": {
+     "what": "Guests/Customers must present the Andaz The Palm Key Card or Voucher to avail the offer NA",
+     "when": "31 August 2026"
+    },
+    "members must present the voucher from the entertainer app na 31 dec 2026": {
+     "what": "Members must present the voucher from The Entertainer App NA",
+     "when": "31 Dec 2026"
+    },
+    "present eib issued debit or credit cards and use for payment na 10 june 2027": {
+     "what": "Present EIB issued Debit or Credit Cards and use for payment NA",
+     "when": "10 June 2027"
+    },
+    "present eib aplha youth issued debit card and use for payment na 10 june 2027": {
+     "what": "Present EIB Aplha Youth issued Debit Card and use for payment NA",
+     "when": "10 June 2027"
+    },
+    "members must present their valid card to avail the discount na 16 jul 2027": {
+     "what": "Members must present their Valid Card to avail the discount NA",
+     "when": "16 Jul 2027"
+    },
+    "members redeem the voucher from the smiles app na 14 jul 2026": {
+     "what": "Members redeem the voucher from The Smiles App NA",
+     "when": "14 Jul 2026"
+    },
+    "use miles plus cash from etihad app as payment method to earn miles na 27 1 july": {
+     "what": "Use Miles Plus Cash from Etihad App as payment method to earn Miles NA 27",
+     "when": "1 July"
+    },
+    "show emirati visa signature debit card and use for payment 31 sep 2026": {
+     "what": "Show Emirati Visa Signature Debit Card and use for payment",
+     "when": "31 Sep 2026"
+    },
+    "show valid employee id 31 oct 2026": {
+     "what": "Show valid Employee ID",
+     "when": "31 Oct 2026"
+    },
+    "present valid employee id 22 june 2027": {
+     "what": "present valid employee ID",
+     "when": "22 June 2027"
+    },
+    "show valid employee id 2 june 2027": {
+     "what": "Show Valid Employee ID",
+     "when": "2 June 2027"
+    },
+    "present rm app for verification and scanning 31 august 2027": {
+     "what": "Present RM App for verification and scanning",
+     "when": "31 August 2027"
+    },
+    "present the voucher 31 december 2026": {
+     "what": "Present the voucher",
+     "when": "31 December 2026"
+    }
+   },
+   "headings": [
+    "Partner Offers",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/promotions/teachers-offer": {
+   "ok": false,
+   "url": "https://orangewheels.com/promotions/teachers-offer",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/winter-camp": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/pages/winter-camp",
+   "title": "Wheely's Winter Studio | Winter Camp 2026 | Orange Wheels UAE",
+   "h1": "",
+   "description": "A 3-week winter camp for ages 3–10 across Abu Dhabi, Dubai and Sharjah. 14 Dec – 1 Jan. 15% early-bird until 6 Dec.",
+   "prices": {
+    "camp packages  pricing  1 day": {
+     "label": "Camp Packages & Pricing — 1 Day",
+     "prices": [
+      199
+     ]
+    },
+    "special rate of at al ain tower al mamsha and jbr meals are not included": {
+     "label": "Special rate of at Al Ain Tower, Al Mamsha, and JBR. Meals are not included.",
+     "prices": [
+      169
+     ]
+    },
+    "5 days": {
+     "label": "5 Days",
+     "prices": [
+      859
+     ]
+    },
+    "full 3 weeks 9": {
+     "label": "Full 3 Weeks: 9",
+     "prices": [
+      2.34
+     ]
+    }
+   },
+   "offers": {
+    "register between 18 november and 6 december and enjoy 15 off your camp booking": "Register between 18 November and 6 December and enjoy 15% OFF your camp booking!"
+   },
+   "dates": {
+    "winter camp for ages 310   wheely has never seen snow so your child is going to show him 1": {
+     "what": "Winter camp for ages 3–10 · · Wheely has never seen snow, so your child is going to show him.",
+     "when": "14 December – 1 January"
+    },
+    "earlybird pricing ends  and each location takes a limited group 6 december": {
+     "what": "Early-bird pricing ends , and each location takes a limited group.",
+     "when": "6 December"
+    },
+    "register between and and enjoy 15 off your camp booking 18 november": {
+     "what": "Register between and and enjoy 15% OFF your camp booking!",
+     "when": "18 November"
+    }
+   },
+   "headings": [
+    "Wheely's Winter Studio",
+    "Camp Details",
+    "Locations",
+    "Pricing",
+    "Wheely's still looking for his winter team.",
+    "Three weeks. Three winter missions.",
+    "Week 1 · Winter Scientist",
+    "Week 2 · Winter Architects",
+    "Week 3 · Winter Adventurers",
+    "Graduation · Official Winter Expert",
+    "What comes home with them",
+    "A winter poncho they designed",
+    "Cloud slime and mini icebergs",
+    "Their piece of the winter world",
+    "Official Winter Expert certificate",
+    "Questions parents ask us",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/promotions/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/parenting",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/pages/winter-camp",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/promotions/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/pages/winter-camp",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com": {
+   "ok": true,
+   "url": "https://orangewheels.com",
+   "title": "Orange Wheels | Best Indoor Play Area for Kids in UAE",
+   "h1": "",
+   "description": "UAE's favourite indoor play area for children aged 6 months to 8 years. Locations across the UAE — safe, screen-free fun with play zones, birthday parties & membership options.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We’re a magical place where children can Play, Discover, and Create while having fun",
+    "Experience Orange Wheels",
+    "Stay N Play",
+    "Orange Café",
+    "Playmates",
+    "Workshops",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/parenting": {
+   "ok": true,
+   "url": "https://orangewheels.com/parenting",
+   "title": "Parent Engagement Sessions | Orange Wheels UAE",
+   "h1": "",
+   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Parenting with Confidence: Guiding little ones starts with empowering parents",
+    "Guiding little ones starts with empowering parents",
+    "Understanding Children's Behavior Through Communications",
+    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
+    "Building Social Skills in Young Children",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/about": {
+   "ok": true,
+   "url": "https://orangewheels.com/about",
+   "title": "About Orange Wheels | Safe Indoor Play for Kids",
+   "h1": "",
+   "description": "Learn about Orange Wheels, UAE's leading indoor play center for children aged 6 months to 8 years. Safe, hygienic, and fun edutainment across locations in the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Playmates",
+    "Safety",
+    "Hygiene",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/contact": {
+   "ok": true,
+   "url": "https://orangewheels.com/contact",
+   "title": "Contact Us for Children's Play Areas & Birthday Parties in Dubai & Abu Dhabi",
+   "h1": "Find Us",
+   "description": "Contact us for inquiries about our children's play areas, birthday party packages, or memberships. Call: 800 ORANGE (672 643) or visit our locations to connect with our team.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Find Us",
+    "Al Raha Mall, Raha Beach",
+    "Al Wahda Mall, Al Nahyan",
+    "Reem Mall, Reem Island",
+    "Al Ain Tower, Khalidiyah",
+    "Circle Mall, JVC",
+    "Palm Jumeirah Mall",
+    "Town Centre Jumeirah",
+    "Nad Al Sheba Mall",
+    "Dubai Mall - Zabeel Extension",
+    "Global Village - Gate of the World Entrance",
+    "JBR",
+    "Al Mamsha, Sharjah",
+    "800 ORANGE (672 643)",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/privacy-policy": {
+   "ok": true,
+   "url": "https://orangewheels.com/privacy-policy",
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "Privacy Policy",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/terms-and-conditions": {
+   "ok": true,
+   "url": "https://orangewheels.com/terms-and-conditions",
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "Terms & Conditions",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {
+    " benefits members gain entry to orange wheels across uae members also receive 10 off any p": "– Benefits: Members gain entry to Orange Wheels across UAE. Members also receive 10% off any purchase at Orange Wheels and 20% off on birthday party packages for the cardholder only.",
+    " discounts orange club members receive 20 off birthday party packages": "– Discounts: Orange Club members receive 20% off birthday party packages.",
+    " discounts orange club members receive 10 off purchases at the café and retail shop": "– Discounts: Orange Club members receive 10% off purchases at the café and retail shop."
+   },
+   "dates": {},
+   "headings": [
+    "Terms & Conditions",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/pages/school-trip": {
+   "ok": true,
+   "url": "https://orangewheels.com/pages/school-trip",
+   "title": "School Trips | Educational Kids Experiences | Orange Wheels UAE",
+   "h1": "",
+   "description": "Book a school trip to Orange Wheels for a fun, safe and educational experience. Engaging play-based activities designed to inspire creativity and learning for children across the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Plan Your Perfect School Trip at Orange Wheels!",
+    "Book Your School Trip Now",
+    "Here’s Why Schools Love Us!",
+    "Safe and Clean Environment",
+    "Highly Trained Playmates",
+    "Unique Play Areas",
+    "Educational and Fun Activities",
+    "Frequently Asked Questions",
+    "A Glimpse Into the Ultimate School Trip!",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/parenting": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/parenting",
+   "title": "Parent Engagement Sessions | Orange Wheels UAE",
+   "h1": "",
+   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Parenting with Confidence: Guiding little ones starts with empowering parents",
+    "Guiding little ones starts with empowering parents",
+    "Understanding Children's Behavior Through Communications",
+    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
+    "Building Social Skills in Young Children",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/pages/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/parenting",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/phoneme": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/pages/phoneme",
+   "title": "Supporting Parents Through Meaningful Conversations",
+   "h1": "",
+   "description": "Our Parent Engagement Sessions are designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    " orange wheels al wahda may 21": {
+     "what": "📍 Orange Wheels Al Wahda",
+     "when": "May 21"
+    }
+   },
+   "headings": [
+    "Understanding Children's Behavior Through Communication",
+    "Topics We’ll Cover",
+    "Event Details",
+    "Our Parent Engagement Session",
+    "Register Now",
+    "A Space for Parents to Learn & Connect",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/pages/lighthouse": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/pages/lighthouse",
+   "title": "Supporting Parents Through Meaningful Conversations",
+   "h1": "",
+   "description": "Our Parent Engagement Sessions are designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    " orange wheels circle mall june 4": {
+     "what": "📍 Orange Wheels Circle Mall",
+     "when": "June 4"
+    }
+   },
+   "headings": [
+    "A guide to becoming the parent you want to be evidence-based strategies for confident, connected parenting",
+    "Topics We’ll Cover",
+    "Event Details",
+    "Our Parent Engagement Session",
+    "Register Now",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/pages/stars": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/pages/stars",
+   "title": "Supporting Parents Through Meaningful Conversations",
+   "h1": "",
+   "description": "Our Parent Engagement Sessions are designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    " orange wheels reem mall june 23": {
+     "what": "📍 Orange Wheels Reem Mall",
+     "when": "June 23"
+    }
+   },
+   "headings": [
+    "Building Social Skills in Young Children",
+    "Topics We’ll Cover",
+    "Event Details",
+    "Our Parent Engagement Session",
+    "Register Now",
+    "FOLLOW US"
+   ]
+  }
+ },
+ "social": {
+  "youtube": "https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js",
+  "facebook": "https://facebook.com/orangewheelsuae",
+  "instagram": "https://instagram.com/orangewheelsuae",
+  "tiktok": "https://www.tiktok.com/@orangewheelsuae"
+ },
+ "allPaths": [
+  "https://orangewheels.com",
+  "https://orangewheels.com/about",
+  "https://orangewheels.com/contact",
+  "https://orangewheels.com/en",
+  "https://orangewheels.com/en/membership",
+  "https://orangewheels.com/en/pages/lighthouse",
+  "https://orangewheels.com/en/pages/pages/winter-camp",
+  "https://orangewheels.com/en/pages/parenting",
+  "https://orangewheels.com/en/pages/phoneme",
+  "https://orangewheels.com/en/pages/stars",
+  "https://orangewheels.com/en/pages/winter-camp",
+  "https://orangewheels.com/en/parenting",
+  "https://orangewheels.com/en/promotions/pages/winter-camp",
+  "https://orangewheels.com/en/promotions/parenting",
+  "https://orangewheels.com/membership",
+  "https://orangewheels.com/pages/school-trip",
+  "https://orangewheels.com/pages/winter-camp",
+  "https://orangewheels.com/parenting",
+  "https://orangewheels.com/parties-events",
+  "https://orangewheels.com/privacy-policy",
+  "https://orangewheels.com/promotions",
+  "https://orangewheels.com/promotions/half-price-tuesday",
+  "https://orangewheels.com/promotions/partner-offers",
+  "https://orangewheels.com/promotions/teachers-offer",
+  "https://orangewheels.com/terms-and-conditions"
+ ],
+ "owner": "",
+ "home": "https://orangewheels.com/en",
+ "images": [],
+ "ogImage": "https://www.orangewheels.com/logo.png",
+ "logo": "https://ik.imagekit.io/jdrmgoavu/orange-wheels/production/media/ow-uae-logo_KPrIBhe1D.png",
+ "icon": "https://orangewheels.com/favicon.png",
+ "sitemap": null,
+ "knownUrls": [
+  "https://orangewheels.com/en",
+  "https://orangewheels.com/parties-events",
+  "https://orangewheels.com/membership",
+  "https://orangewheels.com/promotions",
+  "https://orangewheels.com/pages/winter-camp",
+  "https://orangewheels.com/en/membership",
+  "https://orangewheels.com/promotions/half-price-tuesday",
+  "https://orangewheels.com/promotions/partner-offers",
+  "https://orangewheels.com/promotions/teachers-offer",
+  "https://orangewheels.com/en/pages/winter-camp",
+  "https://orangewheels.com/en/promotions/parenting",
+  "https://orangewheels.com/en/pages/pages/winter-camp",
+  "https://orangewheels.com/en/promotions/pages/winter-camp",
+  "https://orangewheels.com",
+  "https://orangewheels.com/parenting",
+  "https://orangewheels.com/about",
+  "https://orangewheels.com/contact",
+  "https://orangewheels.com/privacy-policy",
+  "https://orangewheels.com/terms-and-conditions",
+  "https://orangewheels.com/pages/school-trip",
+  "https://orangewheels.com/en/parenting",
+  "https://orangewheels.com/en/pages/parenting",
+  "https://orangewheels.com/en/pages/phoneme",
+  "https://orangewheels.com/en/pages/lighthouse",
+  "https://orangewheels.com/en/pages/stars"
+ ],
+ "seen": {
+  "prices": [
+   "become a member for just month",
+   "join orange club today for just month",
+   "camp packages  pricing  1 day",
+   "special rate of at al ain tower al mamsha and jbr meals are not included",
+   "5 days",
+   "full 3 weeks 9",
+   "monthly membership offer  instead of 739 orange club  climbing memberships",
+   "monthly membership offer  instead of 739",
+   "monthly membership offer instead of 739",
+   "13 adcb touchpoints offer customers  for 1 touchpoint",
+   " 1 mile"
+  ],
+  "offers": [
+   "15 discount on ultra birthday party package",
+   "10 discount on everything else",
+   "register between 18 november and 6 december and enjoy 15 off your camp booking",
+   "20 off on stay n play  drop n shop and workshop",
+   "15 off on orange ultra package birthday party",
+   "15 off on selected fb",
+   "20 off on stay n play workshop",
+   "10 off on orange ultra package birthday party",
+   "10 off on selected fb",
+   "10 off on retail items",
+   "20 off on any stay n play drop n shop workshop",
+   "20 offon orange ultra package birthday party",
+   "25 off on any stay n play drop n shop workshop",
+   "20 off on orange ultra package birthday party",
+   "20 off on stay n play  drop n shop",
+   "15 off on fb",
+   "15 off on any stay n play drop n shop workshop",
+   "20 discount on monthly membership",
+   "15 discount on orange ultra package birthday parties",
+   "15 discount on orange ultra package birthday party monfri",
+   "10 off on orange ultra package birthday party monfri",
+   "note there will be a 20 discount on stay n play standard rate for adv members who do not i",
+   "15 off on stay n play drop n shop workshop",
+   "stay n play  20 off",
+   "drop  shop half  full day 20 off",
+   "15 off on birthday parties monday  friday",
+   " entertainer bogo stay n play  2 hours",
+   " entertainer bogo drop n shop  2 hours",
+   " benefits members gain entry to orange wheels across uae members also receive 10 off any p",
+   " discounts orange club members receive 20 off birthday party packages",
+   " discounts orange club members receive 10 off purchases at the café and retail shop"
+  ],
+  "dates": [
+   "winter camp for ages 310   wheely has never seen snow so your child is going to show him 1",
+   "earlybird pricing ends  and each location takes a limited group 6 december",
+   "register between and and enjoy 15 off your camp booking 18 november",
+   "show valid emirates platinum card everyone has emirates platinum 17 april 2027",
+   "show adcb issued debit or credit card 31 jan 2027",
+   "show dib debitcredit card and use for payment na 28 feb 2027",
+   "show dib employee id na 28 feb 2027",
+   "show valid fazaa card na 27 april 2027",
+   "show valid esaad card na 17 april 2027",
+   "show emirates nbd issued debit or credit card and use for payment na 2 june 2027",
+   "show emirates nbd employee id na 2 june 2027",
+   "show adib issued debit or credit card and use for payment na 17 april 2027",
+   "show adib employee id na 17 april 2027",
+   "show etihad employee id na 25 april 2027",
+   "payment on citibank credit cards and debit cards only na 27 april 2027",
+   "use any adcb touchpoints credit  debit cards except simplylife etihad and lulu cards na 6 ",
+   "show voucher on gems rewards app gems schools customers and staff 7 may 2027",
+   "show skywards everyday app na 21 may 2027",
+   "provide laka gift card or show laka gift card app na 21 may 2027",
+   "show privilegeplus rewards app na 21 may 2027",
+   "show adv membership app na 4 june 2027",
+   "show valid isic card na 17 june 2027",
+   "guestscustomers must present the andaz the palm key card or voucher to avail the offer na ",
+   "members must present the voucher from the entertainer app na 31 dec 2026",
+   "present eib issued debit or credit cards and use for payment na 10 june 2027",
+   "present eib aplha youth issued debit card and use for payment na 10 june 2027",
+   "members must present their valid card to avail the discount na 16 jul 2027",
+   "members redeem the voucher from the smiles app na 14 jul 2026",
+   "use miles plus cash from etihad app as payment method to earn miles na 27 1 july",
+   "show emirati visa signature debit card and use for payment 31 sep 2026",
+   "show valid employee id 31 oct 2026",
+   "present valid employee id 22 june 2027",
+   "show valid employee id 2 june 2027",
+   "present rm app for verification and scanning 31 august 2027",
+   "present the voucher 31 december 2026",
+   " orange wheels al wahda may 21",
+   " orange wheels circle mall june 4",
+   " orange wheels reem mall june 23"
+  ]
+ }
 }

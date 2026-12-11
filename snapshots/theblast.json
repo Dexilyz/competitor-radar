@@ -1,13 +1,15 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://theblastbh.com/": {
+  "https://theblastbh.com": {
    "ok": true,
-   "url": "https://theblastbh.com/",
+   "url": "https://theblastbh.com",
    "title": "The Blast – Indoor Playground Bahrain | City Center Mall",
+   "h1": "Adventure Awaits at City Center Mall Bahrain",
    "description": "Bahrain's top indoor playground at City Center Mall, Seef. 2,000+ sqm of trampolines, maze & toddler fun for kids of all ages!",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Adventure Awaits at City Center Mall Bahrain",
     "Explore the Fun: Our Indoor Playground Adventures",
@@ -26,7 +28,9 @@
   "facebook": "https://www.facebook.com/theblast.bh",
   "instagram": "https://www.instagram.com/theblast.bh"
  },
- "allPaths": [],
+ "allPaths": [
+  "https://theblastbh.com"
+ ],
  "owner": "",
  "home": "https://theblastbh.com/",
  "images": [],
@@ -36,20 +40,12 @@
  "sitemap": {
   "http://theblastbh.com/": "2026-05-05"
  },
+ "knownUrls": [
+  "https://theblastbh.com"
+ ],
  "seen": {
   "prices": [],
   "offers": [],
-  "headings": [
-   "adventure awaits at city center mall bahrain",
-   "explore the fun our indoor playground adventures",
-   "price list",
-   "trampoline",
-   "maz",
-   "toddler area",
-   "combos  packages",
-   "pixel basketball  football",
-   "birthday packages",
-   "contact us"
-  ]
+  "dates": []
  }
 }

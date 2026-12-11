@@ -1,26 +1,27 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://www.abracadabra.ae/": {
+  "https://www.abracadabra.ae": {
    "ok": true,
-   "url": "https://www.abracadabra.ae/",
+   "url": "https://www.abracadabra.ae",
    "title": "Abracadabra - Home",
+   "h1": "The magic is within you! We built the world around it.",
    "description": "",
    "prices": {
     "above 100cm": {
-     "label": "Above 100cm:",
+     "label": "Above 100cm",
      "prices": [
       199
      ]
     },
     "below 100cm": {
-     "label": "Below 100cm:",
+     "label": "Below 100cm",
      "prices": [
       159
      ]
     },
     "toddlers": {
-     "label": "Toddlers:",
+     "label": "Toddlers",
      "prices": [
       129
      ]
@@ -48,6 +49,7 @@
     "10 discount creative zone portal party package abracadabra camp abra bites": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
     "20 discount creative zone portal party package abracadabra camp abra bites": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
    },
+   "dates": {},
    "headings": [
     "The magic is within you! We built the world around it.",
     "What is Abracadabra?",
@@ -60,15 +62,279 @@
     "OUR REGULAR SESSION TICKETS"
    ]
   },
+  "https://www.abracadabra.ae/menu": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/menu",
+   "title": "Dinner Menu | Abracadabra - Indoor Playground Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Abra Bites",
+    "Dinner Menu",
+    "SALADS & HEALTHY",
+    "APPETIZERS",
+    "SHARING PLATES",
+    "BURGERS",
+    "PASTA",
+    "PIZZA",
+    "KIDDIE CORNER",
+    "SWEETH TOOTH",
+    "ICEE SLUSH",
+    "SOFT DRINKS",
+    "WATER",
+    "FRESH JUICES",
+    "COFFEE & TEA",
+    "FRAPPES",
+    "MILKSHAKES",
+    "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)",
+    "Explore Abra Bites"
+   ]
+  },
+  "https://www.abracadabra.ae/blog": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/blog",
+   "title": "Blog | Abracadabra - Indoor Playground Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Why Play-Based Learning Works: A Parent’s Guide",
+    "What to Expect on Your Child’s First Day of Daycare",
+    "5 Ways to Support Your Child’s Development at Home"
+   ]
+  },
+  "https://www.abracadabra.ae/menu-1": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/menu-1",
+   "title": "Dinner Menu | Abracadabra - Indoor Playground Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Abra Bites",
+    "Dinner Menu",
+    "SALADS & HEALTHY",
+    "APPETIZERS",
+    "SHARING PLATES",
+    "BURGERS",
+    "PASTA",
+    "PIZZA",
+    "KIDDIE CORNER",
+    "SWEETH TOOTH",
+    "ICEE SLUSH",
+    "SOFT DRINKS",
+    "WATER",
+    "FRESH JUICES",
+    "COFFEE & TEA",
+    "FRAPPES",
+    "MILKSHAKES",
+    "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)",
+    "Explore Abracadabra"
+   ]
+  },
+  "https://www.abracadabra.ae/online-ordering": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/online-ordering",
+   "title": "Online Orders | Abracadabra - Indoor Playground Dubai",
+   "h1": "Online Ordering",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Online Ordering",
+    "Dinner Menu",
+    "SALADS & HEALTHY",
+    "APPETIZERS",
+    "SHARING PLATES",
+    "BURGERS",
+    "PASTA",
+    "PIZZA",
+    "KIDDIE CORNER",
+    "SWEETH TOOTH",
+    "ICEE SLUSH",
+    "SOFT DRINKS",
+    "WATER",
+    "FRESH JUICES",
+    "COFFEE & TEA",
+    "FRAPPES",
+    "MILKSHAKES",
+    "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)"
+   ]
+  },
+  "https://www.abracadabra.ae/post/why-play-based-learning-works": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/post/why-play-based-learning-works",
+   "title": "Why Play-Based Learning Works: A Parent’s Guide",
+   "h1": "Why Play-Based Learning Works: A Parent’s Guide",
+   "description": "Play isn’t just fun—it’s powerful! Learn how play-based learning helps children develop essential life skills, and why it’s at the heart of everything we do.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "why playbased learning works a parents guide apr 17 2025": {
+     "what": "Why Play-Based Learning Works: A Parent’s Guide",
+     "when": "Apr 17, 2025"
+    }
+   },
+   "headings": [
+    "Why Play-Based Learning Works: A Parent’s Guide",
+    "Check Your Post Settings",
+    "Add a Closing Message"
+   ]
+  },
+  "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day",
+   "title": "What to Expect on Your Child’s First Day of Daycare",
+   "h1": "What to Expect on Your Child’s First Day of Daycare",
+   "description": "You can include something personal or funny, or add a photo of yourself or your business. Give your readers an idea of what to expect in upcoming blog posts.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "what to expect on your childs first day of daycare apr 11 2025": {
+     "what": "What to Expect on Your Child’s First Day of Daycare",
+     "when": "Apr 11, 2025"
+    },
+    "updated apr 17 2025": {
+     "what": "Updated",
+     "when": "Apr 17, 2025"
+    }
+   },
+   "headings": [
+    "What to Expect on Your Child’s First Day of Daycare",
+    "Check Your Post Settings",
+    "Add a Closing Message"
+   ]
+  },
+  "https://www.abracadabra.ae/post/support-child-development": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/post/support-child-development",
+   "title": "5 Ways to Support Your Child’s Development at Home",
+   "h1": "5 Ways to Support Your Child’s Development at Home",
+   "description": "You can include something personal or funny, or add a photo of yourself or your business. Give your readers an idea of what to expect in upcoming blog posts.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "5 ways to support your childs development at home apr 11 2025": {
+     "what": "5 Ways to Support Your Child’s Development at Home",
+     "when": "Apr 11, 2025"
+    },
+    "updated apr 17 2025": {
+     "what": "Updated",
+     "when": "Apr 17, 2025"
+    }
+   },
+   "headings": [
+    "5 Ways to Support Your Child’s Development at Home",
+    "Check Your Post Settings",
+    "Add a Closing Message"
+   ]
+  },
+  "https://www.abracadabra.ae/pricing-plans/list": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/pricing-plans/list",
+   "title": "Plans & Pricing | Abracadabra - Indoor Playground Dubai",
+   "h1": "Choose your pricing plan",
+   "description": "",
+   "prices": {
+    "allinclusive pass": {
+     "label": "All-Inclusive Pass",
+     "prices": [
+      349
+     ]
+    },
+    "allday pass": {
+     "label": "All-Day Pass",
+     "prices": [
+      249
+     ]
+    },
+    "2hr pass": {
+     "label": "2hr Pass",
+     "prices": [
+      199
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Choose your pricing plan",
+    "All-Inclusive Pass",
+    "All-Day Pass",
+    "2hr Pass"
+   ]
+  },
+  "https://www.abracadabra.ae/blog/categories/development": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/blog/categories/development",
+   "title": "Development",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "5 Ways to Support Your Child’s Development at Home"
+   ]
+  },
+  "https://www.abracadabra.ae/blog/categories/daycare": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/blog/categories/daycare",
+   "title": "Daycare",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What to Expect on Your Child’s First Day of Daycare"
+   ]
+  },
+  "https://www.abracadabra.ae/blog/categories/parent-guide": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/blog/categories/parent-guide",
+   "title": "Parent Guide",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Why Play-Based Learning Works: A Parent’s Guide"
+   ]
+  },
+  "https://www.abracadabra.ae/blog/tags/home-learning": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/blog/tags/home-learning",
+   "title": "Home Learning | Abracadabra - Indoor Playground Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "5 Ways to Support Your Child’s Development at Home"
+   ]
+  },
   "https://www.abracadabra.ae/party": {
    "ok": true,
    "url": "https://www.abracadabra.ae/party",
    "title": "Abracadabra - Party",
+   "h1": "The Ultimate Party Destination",
    "description": "",
    "prices": {},
    "offers": {
     "unlimited free play": "Unlimited free play"
    },
+   "dates": {},
    "headings": [
     "The Ultimate Party Destination",
     "SOCIAL PACKAGE",
@@ -84,6 +350,7 @@
    "ok": true,
    "url": "https://www.abracadabra.ae/tickets",
    "title": "Abracadabra - Book Now",
+   "h1": "Winter of Wonder",
    "description": "",
    "prices": {
     "daily  9 weekly": {
@@ -105,33 +372,33 @@
       1.11
      ]
     },
-    "from": {
-     "label": "From",
+    "one access to the portal  from": {
+     "label": "One access to the Portal — From",
      "prices": [
       179
      ]
     },
     "below 100cm  above 100cm": {
-     "label": "Below 100cm: | Above 100cm:",
+     "label": "Below 100cm: | Above 100cm",
      "prices": [
       179,
       219
      ]
     },
     "above 100cm": {
-     "label": "Above 100cm:",
+     "label": "Above 100cm",
      "prices": [
       349
      ]
     },
     "below 100cm": {
-     "label": "Below 100cm:",
+     "label": "Below 100cm",
      "prices": [
       299
      ]
     },
     "toddlers": {
-     "label": "Toddlers:",
+     "label": "Toddlers",
      "prices": [
       129
      ]
@@ -160,6 +427,32 @@
     "unlimited play for the day": "Unlimited play for the day",
     "10 discount creative zone portal party package abracadabra camp abra bites": "10% discount creative zone, portal, party package, Abracadabra camp, Abra Bites",
     "20 discount creative zone portal party package abracadabra camp abra bites": "20% discount creative zone, portal, party package, Abracadabra camp, Abra Bites"
+   },
+   "dates": {
+    "four magical experiences one unforgettable winter 1431 december 2026": {
+     "what": "Four magical experiences. One unforgettable winter.",
+     "when": "14-31 DECEMBER 2026"
+    },
+    "early bird 5 until   sibling discount 10 13 dec": {
+     "what": "Early bird: 5% (until ) | Sibling discount: 10%",
+     "when": "13 Dec"
+    },
+    "book now 28 november 2026": {
+     "what": "Book Now",
+     "when": "28 NOVEMBER 2026"
+    },
+    "book now 3 january 2027": {
+     "what": "Book Now",
+     "when": "3 JANUARY 2027"
+    },
+    "book now 1924 december 2026": {
+     "what": "Book Now",
+     "when": "19-24 DECEMBER 2026"
+    },
+    "book now 26 december 2026": {
+     "what": "Book Now",
+     "when": "2-6 DECEMBER 2026"
+    }
    },
    "headings": [
     "Winter of Wonder",
@@ -211,6 +504,101 @@
     "Frequently Asked Questions",
     "Explore Abracadabra"
    ]
+  },
+  "https://www.abracadabra.ae/immerse": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/immerse",
+   "title": "Abracadabra - Immerse",
+   "h1": "360° Immersive Dome",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "360° Immersive Dome"
+   ]
+  },
+  "https://www.abracadabra.ae/play": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/play",
+   "title": "Abracadabra - Play",
+   "h1": "This is your playground",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "This is your playground",
+    "Our different areas",
+    "Maximum Limits: 160cm height / 12 years of age."
+   ]
+  },
+  "https://www.abracadabra.ae/create": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/create",
+   "title": "Abracadabra - Create",
+   "h1": "Dabra Creations",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dabra Creations",
+    "Our different zones"
+   ]
+  },
+  "https://www.abracadabra.ae/abra-bites": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/abra-bites",
+   "title": "Abracadabra - Abra Bites",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Abra Bites",
+    "Explore Abra Bites"
+   ]
+  },
+  "https://www.abracadabra.ae/abra-and-dabra": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/abra-and-dabra",
+   "title": "Abracadabra - Abra & Dabra",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.abracadabra.ae/faq": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/faq",
+   "title": "Abracadabra - FAQ & Contact",
+   "h1": "Contact our Team",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "FAQ",
+    "Frequently Asked Questions",
+    "Contact our Team"
+   ]
+  },
+  "https://www.abracadabra.ae/terms-and-policies": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/terms-and-policies",
+   "title": "Abracadabra - Terms & Policies",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Terms & Policies"
+   ]
   }
  },
  "social": {
@@ -219,13 +607,26 @@
   "tiktok": "https://www.tiktok.com/@abracadabra_dubai"
  },
  "allPaths": [
+  "https://www.abracadabra.ae",
   "https://www.abracadabra.ae/abra-and-dabra",
   "https://www.abracadabra.ae/abra-bites",
+  "https://www.abracadabra.ae/blog",
+  "https://www.abracadabra.ae/blog/categories/daycare",
+  "https://www.abracadabra.ae/blog/categories/development",
+  "https://www.abracadabra.ae/blog/categories/parent-guide",
+  "https://www.abracadabra.ae/blog/tags/home-learning",
   "https://www.abracadabra.ae/create",
   "https://www.abracadabra.ae/faq",
   "https://www.abracadabra.ae/immerse",
+  "https://www.abracadabra.ae/menu",
+  "https://www.abracadabra.ae/menu-1",
+  "https://www.abracadabra.ae/online-ordering",
   "https://www.abracadabra.ae/party",
   "https://www.abracadabra.ae/play",
+  "https://www.abracadabra.ae/post/support-child-development",
+  "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day",
+  "https://www.abracadabra.ae/post/why-play-based-learning-works",
+  "https://www.abracadabra.ae/pricing-plans/list",
   "https://www.abracadabra.ae/terms-and-policies",
   "https://www.abracadabra.ae/tickets"
  ],
@@ -241,6 +642,11 @@
    "src": "https://static.wixstatic.com/media/1669b2_36711e14841c4a33978d84151fa62f3b~mv2.avif/v1/fill/w_518,h_345,fp_0.38_0.35,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/rainbow%20net%20with%20kids.avif",
    "alt": "rainbow net with kids.avif",
    "w": 518
+  },
+  {
+   "src": "https://static.wixstatic.com/media/1ae557_ac5eec178abc4f77af249082e8c791da~mv2.png/v1/fill/w_1136,h_1194,al_c,q_90,enc_avif,quality_auto/1ae557_ac5eec178abc4f77af249082e8c791da~mv2.png",
+   "alt": "Scherm­afbeelding 2026-06-29 om 21.56.41.png",
+   "w": 1136
   }
  ],
  "ogImage": "https://static.wixstatic.com/media/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/1669b2_af8b631d5f4649fd8f1345767d60d6bc%7Emv2.jpg",
@@ -270,6 +676,30 @@
   "https://www.abracadabra.ae/terms-and-policies": "2026-12-10",
   "https://www.abracadabra.ae/immerse": "2026-12-10"
  },
+ "knownUrls": [
+  "https://www.abracadabra.ae/abra-and-dabra",
+  "https://www.abracadabra.ae/abra-bites",
+  "https://www.abracadabra.ae/create",
+  "https://www.abracadabra.ae/faq",
+  "https://www.abracadabra.ae/immerse",
+  "https://www.abracadabra.ae/party",
+  "https://www.abracadabra.ae/play",
+  "https://www.abracadabra.ae/terms-and-policies",
+  "https://www.abracadabra.ae/tickets",
+  "https://www.abracadabra.ae",
+  "https://www.abracadabra.ae/menu",
+  "https://www.abracadabra.ae/blog",
+  "https://www.abracadabra.ae/menu-1",
+  "https://www.abracadabra.ae/online-ordering",
+  "https://www.abracadabra.ae/post/why-play-based-learning-works",
+  "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day",
+  "https://www.abracadabra.ae/post/support-child-development",
+  "https://www.abracadabra.ae/pricing-plans/list",
+  "https://www.abracadabra.ae/blog/categories/development",
+  "https://www.abracadabra.ae/blog/categories/daycare",
+  "https://www.abracadabra.ae/blog/categories/parent-guide",
+  "https://www.abracadabra.ae/blog/tags/home-learning"
+ ],
  "seen": {
   "prices": [
    "12 time 360 immersive dome access",
@@ -287,7 +717,8 @@
    "toddlers",
    "addons are not included",
    "10 discount creative zone portal party package abracadabra camp abra bites",
-   "20 discount creative zone portal party package abracadabra camp abra bites"
+   "20 discount creative zone portal party package abracadabra camp abra bites",
+   "one access to the portal  from"
   ],
   "offers": [
    "unlimited indoor soft play access",
@@ -297,70 +728,17 @@
    "10 discount creative zone portal party package abracadabra camp abra bites",
    "20 discount creative zone portal party package abracadabra camp abra bites"
   ],
-  "headings": [
-   "the magic is within you we built the world around it",
-   "what is abracadabra",
-   "what we offer in our indoor play area",
-   "choose your pricing plan socks for our indoor playground are always included addons 12 tim",
-   "2hr pass aed 199",
-   "allday pass aed 249",
-   "allinclusive pass aed 349",
-   "book now",
-   "the ultimate party destination",
-   "social package",
-   "celebration package",
-   "grand package",
-   "addons",
-   "themed rooms",
-   "reality shift",
-   "get in touch",
-   "winter of wonder",
-   " abracadabra",
-   "1431 december 2026",
-   "winter camp",
-   "aed 249 daily",
-   "28 november 2026  3 january 2027",
-   "winter unlimited",
-   "from aed 179",
-   "1924 december 2026",
-   "the magical christmas",
-   "from aed 199",
-   "26 december 2026",
-   "the magic of uae",
-   "allinclusive pass",
-   "play create explore and enjoy it all العب ابتكر استكشف استمتع",
-   "above 100cm aed 349",
-   "below 100cm aed 299",
-   "inclusions free socks 2x portal access 2x activity in creative zone",
-   "allday pass",
-   "because the fun shouldnt have a timer لان المتعة لا يجب ان تكون محدودة بوقت",
-   "above 100cm aed 249",
-   "below 100cm aed 199",
-   "inclusions free socks 1x portal access",
-   "2 hours soft play",
-   "perfect for a quick dose of adventure and play مثالية لقضاء وقت ممتع مليء بالمغامرة واللعب",
-   "above 100cm aed 199",
-   "below 100cm aed 159",
-   "toddlers aed 129",
-   "inclusions free socks",
-   "our regular session tickets",
-   "mvp 10",
-   "minimum of 2 hours play session per person",
-   "multi visit pass",
-   "location",
-   "find our playground",
-   "faq",
-   "frequently asked questions",
-   "explore abracadabra",
-   "inclusions free socks 2x portal access 2x activity in creative zone 2 adults free",
-   "inclusions free socks 1x portal access 2 adults free",
-   "inclusions free socks 2 adults free",
-   "mvp 20",
-   "mvp 15",
-   "abras magic pass",
-   "aed 3499",
-   "dabras magic pass",
-   "aed 5499"
+  "dates": [
+   "why playbased learning works a parents guide apr 17 2025",
+   "what to expect on your childs first day of daycare apr 11 2025",
+   "updated apr 17 2025",
+   "5 ways to support your childs development at home apr 11 2025",
+   "four magical experiences one unforgettable winter 1431 december 2026",
+   "early bird 5 until   sibling discount 10 13 dec",
+   "book now 28 november 2026",
+   "book now 3 january 2027",
+   "book now 1924 december 2026",
+   "book now 26 december 2026"
   ]
  }
 }

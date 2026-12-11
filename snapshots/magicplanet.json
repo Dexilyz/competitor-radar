@@ -1,19 +1,38 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://www.magicplanetmena.com/": {
+  "https://www.magicplanetmena.com/en-ae": {
    "ok": false,
-   "url": "https://www.magicplanetmena.com/",
+   "url": "https://www.magicplanetmena.com/en-ae",
+   "status": 403,
+   "error": "blocked"
+  },
+  "https://www.magicplanetmena.com": {
+   "ok": false,
+   "url": "https://www.magicplanetmena.com",
    "status": 403,
    "error": "blocked"
   }
  },
  "social": {},
- "allPaths": [],
+ "allPaths": [
+  "https://www.magicplanetmena.com",
+  "https://www.magicplanetmena.com/en-ae"
+ ],
+ "owner": "",
+ "home": "https://www.magicplanetmena.com/en-ae",
  "images": [],
  "ogImage": "",
  "logo": "",
  "icon": "",
- "home": "https://www.magicplanetmena.com/",
- "sitemap": null
+ "sitemap": null,
+ "knownUrls": [
+  "https://www.magicplanetmena.com/en-ae",
+  "https://www.magicplanetmena.com"
+ ],
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "dates": []
+ }
 }

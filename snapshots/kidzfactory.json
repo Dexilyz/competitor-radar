@@ -1,6 +1,602 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://kidzfactory-uae.com": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com",
+   "title": "Kids Activities & Play Areas in Abu Dhabi | Kidz Factory",
+   "h1": "",
+   "description": "Discover kids activities, art, baking, science, soft play and birthday parties at Kidz Factory locations across Abu Dhabi, Al Ain and Ras Al Khaimah.",
+   "prices": {},
+   "offers": {
+    "sibling special offer": "Sibling Special Offer"
+   },
+   "dates": {},
+   "headings": [
+    "Award Winning Art & Play Hub",
+    "Art, Baking & Science Activities",
+    "Workshops",
+    "Events",
+    "Birthdays",
+    "Factory Packages",
+    "Birthdays & Events",
+    "Outdoor Birthdays",
+    "Indoor Birthdays",
+    "Our Offers",
+    "Creative Activity Offer",
+    "Birthday Party Offer",
+    "Weekday Play Offer",
+    "Sibling Special Offer",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/events": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/events",
+   "title": "Events - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Customer Reviews",
+    "Client 1",
+    "Client 2",
+    "Client 3",
+    "FAQs",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays",
+   "title": "Birthday Gallery - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthday Gallery",
+    "Theme 01",
+    "Theme 02",
+    "Theme 03",
+    "Theme 04",
+    "Customer Reviews",
+    "FAQs",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/events-gallery": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/events-gallery",
+   "title": "Events Gallery - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Events Gallery",
+    "Outdoor Camps",
+    "Community Events",
+    "Festive Events",
+    "Brunches",
+    "Teambuilding Events",
+    "Kids Activations",
+    "Customer Reviews",
+    "FAQs",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/how-it-began": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/how-it-began",
+   "title": "How It Began - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Our Story!",
+    "Factory Tale 1",
+    "Factory Tale 2",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/at-the-factory": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/at-the-factory",
+   "title": "At the factory - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/factory-goes-outdoor": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/factory-goes-outdoor",
+   "title": "Factory Goes Outdoor - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/contacts": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/contacts",
+   "title": "Get In Touch - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Let’s Create, Play & Explore!",
+    "Our Clients",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/faq": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/faq",
+   "title": "FAQ - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "FAQ",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/services-3": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/services-3",
+   "title": "What We Do - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "At the Factory: Factory Stations & Activities",
+    "Factory Play Yard",
+    "Party Central",
+    "Cafe & Cakes",
+    "Splat Studio",
+    "The Kidz Crate - DIY Box",
+    "Camps & Events",
+    "Factory Goes Outdoor: Event Management",
+    "Outdoor Birthdays",
+    "Kiosks",
+    "Ice Cream Truck",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/items-listings": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/items-listings",
+   "title": "Items Listings - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Items Listings",
+    "Rentals 1",
+    "Rentals 2",
+    "Rentals 3",
+    "Rentals 4",
+    "Rentals 5",
+    "Rentals 6",
+    "Set Up & Decor​ 1",
+    "Set Up & Decor​ 2",
+    "Set Up & Decor​ 3",
+    "Set Up & Decor​ 4",
+    "Set Up & Decor​ 5",
+    "Set Up & Decor​ 6",
+    "Entertainers 1",
+    "Entertainers 2",
+    "Entertainers 3",
+    "Entertainers 4",
+    "Entertainers 5",
+    "Entertainers 6",
+    "Venues​ 1",
+    "Venues​ 2",
+    "Venues​ 3",
+    "Venues​ 4",
+    "Venues​ 5",
+    "Venues​ 6",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/schools": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/schools",
+   "title": "Our Clients, Schools, Hotels, Corporates, Kidz Factory UAE",
+   "h1": "",
+   "description": "Clients can benefit from our unique educational programs and creative activities designed for enriching experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GEMS World Academy",
+    "Muna British Academy",
+    "Teddy Bear Nursery",
+    "Aspen Heights British School",
+    "Al Riyadh Charter School",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/hotels": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/hotels",
+   "title": "Our Clients, Schools, Hotels, Corporates, Kidz Factory UAE",
+   "h1": "",
+   "description": "Clients can benefit from our unique educational programs and creative activities designed for enriching experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The Ritz Carlton",
+    "four Seasons Hotels",
+    "Fairmont Hotels",
+    "Beach Rotana Abu Dhabi",
+    "Le Meridien Abu Dhabi",
+    "Westin Hotels and Resorts",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/corporate": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/corporate",
+   "title": "Our Clients, Schools, Hotels, Corporates, Kidz Factory UAE",
+   "h1": "",
+   "description": "Clients can benefit from our unique educational programs and creative activities designed for enriching experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Mubadala Investment",
+    "800 TEK",
+    "Provis Abu Dhabi",
+    "ADCB Bank",
+    "Aldar Properties",
+    "Khidmah LLC",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/kidzfactoryuae",
+  "facebook": "https://www.facebook.com/kidzfactoryuae",
+  "tiktok": "https://www.tiktok.com/@kidzfactory_uae",
+  "youtube": "https://www.youtube.com/@kidzfactory-uae"
+ },
+ "allPaths": [
+  "https://kidzfactory-uae.com",
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/at-the-factory",
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/contacts",
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/corporate",
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events",
+  "https://kidzfactory-uae.com/events-gallery",
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/factory-goes-outdoor",
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/faq",
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/hotels",
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/how-it-began",
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/items-listings",
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/schools",
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/services-3",
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D"
+ ],
+ "owner": "Kidz Factory Entertainment LLC",
+ "home": "https://kidzfactory-uae.com/",
+ "images": [],
+ "ogImage": "",
+ "logo": "",
+ "icon": "",
+ "sitemap": {
+  "https://kidzfactory-uae.com/contacts/": "2026-07-12T00:45:18Z",
+  "https://kidzfactory-uae.com/faq/": "2026-07-12T06:28:25Z",
+  "https://kidzfactory-uae.com/services-3/": "2026-05-31T16:21:19Z",
+  "https://kidzfactory-uae.com/": "2026-08-03T12:27:15Z",
+  "https://kidzfactory-uae.com/events/": "2025-10-16T07:56:41Z",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/": "2025-09-29T13:41:46Z",
+  "https://kidzfactory-uae.com/items-listings/": "2025-09-29T14:17:21Z",
+  "https://kidzfactory-uae.com/events-gallery/": "2025-10-16T07:51:07Z",
+  "https://kidzfactory-uae.com/factory-goes-outdoor/": "2026-07-12T06:24:35Z",
+  "https://kidzfactory-uae.com/at-the-factory/": "2026-07-11T10:45:56Z",
+  "https://kidzfactory-uae.com/how-it-began/": "2026-07-13T09:27:37Z",
+  "https://kidzfactory-uae.com/schools/": "2026-07-07T06:34:14Z",
+  "https://kidzfactory-uae.com/hotels/": "2026-07-07T07:01:13Z",
+  "https://kidzfactory-uae.com/corporate/": "2026-07-07T07:22:59Z"
+ },
+ "knownUrls": [
+  "https://kidzfactory-uae.com",
+  "https://kidzfactory-uae.com/events",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays",
+  "https://kidzfactory-uae.com/events-gallery",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/how-it-began",
+  "https://kidzfactory-uae.com/at-the-factory",
+  "https://kidzfactory-uae.com/factory-goes-outdoor",
+  "https://kidzfactory-uae.com/contacts",
+  "https://kidzfactory-uae.com/faq",
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/services-3",
+  "https://kidzfactory-uae.com/items-listings",
+  "https://kidzfactory-uae.com/schools",
+  "https://kidzfactory-uae.com/hotels",
+  "https://kidzfactory-uae.com/corporate",
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/contacts/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/faq/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D"
+ ],
+ "seen": {
+  "prices": [],
+  "offers": [
+   "sibling special offer"
+  ],
+  "dates": []
+ }
 }

@@ -1,6 +1,223 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://ae.sparkysme.com": {
+   "ok": true,
+   "url": "https://ae.sparkysme.com",
+   "title": "Sparkys Me",
+   "h1": "",
+   "description": "Sparkysme is a premium indoor family entertainment center in UAE offering safe, fun, and educational play zones",
+   "prices": {
+    "power e offer 40 offenjoy 1000 total fun balance when you buy card": {
+     "label": "Power E Offer (40% off)Enjoy 1000 total fun balance when you buy card",
+     "prices": [
+      600
+     ]
+    },
+    "mega e offer 33 offenjoy 600 total fun balance when you buy card": {
+     "label": "Mega E Offer (33% off)Enjoy 600 total fun balance when you buy card",
+     "prices": [
+      400
+     ]
+    }
+   },
+   "offers": {
+    "saver e offer 50 offenjoy 1500 total fun balance when you buy aed 750 card": "Saver E Offer (50% off)Enjoy 1500 total fun balance when you buy AED 750 card",
+    "power e offer 40 offenjoy 1000 total fun balance when you buy aed 600 card": "Power E Offer (40% off)Enjoy 1000 total fun balance when you buy AED 600 card",
+    "mega e offer 33 offenjoy 600 total fun balance when you buy aed 400 card": "Mega E Offer (33% off)Enjoy 600 total fun balance when you buy AED 400 card"
+   },
+   "dates": {},
+   "headings": [
+    "Our Exclusive Packages",
+    "Saver E Offer (50% off)Enjoy 1500 total fun balance when you buy AED 750 card",
+    "Power E Offer (40% off)Enjoy 1000 total fun balance when you buy AED 600 card",
+    "Mega E Offer (33% off)Enjoy 600 total fun balance when you buy AED 400 card",
+    "Welcome!",
+    "Complaint Type",
+    "Submit Complaint:"
+   ]
+  },
+  "https://ae.sparkysme.com/Recharge": {
+   "ok": true,
+   "url": "https://ae.sparkysme.com/Recharge",
+   "title": "SparkysMe by BAAN Entertainments",
+   "h1": "",
+   "description": "Sparkysme is a premium indoor family entertainment center in UAE offering safe, fun, and educational play zones",
+   "prices": {
+    "select play package": {
+     "label": "Select play package",
+     "prices": [
+      20
+     ]
+    },
+    "enter card amount minimum": {
+     "label": "Enter Card Amount minimum",
+     "prices": [
+      10
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Recharge",
+    "Welcome!",
+    "Complaint Type",
+    "Submit Complaint:"
+   ]
+  },
+  "https://ae.sparkysme.com/Cart": {
+   "ok": true,
+   "url": "https://ae.sparkysme.com/Cart",
+   "title": "SparkysMe by BAAN Entertainments",
+   "h1": "",
+   "description": "Sparkysme is a premium indoor family entertainment center in UAE offering safe, fun, and educational play zones",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "No Items in Your Cart",
+    "Choose Payment Method",
+    "Welcome!",
+    "Complaint Type",
+    "Submit Complaint:"
+   ]
+  },
+  "https://ae.sparkysme.com/Rewards": {
+   "ok": true,
+   "url": "https://ae.sparkysme.com/Rewards",
+   "title": "Rewards | Sparky's",
+   "h1": "Earn Points, Win Prizes",
+   "description": "Sparkysme is a premium indoor family entertainment center in UAE offering safe, fun, and educational play zones",
+   "prices": {
+    "complete your profile to earn points spend more than and unlock the spin wheel": {
+     "label": "Complete your profile to earn points. Spend more than and unlock the Spin Wheel!",
+     "prices": [
+      500
+     ]
+    },
+    "spend more to earn a spin": {
+     "label": "Spend more to earn a spin",
+     "prices": [
+      500
+     ]
+    },
+    "spend to earn a spin": {
+     "label": "Spend to earn a spin",
+     "prices": [
+      500
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Earn Points, Win Prizes",
+    "Earn Points",
+    "Spin Wheel",
+    "No Spins Available",
+    "Enter Your Name",
+    "Enter Your Email",
+    "Enter Verification Code",
+    "Enter Your Birthday",
+    "Points History",
+    "Select Your Card",
+    "Terms & Conditions",
+    "Welcome!",
+    "Complaint Type",
+    "Submit Complaint:"
+   ]
+  },
+  "https://ae.sparkysme.com/Account/Login": {
+   "ok": true,
+   "url": "https://ae.sparkysme.com/Account/Login",
+   "title": "SparkysMe by BAAN Entertainments",
+   "h1": "",
+   "description": "Sparkysme is a premium indoor family entertainment center in UAE offering safe, fun, and educational play zones",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Welcome!",
+    "Complaint Type",
+    "Submit Complaint:"
+   ]
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/sparkysme",
+  "facebook": "https://www.facebook.com/sparkysksa",
+  "youtube": "https://www.youtube.com/@SparkysMe",
+  "x": "https://x.com/SparkysMe",
+  "tiktok": "https://www.tiktok.com/@sparkysme"
+ },
+ "allPaths": [
+  "https://ae.sparkysme.com",
+  "https://ae.sparkysme.com/Account/Login",
+  "https://ae.sparkysme.com/Cart",
+  "https://ae.sparkysme.com/Recharge",
+  "https://ae.sparkysme.com/Rewards"
+ ],
+ "owner": "",
+ "home": "https://ae.sparkysme.com/",
+ "images": [
+  {
+   "src": "https://ae.sparkysme.com/images/slider/614f593c-9d9a-432e-a40d-b11cce1ec471.png",
+   "alt": "Sparkysme",
+   "w": 1920
+  },
+  {
+   "src": "https://ae.sparkysme.com/images/slider/Sparkys-Slider3.webp",
+   "alt": "Sparkysme",
+   "w": 1280
+  },
+  {
+   "src": "https://ae.sparkysme.com/images/slider/67a4d26a-9db8-4972-87ba-bcfbec185943.jpg",
+   "alt": "Sparkysme",
+   "w": 1920
+  },
+  {
+   "src": "https://ae.sparkysme.com/images/products/Pay1499.webp?v=aJCGWwnnZ4sMfav5uvu-zY2nV-ti9vGK3ngfKYipLrk",
+   "alt": "Saver E Offer (50% off)Enjoy 1500 total fun balance when you buy AED 750 card",
+   "w": 1920
+  },
+  {
+   "src": "https://ae.sparkysme.com/images/products/Pay550.webp?v=x1jCNtdltmhx1-HTkp6CN04TwbNsz44uCCdEbHqeo94",
+   "alt": "Power E Offer (40% off)Enjoy 1000 total fun balance when you buy AED 600 card",
+   "w": 1920
+  },
+  {
+   "src": "https://ae.sparkysme.com/images/products/Pay350.webp?v=dVzjp7IbYaA_oz5TqVdRlAtH1gshEzi0IqeHv2mYZXA",
+   "alt": "Mega E Offer (33% off)Enjoy 600 total fun balance when you buy AED 400 card",
+   "w": 1920
+  }
+ ],
+ "ogImage": "https://www.ae.sparkysme.com@seoImage",
+ "logo": "https://ae.sparkysme.com/images/logo_Sparkys.png",
+ "icon": "https://ae.sparkysme.com/favicon.ico",
+ "sitemap": null,
+ "knownUrls": [
+  "https://ae.sparkysme.com",
+  "https://ae.sparkysme.com/Recharge",
+  "https://ae.sparkysme.com/Cart",
+  "https://ae.sparkysme.com/Rewards",
+  "https://ae.sparkysme.com/Account/Login"
+ ],
+ "seen": {
+  "prices": [
+   "power e offer 40 offenjoy 1000 total fun balance when you buy card",
+   "mega e offer 33 offenjoy 600 total fun balance when you buy card",
+   "select play package",
+   "enter card amount minimum",
+   "complete your profile to earn points spend more than and unlock the spin wheel",
+   "spend more to earn a spin",
+   "spend to earn a spin"
+  ],
+  "offers": [
+   "saver e offer 50 offenjoy 1500 total fun balance when you buy aed 750 card",
+   "power e offer 40 offenjoy 1000 total fun balance when you buy aed 600 card",
+   "mega e offer 33 offenjoy 600 total fun balance when you buy aed 400 card"
+  ],
+  "dates": []
+ }
 }

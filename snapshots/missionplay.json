@@ -1,44 +1,90 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://missionplay.com/": {
+  "https://www.thegalleria.ae/en/play/mission-play-by-mattel": {
    "ok": true,
-   "url": "https://missionplay.com/",
-   "title": "Mission Play — Coaching for Human Performance",
-   "description": "",
-   "prices": {},
+   "url": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
+   "title": "Mission: Play! by Mattel in Abu Dhabi | The Galleria",
+   "h1": "MISSION: PLAY! BY MATTEL",
+   "description": "Experience Mission: Play! by Mattel at The Galleria. Enjoy themed zones for Barbie, Hot Wheels, and Mega Construx with interactive play and events.",
+   "prices": {
+    "buy power mission card get eidiyah": {
+     "label": "Buy Power Mission Card, Get Eidiyah",
+     "prices": [
+      100
+     ]
+    },
+    "buy fun mission cardget eidiyah": {
+     "label": "Buy Fun Mission Card,Get Eidiyah",
+     "prices": [
+      200
+     ]
+    },
+    "buy super mission card get eidiyah": {
+     "label": "Buy Super Mission Card, Get Eidiyah",
+     "prices": [
+      300
+     ]
+    }
+   },
    "offers": {},
+   "dates": {
+    "from until 31st enjoy amazing rewards with every card purchase may 24th": {
+     "what": "From until 31st, enjoy amazing rewards with every card purchase",
+     "when": "May 24th"
+    }
+   },
    "headings": [
-    "Everyone has another level. Most never reach it.",
-    "There are thousands of hours between a beginner and an expert.",
-    "Four steps turn the data a performer already produces into a decision they can act on.",
-    "Gaming proves it. Sports extends it.",
-    "Gaming",
-    "Sports",
-    "Schedule a live walkthrough of the gaming product, the engine behind it, and what comes next."
+    "Salesforce user menu",
+    "Main navigation",
+    "Secondary nav",
+    "Secondary Menu",
+    "MISSION: PLAY! BY MATTEL",
+    "STORE LOCATOR",
+    "Secondary Menu(Footer)",
+    "Social Share",
+    "Footer Nav"
    ]
   }
  },
- "social": {},
- "allPaths": [],
- "owner": "Mission Play Holding Company, Inc",
- "home": "https://missionplay.com/",
- "images": [],
+ "social": {
+  "facebook": "https://www.facebook.com/TheGalleriaUAE",
+  "instagram": "https://www.instagram.com/thegalleriauae",
+  "youtube": "https://www.youtube.com/thegalleriauae"
+ },
+ "allPaths": [
+  "https://www.thegalleria.ae/en/play/mission-play-by-mattel"
+ ],
+ "owner": "",
+ "home": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
+ "images": [
+  {
+   "src": "https://www.thegalleria.ae/sites/default/files/styles/free_image/public/content_images/play/MPMATTEL_MarketingPoster-Horizontal-A0-Preview.jpg?itok=uvO-1Bfe",
+   "alt": "",
+   "w": 4493
+  },
+  {
+   "src": "https://www.thegalleria.ae/sites/default/files/inline-images/MPBM-5-Ediyah%20Rewards-1080x1920_0.jpg",
+   "alt": "",
+   "w": 1080
+  }
+ ],
  "ogImage": "",
- "logo": "https://missionplay.com/assets/logo.webp",
- "icon": "",
+ "logo": "https://www.thegalleria.ae/sites/default/files/logo-b-en.svg",
+ "icon": "https://www.thegalleria.ae/themes/custom/galleria/images/favicon.ico",
  "sitemap": null,
+ "knownUrls": [
+  "https://www.thegalleria.ae/en/play/mission-play-by-mattel"
+ ],
  "seen": {
-  "prices": [],
+  "prices": [
+   "buy power mission card get eidiyah",
+   "buy fun mission cardget eidiyah",
+   "buy super mission card get eidiyah"
+  ],
   "offers": [],
-  "headings": [
-   "everyone has another level most never reach it",
-   "there are thousands of hours between a beginner and an expert",
-   "four steps turn the data a performer already produces into a decision they can act on",
-   "gaming proves it sports extends it",
-   "gaming",
-   "sports",
-   "schedule a live walkthrough of the gaming product the engine behind it and what comes next"
+  "dates": [
+   "from until 31st enjoy amazing rewards with every card purchase may 24th"
   ]
  }
 }

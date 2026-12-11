@@ -1,6 +1,60 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://www.palmjumeirahmall.ae/en/entertain/fabyland": {
+   "ok": true,
+   "url": "https://www.palmjumeirahmall.ae/en/entertain/fabyland",
+   "title": "Fabyland",
+   "h1": "Fabyland",
+   "description": "Fabyland offers exciting indoor play for all ages: thrilling rides, arcade games, trampolines, and soft play zones in a safe environment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Search",
+    "Fabyland"
+   ]
+  },
+  "https://fabyland.ae": {
+   "ok": false,
+   "url": "https://fabyland.ae",
+   "status": 0,
+   "error": "fetch failed"
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/palmjumeirahmall",
+  "facebook": "https://www.facebook.com/PalmJumeirahMall"
+ },
+ "allPaths": [
+  "https://fabyland.ae",
+  "https://www.palmjumeirahmall.ae/en/entertain/fabyland"
+ ],
+ "owner": "",
+ "home": "https://www.palmjumeirahmall.ae/en/entertain/fabyland",
+ "images": [
+  {
+   "src": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6926fa2e8258e1e155fb195c_pjm_generic_banner.jpg",
+   "alt": "",
+   "w": 1920
+  },
+  {
+   "src": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6926fa2e8258e1e155fb195c_pjm_generic_banner.avif",
+   "alt": "",
+   "w": 1280
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6925a6da95c6678791685e99_palm-jumeirah-mall-logo.svg",
+ "icon": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6942ac8ff680ed6e8299677e_pjm%20256.png",
+ "sitemap": null,
+ "knownUrls": [
+  "https://www.palmjumeirahmall.ae/en/entertain/fabyland",
+  "https://fabyland.ae"
+ ],
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "dates": []
+ }
 }

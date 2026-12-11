@@ -1,6 +1,547 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://woo-hoo.ae": {
+   "ok": true,
+   "url": "https://woo-hoo.ae",
+   "title": "woo-hoo! Children's Museum Dubai - Play & Learn",
+   "h1": "Step into a world where play meets wonder - every moment is a new adventure!",
+   "description": "Discover woo-hoo! in Dubai—an experiential children's museum offering galleries like Splash Lab, A-maze, workshops, and interactive learning through play.",
+   "prices": {
+    "choose your experience all ticket types include gallery exploration": {
+     "label": "Choose your experience! All ticket types include gallery exploration.",
+     "prices": [
+      70
+     ]
+    },
+    "save online": {
+     "label": "SAVE ONLINE",
+     "prices": [
+      139
+     ]
+    },
+    "book now": {
+     "label": "BOOK NOW",
+     "prices": [
+      90
+     ]
+    },
+    "age requirement 012 years old  price from": {
+     "label": "Age Requirement: 0-12 years old — Price: From",
+     "prices": [
+      129
+     ]
+    }
+   },
+   "offers": {
+    "woohoo thursdays special enjoy 2 hours of gallery exploration at the museum for 1 child al": "woo-hoo! Thursdays special: Enjoy 2 hours of gallery exploration at the museum for 1 Child, along with 1 Adult free of charge, at 50% off every Thursday."
+   },
+   "dates": {
+    "creative editions jesmonite workshop series 1st  31st october 2026": {
+     "what": "Creative Editions: Jesmonite Workshop Series",
+     "when": "1st – 31st October 2026"
+    },
+    "building focus patience confidence and creativity along the way 1st  31st october 2026": {
+     "what": "Building focus, patience, confidence, and creativity along the way.",
+     "when": "1st – 31st October 2026"
+    }
+   },
+   "headings": [
+    "Step into a world where play meets wonder - every moment is a new adventure!",
+    "Sensory-rich experiences",
+    "11+ interactive exhibits",
+    "Perfect for all ages!",
+    "The perfect place for children to play, learn, and explore!",
+    "woo-hoo! Experience",
+    "Ticket Types",
+    "woo-hoo! Happy Thursdays",
+    "Discovery Ticket",
+    "Creative Editions: Jesmonite Workshop Series",
+    "Innovation Pass",
+    "Explorer Pass",
+    "Discovery Ticket + Expression Studio",
+    "Discovery Ticket + Colour Flow Studio",
+    "Galleries",
+    "Colour Flow Studio",
+    "Expression Studio",
+    "Miners' Trove",
+    "Toddler's Treehouse",
+    "Cave Explorer",
+    "Splash Lab",
+    "Clever Climber",
+    "A-Maze",
+    "Amplify",
+    "Creator Space",
+    "Up & Away",
+    "woo-town!",
+    "Splatter Studio",
+    "woo-hoo! Dubai Reviews",
+    "Birthday & School Trip Bookings",
+    "Birthday Parties",
+    "School Trips",
+    "Practical Info",
+    "Location",
+    "Discover woo-hoo!",
+    "FAQs"
+   ]
+  },
+  "https://woo-hoo.ae/tickets": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/tickets",
+   "title": "Tickets | woo-hoo! Children's Museum Dubai",
+   "h1": "Tickets",
+   "description": "Book your tickets to woo-hoo! Children's Museum Dubai. Choose your date, pick a time slot and get ready for a day of hands-on play and discovery.",
+   "prices": {
+    "tickets": {
+     "label": "Tickets",
+     "prices": [
+      70
+     ]
+    },
+    "save online": {
+     "label": "SAVE ONLINE",
+     "prices": [
+      139
+     ]
+    },
+    "book now": {
+     "label": "BOOK NOW",
+     "prices": [
+      90
+     ]
+    }
+   },
+   "offers": {
+    "woohoo thursdays special enjoy 2 hours of gallery exploration at the museum for 1 child al": "woo-hoo! Thursdays special: Enjoy 2 hours of gallery exploration at the museum for 1 Child, along with 1 Adult free of charge, at 50% off every Thursday."
+   },
+   "dates": {
+    "creative editions jesmonite workshop series 1st  31st october 2026": {
+     "what": "Creative Editions: Jesmonite Workshop Series",
+     "when": "1st – 31st October 2026"
+    },
+    "building focus patience confidence and creativity along the way 1st  31st october 2026": {
+     "what": "Building focus, patience, confidence, and creativity along the way.",
+     "when": "1st – 31st October 2026"
+    }
+   },
+   "headings": [
+    "Tickets",
+    "woo-hoo! Happy Thursdays",
+    "Discovery Ticket",
+    "Creative Editions: Jesmonite Workshop Series",
+    "Innovation Pass",
+    "Explorer Pass",
+    "Discovery Ticket + Expression Studio",
+    "Discovery Ticket + Colour Flow Studio"
+   ]
+  },
+  "https://woo-hoo.ae/membership": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/membership",
+   "title": "woo-hoo! Membership — Visit. Revisit. Repeat. | woo-hoo! Children's Museum Dubai",
+   "h1": "VISIT. REVISIT. REPEAT.",
+   "description": "Monthly and Annual woo-hoo! Memberships for woo-hoo! Children's Museum Dubai. Unlimited visits, weekday and weekend access, and a 10% sibling membership discount.",
+   "prices": {
+    "monthly membership": {
+     "label": "MONTHLY MEMBERSHIP",
+     "prices": [
+      599
+     ]
+    },
+    "annual membership": {
+     "label": "ANNUAL MEMBERSHIP",
+     "prices": [
+      1.59
+     ]
+    }
+   },
+   "offers": {
+    "unlimited visits throughout your membership period means there is always another opportuni": "Unlimited visits throughout your membership period means there is always another opportunity to come back and play.",
+    "unlimited woohoo visits": "Unlimited woo-hoo! visits",
+    "both monthly and annual memberships include unlimited visits throughout their respective v": "Both Monthly and Annual memberships include unlimited visits throughout their respective validity periods, subject to the applicable daily visit duration.",
+    "annual members enjoy 12 months of unlimited visits at woohoo dubai festival city up to 2 h": "Annual members enjoy 12 months of unlimited visits at woo-hoo! Dubai Festival City, up to 2 hours per day, with weekday and weekend access and a 10% sibling membership discount."
+   },
+   "dates": {},
+   "headings": [
+    "VISIT. REVISIT. REPEAT.",
+    "MORE REASONS TO COME BACK.",
+    "PLAY MORE",
+    "DISCOVER MORE",
+    "LEARN THROUGH PLAY",
+    "ENJOY MORE VALUE",
+    "MONTHLY OR ANNUAL",
+    "MONTHLY MEMBERSHIP",
+    "ANNUAL MEMBERSHIP",
+    "VISIT.",
+    "REVISIT.",
+    "REPEAT.",
+    "EVERY VISIT CAN BE DIFFERENT.",
+    "MEMBERSHIP FAQS",
+    "ENQUIRE ABOUT MEMBERSHIP"
+   ]
+  },
+  "https://woo-hoo.ae/birthdays": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/birthdays",
+   "title": "Birthday Parties | woo-hoo! Children's Museum Dubai",
+   "h1": "Birthday Parties",
+   "description": "Host an unforgettable birthday party at woo-hoo! Children's Museum Dubai, with themed packages, food and hands-on play for every guest.",
+   "prices": {
+    "weekday monthu  per child": {
+     "label": "Weekday (Mon–Thu) — per child",
+     "prices": [
+      140
+     ]
+    },
+    "weekend frisun  per child": {
+     "label": "Weekend (Fri–Sun) — per child",
+     "prices": [
+      160
+     ]
+    },
+    "additional time in party room 30 min": {
+     "label": "Additional Time in Party Room (+30 MIN)",
+     "prices": [
+      500
+     ]
+    },
+    "socks  per child": {
+     "label": "Socks — per child",
+     "prices": [
+      10
+     ]
+    },
+    "additional adults  per adult": {
+     "label": "Additional Adults — per adult",
+     "prices": [
+      29
+     ]
+    },
+    "miners travel experience 30 min  per child": {
+     "label": "Miners' Travel Experience (30 MIN) — per child",
+     "prices": [
+      40
+     ]
+    },
+    "decoration package  starting from": {
+     "label": "Decoration Package — Starting from",
+     "prices": [
+      250
+     ]
+    },
+    "return gifts  starting from": {
+     "label": "Return Gifts — Starting from",
+     "prices": [
+      30
+     ]
+    },
+    "helium balloons  35 pcs": {
+     "label": "Helium Balloons - 35 pcs",
+     "prices": [
+      250
+     ]
+    },
+    "face painting  per child": {
+     "label": "Face Painting — per child",
+     "prices": [
+      30
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthday Parties",
+    "Please fill out the questions below to help us plan your party."
+   ]
+  },
+  "https://woo-hoo.ae/galleries": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/galleries",
+   "title": "Galleries | woo-hoo! Children's Museum Dubai",
+   "h1": "Uncover what’s inside woo-hoo! galleries",
+   "description": "Explore the immersive, hands-on galleries at woo-hoo! Children's Museum Dubai — from imaginative play to discovery-led learning experiences for every age.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Uncover what’s inside woo-hoo! galleries",
+    "Colour Flow Studio",
+    "Expression Studio",
+    "Miners' Trove",
+    "Toddler's Treehouse",
+    "Cave Explorer",
+    "Splash Lab",
+    "Clever Climber",
+    "A-Maze",
+    "Amplify",
+    "Creator Space",
+    "Up & Away",
+    "woo-town!",
+    "Splatter Studio"
+   ]
+  },
+  "https://woo-hoo.ae/school-trips": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/school-trips",
+   "title": "School Trips | woo-hoo! Children's Museum Dubai",
+   "h1": "School Trips",
+   "description": "Plan a school trip to woo-hoo! Children's Museum Dubai — curriculum-friendly, hands-on learning experiences for classes of all ages.",
+   "prices": {
+    "monthu": {
+     "label": "Mon–Thu",
+     "prices": [
+      90
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "School Trips",
+    "Please fill out the questions below to help us plan your school trip."
+   ]
+  },
+  "https://woo-hoo.ae/membership/terms-and-conditions": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/membership/terms-and-conditions",
+   "title": "woo-hoo! Membership Terms & Conditions | woo-hoo! Children's Museum Dubai",
+   "h1": "WOO-HOO! MEMBERSHIPS",
+   "description": "Terms and conditions for woo-hoo! Children's Museum Dubai Monthly and Annual Memberships.",
+   "prices": {},
+   "offers": {
+    "woohoo monthly aed 599 30 consecutive days  one calendar month unlimited visits daily time": "woo-hoo! Monthly AED 599 30 consecutive days / one calendar month Unlimited visits; daily time limit: 2 hours. Available & valid at both woo-hoo! Al Quoz and woo-hoo! at X Distrikt, Dubai Festival City Mall. N/A No"
+   },
+   "dates": {},
+   "headings": [
+    "WOO-HOO! MEMBERSHIPS",
+    "PART A — PRODUCT SCHEDULE",
+    "1. Common product inclusions",
+    "2. Brand-specific access rules",
+    "2.1 woo-hoo!",
+    "PART B — GENERAL TERMS",
+    "3. Supplier and contract",
+    "4. Definitions and scope",
+    "5. Registration and credentials",
+    "6. Term, visits and unused access",
+    "7. Bookings, capacity and fair use",
+    "8. Discounts and member events",
+    "9. Complimentary nanny access for Annual Memberships",
+    "10. Upgrades and product changes",
+    "12. Price, payment and renewal",
+    "13. Cancellation and refunds",
+    "14. Safety, health and supervision",
+    "15. Operational changes, closures and force majeure",
+    "16. Conduct and property",
+    "17. Suspension and termination",
+    "18. Personal data, CCTV and media",
+    "19. Liability",
+    "20. Complaints and consumer rights",
+    "21. Changes to Terms, notices and general provisions",
+    "22. Governing law and courts"
+   ]
+  },
+  "https://woo-hoo.ae/contact": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/contact",
+   "title": "Contact Us | woo-hoo! Children's Museum Dubai",
+   "h1": "Contact Us",
+   "description": "Get in touch with woo-hoo! Children's Museum Dubai. Reach out with questions, requests or feedback and our team will get back to you.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Contact Us"
+   ]
+  },
+  "https://woo-hoo.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/privacy-policy",
+   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
+   "h1": "Privacy Policy",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
+   ]
+  },
+  "https://woo-hoo.ae/terms-and-conditions": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/terms-and-conditions",
+   "title": "T&C | woo-hoo! Children's Museum Dubai",
+   "h1": "T&C",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "T&C"
+   ]
+  },
+  "https://woo-hoo.ae/en/galleries/miners-trove_gallery": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
+   "title": "woo-hoo! Children's Museum Dubai - Play & Learn",
+   "h1": "404",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "This page could not be found."
+   ]
+  },
+  "https://woo-hoo.ae/en/privacy-policy": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/en/privacy-policy",
+   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
+   "h1": "Privacy Policy",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
+   ]
+  }
+ },
+ "social": {
+  "instagram": "https://www.instagram.com/woohoouae",
+  "facebook": "https://www.facebook.com/woohooUAE",
+  "tiktok": "https://www.tiktok.com/@woohoouae",
+  "youtube": "https://www.youtube.com/channel/UCn4eo4PlSCtYMwqDy217dLQ"
+ },
+ "allPaths": [
+  "https://woo-hoo.ae",
+  "https://woo-hoo.ae/birthdays",
+  "https://woo-hoo.ae/contact",
+  "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
+  "https://woo-hoo.ae/en/privacy-policy",
+  "https://woo-hoo.ae/galleries",
+  "https://woo-hoo.ae/membership",
+  "https://woo-hoo.ae/membership/terms-and-conditions",
+  "https://woo-hoo.ae/privacy-policy",
+  "https://woo-hoo.ae/school-trips",
+  "https://woo-hoo.ae/terms-and-conditions",
+  "https://woo-hoo.ae/tickets"
+ ],
+ "owner": "",
+ "home": "https://woo-hoo.ae/",
+ "images": [
+  {
+   "src": "https://ik.imagekit.io/iex/tr:w-1200,q-80,f-auto/woohoo/production/media/woo-hoo-begins-desktop.jpg",
+   "alt": "woo-hoo! is now at X Distrikt, Dubai Festival City Mall",
+   "w": 1200
+  },
+  {
+   "src": "https://ik.imagekit.io/iex/tr:w-800,q-80,f-auto/woohoo/production/media/woo-hoo-begins-mobile.jpg",
+   "alt": "woo-hoo! is now at X Distrikt, Dubai Festival City Mall",
+   "w": 800
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fthe_nest_cafe_wzOyQjrFW.webp&w=1920&q=75",
+   "alt": "The Nest Cafe",
+   "w": 1040
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fhands_on_fun_wezwvu_1wxcyi_HBiyD20nD.webp&w=1920&q=75",
+   "alt": "Hands-On Fun",
+   "w": 533
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fplay_and_learn_pq2ndy_zedlob_35pesOoMF.webp&w=1920&q=75",
+   "alt": "Play & Learn Together",
+   "w": 533
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcolour_flow_studio_qitdte_z26sbnd_ZVPZ9te9Z.webp&w=1920&q=75",
+   "alt": "Colour Flow Studio",
+   "w": 1066
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fminers_trove_xtyepq_z1wqzds_baaZGPvGv.webp&w=1920&q=75",
+   "alt": "Miners' Trove",
+   "w": 1200
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_02_vti3hw_7bccy_qQNxS9zl3.webp&w=1920&q=75",
+   "alt": "Toddler's Treehouse",
+   "w": 736
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcave_gnaewn_poo55_SnX2DIjCv.webp&w=1920&q=75",
+   "alt": "Cave Explorer",
+   "w": 1200
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_01_sisdrd_1kgchb_-TZDqiffS.webp&w=1920&q=75",
+   "alt": "Splash Lab",
+   "w": 736
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fexp_clever_qzyu8q_18fabk_0SW133LGU.webp&w=1920&q=75",
+   "alt": "Clever Climber",
+   "w": 1200
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fa-maze_twszxi_xyhgt_tT8KLs-5G.webp&w=1920&q=75",
+   "alt": "A-Maze",
+   "w": 1200
+  }
+ ],
+ "ogImage": "https://ik.imagekit.io/iex/woohoo/media/play_and_learn_pq2ndy_zedlob_35pesOoMF.webp?tr=w-1200,h-630,q-80",
+ "logo": "https://woo-hoo.ae/images/woo-hoo-logo-white.webp",
+ "icon": "https://woo-hoo.ae/apple-touch-icon.png",
+ "sitemap": null,
+ "knownUrls": [
+  "https://woo-hoo.ae",
+  "https://woo-hoo.ae/tickets",
+  "https://woo-hoo.ae/membership",
+  "https://woo-hoo.ae/birthdays",
+  "https://woo-hoo.ae/galleries",
+  "https://woo-hoo.ae/school-trips",
+  "https://woo-hoo.ae/membership/terms-and-conditions",
+  "https://woo-hoo.ae/contact",
+  "https://woo-hoo.ae/privacy-policy",
+  "https://woo-hoo.ae/terms-and-conditions",
+  "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
+  "https://woo-hoo.ae/en/privacy-policy"
+ ],
+ "seen": {
+  "prices": [
+   "choose your experience all ticket types include gallery exploration",
+   "save online",
+   "book now",
+   "age requirement 012 years old  price from",
+   "tickets",
+   "monthly membership",
+   "annual membership",
+   "weekday monthu  per child",
+   "weekend frisun  per child",
+   "additional time in party room 30 min",
+   "socks  per child",
+   "additional adults  per adult",
+   "miners travel experience 30 min  per child",
+   "decoration package  starting from",
+   "return gifts  starting from",
+   "helium balloons  35 pcs",
+   "face painting  per child",
+   "monthu"
+  ],
+  "offers": [
+   "woohoo thursdays special enjoy 2 hours of gallery exploration at the museum for 1 child al",
+   "unlimited visits throughout your membership period means there is always another opportuni",
+   "unlimited woohoo visits",
+   "both monthly and annual memberships include unlimited visits throughout their respective v",
+   "annual members enjoy 12 months of unlimited visits at woohoo dubai festival city up to 2 h",
+   "woohoo monthly aed 599 30 consecutive days  one calendar month unlimited visits daily time"
+  ],
+  "dates": [
+   "creative editions jesmonite workshop series 1st  31st october 2026",
+   "building focus patience confidence and creativity along the way 1st  31st october 2026"
+  ]
+ }
 }

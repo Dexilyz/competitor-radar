@@ -1,6 +1,886 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://zealcentre.ae": {
+   "ok": true,
+   "url": "https://zealcentre.ae",
+   "title": "ZEAL Entertainment Centre.",
+   "h1": "SHISHA LOUNGE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SHISHA LOUNGE",
+    "LET'S GO BOWL !",
+    "IT’S PARTY TIME!",
+    "YOUR ONE-STOP ENTERTAINMENT CENTRE",
+    "EVENTS",
+    "GAMES",
+    "EAT & DRINK",
+    "ATTRACTIONS"
+   ]
+  },
+  "https://zealcentre.ae/bookings": {
+   "ok": true,
+   "url": "https://zealcentre.ae/bookings",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://zealcentre.ae/events-promos": {
+   "ok": true,
+   "url": "https://zealcentre.ae/events-promos",
+   "title": "Events & Promos",
+   "h1": "",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "EVENTS & PROMOTIONS",
+    "Stay tuned for New Events & Promotions"
+   ]
+  },
+  "https://www.zealcentre.ae/events-promos": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events-promos",
+   "title": "Events & Promos",
+   "h1": "",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "EVENTS & PROMOTIONS",
+    "Stay tuned for New Events & Promotions"
+   ]
+  },
+  "https://zealcentre.ae/bookings/birthday-parties": {
+   "ok": true,
+   "url": "https://zealcentre.ae/bookings/birthday-parties",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://www.zealcentre.ae/bookings": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/bookings",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://zealcentre.ae/events/birthday-parties": {
+   "ok": true,
+   "url": "https://zealcentre.ae/events/birthday-parties",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://zealcentre.ae/events/corporate-events": {
+   "ok": true,
+   "url": "https://zealcentre.ae/events/corporate-events",
+   "title": "404",
+   "h1": "PAGE NOT FOUND",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PAGE NOT FOUND"
+   ]
+  },
+  "https://www.zealcentre.ae/bookings/corporate-events": {
+   "ok": false,
+   "url": "https://www.zealcentre.ae/bookings/corporate-events",
+   "status": 410,
+   "error": null
+  },
+  "https://www.zealcentre.ae/bookings/team-building-activities": {
+   "ok": false,
+   "url": "https://www.zealcentre.ae/bookings/team-building-activities",
+   "status": 410,
+   "error": null
+  },
+  "https://www.zealcentre.ae/bookings/field-trips": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/bookings/field-trips",
+   "title": "404",
+   "h1": "PAGE NOT FOUND",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PAGE NOT FOUND"
+   ]
+  },
+  "https://www.zealcentre.ae/bookings/birthday-parties": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/bookings/birthday-parties",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://www.zealcentre.ae/events-promos/snow-bowling-offer": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events-promos/snow-bowling-offer",
+   "title": "Snow Bowling Offer",
+   "h1": "Snow Bowling Offer - 25% Off",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {
+    "home events  promos snow bowling offer  25 off": "Home Events & Promos Snow Bowling Offer - 25% Off",
+    "snow bowling offer  25 off": "Snow Bowling Offer - 25% Off"
+   },
+   "dates": {
+    "snow bowling offer  25 off 22 dec 2021": {
+     "what": "Snow Bowling Offer - 25% Off",
+     "when": "22 Dec 2021"
+    }
+   },
+   "headings": [
+    "Snow Bowling Offer - 25% Off"
+   ]
+  },
+  "https://www.zealcentre.ae/events-promos/santas-meal": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events-promos/santas-meal",
+   "title": "Santa's Meal",
+   "h1": "Santa's Meal",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "santas meal 19 dec 2021": {
+     "what": "Santa's Meal",
+     "when": "19 Dec 2021"
+    }
+   },
+   "headings": [
+    "Santa's Meal"
+   ]
+  },
+  "https://www.zealcentre.ae/events-promos/combo-deal": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events-promos/combo-deal",
+   "title": "Combo Deal",
+   "h1": "Zeal Combo Deal",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "zeal combo deal 19 dec 2021": {
+     "what": "Zeal Combo Deal",
+     "when": "19 Dec 2021"
+    }
+   },
+   "headings": [
+    "Zeal Combo Deal"
+   ]
+  },
+  "https://www.zealcentre.ae/events-promos/winter-chillax-offer": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events-promos/winter-chillax-offer",
+   "title": "Winter Chillax Offer",
+   "h1": "Winter Chillax Offer",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "winter chillax offer 19 dec 2021": {
+     "what": "Winter Chillax Offer",
+     "when": "19 Dec 2021"
+    }
+   },
+   "headings": [
+    "Winter Chillax Offer"
+   ]
+  },
+  "https://zealcentre.ae/about-zeal": {
+   "ok": true,
+   "url": "https://zealcentre.ae/about-zeal",
+   "title": "About Zeal",
+   "h1": "ZEAL ENTERTAINMENT CENTRE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ZEAL ENTERTAINMENT CENTRE",
+    "DON’T WAIT! LET THE FUN BEGIN",
+    "EVENTS",
+    "GAMES",
+    "EAT & DRINK"
+   ]
+  },
+  "https://zealcentre.ae/games": {
+   "ok": true,
+   "url": "https://zealcentre.ae/games",
+   "title": "Bowling",
+   "h1": "BOWLING",
+   "description": "Zeal Entertainment Centre",
+   "prices": {
+    "per person": {
+     "label": "Per Person",
+     "prices": [
+      30
+     ]
+    },
+    "per lane": {
+     "label": "Per Lane",
+     "prices": [
+      160
+     ]
+    },
+    "socks": {
+     "label": "SOCKS",
+     "prices": [
+      6
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "BOWLING",
+    "PRICES",
+    "BOWLING GALLERY"
+   ]
+  },
+  "https://zealcentre.ae/fizz-restaurant": {
+   "ok": true,
+   "url": "https://zealcentre.ae/fizz-restaurant",
+   "title": "Fizz Restaurant",
+   "h1": "",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "WELCOME TO FIZZ RESTAURANT",
+    "EXPLORE FIZZ RESTAURANT",
+    "FOOD",
+    "BEVERAGES",
+    "SHISHA"
+   ]
+  },
+  "https://zealcentre.ae/shisha-lounge": {
+   "ok": true,
+   "url": "https://zealcentre.ae/shisha-lounge",
+   "title": "Shisha",
+   "h1": "SHISHA LOUNGE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SHISHA LOUNGE",
+    "MENU"
+   ]
+  },
+  "https://zealcentre.ae/contact-us": {
+   "ok": true,
+   "url": "https://zealcentre.ae/contact-us",
+   "title": "Contact Us",
+   "h1": "CONTACT US",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "CONTACT US",
+    "WRITE US"
+   ]
+  },
+  "https://zealcentre.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://zealcentre.ae/privacy-policy",
+   "title": "Privacy Policy",
+   "h1": "PRIVACY POLICY",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PRIVACY POLICY"
+   ]
+  },
+  "https://www.zealcentre.ae": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae",
+   "title": "ZEAL Entertainment Centre.",
+   "h1": "SHISHA LOUNGE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SHISHA LOUNGE",
+    "LET'S GO BOWL !",
+    "IT’S PARTY TIME!",
+    "YOUR ONE-STOP ENTERTAINMENT CENTRE",
+    "EVENTS",
+    "GAMES",
+    "EAT & DRINK",
+    "ATTRACTIONS"
+   ]
+  },
+  "https://www.zealcentre.ae/about-zeal": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/about-zeal",
+   "title": "About Zeal",
+   "h1": "ZEAL ENTERTAINMENT CENTRE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ZEAL ENTERTAINMENT CENTRE",
+    "DON’T WAIT! LET THE FUN BEGIN",
+    "EVENTS",
+    "GAMES",
+    "EAT & DRINK"
+   ]
+  },
+  "https://www.zealcentre.ae/fizz-restaurant": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/fizz-restaurant",
+   "title": "Fizz Restaurant",
+   "h1": "",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "WELCOME TO FIZZ RESTAURANT",
+    "EXPLORE FIZZ RESTAURANT",
+    "FOOD",
+    "BEVERAGES",
+    "SHISHA"
+   ]
+  },
+  "https://www.zealcentre.ae/events/birthday-parties": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events/birthday-parties",
+   "title": "Birthday Parties",
+   "h1": "BIRTHDAY PARTIES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR OWN EVENTS",
+    "BIRTHDAY PARTIES",
+    "PACKAGES"
+   ]
+  },
+  "https://www.zealcentre.ae/events/corporate-events": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/events/corporate-events",
+   "title": "404",
+   "h1": "PAGE NOT FOUND",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PAGE NOT FOUND"
+   ]
+  },
+  "https://www.zealcentre.ae/shisha-lounge": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/shisha-lounge",
+   "title": "Shisha",
+   "h1": "SHISHA LOUNGE",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SHISHA LOUNGE",
+    "MENU"
+   ]
+  },
+  "https://www.zealcentre.ae/contact-us": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/contact-us",
+   "title": "Contact Us",
+   "h1": "CONTACT US",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "CONTACT US",
+    "WRITE US"
+   ]
+  },
+  "https://www.zealcentre.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/privacy-policy",
+   "title": "Privacy Policy",
+   "h1": "PRIVACY POLICY",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PRIVACY POLICY"
+   ]
+  },
+  "https://www.zealcentre.ae/games": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/games",
+   "title": "Bowling",
+   "h1": "BOWLING",
+   "description": "Zeal Entertainment Centre",
+   "prices": {
+    "per person": {
+     "label": "Per Person",
+     "prices": [
+      30
+     ]
+    },
+    "per lane": {
+     "label": "Per Lane",
+     "prices": [
+      160
+     ]
+    },
+    "socks": {
+     "label": "SOCKS",
+     "prices": [
+      6
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "BOWLING",
+    "PRICES",
+    "BOWLING GALLERY"
+   ]
+  },
+  "https://zealcentre.ae/games/bowling": {
+   "ok": true,
+   "url": "https://zealcentre.ae/games/bowling",
+   "title": "Bowling",
+   "h1": "BOWLING",
+   "description": "Zeal Entertainment Centre",
+   "prices": {
+    "per person": {
+     "label": "Per Person",
+     "prices": [
+      30
+     ]
+    },
+    "per lane": {
+     "label": "Per Lane",
+     "prices": [
+      160
+     ]
+    },
+    "socks": {
+     "label": "SOCKS",
+     "prices": [
+      6
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "BOWLING",
+    "PRICES",
+    "BOWLING GALLERY"
+   ]
+  },
+  "https://zealcentre.ae/games/virtual-reality": {
+   "ok": true,
+   "url": "https://zealcentre.ae/games/virtual-reality",
+   "title": "Virtual Reality",
+   "h1": "VIRTUAL REALITY",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "VIRTUAL REALITY",
+    "FINGER COASTER",
+    "DEFENDER",
+    "BATTLE SQUAD"
+   ]
+  },
+  "https://zealcentre.ae/games/video-games": {
+   "ok": true,
+   "url": "https://zealcentre.ae/games/video-games",
+   "title": "Video Games",
+   "h1": "VIDEO GAMES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "VIDEO GAMES",
+    "SPEEDING RACE",
+    "ARCADE GAMES",
+    "NETWORK GAME"
+   ]
+  },
+  "https://zealcentre.ae/games/interactive-games": {
+   "ok": true,
+   "url": "https://zealcentre.ae/games/interactive-games",
+   "title": "Interactive Games",
+   "h1": "INTERACTIVE GAMES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "INTERACTIVE GAMES",
+    "BILLIARD",
+    "LASER FRENZY",
+    "VORTEX TUNNEL",
+    "SUPER KEEPER"
+   ]
+  },
+  "https://zealcentre.ae/fizz-restaurant/food": {
+   "ok": true,
+   "url": "https://zealcentre.ae/fizz-restaurant/food",
+   "title": "Food",
+   "h1": "FOOD & BEVERAGES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "WELCOME TO FIZZ RESTAURANT & CAFE",
+    "FOOD & BEVERAGES",
+    "MENU"
+   ]
+  },
+  "https://www.zealcentre.ae/games/bowling": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/games/bowling",
+   "title": "Bowling",
+   "h1": "BOWLING",
+   "description": "Zeal Entertainment Centre",
+   "prices": {
+    "per person": {
+     "label": "Per Person",
+     "prices": [
+      30
+     ]
+    },
+    "per lane": {
+     "label": "Per Lane",
+     "prices": [
+      160
+     ]
+    },
+    "socks": {
+     "label": "SOCKS",
+     "prices": [
+      6
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "BOWLING",
+    "PRICES",
+    "BOWLING GALLERY"
+   ]
+  },
+  "https://www.zealcentre.ae/games/virtual-reality": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/games/virtual-reality",
+   "title": "Virtual Reality",
+   "h1": "VIRTUAL REALITY",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "VIRTUAL REALITY",
+    "FINGER COASTER",
+    "DEFENDER",
+    "BATTLE SQUAD"
+   ]
+  },
+  "https://www.zealcentre.ae/games/video-games": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/games/video-games",
+   "title": "Video Games",
+   "h1": "VIDEO GAMES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "VIDEO GAMES",
+    "SPEEDING RACE",
+    "ARCADE GAMES",
+    "NETWORK GAME"
+   ]
+  },
+  "https://www.zealcentre.ae/games/interactive-games": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/games/interactive-games",
+   "title": "Interactive Games",
+   "h1": "INTERACTIVE GAMES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S PLAY GAMES",
+    "INTERACTIVE GAMES",
+    "BILLIARD",
+    "LASER FRENZY",
+    "VORTEX TUNNEL",
+    "SUPER KEEPER"
+   ]
+  }
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/ZEALEntertainmentCentre",
+  "instagram": "https://www.instagram.com/zealentertainmentcentre",
+  "x": "https://twitter.com/ZEALEntmt"
+ },
+ "allPaths": [
+  "https://www.zealcentre.ae",
+  "https://www.zealcentre.ae/about-zeal",
+  "https://www.zealcentre.ae/bookings",
+  "https://www.zealcentre.ae/bookings/birthday-parties",
+  "https://www.zealcentre.ae/bookings/corporate-events",
+  "https://www.zealcentre.ae/bookings/field-trips",
+  "https://www.zealcentre.ae/bookings/team-building-activities",
+  "https://www.zealcentre.ae/contact-us",
+  "https://www.zealcentre.ae/events-promos",
+  "https://www.zealcentre.ae/events-promos/combo-deal",
+  "https://www.zealcentre.ae/events-promos/santas-meal",
+  "https://www.zealcentre.ae/events-promos/snow-bowling-offer",
+  "https://www.zealcentre.ae/events-promos/winter-chillax-offer",
+  "https://www.zealcentre.ae/events/birthday-parties",
+  "https://www.zealcentre.ae/events/corporate-events",
+  "https://www.zealcentre.ae/fizz-restaurant",
+  "https://www.zealcentre.ae/fizz-restaurant/beverages",
+  "https://www.zealcentre.ae/fizz-restaurant/food",
+  "https://www.zealcentre.ae/games",
+  "https://www.zealcentre.ae/games/bowling",
+  "https://www.zealcentre.ae/games/interactive-games",
+  "https://www.zealcentre.ae/games/video-games",
+  "https://www.zealcentre.ae/games/virtual-reality",
+  "https://www.zealcentre.ae/privacy-policy",
+  "https://www.zealcentre.ae/shisha-lounge",
+  "https://zealcentre.ae",
+  "https://zealcentre.ae/about-zeal",
+  "https://zealcentre.ae/bookings",
+  "https://zealcentre.ae/bookings/birthday-parties",
+  "https://zealcentre.ae/contact-us",
+  "https://zealcentre.ae/events-promos",
+  "https://zealcentre.ae/events/birthday-parties",
+  "https://zealcentre.ae/events/corporate-events",
+  "https://zealcentre.ae/fizz-restaurant",
+  "https://zealcentre.ae/fizz-restaurant/beverages",
+  "https://zealcentre.ae/fizz-restaurant/food",
+  "https://zealcentre.ae/games",
+  "https://zealcentre.ae/games/bowling",
+  "https://zealcentre.ae/games/interactive-games",
+  "https://zealcentre.ae/games/video-games",
+  "https://zealcentre.ae/games/virtual-reality",
+  "https://zealcentre.ae/privacy-policy",
+  "https://zealcentre.ae/shisha-lounge"
+ ],
+ "owner": "ZEAL Entertainment Centre..  Website by Sysberries",
+ "home": "https://zealcentre.ae/",
+ "images": [
+  {
+   "src": "https://zealcentre.ae/Assets/images/snapchat.svg",
+   "alt": "snapchat",
+   "w": 683
+  },
+  {
+   "src": "https://zealcentre.ae/Assets/images/search.svg",
+   "alt": "Search",
+   "w": 512
+  },
+  {
+   "src": "https://zealcentre.ae/Assets/images/down.svg",
+   "alt": "down",
+   "w": 512
+  },
+  {
+   "src": "https://zealcentre.ae/media/1034/attract-1.jpg?anchor=center&mode=crop&width=800&height=480&rnd=132057707850000000",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/media/1036/attract-2.jpg?anchor=center&mode=crop&width=800&height=480&rnd=132057710710000000",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/media/1038/attract-3.jpg?anchor=center&mode=crop&width=800&height=480&rnd=132057712250000000",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/media/1040/bowling-attraction.jpg?anchor=center&mode=crop&width=800&height=480&rnd=132060355420000000",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/Assets/images/party.jpg",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/Assets/images/packages.jpg",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://zealcentre.ae/Assets/images/menu.jpg",
+   "alt": "",
+   "w": 800
+  }
+ ],
+ "ogImage": "/media/1047/zeal-entertainment-centre-logo.png",
+ "logo": "https://zealcentre.ae/media/1047/zeal-entertainment-centre-logo.png",
+ "icon": "https://zealcentre.ae/Assets/favicon//apple-touch-icon.png",
+ "sitemap": {
+  "https://www.zealcentre.ae/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/about-zeal/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/bookings/corporate-events/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/bookings/team-building-activities/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/bookings/field-trips/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/bookings/birthday-parties/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/games/bowling/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/games/virtual-reality/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/games/video-games/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/games/interactive-games/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/fizz-restaurant/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/fizz-restaurant/food/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/shisha-lounge/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/events-promos/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/contact-us/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/privacy-policy/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/events-promos/snow-bowling-offer/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/events-promos/santas-meal/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/events-promos/combo-deal/": "2021-12-21T05:15:52+00:00",
+  "https://www.zealcentre.ae/events-promos/winter-chillax-offer/": "2021-12-21T05:15:52+00:00"
+ },
+ "knownUrls": [
+  "https://zealcentre.ae",
+  "https://zealcentre.ae/bookings",
+  "https://zealcentre.ae/events-promos",
+  "https://www.zealcentre.ae/events-promos",
+  "https://zealcentre.ae/bookings/birthday-parties",
+  "https://www.zealcentre.ae/bookings",
+  "https://zealcentre.ae/events/birthday-parties",
+  "https://zealcentre.ae/events/corporate-events",
+  "https://www.zealcentre.ae/bookings/corporate-events",
+  "https://www.zealcentre.ae/bookings/team-building-activities",
+  "https://www.zealcentre.ae/bookings/field-trips",
+  "https://www.zealcentre.ae/bookings/birthday-parties",
+  "https://www.zealcentre.ae/events-promos/snow-bowling-offer",
+  "https://www.zealcentre.ae/events-promos/santas-meal",
+  "https://www.zealcentre.ae/events-promos/combo-deal",
+  "https://www.zealcentre.ae/events-promos/winter-chillax-offer",
+  "https://zealcentre.ae/about-zeal",
+  "https://zealcentre.ae/games",
+  "https://zealcentre.ae/fizz-restaurant",
+  "https://zealcentre.ae/shisha-lounge",
+  "https://zealcentre.ae/contact-us",
+  "https://zealcentre.ae/privacy-policy",
+  "https://www.zealcentre.ae",
+  "https://www.zealcentre.ae/about-zeal",
+  "https://www.zealcentre.ae/fizz-restaurant",
+  "https://www.zealcentre.ae/events/birthday-parties",
+  "https://www.zealcentre.ae/events/corporate-events",
+  "https://www.zealcentre.ae/shisha-lounge",
+  "https://www.zealcentre.ae/contact-us",
+  "https://www.zealcentre.ae/privacy-policy",
+  "https://www.zealcentre.ae/games",
+  "https://zealcentre.ae/games/bowling",
+  "https://zealcentre.ae/games/virtual-reality",
+  "https://zealcentre.ae/games/video-games",
+  "https://zealcentre.ae/games/interactive-games",
+  "https://zealcentre.ae/fizz-restaurant/food",
+  "https://www.zealcentre.ae/games/bowling",
+  "https://www.zealcentre.ae/games/virtual-reality",
+  "https://www.zealcentre.ae/games/video-games",
+  "https://www.zealcentre.ae/games/interactive-games"
+ ],
+ "seen": {
+  "prices": [
+   "per person",
+   "per lane",
+   "socks"
+  ],
+  "offers": [
+   "home events  promos snow bowling offer  25 off",
+   "snow bowling offer  25 off"
+  ],
+  "dates": [
+   "snow bowling offer  25 off 22 dec 2021",
+   "santas meal 19 dec 2021",
+   "zeal combo deal 19 dec 2021",
+   "winter chillax offer 19 dec 2021"
+  ]
+ }
 }

@@ -1,10 +1,11 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
   "https://funworks.ae/en-ae": {
    "ok": true,
    "url": "https://funworks.ae/en-ae",
    "title": "",
+   "h1": "",
    "description": "",
    "prices": {
     "play membership  renewal": {
@@ -24,19 +25,6 @@
      "prices": [
       360,
       288
-     ]
-    },
-    " 150": {
-     "label": "+ 150",
-     "prices": [
-      300
-     ]
-    },
-    "for blue plays is back with the new credit model get 450 play credits for ": {
-     "label": "for Blue plays is back with the new Credit Model. Get 450 play credits for !",
-     "prices": [
-      1,
-      300
      ]
     },
     "add to cart": {
@@ -61,8 +49,9 @@
    "offers": {
     "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
    },
+   "dates": {},
    "headings": [
-    "Redemption & Novelty games",
+    "Balls & Walls",
     "Best Sellers",
     "Play Membership - Renewal",
     "Winter Special!",
@@ -78,13 +67,82 @@
     "Follow us"
    ]
   },
+  "https://funworks.ae/en-ae/promotions/funday-tuesday": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/promotions/funday-tuesday",
+   "title": "",
+   "h1": "Terms and conditions",
+   "description": "",
+   "prices": {
+    "related products": {
+     "label": "Related Products",
+     "prices": [
+      175
+     ]
+    },
+    "add to cart": {
+     "label": "Add to Cart",
+     "prices": [
+      300
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Funday Tuesday",
+    "Terms and conditions",
+    "Related Products",
+    "AED 175 + 75",
+    "AED 300 + 150",
+    "AED 120 + 30",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/promotions/play-membership": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/promotions/play-membership",
+   "title": "",
+   "h1": "Terms and conditions",
+   "description": "",
+   "prices": {
+    "gripped socks need to be purchased at each": {
+     "label": "Gripped socks need to be purchased at each.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {
+    "have a play membership already renew your membership online to enjoy another month of unli": "Have a Play Membership already? Renew your membership online to enjoy another month of unlimited play! If you don't have one, simple buy a new play membership here! Get unlimited access for AED 175 per month.",
+    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
+   },
+   "dates": {},
+   "headings": [
+    "Play Membership",
+    "Terms and conditions",
+    "Related Products",
+    "Play Membership - Renewal",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
   "https://funworks.ae/en-ae/attractions": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions",
    "title": "",
+   "h1": "Attractions",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Attractions",
     "Ride, Play, & Win!",
@@ -108,29 +166,15 @@
    "status": 404,
    "error": null
   },
-  "https://funworks.ae/en-ae/attractions/air-park": {
-   "ok": true,
-   "url": "https://funworks.ae/en-ae/attractions/air-park",
-   "title": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Air Park",
-    "Explore",
-    "Play",
-    "Help",
-    "Country",
-    "Follow us"
-   ]
-  },
   "https://funworks.ae/en-ae/promotions": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/promotions",
    "title": "",
+   "h1": "Active Promotions",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Pay Less, Play more",
     "Active Promotions",
@@ -147,6 +191,7 @@
    "ok": true,
    "url": "https://funworks.ae/en-ae/birthdays",
    "title": "",
+   "h1": "Celebrate birthday Party with us",
    "description": "",
    "prices": {
     "see available stores": {
@@ -159,6 +204,7 @@
    "offers": {
     "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
    },
+   "dates": {},
    "headings": [
     "Celebrate birthday Party with us",
     "Our Birthday Packages",
@@ -178,13 +224,33 @@
     "Follow us"
    ]
   },
+  "https://funworks.ae/en-ae/attractions/air-park": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/air-park",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Air Park",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
   "https://funworks.ae/en-ae/attractions/redemption-and-novelty": {
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/redemption-and-novelty",
    "title": "",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Redemption & Novelty games",
     "Explore",
@@ -198,9 +264,11 @@
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/video-games",
    "title": "",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Video Games",
     "Explore",
@@ -214,9 +282,11 @@
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/kiddie-rides",
    "title": "",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Kiddie Rides",
     "Explore",
@@ -230,9 +300,11 @@
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/play-area",
    "title": "Application error: a client-side exception has occurred",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Application error: a client-side exception has occurred (see the browser console for more information).",
     "Country",
@@ -243,11 +315,202 @@
    "ok": true,
    "url": "https://funworks.ae/en-ae/attractions/big-rides",
    "title": "",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Big Rides",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/attractions/balls-and-walls": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/attractions/balls-and-walls",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Balls & Walls",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/storelocator": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/storelocator",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Fun Works - Yas Mall",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/about": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/about",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "About Us",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/faq": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/faq",
+   "title": "",
+   "h1": "Frequently Asked Questions",
+   "description": "",
+   "prices": {
+    "q i have a voucher for fun city powercard can i use this online on my reload": {
+     "label": "Q. I have a voucher for Fun City powercard, can I use this online on my reload?",
+     "prices": [
+      50
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Frequently Asked Questions",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/contact": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/contact",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We would love to hear from you!",
+    "Youre currently here",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/account/login": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/account/login",
+   "title": "",
+   "h1": "User Login",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "User Login",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/page/play-by-the-rules": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/page/play-by-the-rules",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {
+    "will be charged for new card if load value is below lowest package": {
+     "label": "will be charged for new card if load value is below lowest package",
+     "prices": [
+      5
+     ]
+    },
+    "will be charged for card replacement": {
+     "label": "will be charged for card replacement",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Play by the Rules",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy",
+   "title": "",
+   "h1": "Terms & Conditions and Privacy Policy",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "last updated may 20 2026": {
+     "what": "Last updated",
+     "when": "May 20, 2026"
+    }
+   },
+   "headings": [
+    "Terms & Conditions and Privacy Policy",
+    "Last updated: May 20, 2026",
+    "Explore",
+    "Play",
+    "Help",
+    "Country",
+    "Follow us"
+   ]
+  },
+  "https://funworks.ae/en-ae/account/forgot-password": {
+   "ok": true,
+   "url": "https://funworks.ae/en-ae/account/forgot-password",
+   "title": "",
+   "h1": "Recover your Password",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Recover your Password",
     "Explore",
     "Play",
     "Help",
@@ -262,7 +525,9 @@
   "youtube": "https://www.youtube.com/c/FuncityAeComeplay"
  },
  "allPaths": [
+  "https://funworks.ae/en-ae",
   "https://funworks.ae/en-ae/about",
+  "https://funworks.ae/en-ae/account/forgot-password",
   "https://funworks.ae/en-ae/account/login",
   "https://funworks.ae/en-ae/attractions",
   "https://funworks.ae/en-ae/attractions/air-park",
@@ -279,6 +544,8 @@
   "https://funworks.ae/en-ae/page/play-by-the-rules",
   "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy",
   "https://funworks.ae/en-ae/promotions",
+  "https://funworks.ae/en-ae/promotions/funday-tuesday",
+  "https://funworks.ae/en-ae/promotions/play-membership",
   "https://funworks.ae/en-ae/storelocator"
  ],
  "owner": "Landmark Leisure LLC",
@@ -296,6 +563,11 @@
   },
   {
    "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300%3Aq-20%2Cbl-6",
+   "alt": "Play Membership - Renewal",
+   "w": 586
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/Production/Funcity/Products/e767789f60edba701eb5a5585c1f8b87_TyG6IebpK?tr=h-300",
    "alt": "Play Membership - Renewal",
    "w": 586
   },
@@ -329,6 +601,30 @@
   "https://funworks.ae/en-ae/page/play-by-the-rules": "",
   "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy": ""
  },
+ "knownUrls": [
+  "https://funworks.ae/en-ae/about",
+  "https://funworks.ae/en-ae/account/login",
+  "https://funworks.ae/en-ae/attractions",
+  "https://funworks.ae/en-ae/attractions/air-park",
+  "https://funworks.ae/en-ae/attractions/balls-and-walls",
+  "https://funworks.ae/en-ae/attractions/big-rides",
+  "https://funworks.ae/en-ae/attractions/kiddie-rides",
+  "https://funworks.ae/en-ae/attractions/play-area",
+  "https://funworks.ae/en-ae/attractions/redemption-and-novelty",
+  "https://funworks.ae/en-ae/attractions/video-games",
+  "https://funworks.ae/en-ae/birthdays",
+  "https://funworks.ae/en-ae/contact",
+  "https://funworks.ae/en-ae/faq",
+  "https://funworks.ae/en-ae/packages",
+  "https://funworks.ae/en-ae/page/play-by-the-rules",
+  "https://funworks.ae/en-ae/page/terms-and-conditions-and-privacy-policy",
+  "https://funworks.ae/en-ae/promotions",
+  "https://funworks.ae/en-ae/storelocator",
+  "https://funworks.ae/en-ae",
+  "https://funworks.ae/en-ae/promotions/funday-tuesday",
+  "https://funworks.ae/en-ae/promotions/play-membership",
+  "https://funworks.ae/en-ae/account/forgot-password"
+ ],
  "seen": {
   "prices": [
    "play membership  renewal",
@@ -339,51 +635,20 @@
    "add to cart",
    "double deal",
    "level up the fun 26 plays for",
-   "see available stores"
+   "see available stores",
+   "related products",
+   "gripped socks need to be purchased at each",
+   "q i have a voucher for fun city powercard can i use this online on my reload",
+   "will be charged for new card if load value is below lowest package",
+   "will be charged for card replacement"
   ],
   "offers": [
    "renew your existing play membership to continue unlimited access to our soft play area the",
-   "cafe works 20 off on total bill"
+   "cafe works 20 off on total bill",
+   "have a play membership already renew your membership online to enjoy another month of unli"
   ],
-  "headings": [
-   "redemption  novelty games",
-   "best sellers",
-   "play membership  renewal",
-   "winter special",
-   "aed 300  150",
-   "double deal",
-   "explore a world of active play",
-   "lets make your birthday party funtastic",
-   "the fun continues",
-   "explore",
-   "play",
-   "help",
-   "country",
-   "follow us",
-   "attractions",
-   "ride play  win",
-   "video games",
-   "air park",
-   "kiddie rides",
-   "play area",
-   "big rides",
-   "balls  walls",
-   "pay less play more",
-   "active promotions",
-   "play membership",
-   "funday tuesday",
-   "celebrate birthday party with us",
-   "our birthday packages",
-   "air park  fun party package",
-   "aed 99",
-   "air park  wow party package",
-   "aed 149",
-   "air park  epic party package",
-   "aed 199",
-   "fun party package",
-   "wow party package",
-   "epic party package",
-   "application error a clientside exception has occurred see the browser console for more inf"
+  "dates": [
+   "last updated may 20 2026"
   ]
  }
 }

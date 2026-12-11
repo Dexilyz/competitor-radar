@@ -1,10 +1,11 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae",
    "title": "KidZania Dubai",
+   "h1": "Find your KidZania",
    "description": "Immerse your children in an activity-packed indoor city where learning and play collide for a day out they’ll never forget. One of Dubai’s best family experiences.",
    "prices": {
     "economy 4  16 yrs": {
@@ -35,6 +36,12 @@
    "offers": {
     "choose a day ticket or an annual pass to save money on multiple visits": "Choose a day ticket or an annual pass to save money on multiple visits."
    },
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -58,9 +65,41 @@
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
    "title": "Birthday parties | KidZania Dubai",
+   "h1": "",
    "description": "Make birthday memories at KidZania with a private party for your child and their friends. Our party package includes everything you need to celebrate.",
-   "prices": {},
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
    "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -74,6 +113,7 @@
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
    "title": "Ticket Prices | KidZania Dubai",
+   "h1": "Ticket Prices",
    "description": "Ticket prices for babies, toddlers, children between 4-16, adults and senior citizens. Plus First Fun Nursery prices and KidZania gift vouchers.",
    "prices": {
     "standard ticket price": {
@@ -99,6 +139,30 @@
      "prices": [
       1999
      ]
+    },
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
     }
    },
    "offers": {
@@ -106,6 +170,12 @@
     "annual pass": "Annual Pass",
     "annual pass price aed 1999": "Annual Pass Price AED 1999",
     "15 discount on dubai ice rink tickets day session": "15% discount on Dubai Ice Rink tickets (day session)"
+   },
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
    },
    "headings": [
     "Ticket Prices",
@@ -125,9 +195,41 @@
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
    "title": "",
+   "h1": "Promotions & Events",
    "description": "",
-   "prices": {},
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
    "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -135,6 +237,1019 @@
     "Promotions & Events",
     "KidZania Titans",
     "Become a KidZania CitiZen today!",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/files/8025": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8025",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/birthday-parties": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/birthday-parties",
+   "title": "حفلات عيد الميلاد | كيدزانيا دبي",
+   "h1": "حفلات عيد الميلاد",
+   "description": "تمتّعوا بأفضل الذكريات في أعياد الميلاد من خلال حفلة خاصة لطفلكم وأصدقائه في كيدزانيا. تشتمل حزمة الحفلات على كل شيء تحتاجون إليه للاحتفال.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "حفلات عيد الميلاد",
+    "حفلة عيد ميلاد لا تُنسى",
+    "نشكرك على طلبك",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/eventsandpromotions": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/eventsandpromotions",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "كيدزانيا تايتنز",
+    "كن مواطناً في كيدزانيا",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/ticket-prices": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/ticket-prices",
+   "title": "أسعار التذاكر | كيدزانيا دبي",
+   "h1": "أسعار التذاكر",
+   "description": "أسعار التذاكر للرضّع، والأطفال، والأولاد بين عمر 4 و 16 سنة، والراشدين، والمسنّين.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "التذكرة الاقتصاديّة",
+    "تذكرة بريميوم",
+    "الأطفال الصغار",
+    "الأطفال الرضّع",
+    "الراشدون",
+    "بطاقة الدخول السنويّة الذهبيّة",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/partners": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/partners",
+   "title": "الشراكات | كيدزانيا دبي",
+   "h1": "شركاء الصناعة",
+   "description": "أبرزوا ماركتكم كروّاد في السوق في مجالكم أمام ألمع عقول الغد، واحصدوا المنافع الفريدة بكونكم شركاء رسميين لكيدزانيا.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "شركاء الصناعة",
+    "ميزات لا مثيل لها لعلامتكم التجارية",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/3204",
+   "title": "",
+   "h1": "Move on, nothing to see here!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Move on, nothing to see here!",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/privacy": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/privacy",
+   "title": "سياسة الخصوصية - الشروط والأحكام | كيدزانيا دبي",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "",
+    "1. مقدّمة:",
+    "2. ما هي مصادر بياناتك الشخصية؟",
+    "3. ما هي المعلومات التي نجمعها عنك وكيف نستخدم معلوماتك الشخصية؟",
+    "4. كيفية الانسحاب؟",
+    "5. مع من يمكن أن نتشارك هذه المعلومات؟",
+    "6. ما هي المدّة التي نحتفظ خلالها بمعلومات عنك؟",
+    "7. ما مدى أمان معلوماتك؟",
+    "8. ما هي حقوقك؟",
+    "9. تحديثات على السياسة",
+    "10. كيف تتواصل معنا؟",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/activities": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/activities",
+   "title": "النشاطات | كيدزانيا دبي",
+   "h1": "النشاطات",
+   "description": "أكثر من 60 نشاطاً تفاعلياً من العالم الواقعيّ ينتظر أطفالكم في كيدزانيا، حيث سيتعلّمون عن العديد من المهن عبر لعب الأدوار التعليميّة.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "النشاطات",
+    "التعليم",
+    "الترفيه",
+    "الطعام والمشروبات",
+    "الصحة",
+    "وسائل الإعلام",
+    "البيع بالتجزئة",
+    "الخدمات",
+    "النقل",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/school-visits": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/school-visits",
+   "title": "الزيارات المدرسيّة | كيدزانيا دبي",
+   "h1": "الزيارات المدرسية",
+   "description": "استبدلوا الصف الدراسي بمدينة تفاعلية حيث بإمكان طلّابكم أن يتعلّموا عن الحياة في العالم الواقعي ضمن رحلة مدرسيّة لا مثيل لها.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "الزيارات المدرسية",
+    "الحجوزات المدرسيّة",
+    "باقة الحجز",
+    "الحجوزات الجماعية",
+    "للدروس التي لا يمكنكم تعليمها",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/what-is-kidzania": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/what-is-kidzania",
+   "title": "ما هي كيدزانيا؟ | كيدزانيا دبي",
+   "h1": "ما هي كيدزانيا؟",
+   "description": "تجسّد كيدزانيا مفهوماً مبتكراً يقدّم أفضل تجربة تعليم للأطفال من خلال لعب الأدوار.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "ما هي كيدزانيا؟",
+    "لعب الأدوار",
+    "كيدزوس",
+    "كن كيدزانياً",
+    "المشرفون",
+    "الجوائز",
+    "مدينة تفاعليّة يديرها الأطفال",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/kidzos-redemption": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/kidzos-redemption",
+   "title": "استبدال الكيدزوس | كيدزانيا دبي",
+   "h1": "استبدال الكيدزوس",
+   "description": "بإمكان أولادكم أن يكسبوا الكيدزوس حين ينجزون النشاطات المختلفة، ويمكنهم إنفاقها على السلع والنشاطات في أرجاء المدينة.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "استبدال الكيدزوس",
+    "عملة كيدزانيا",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/files/4482": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/4482",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/bkidzanian": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/bkidzanian",
+   "title": "",
+   "h1": "كن كيدزانياً",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "كن كيدزانياً",
+    "معلومات حول كن كيدزانياً",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/kidzcongrezz": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/kidzcongrezz",
+   "title": "",
+   "h1": "كيدزانيا كونغرز",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "كيدزانيا كونغرز",
+    "تبحث كيدزانيا دبي عن القادة!",
+    "المزايا ما يلي:",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/we-care-contact-us": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/we-care-contact-us",
+   "title": "نحن نكترث، اتصلوا بنا | كيدزانيا دبي",
+   "h1": "نحن نكترث، اتصلوا بنا",
+   "description": "اتصلوا بنا للمزيد من المعلومات عن كيدزانيا، أو للاستفسار عن حجز التذاكر، أو تسجيل طلب، أو طرح سؤال وسنعاود الاتصال بكم قريباً.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "نحن نكترث، اتصلوا بنا",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/files/3615": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/3615",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "extra black condensed 2010": {
+     "what": "Extra Black Condensed",
+     "when": "2.0-1.0"
+    },
+    "19000199 2010": {
+     "what": "19.000199",
+     "when": "2.0-1.0"
+    }
+   },
+   "headings": []
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/winter_village": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/winter_village",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "قرية الشتاء",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/cookie-policy": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/cookie-policy",
+   "title": "",
+   "h1": "Cookie Policy",
+   "description": "",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Cookie Policy",
+    "What are Cookies and Other Tracking Technologies?",
+    "What information we collect using Cookies and Other tracking Technologies?",
+    "How do our Sites use Cookies and Other Tracking Technologies?",
+    "Do we use any Cookies from third-party Companies?",
+    "What types of cookies are there, and which ones are used on the site?",
+    "How to enable and disable cookies using your browser:",
+    "Updates on Policy",
+    "How do you contact us?",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204",
+   "title": "",
+   "h1": "Move on, nothing to see here!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Move on, nothing to see here!",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
+   "title": "",
+   "h1": "تابع المسيرة، ما من شيء لتراه هنا!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "تابع المسيرة، ما من شيء لتراه هنا!",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-policy": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
+   "title": "",
+   "h1": "سياسة ملفّات الارتباط",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "سياسة ملفّات الارتباط",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/cookie-details": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/cookie-details",
+   "title": "",
+   "h1": "Cookie Details",
+   "description": "",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Cookie Details",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae",
+   "title": "كيدزانيا دبي",
+   "h1": "البحث عن موقع كيدزانيا",
+   "description": "دعوا أولادكم يستمتعون في مدينة داخلية مفعمة بالنشاطات حيث يجتمع التعلّم واللعب لتمضية نهار لن ينسوه أبداً. إحدى أفضل التجارب العائليّة في دبي.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "التعلّم والمرح في مكان واحد",
+    "النشاطات",
+    "المخيم الصيفي والمزيد من الفعا",
+    "حفلات عيد الميلاد",
+    "General",
+    "احجزوا زيارتكم",
+    "شركاء الصناعة",
+    "كيدزانيا حول العالم",
+    "للاتصال بنا",
+    "تابعونا",
+    "نشكرك على طلبك",
+    "البحث عن موقع كيدزانيا"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/partners": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/partners",
+   "title": "Partnerships | KidZania Dubai",
+   "h1": "Industry Partners",
+   "description": "Showcase your brand as a market-leader in your industry to tomorrow’s best and brightest, and reap the unique benefits of being an official partner of KidZania.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Industry Partners",
+    "Unparalleled Benefits",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-details": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-details",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/coming-soon/index": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/coming-soon/index",
+   "title": "كيدزانيا دبي",
+   "h1": "البحث عن موقع كيدزانيا",
+   "description": "دعوا أولادكم يستمتعون في مدينة داخلية مفعمة بالنشاطات حيث يجتمع التعلّم واللعب لتمضية نهار لن ينسوه أبداً. إحدى أفضل التجارب العائليّة في دبي.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "التعلّم والمرح في مكان واحد",
+    "النشاطات",
+    "المخيم الصيفي والمزيد من الفعا",
+    "حفلات عيد الميلاد",
+    "General",
+    "احجزوا زيارتكم",
+    "شركاء الصناعة",
+    "كيدزانيا حول العالم",
+    "للاتصال بنا",
+    "تابعونا",
+    "نشكرك على طلبك",
+    "البحث عن موقع كيدزانيا"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/faq": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/faq",
+   "title": "FAQs | KidZania Dubai",
+   "h1": "FAQs",
+   "description": "Got a question? Before you get in touch, see if our frequently asked questions have the answer. These cover the most common queries we get.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "FAQs",
+    "Frequently Asked Questions",
+    "What is KidZania?",
+    "What activities are in KidZania?",
+    "Can adults enter KidZania alone?",
+    "Can adults enter the activity area?",
+    "How long can my children stay inside KidZania?",
+    "Can we leave KidZania and re-enter?",
+    "What ages are allowed inside?",
+    "Is my nanny or caretaker allowed inside for free?",
+    "Can we bring food inside to feed our children?",
+    "Are lockers available?",
+    "Can I bring a baby stroller?",
+    "Do you have prayer rooms inside?",
+    "Can parties be held in KidZania?",
+    "Which age range is appropriate for KidZania?",
+    "What School programs do you offer at KidZania?",
+    "Can teachers / adults take part in the role-playing activities?",
+    "What is an Industry Partner?",
+    "What value does an Industry Partner bring to KidZania?",
+    "How does being an Industry Partner benefit my company?",
+    "You have a different question?",
+    "Zank-U for contacting us!",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/privacy": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/privacy",
+   "title": "Privacy Policy - Terms & Conditions | KidZania Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "1. Introduction",
+    "2. What are the sources of your personal data?",
+    "3. What information we collect about you and how we use your personal information?",
+    "3.1 To respond to any queries made by you:",
+    "3.2 To request your feedback, and to respond to complaints:",
+    "3.3 To provide the services requested by you:",
+    "3.4 To personalize and provide you with information about Emaar's services and latest offers:",
+    "3.5 To facilitate email campaigns carried out by our sales and marketing departments:",
+    "3.6 To facilitate Advertisements:",
+    "3.7 To establish a working relationship with our Business Partners:",
+    "3.8 To manage your membership of our loyalty programs - 'U BY EMAAR':",
+    "3.9 To enter, Commercial or Investment relationship:",
+    "3.10 To comply with legal requirements and exercise or defend legal claims:",
+    "3.11 To process your payments and protect against fraudulent transactions:",
+    "3.12 To comply with any opt-out or do not disturb requests we receive from you:",
+    "3.13 To comply with health and safety obligations:",
+    "3.14 To manage vehicle parking:",
+    "3.15 Other information we collect",
+    "3.16 Information we receive from others",
+    "3.17 Information about Children",
+    "4. How to opt out?",
+    "5. Who might we share this information with?",
+    "6. How long do we keep information about you?",
+    "7. How secure is your information?",
+    "8. What are your rights?",
+    "9. Updates on Policy",
+    "10. How do you contact us?",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/en-ae/pages/activities": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/activities",
+   "title": "Activities | KidZania Dubai",
+   "h1": "Activities",
+   "description": "Over 60 real-world interactive activities await your children at KidZania, where they will learn about many professions through educational role-play.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Activities",
+    "Education",
+    "Entertainment",
+    "Food & Beverages",
+    "Health",
+    "Media",
+    "Retail",
+    "Services",
+    "Transportation",
+    "Games",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/faq": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/faq",
+   "title": "الأسئلة المتكرّرة | كيدزانيا دبي",
+   "h1": "الأسئلة المتكرّرة",
+   "description": "هل لديكم سؤال؟ قبل التواصل معنا، راجعوا صفحة الأسئلة المتكرّرة لدينا لرؤية ما إذا كانت تحتوي على الإجابة المطلوبة إذ أنها تغطّي الاستفسارات الأكثر شيوعاً.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "الأسئلة المتكرّرة",
+    "الأسئلة المتكررة",
+    "ما هي كيدزانيا؟",
+    "ما النشاطات المتوفّرة في كيدزانيا؟",
+    "هل يمكن للراشدين الدخول وحدهم؟",
+    "هل بإمكان الراشدين الدخول إلى منطقة النشاطات؟",
+    "لكم من الوقت يمكن لأولادي أن يمكثوا داخل كيدزانيا؟",
+    "أيمكننا مغادرة كيدزانيا والدخول إليها مجدداً؟",
+    "ما الأعمار المسموح دخولها؟",
+    "هل يُسمَح بدخول مربّية أطفالي مجاناً؟",
+    "أيمكننا إحضار الطعام إلى الداخل لإطعام أولادنا؟",
+    "هل تتوفّر الخزائن؟",
+    "أيمكنني إحضار عربة الأطفال؟",
+    "هل توجد غرف للصلاة في الداخل؟",
+    "أيمكن إقامة الحفلات في كيدزانيا؟",
+    "ما الفئة العمريّة الملائمة لكيدزانيا؟",
+    "ما البرامج المدرسيّة التي تقدّمونها في كيدزانيا؟",
+    "هل يستطيع المعلّمون / الراشدون المشاركة في نشاطات لعب الأدوار؟",
+    "ما معنى شركاء الصناعة؟",
+    "ما القيمة التي يقدّمها شريك الصناعة لكيدزانيا؟",
+    "ما الفائدة التي تعود لشركتي إن كنت أحد شركاء الصناعة؟",
+    "هل لديك سؤال مختلف؟",
+    "نشكرك على طلبك",
+    "تابعونا"
+   ]
+  },
+  "https://dubai.kidzania.com/files/8031": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8031",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/en-ae/pages/school-visits": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/school-visits",
+   "title": "School visits | KidZania Dubai",
+   "h1": "School Visits",
+   "description": "Swap the classroom for an interactive city where your students can learn all about the real world on a school trip like no other.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {
+    "free entry for teachers": "Free entry for teachers"
+   },
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "School Visits",
+    "School Bookings",
+    "Booking Pack",
+    "Group Bookings",
+    "For the lessons you can’t teach",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/files/3347": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/3347",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
+   "title": "What is KidZania | KidZania Dubai",
+   "h1": "What is KidZania?",
+   "description": "Kidzania is an innovative concept that offers the best learning experience for children through role-play.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "What is KidZania?",
+    "Role Play",
+    "kidZos",
+    "B.Kidzanian",
+    "Zupervisors",
+    "Awards",
+    "An interactive city, run by kids",
+    "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/files/8032": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8032",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
+   "title": "Redeeming KidZos | KidZania Dubai",
+   "h1": "Redeeming KidZos",
+   "description": "Your children can earn kidZos when they do different activities, and can spend them on items and activities throughout the city.",
+   "prices": {
+    "economy 4  16 yrs": {
+     "label": "Economy: 4 - 16 yrs",
+     "prices": [
+      195
+     ]
+    },
+    "premium 4  16 yrs": {
+     "label": "Premium: 4 - 16 yrs",
+     "prices": [
+      260
+     ]
+    },
+    "adult 17 yrs and above": {
+     "label": "Adult: 17 yrs and above",
+     "prices": [
+      90
+     ]
+    },
+    "toddler 2  3 yrs": {
+     "label": "Toddler: 2 - 3 yrs",
+     "prices": [
+      130
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "last entry 10pm 31 december": {
+     "what": "Last entry 10PM",
+     "when": "31 December"
+    }
+   },
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Book Now",
+    "Redeeming KidZos",
+    "The currency of KidZania",
     "Follow us on Social Media"
    ]
   }
@@ -146,11 +1261,33 @@
  },
  "allPaths": [
   "https://dubai.kidzania.com/ar-ae",
+  "https://dubai.kidzania.com/ar-ae/coming-soon/index",
+  "https://dubai.kidzania.com/ar-ae/faq",
+  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
+  "https://dubai.kidzania.com/ar-ae/pages/activities",
+  "https://dubai.kidzania.com/ar-ae/pages/birthday-parties",
+  "https://dubai.kidzania.com/ar-ae/pages/bkidzanian",
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-details",
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
+  "https://dubai.kidzania.com/ar-ae/pages/eventsandpromotions",
+  "https://dubai.kidzania.com/ar-ae/pages/kidzcongrezz",
+  "https://dubai.kidzania.com/ar-ae/pages/kidzos-redemption",
+  "https://dubai.kidzania.com/ar-ae/pages/school-visits",
+  "https://dubai.kidzania.com/ar-ae/pages/ticket-prices",
+  "https://dubai.kidzania.com/ar-ae/pages/we-care-contact-us",
+  "https://dubai.kidzania.com/ar-ae/pages/what-is-kidzania",
+  "https://dubai.kidzania.com/ar-ae/pages/winter_village",
+  "https://dubai.kidzania.com/ar-ae/partners",
+  "https://dubai.kidzania.com/ar-ae/privacy",
+  "https://dubai.kidzania.com/en-ae",
   "https://dubai.kidzania.com/en-ae/coming-soon/index",
   "https://dubai.kidzania.com/en-ae/faq",
+  "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204",
   "https://dubai.kidzania.com/en-ae/pages/activities",
   "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
   "https://dubai.kidzania.com/en-ae/pages/bkidzanian",
+  "https://dubai.kidzania.com/en-ae/pages/cookie-details",
+  "https://dubai.kidzania.com/en-ae/pages/cookie-policy",
   "https://dubai.kidzania.com/en-ae/pages/drop-shop",
   "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
   "https://dubai.kidzania.com/en-ae/pages/kidzcongrezz",
@@ -161,7 +1298,15 @@
   "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
   "https://dubai.kidzania.com/en-ae/pages/winter_village",
   "https://dubai.kidzania.com/en-ae/partners",
-  "https://dubai.kidzania.com/en-ae/privacy"
+  "https://dubai.kidzania.com/en-ae/privacy",
+  "https://dubai.kidzania.com/files/3204",
+  "https://dubai.kidzania.com/files/3347",
+  "https://dubai.kidzania.com/files/3615",
+  "https://dubai.kidzania.com/files/4482",
+  "https://dubai.kidzania.com/files/7952",
+  "https://dubai.kidzania.com/files/8025",
+  "https://dubai.kidzania.com/files/8031",
+  "https://dubai.kidzania.com/files/8032"
  ],
  "owner": "",
  "home": "https://dubai.kidzania.com/en-ae",
@@ -183,6 +1328,54 @@
   "http://kidzania.ae/en-ae/pages/we-care-contact-us": "2018-09-30T10:25:56+00:00",
   "http://kidzania.ae/en-ae/privacy": "2018-09-30T10:25:56+00:00"
  },
+ "knownUrls": [
+  "https://dubai.kidzania.com/ar-ae",
+  "https://dubai.kidzania.com/en-ae/coming-soon/index",
+  "https://dubai.kidzania.com/en-ae/faq",
+  "https://dubai.kidzania.com/en-ae/pages/activities",
+  "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
+  "https://dubai.kidzania.com/en-ae/pages/bkidzanian",
+  "https://dubai.kidzania.com/en-ae/pages/drop-shop",
+  "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions",
+  "https://dubai.kidzania.com/en-ae/pages/kidzcongrezz",
+  "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
+  "https://dubai.kidzania.com/en-ae/pages/school-visits",
+  "https://dubai.kidzania.com/en-ae/pages/ticket-prices",
+  "https://dubai.kidzania.com/en-ae/pages/we-care-contact-us",
+  "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
+  "https://dubai.kidzania.com/en-ae/pages/winter_village",
+  "https://dubai.kidzania.com/en-ae/partners",
+  "https://dubai.kidzania.com/en-ae/privacy",
+  "https://dubai.kidzania.com/en-ae",
+  "https://dubai.kidzania.com/files/8025",
+  "https://dubai.kidzania.com/ar-ae/pages/birthday-parties",
+  "https://dubai.kidzania.com/ar-ae/pages/eventsandpromotions",
+  "https://dubai.kidzania.com/ar-ae/pages/ticket-prices",
+  "https://dubai.kidzania.com/ar-ae/partners",
+  "https://dubai.kidzania.com/files/3204",
+  "https://dubai.kidzania.com/ar-ae/privacy",
+  "https://dubai.kidzania.com/ar-ae/pages/activities",
+  "https://dubai.kidzania.com/ar-ae/pages/school-visits",
+  "https://dubai.kidzania.com/ar-ae/pages/what-is-kidzania",
+  "https://dubai.kidzania.com/ar-ae/pages/kidzos-redemption",
+  "https://dubai.kidzania.com/files/4482",
+  "https://dubai.kidzania.com/ar-ae/pages/bkidzanian",
+  "https://dubai.kidzania.com/ar-ae/pages/kidzcongrezz",
+  "https://dubai.kidzania.com/ar-ae/pages/we-care-contact-us",
+  "https://dubai.kidzania.com/files/3615",
+  "https://dubai.kidzania.com/ar-ae/pages/winter_village",
+  "https://dubai.kidzania.com/en-ae/pages/cookie-policy",
+  "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204",
+  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
+  "https://dubai.kidzania.com/en-ae/pages/cookie-details",
+  "https://dubai.kidzania.com/ar-ae/pages/cookie-details",
+  "https://dubai.kidzania.com/ar-ae/coming-soon/index",
+  "https://dubai.kidzania.com/ar-ae/faq",
+  "https://dubai.kidzania.com/files/8031",
+  "https://dubai.kidzania.com/files/3347",
+  "https://dubai.kidzania.com/files/8032"
+ ],
  "seen": {
   "prices": [
    "economy 4  16 yrs",
@@ -199,35 +1392,13 @@
    "enjoy the best kids day out ever or buy an annual pass for yearround fun",
    "annual pass",
    "annual pass price aed 1999",
-   "15 discount on dubai ice rink tickets day session"
+   "15 discount on dubai ice rink tickets day session",
+   "free entry for teachers"
   ],
-  "headings": [
-   "ticket prices",
-   "opening times",
-   "book now",
-   "learning and fun rolled into one",
-   "activities",
-   "promotions  events",
-   "birthday parties",
-   "standard price",
-   "operational hours",
-   "book your visit",
-   "industry partners",
-   "kidzania around the world",
-   "contact",
-   "follow us on social media",
-   "zanku for contacting us",
-   "find your kidzania",
-   "a party theyll remember forever",
-   "economy",
-   "premium",
-   "toddler",
-   "baby",
-   "free",
-   "adult",
-   "annual pass",
-   "kidzania titans",
-   "become a kidzania citizen today"
+  "dates": [
+   "last entry 10pm 31 december",
+   "extra black condensed 2010",
+   "19000199 2010"
   ]
  }
 }

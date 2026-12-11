@@ -1,6 +1,902 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
- "social": {},
- "allPaths": []
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://www.kidoos-uae.com": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com",
+   "title": "Kidoos Entertainment | Book Kids' Fun Today!",
+   "h1": "",
+   "description": "Kidoos Entertainment offers indoor playgrounds, parties, workshops, and school trips at Deerfields and Dalma Mall. Fun, learning, and unforgettable moments for children.",
+   "prices": {},
+   "offers": {
+    "special offers": "Special Offers",
+    "unlimited": "unlimited"
+   },
+   "dates": {},
+   "headings": [
+    "Birthday Parties",
+    "Awesome School Trips",
+    "Little VIP Care",
+    "Special Offers",
+    "\"Love this place since ten years i am taking my kids there there is one staff she remembers my daughter since 8 years.\"",
+    "“Very good experience for my kids. Both my children always has a great time when they visit the play area at delma mall. Lots of rides, slides and soo much kids activities.. 5 stars service for sure.”",
+    "“Nice play area for kids, suitable for different children ages starting from 8 months. My baby enjoyed playing there. Prices are good for unlimited playtime, but I think the unlimited timing is for specific age group. They have a small cafe inside. I will definitely visit it again!”",
+    "\"A truly wonderful place, highly suitable for children from 8 months up to 12 years old. It offers a wide variety of games that cater to different age groups. The staff are highly respectful and cooperative with the children, showing continuous care and close attention to them throughout their time at the venue.\"",
+    "\"It was excellent, honestly. The place was very clean, and I'm currently seeing them have dance programs for children and they give out sweets to kids. It was very enjoyable, I highly recommend it, and the entire staff was excellent in their dealings.\""
+   ]
+  },
+  "https://www.kidoos-uae.com/birthday-parties": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/birthday-parties",
+   "title": "Abu Dhabi’s Best Birthday Party Destination — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover and celebrate fun-filled kids' parties at Kidoos Entertainment in Abu Dhabi. Customize your celebration with packages, add-ons, and easy online pay booking.",
+   "prices": {
+    "weekdays booking from kid": {
+     "label": "Weekdays Booking: from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekends booking from kid": {
+     "label": "Weekends Booking: from /kid",
+     "prices": [
+      89
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Party Basic Starter Packages",
+    "Pop-up Starter",
+    "Exclusive Starter",
+    "How to Book Online",
+    "Start Booking by Choosing Location"
+   ]
+  },
+  "https://www.kidoos-uae.com/locations": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/locations",
+   "title": "Deerfields Mall | Discover Family Fun Today — Kidoos Entertainment",
+   "h1": "One Place for Play, Learning & Discovery",
+   "description": "Explore Kidoos Entertainment at Deerfields Mall for engaging workshops, parties, and school trips that provide fun, learning, and discovery for all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "One Place for Play, Learning & Discovery",
+    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
+    "Visit Us"
+   ]
+  },
+  "https://www.kidoos-uae.com/prices-and-offers": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/prices-and-offers",
+   "title": "Prices and Offers | Discover Deals & Save Today — Kidoos Entertainment",
+   "h1": "Latest Offers",
+   "description": "Explore competitive prices and exclusive offers at Kidoos Entertainment. Perfect for parties, workshops, and group activities—reserve now for fun-filled experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Latest Offers"
+   ]
+  },
+  "https://www.kidoos-uae.com/summer-camp": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/summer-camp",
+   "title": "Summer Camp | Explore Summer Fun Now! — Kidoos Entertainment",
+   "h1": "Summer Camp is here!",
+   "description": "Join Kidoos Entertainment's summer camp for kids aged 5-12. Enjoy themed activities, workshops, and attractions at Dalma Mall and Deerfields Mall.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "mondays through fridays 30 june  29 august": {
+     "what": "Mondays through Fridays",
+     "when": "30 June — 29 August"
+    }
+   },
+   "headings": [
+    "Summer Camp is here!",
+    "Book and Pay Online"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-exclusive-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-exclusive-wd",
+   "title": "DM Party Booking Exclusive WD | Book Your Kids' Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exciting kids' party options at DM Party Booking Exclusive WD by Kidoos Entertainment at Dalma and Deerfields Malls.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Exclusive Party Weekdays Party Zone Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-popup-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-popup-wd",
+   "title": "DM Party Booking Popup WD | Book Your Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exciting kids' party bookings at Kidoos Entertainment in Dubai, including locations at Deerfields Mall and Dalma Mall. Perfect for children’s celebrations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Pop-up Party Weekdays Playground Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-popup-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-popup-we",
+   "title": "DM Party Booking Popup WE | Book Fun Parties Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exciting party booking options at Kidoos Entertainment in Dalma and Deerfields Mall. Perfect for kids’ celebrations, workshops, and group events.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Pop-up Party Weekends Playground Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-exclusive-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-exclusive-we",
+   "title": "DM Party Booking Exclusive WE | Book Your Event Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings and workshops at Kidoos Entertainment, with locations in Deerfields and Dalma Mall. Perfect for memorable celebrations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Exclusive Party Weekends Party Zone Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-popup-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-popup-we",
+   "title": "DF Party Booking Popup WE | Book Your Party Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover fun-filled children’s parties at Deerfields and Dalma Malls. Book your event easily with our online booking popup for memorable celebrations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Pop-up Party Weekends Playground Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-popup-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-popup-wd",
+   "title": "DF Party Booking Popup WD | Book Your Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore Kidoos Entertainment's DF Party Booking Popup WD for fun-filled parties at Deerfields and Dalma Malls. Easy booking for kids' celebrations and events.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Pop-up Party Weekdays Playground Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-exclusive-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-exclusive-wd",
+   "title": "DF Party Booking Exclusive WD | Book Fun Parties Now — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at DF Party Booking by Kidoos Entertainment. Celebrate with tailored parties and events for children at Deerfields and Dalma Malls.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Exclusive Party Weekdays Party Zone Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-exclusive-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-exclusive-we",
+   "title": "DF Party Booking Exclusive WE | Book Your Perfect Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at Deerfields and Dalma Malls with Kidoos Entertainment. Create memorable events with expert planning.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Exclusive Party Weekends Party Zone Area",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-packages": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-packages",
+   "title": "DM Party Packages | Book Unforgettable Kids Parties — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore DM Party Packages at Kidoos Entertainment for fun-filled kids' parties, workshops, and school trips at Deerfields and Dalma Mall locations.",
+   "prices": {
+    "popup starter  starting price from kid": {
+     "label": "Pop-up Starter — Starting price from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekdays  starting price from kid": {
+     "label": "WEEKDAYS — Starting price from /kid",
+     "prices": [
+      89
+     ]
+    },
+    "exclusive starter  starting price from kid": {
+     "label": "Exclusive Starter — Starting price from /kid",
+     "prices": [
+      117
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch",
+    "Pop-up Starter",
+    "Exclusive Starter"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-packages": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-packages",
+   "title": "DF Party Packages | Book Memorable Kids Parties Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover engaging kids party packages at Kidoos Entertainment, available at Deerfields and Dalma Mall locations, including workshops and group trips.",
+   "prices": {
+    "popup starter  starting price from kid": {
+     "label": "Pop-up Starter — Starting price from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekdays  starting price from kid": {
+     "label": "WEEKDAYS — Starting price from /kid",
+     "prices": [
+      89
+     ]
+    },
+    "exclusive starter  starting price from kid": {
+     "label": "Exclusive Starter — Starting price from /kid",
+     "prices": [
+      117
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch",
+    "Pop-up Starter",
+    "Exclusive Starter"
+   ]
+  },
+  "https://www.kidoos-uae.com/vipbooking-1": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/vipbooking-1",
+   "title": "Little VIP Care | Trusted Drop-Off & Playtime Service — Kidoos Entertainment",
+   "h1": "",
+   "description": "Enjoy peace of mind with Little VIP Care! Safe, supervised play and care for kids with flexible hourly and multi-session packages at Kidoos.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Hourly Little VIP Care"
+   ]
+  },
+  "https://www.kidoos-uae.com/vipbooking-2": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/vipbooking-2",
+   "title": "Little VIP Care | Trusted Drop-Off & Playtime Service — Kidoos Entertainment",
+   "h1": "",
+   "description": "Enjoy peace of mind with Little VIP Care! Safe, supervised play and care for kids with flexible hourly and multi-session packages at Kidoos.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Little VIP Care Packages"
+   ]
+  },
+  "https://www.kidoos-uae.com/wintercamp": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/wintercamp",
+   "title": "Kidoos Winter Wonder Camp — Kidoos Entertainment",
+   "h1": "",
+   "description": "Join Kidoos Entertainment's winter camp for kids aged 4-12. Enjoy themed activities, workshops, and attractions at Dalma Mall and Deerfields Mall.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "mondays through fridays 8 december  2 january": {
+     "what": "Mondays through Fridays",
+     "when": "8 December — 2 January"
+    }
+   },
+   "headings": []
+  },
+  "https://www.kidoos-uae.com/wintercamp-reg": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/wintercamp-reg",
+   "title": "Winter Camp Form | Register Today for Winter Fun — Kidoos Entertainment",
+   "h1": "",
+   "description": "Sign up for Winter Camp sessions at Kidoos Entertainment in Abu Dhabi. Join fun-filled activities for kids at Deerfields Mall and Dalma Mall locations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Register Now"
+   ]
+  },
+  "https://www.kidoos-uae.com/outdoor-party-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/outdoor-party-wd",
+   "title": "Outdoor Party Booking Weekdays | Book Your Outdoor Celebration Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Book outdoor parties with Kidoos Entertainment. Enjoy various events, workshops, and group activities in a fun, outdoor setting.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Outdoor Party Packages (Weekdays)",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/outdoor-party-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/outdoor-party-we",
+   "title": "Outdoor Party Booking Weekends | Book Your Outdoor Celebration Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Book outdoor parties with Kidoos Entertainment. Enjoy various events, workshops, and group activities in a fun, outdoor setting.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Outdoor Party Packages (Weekends)",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/cart": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/cart",
+   "title": "Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Shopping Cart"
+   ]
+  },
+  "https://www.kidoos-uae.com/parties": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/parties",
+   "title": "Abu Dhabi’s Best Birthday Party Destination — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover and celebrate fun-filled kids' parties at Kidoos Entertainment in Abu Dhabi. Customize your celebration with packages, add-ons, and easy online pay booking.",
+   "prices": {
+    "weekdays booking from kid": {
+     "label": "Weekdays Booking: from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekends booking from kid": {
+     "label": "Weekends Booking: from /kid",
+     "prices": [
+      89
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Party Basic Starter Packages",
+    "Pop-up Starter",
+    "Exclusive Starter",
+    "How to Book Online",
+    "Start Booking by Choosing Location"
+   ]
+  },
+  "https://www.kidoos-uae.com/outdoor-parties": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/outdoor-parties",
+   "title": "Outdoor Parties | Book Your Outdoor Celebration Now — Kidoos Entertainment",
+   "h1": "",
+   "description": "Plan unforgettable outdoor parties with Kidoos Entertainment. Book your stress-free celebration today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Outdoor Party Packages"
+   ]
+  },
+  "https://www.kidoos-uae.com/deerfields-mall": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/deerfields-mall",
+   "title": "Deerfields Mall | Discover Family Fun Today — Kidoos Entertainment",
+   "h1": "One Place for Play, Learning & Discovery",
+   "description": "Explore Kidoos Entertainment at Deerfields Mall for engaging workshops, parties, and school trips that provide fun, learning, and discovery for all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "One Place for Play, Learning & Discovery",
+    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
+    "Visit Us"
+   ]
+  },
+  "https://www.kidoos-uae.com/dalma-mall": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dalma-mall",
+   "title": "Dalma Mall | Discover Fun & Learning – Book Now — Kidoos Entertainment",
+   "h1": "One Place for Play, Learning & Discovery",
+   "description": "Explore Dalma Mall's Kidoos Entertainment for parties, workshops, and activities. Enjoy all-day fun, learning, and discovery at Abu Dhabi's premier destination.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "One Place for Play, Learning & Discovery",
+    "Experience #alldayfun at Dalma Branch!Experience #alldayfun at Dalma Branch!Experience #alldayfun at Dalma Branch! Experience #alldayfun at Dalma Branch!",
+    "Kafé Specialty Coffee",
+    "Visit Us"
+   ]
+  },
+  "https://www.kidoos-uae.com/schooltrip": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/schooltrip",
+   "title": "Where Memorable School Fields Trips Begin — Kidoos Entertainment",
+   "h1": "",
+   "description": "Give your students a fun and active break at Kidoos Entertainment! Our school trips offer safe, supervised play with activities like the Softplay, Toddlers area, Trampoline, and Arts & Crafts—making learning through play unforgettable.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "School Trip Booking",
+    "How to Book Online"
+   ]
+  },
+  "https://www.kidoos-uae.com/workshops": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/workshops",
+   "title": "Workshops | Discover Kids' Workshops Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore engaging and educational workshops at Kidoos Entertainment across Abu Dhabi, including arts, science, cooking, gardening, and movement activities for children.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Workshops",
+    "Creativity Workshop",
+    "Little Scientist",
+    "Little Chef",
+    "Little Gardener",
+    "Let's Move"
+   ]
+  },
+  "https://www.kidoos-uae.com/about-us": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/about-us",
+   "title": "About Us | Discover Indoor Fun Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Kidoos Entertainment offers a vibrant indoor play area in Abu Dhabi with safe, engaging activities for children 12 and under. Book parties and workshops now.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.kidoos-uae.com/contact-us": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/contact-us",
+   "title": "Contact 2 — Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We would like to hear from youWe would like to hear from youWe would like to hear from you We would like to hear from you"
+   ]
+  },
+  "https://www.kidoos-uae.com/vipcare": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/vipcare",
+   "title": "Abu Dhabi’s Best Birthday Party Destination — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover and celebrate fun-filled kids' parties at Kidoos Entertainment in Abu Dhabi. Customize your celebration with packages, add-ons, and easy online pay booking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Little VIP Care"
+   ]
+  },
+  "https://www.kidoos-uae.com/school-trip": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/school-trip",
+   "title": "Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.kidoos-uae.com/rules-of-play": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/rules-of-play",
+   "title": "Rules of Play | Enjoy Safe Play Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore safe play rules at Kidoos Entertainment, ensuring fun for children aged 12 and under with supervised, secure environments in Deerfields and Dalma Malls.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Rules of Play"
+   ]
+  },
+  "https://www.kidoos-uae.com/faqs": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/faqs",
+   "title": "FAQs 1 — Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Frequently Asked Questions & T&Cs"
+   ]
+  },
+  "https://www.kidoos-uae.com/home": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/home",
+   "title": "Kidoos Entertainment | Book Kids' Fun Today!",
+   "h1": "",
+   "description": "Kidoos Entertainment offers indoor playgrounds, parties, workshops, and school trips at Deerfields and Dalma Mall. Fun, learning, and unforgettable moments for children.",
+   "prices": {},
+   "offers": {
+    "special offers": "Special Offers",
+    "unlimited": "unlimited"
+   },
+   "dates": {},
+   "headings": [
+    "Birthday Parties",
+    "Awesome School Trips",
+    "Little VIP Care",
+    "Special Offers",
+    "\"Love this place since ten years i am taking my kids there there is one staff she remembers my daughter since 8 years.\"",
+    "“Very good experience for my kids. Both my children always has a great time when they visit the play area at delma mall. Lots of rides, slides and soo much kids activities.. 5 stars service for sure.”",
+    "“Nice play area for kids, suitable for different children ages starting from 8 months. My baby enjoyed playing there. Prices are good for unlimited playtime, but I think the unlimited timing is for specific age group. They have a small cafe inside. I will definitely visit it again!”",
+    "\"A truly wonderful place, highly suitable for children from 8 months up to 12 years old. It offers a wide variety of games that cater to different age groups. The staff are highly respectful and cooperative with the children, showing continuous care and close attention to them throughout their time at the venue.\"",
+    "\"It was excellent, honestly. The place was very clean, and I'm currently seeing them have dance programs for children and they give out sweets to kids. It was very enjoyable, I highly recommend it, and the entire staff was excellent in their dealings.\""
+   ]
+  },
+  "https://www.kidoos-uae.com/summerdalma": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/summerdalma",
+   "title": "Summer Camp Dalma | Discover Summer Fun Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Experience engaging summer activities for kids at Summer Camp Dalma, offering creative workshops, science, cooking, gardening, and active games in a safe environment.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "creativity workshop 30 june to 4 july": {
+     "what": "Creativity Workshop",
+     "when": "30 June to 4 July"
+    },
+    "and week 6   4 to 8 august": {
+     "what": "and Week 6 ( )",
+     "when": "4 to 8 August"
+    },
+    "little scientist 7 to 11 july": {
+     "what": "Little Scientist",
+     "when": "7 to 11 July"
+    },
+    "and week 7   11 to 15 august": {
+     "what": "and Week 7 ( )",
+     "when": "11 to 15 August"
+    },
+    "little chef 14 to 18 july": {
+     "what": "Little Chef",
+     "when": "14 to 18 July"
+    },
+    "and week 8   18 to 22 august": {
+     "what": "and Week 8 ( )",
+     "when": "18 to 22 August"
+    },
+    "little gardener 21 june to 25 july": {
+     "what": "Little Gardener",
+     "when": "21 June to 25 July"
+    },
+    "and week 9   25 to 29 august": {
+     "what": "and Week 9 ( )",
+     "when": "25 to 29 August"
+    },
+    "lets move 28 july to 1 august": {
+     "what": "Let's Move",
+     "when": "28 July to 1 August"
+    }
+   },
+   "headings": [
+    "Choose Package",
+    "Creativity Workshop",
+    "Little Scientist",
+    "Little Chef",
+    "Little Gardener",
+    "Let's Move"
+   ]
+  },
+  "https://www.kidoos-uae.com/summerdeerfields": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/summerdeerfields",
+   "title": "Summer Camp Deerfields | Join Summer Fun Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore engaging summer camps at Deerfields with creative workshops, science, cooking, gardening, and sports activities for kids of all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "workshop 30 june to 4 july": {
+     "what": "Workshop",
+     "when": "30 June to 4 July"
+    },
+    "and week 6   4 to 8 august": {
+     "what": "and Week 6 ( )",
+     "when": "4 to 8 August"
+    },
+    "scientist 7 to 11 july": {
+     "what": "Scientist",
+     "when": "7 to 11 July"
+    },
+    "and week 7   11 to 15 august": {
+     "what": "and Week 7 ( )",
+     "when": "11 to 15 August"
+    },
+    "buy now 14 to 18 july": {
+     "what": "BUY NOW",
+     "when": "14 to 18 July"
+    },
+    "and week 8   18 to 22 august": {
+     "what": "and Week 8 ( )",
+     "when": "18 to 22 August"
+    },
+    "gardener 21 june to 25 july": {
+     "what": "Gardener",
+     "when": "21 June to 25 July"
+    },
+    "and week 9   25 to 29 august": {
+     "what": "and Week 9 ( )",
+     "when": "25 to 29 August"
+    },
+    "buy now 28 july to 1 august": {
+     "what": "BUY NOW",
+     "when": "28 July to 1 August"
+    }
+   },
+   "headings": [
+    "Choose Package",
+    "Creativity Workshop",
+    "Little Scientist",
+    "Little Chef",
+    "Little Gardener",
+    "Let's Move"
+   ]
+  },
+  "https://www.kidoos-uae.com/under-construction-page": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/under-construction-page",
+   "title": "Under Construction Page | Discover Our New Features Today - Kidoos Entertainment",
+   "h1": "",
+   "description": "Visit Kidoos Entertainment's Under Construction page for updates and upcoming features. Stay tuned for the latest news and releases.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Under Construction"
+   ]
+  },
+  "https://www.kidoos-uae.com/partners": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/partners",
+   "title": "Partners | Discover Partnership Opportunities Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore collaboration with Kidoos Entertainment, offering engaging parties, workshops, and group trips at Deerfields and Dalma Malls in the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.kidoos-uae.com/dfschooltrip": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dfschooltrip",
+   "title": "Affordable School Visits from AED 25 | Kidoos Indoor Playground — Kidoos Entertainment",
+   "h1": "",
+   "description": "Affordable, active, and unforgettable! Kidoos school trip packages start at AED 25 per student—perfect for group fun and learning.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch School Trip Booking",
+    "Need Help?"
+   ]
+  }
+ },
+ "social": {
+  "facebook": "http://www.facebook.com/2008/fbml",
+  "instagram": "https://www.instagram.com/kidoos_uae",
+  "tiktok": "https://www.tiktok.com/@kidoos_uae"
+ },
+ "allPaths": [
+  "https://www.kidoos-uae.com",
+  "https://www.kidoos-uae.com/about-us",
+  "https://www.kidoos-uae.com/birthday-parties",
+  "https://www.kidoos-uae.com/cart",
+  "https://www.kidoos-uae.com/contact-us",
+  "https://www.kidoos-uae.com/dalma-mall",
+  "https://www.kidoos-uae.com/deerfields-mall",
+  "https://www.kidoos-uae.com/df-party-exclusive-wd",
+  "https://www.kidoos-uae.com/df-party-exclusive-we",
+  "https://www.kidoos-uae.com/df-party-packages",
+  "https://www.kidoos-uae.com/df-party-popup-wd",
+  "https://www.kidoos-uae.com/df-party-popup-we",
+  "https://www.kidoos-uae.com/dfschooltrip",
+  "https://www.kidoos-uae.com/dm-party-exclusive-wd",
+  "https://www.kidoos-uae.com/dm-party-exclusive-we",
+  "https://www.kidoos-uae.com/dm-party-packages",
+  "https://www.kidoos-uae.com/dm-party-popup-wd",
+  "https://www.kidoos-uae.com/dm-party-popup-we",
+  "https://www.kidoos-uae.com/dmschooltrip",
+  "https://www.kidoos-uae.com/faqs",
+  "https://www.kidoos-uae.com/home",
+  "https://www.kidoos-uae.com/locations",
+  "https://www.kidoos-uae.com/outdoor-parties",
+  "https://www.kidoos-uae.com/outdoor-party-wd",
+  "https://www.kidoos-uae.com/outdoor-party-we",
+  "https://www.kidoos-uae.com/parties",
+  "https://www.kidoos-uae.com/partners",
+  "https://www.kidoos-uae.com/prices-and-offers",
+  "https://www.kidoos-uae.com/rules-of-play",
+  "https://www.kidoos-uae.com/school-trip",
+  "https://www.kidoos-uae.com/schooltrip",
+  "https://www.kidoos-uae.com/search",
+  "https://www.kidoos-uae.com/store",
+  "https://www.kidoos-uae.com/summer-camp",
+  "https://www.kidoos-uae.com/summerdalma",
+  "https://www.kidoos-uae.com/summerdeerfields",
+  "https://www.kidoos-uae.com/under-construction-page",
+  "https://www.kidoos-uae.com/vipbooking-1",
+  "https://www.kidoos-uae.com/vipbooking-2",
+  "https://www.kidoos-uae.com/vipcare",
+  "https://www.kidoos-uae.com/wintercamp",
+  "https://www.kidoos-uae.com/wintercamp-reg",
+  "https://www.kidoos-uae.com/workshops"
+ ],
+ "owner": "BY KIDOOS ENTERTAINMENT L.L.C",
+ "home": "https://www.kidoos-uae.com/",
+ "images": [],
+ "ogImage": "http://static1.squarespace.com/static/686a68caa337cb7d77312fa9/t/686a69317923090ca22441c7/1751804209784/Kidoos+logo+2019.png?format=1500w",
+ "logo": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/e61dfff3-84b4-41fa-a3fc-ceb212f7730f/Kidoos+logo+2019.png?format=1500w",
+ "icon": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/cd864b44-cf32-4277-bc62-dd89cf40a886/favicon.ico?format=100w",
+ "sitemap": {
+  "https://www.kidoos-uae.com/about-us": "2025-08-10",
+  "https://www.kidoos-uae.com/summer-camp": "2025-08-10",
+  "https://www.kidoos-uae.com/home": "2026-01-09",
+  "https://www.kidoos-uae.com/deerfields-mall": "2025-08-10",
+  "https://www.kidoos-uae.com/parties": "2026-01-09",
+  "https://www.kidoos-uae.com/contact-us": "2025-07-17",
+  "https://www.kidoos-uae.com/dalma-mall": "2025-08-10",
+  "https://www.kidoos-uae.com/summerdalma": "2025-08-10",
+  "https://www.kidoos-uae.com/dm-party-exclusive-wd": "2025-08-10",
+  "https://www.kidoos-uae.com/workshops": "2025-08-10",
+  "https://www.kidoos-uae.com/summerdeerfields": "2025-08-10",
+  "https://www.kidoos-uae.com/prices-and-offers": "2025-08-13",
+  "https://www.kidoos-uae.com/under-construction-page": "2025-08-10",
+  "https://www.kidoos-uae.com/partners": "2025-08-10",
+  "https://www.kidoos-uae.com/faqs": "2026-01-28",
+  "https://www.kidoos-uae.com/rules-of-play": "2025-08-11",
+  "https://www.kidoos-uae.com/dm-party-popup-wd": "2025-08-11",
+  "https://www.kidoos-uae.com/dm-party-popup-we": "2025-08-11",
+  "https://www.kidoos-uae.com/dm-party-exclusive-we": "2025-08-11",
+  "https://www.kidoos-uae.com/df-party-popup-we": "2025-08-11",
+  "https://www.kidoos-uae.com/df-party-popup-wd": "2025-08-11",
+  "https://www.kidoos-uae.com/df-party-exclusive-wd": "2025-08-11",
+  "https://www.kidoos-uae.com/df-party-exclusive-we": "2025-08-11",
+  "https://www.kidoos-uae.com/dm-party-packages": "2025-09-10",
+  "https://www.kidoos-uae.com/df-party-packages": "2025-09-10",
+  "https://www.kidoos-uae.com/dfschooltrip": "2025-10-05",
+  "https://www.kidoos-uae.com/schooltrip": "2025-09-19",
+  "https://www.kidoos-uae.com/dmschooltrip": "2025-10-05",
+  "https://www.kidoos-uae.com/vipcare": "2025-10-15",
+  "https://www.kidoos-uae.com/vipbooking-1": "2025-10-15",
+  "https://www.kidoos-uae.com/vipbooking-2": "2025-10-15",
+  "https://www.kidoos-uae.com/wintercamp": "2025-12-08",
+  "https://www.kidoos-uae.com/wintercamp-reg": "2025-12-29",
+  "https://www.kidoos-uae.com/outdoor-party-wd": "2026-01-02",
+  "https://www.kidoos-uae.com/outdoor-party-we": "2026-01-02",
+  "https://www.kidoos-uae.com/outdoor-parties": "2026-01-05",
+  "https://www.kidoos-uae.com/store": ""
+ },
+ "knownUrls": [
+  "https://www.kidoos-uae.com",
+  "https://www.kidoos-uae.com/birthday-parties",
+  "https://www.kidoos-uae.com/locations",
+  "https://www.kidoos-uae.com/prices-and-offers",
+  "https://www.kidoos-uae.com/summer-camp",
+  "https://www.kidoos-uae.com/dm-party-exclusive-wd",
+  "https://www.kidoos-uae.com/dm-party-popup-wd",
+  "https://www.kidoos-uae.com/dm-party-popup-we",
+  "https://www.kidoos-uae.com/dm-party-exclusive-we",
+  "https://www.kidoos-uae.com/df-party-popup-we",
+  "https://www.kidoos-uae.com/df-party-popup-wd",
+  "https://www.kidoos-uae.com/df-party-exclusive-wd",
+  "https://www.kidoos-uae.com/df-party-exclusive-we",
+  "https://www.kidoos-uae.com/dm-party-packages",
+  "https://www.kidoos-uae.com/df-party-packages",
+  "https://www.kidoos-uae.com/vipbooking-1",
+  "https://www.kidoos-uae.com/vipbooking-2",
+  "https://www.kidoos-uae.com/wintercamp",
+  "https://www.kidoos-uae.com/wintercamp-reg",
+  "https://www.kidoos-uae.com/outdoor-party-wd",
+  "https://www.kidoos-uae.com/outdoor-party-we",
+  "https://www.kidoos-uae.com/cart",
+  "https://www.kidoos-uae.com/parties",
+  "https://www.kidoos-uae.com/outdoor-parties",
+  "https://www.kidoos-uae.com/deerfields-mall",
+  "https://www.kidoos-uae.com/dalma-mall",
+  "https://www.kidoos-uae.com/schooltrip",
+  "https://www.kidoos-uae.com/workshops",
+  "https://www.kidoos-uae.com/about-us",
+  "https://www.kidoos-uae.com/contact-us",
+  "https://www.kidoos-uae.com/vipcare",
+  "https://www.kidoos-uae.com/school-trip",
+  "https://www.kidoos-uae.com/rules-of-play",
+  "https://www.kidoos-uae.com/faqs",
+  "https://www.kidoos-uae.com/home",
+  "https://www.kidoos-uae.com/summerdalma",
+  "https://www.kidoos-uae.com/summerdeerfields",
+  "https://www.kidoos-uae.com/under-construction-page",
+  "https://www.kidoos-uae.com/partners",
+  "https://www.kidoos-uae.com/dfschooltrip"
+ ],
+ "seen": {
+  "prices": [
+   "weekdays booking from kid",
+   "weekends booking from kid",
+   "popup starter  starting price from kid",
+   "weekdays  starting price from kid",
+   "exclusive starter  starting price from kid"
+  ],
+  "offers": [
+   "special offers",
+   "unlimited"
+  ],
+  "dates": [
+   "mondays through fridays 30 june  29 august",
+   "mondays through fridays 8 december  2 january",
+   "creativity workshop 30 june to 4 july",
+   "and week 6   4 to 8 august",
+   "little scientist 7 to 11 july",
+   "and week 7   11 to 15 august",
+   "little chef 14 to 18 july",
+   "and week 8   18 to 22 august",
+   "little gardener 21 june to 25 july",
+   "and week 9   25 to 29 august",
+   "lets move 28 july to 1 august",
+   "workshop 30 june to 4 july",
+   "scientist 7 to 11 july",
+   "buy now 14 to 18 july",
+   "gardener 21 june to 25 july",
+   "buy now 28 july to 1 august"
+  ]
+ }
 }

@@ -1,13 +1,168 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://locobear.ae/": {
+  "https://locobear.ae": {
    "ok": true,
-   "url": "https://locobear.ae/",
+   "url": "https://locobear.ae",
    "title": "Indoor Entertainment & Adventure Park in Dubai | Loco Bear Dubai",
+   "h1": "GO LOCO WINTER CAMP",
    "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
    "prices": {},
    "offers": {},
+   "dates": {},
+   "headings": [
+    "GO LOCO WINTER CAMP",
+    "GO WILD GO LOCO",
+    "DISCOVER",
+    "A TRULY UNIQUE ENTERTAINMENT PARK IN DUBAI",
+    "DUBAI’S ULTIMATE INDOOR THEME PARK",
+    "ACTIVITIES AT LOCO BEAR",
+    "TRAMPOLINE PARK",
+    "SOFT PLAY",
+    "LASER TAG",
+    "HYPER BOWLING",
+    "BOWLING",
+    "SLIME UNIVERSE",
+    "WALL CLIMBING",
+    "Arcade games",
+    "VR EXPERIENCE",
+    "UNBEATABLE LOCO OFFERS",
+    "GROUP EXPERIENCES",
+    "GO LOCO TOGETHER",
+    "What Guests Say",
+    "BLOGS, NEWS, & ARTICLES",
+    "FAQ",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/summer-camp": {
+   "ok": true,
+   "url": "https://locobear.ae/summer-camp",
+   "title": "Kids Summer Camp in Dubai, UAE| Ages 5–14 | 9 Activities, One Venue",
+   "h1": "Kids summer camp in Dubai",
+   "description": "GO LOCO Summer Camp runs 29 June–28 August 2026 for kids aged 5–14 in Al Quoz 2. Nine activities daily - trampoline, laser tag, bowling & more, with meals and supervision included, from AED 199/day. Book single days or the full week.",
+   "prices": {
+    "full day 830 am  400 pm  day or 9week": {
+     "label": "Full Day: 8:30 AM – 4:00 PM ( /day or 9/week)",
+     "prices": [
+      299,
+      1.09
+     ]
+    },
+    "half day 830 am  130 pm  day or week": {
+     "label": "Half Day: 8:30 AM – 1:30 PM ( /day or /week)",
+     "prices": [
+      199,
+      799
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "dates timings  ages at a glance 29 june  28 august 2026": {
+     "what": "DATES, TIMINGS & AGES AT A GLANCE",
+     "when": "29 June – 28 August 2026"
+    }
+   },
+   "headings": [
+    "Kids summer camp in Dubai",
+    "Book your Child’s spot today!",
+    "WHAT IS GO LOCO SUMMER CAMP?",
+    "SUMMER CAMP ACTIVITIES FOR KIDS",
+    "Trampoline",
+    "SOFT PLAY",
+    "Wall Climbing",
+    "Laser Tag",
+    "Bowling",
+    "Arcade Games",
+    "Slime & Crafts",
+    "Team Challenges",
+    "SUMMER CAMP PRICES IN DUBAI",
+    "HALF – DAY",
+    "FULL – DAY",
+    "1 WEEK – HALF DAY",
+    "1 WEEK – FULL DAY",
+    "DATES, TIMINGS & AGES AT A GLANCE",
+    "WHY IT’S ONE OF THE BEST SUMMER CAMPS IN DUBAI",
+    "One Transparent Price",
+    "Nine Activities, One Roof",
+    "100% Indoor & Cool",
+    "TYPICAL DAY AT GO LOCO SUMMER CAMP",
+    "MOMENTS FROM KIDS SUMMER CAMP",
+    "WHAT FAMILIES SAY",
+    "Book Your Kids Fun-Filled Summer Camp Today",
+    "Your Summer camp Questions, Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/half-term-camp": {
+   "ok": true,
+   "url": "https://locobear.ae/half-term-camp",
+   "title": "Half-Term Kids Camp in Dubai | Ages 5–14, 12+ Activities | Loco Bear",
+   "h1": "Half-Term Camp for Kids in Dubai",
+   "description": "Loco Bear's Half-Term Camp fills Dubai's school mid-term break for kids aged 5–14 in Al Quoz 2. 12+ activities - trampoline, laser tag, bowling & more, meals and supervision included, from AED 199/day. Flexible to fit your schedule - half-day, single days or full weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "halfterm camp dates timings  ages 1216 october 2026": {
+     "what": "HALF-TERM CAMP DATES, TIMINGS & AGES",
+     "when": "12-16 October 2026"
+    }
+   },
+   "headings": [
+    "Half-Term Camp for Kids in Dubai",
+    "Book your Child’s spot today!",
+    "WHAT IS GO LOCO KIDS HALF-TERM CAMP?",
+    "HALF-TERM CAMP ACTIVITIES FOR KIDS",
+    "Trampoline",
+    "SOFT PLAY",
+    "Wall Climbing",
+    "Laser Tag",
+    "Bowling",
+    "Arcade Games",
+    "Slime & Crafts",
+    "Team Challenges",
+    "KIDS HALF-TERM CAMP PRICES IN DUBAI",
+    "HALF – DAY",
+    "FULL – DAY",
+    "1 WEEK – HALF DAY",
+    "1 WEEK – FULL DAY",
+    "HALF-TERM CAMP DATES, TIMINGS & AGES",
+    "WHY IT’S ONE OF THE BEST HALF-TERM CAMPS IN DUBAI",
+    "One Transparent Price",
+    "12+ Activities, One Roof",
+    "Flexible for a Short Break",
+    "TYPICAL DAY AT GO LOCO KIDS HALF-TERM CAMP",
+    "MOMENTS FROM KIDS HALF-TERM CAMP",
+    "WHAT FAMILIES SAY",
+    "Book Your Kid’s Half-Term Camp Today",
+    "Your Half-Term camp Questions, Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/campus-goes-loco-brochure": {
+   "ok": true,
+   "url": "https://locobear.ae/campus-goes-loco-brochure",
+   "title": "Campus Goes Loco Brochure",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/author/anil": {
+   "ok": true,
+   "url": "https://locobear.ae/author/anil",
+   "title": "Indoor Entertainment & Adventure Park in Dubai | Loco Bear Dubai",
+   "h1": "GO LOCO WINTER CAMP",
+   "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
    "headings": [
     "GO LOCO WINTER CAMP",
     "GO WILD GO LOCO",
@@ -37,6 +192,7 @@
    "ok": true,
    "url": "https://locobear.ae/birthday-party",
    "title": "Kids Birthday Party Venue & Packages in Dubai, Al Quoz | Loco Bear",
+   "h1": "birthday party packages in dubai",
    "description": "Make your birthday celebration one to remember at Loco Bear, Al Quoz. Enjoy bowling, laser tag, trampolines, arcade games and more, with customizable party packages for kids and teens.",
    "prices": {
     "dynamic duo": {
@@ -59,6 +215,7 @@
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "birthday party packages in dubai",
     "Book Your Party Today!",
@@ -82,9 +239,11 @@
    "ok": true,
    "url": "https://locobear.ae/venue-privatization",
    "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
    "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Private event venue in Dubai",
     "Book Your Private Event Today",
@@ -102,6 +261,7 @@
    "ok": true,
    "url": "https://locobear.ae/offers",
    "title": "Loco Bear Offers & Deals | Indoor Entertainment Packages Dubai",
+   "h1": "Offers",
    "description": "Discover exclusive offers, combo deals, and activity packages at Loco Bear Dubai for games, adventures, celebrations, and indoor entertainment experiences.Book your pass today",
    "prices": {},
    "offers": {
@@ -110,6 +270,7 @@
     "jump climb bowl and explore endless adventures with unlimited trampoline and soft play plu": "Jump, climb, bowl, and explore endless adventures with unlimited trampoline and soft play, plus exciting games and activities!",
     "play more and save more  get 50 off on weekdays  20 off on weekends on game credits only f": "PLAY MORE AND SAVE MORE — GET 50% OFF ON WEEKDAYS & 20% OFF ON WEEKENDS ON GAME CREDITS. ONLY FOR STUDENTS WHO ARE 14+."
    },
+   "dates": {},
    "headings": [
     "Offers",
     "ANNIVERSARY OFFERS",
@@ -159,9 +320,11 @@
    "ok": true,
    "url": "https://locobear.ae/price",
    "title": "Pricing | Loco Bear Dubai",
+   "h1": "Pricing",
    "description": "Explore Loco Bear Dubai ticket prices and enjoy combo offers instantly with a Loco Bear card. If you don’t have a card, a minimum recharge of AED 250 is required.",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Pricing",
     "PAY",
@@ -175,10 +338,45 @@
     "Feeling FOMO?"
    ]
   },
+  "https://locobear.ae/author/sarang": {
+   "ok": true,
+   "url": "https://locobear.ae/author/sarang",
+   "title": "Indoor Entertainment & Adventure Park in Dubai | Loco Bear Dubai",
+   "h1": "GO LOCO WINTER CAMP",
+   "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GO LOCO WINTER CAMP",
+    "GO WILD GO LOCO",
+    "DISCOVER",
+    "A TRULY UNIQUE ENTERTAINMENT PARK IN DUBAI",
+    "DUBAI’S ULTIMATE INDOOR THEME PARK",
+    "ACTIVITIES AT LOCO BEAR",
+    "TRAMPOLINE PARK",
+    "SOFT PLAY",
+    "LASER TAG",
+    "HYPER BOWLING",
+    "BOWLING",
+    "SLIME UNIVERSE",
+    "WALL CLIMBING",
+    "Arcade games",
+    "VR EXPERIENCE",
+    "UNBEATABLE LOCO OFFERS",
+    "GROUP EXPERIENCES",
+    "GO LOCO TOGETHER",
+    "What Guests Say",
+    "BLOGS, NEWS, & ARTICLES",
+    "FAQ",
+    "Feeling FOMO?"
+   ]
+  },
   "https://locobear.ae/tourist-offers": {
    "ok": true,
    "url": "https://locobear.ae/tourist-offers",
    "title": "Tourist Offers in Dubai | Enjoy Exclusive Deals at Loco Bear Dubai",
+   "h1": "GO LOCO in DUBAI",
    "description": "Enjoy exclusive tourist offers at Loco Bear Dubai, a premier Indoor Entertainment destination. Discover exciting attractions, family fun, and special deals designed for visitors.",
    "prices": {
     "buy 1 adult all access pass and get 1 kids all access pass free": {
@@ -197,6 +395,7 @@
    "offers": {
     "30 off": "30% OFF."
    },
+   "dates": {},
    "headings": [
     "GO LOCO in DUBAI",
     "Claim Your Offer Today",
@@ -211,13 +410,79 @@
     "Feeling FOMO?"
    ]
   },
+  "https://locobear.ae/price/offers": {
+   "ok": true,
+   "url": "https://locobear.ae/price/offers",
+   "title": "Loco Bear Offers & Deals | Indoor Entertainment Packages Dubai",
+   "h1": "Offers",
+   "description": "Discover exclusive offers, combo deals, and activity packages at Loco Bear Dubai for games, adventures, celebrations, and indoor entertainment experiences.Book your pass today",
+   "prices": {},
+   "offers": {
+    "special offers": "SPECIAL OFFERS",
+    "unlimited fun all day long": "Unlimited Fun, All Day Long!",
+    "jump climb bowl and explore endless adventures with unlimited trampoline and soft play plu": "Jump, climb, bowl, and explore endless adventures with unlimited trampoline and soft play, plus exciting games and activities!",
+    "play more and save more  get 50 off on weekdays  20 off on weekends on game credits only f": "PLAY MORE AND SAVE MORE — GET 50% OFF ON WEEKDAYS & 20% OFF ON WEEKENDS ON GAME CREDITS. ONLY FOR STUDENTS WHO ARE 14+."
+   },
+   "dates": {},
+   "headings": [
+    "Offers",
+    "ANNIVERSARY OFFERS",
+    "Birthday Cashback",
+    "Buy 1 Get 1 Pizza",
+    "GO LOCO @ AED 17",
+    "Go Extra Loco",
+    "Price Drop Alert!",
+    "Special Events",
+    "Special Offers",
+    "SPECIAL OFFERS",
+    "ALL DAY PASS",
+    "ALL ACCESS PASS",
+    "THE MORE, THE MERRIER",
+    "LOCO COMBOS",
+    "FUN-TASTIC 4",
+    "225 Credits",
+    "BOSS BABY",
+    "140 Credits",
+    "LASER TAG WARRIORS",
+    "349 Credits",
+    "LOCO CHALLENGE",
+    "165 Credits",
+    "DYNAMIC DUO",
+    "179 Credits",
+    "LOCO LOADED",
+    "CURRENT OFFERS",
+    "BIRTHDAY FREEBIE",
+    "LOCO FIESTA",
+    "LOCO +1",
+    "SOFT PLAY MONTHLY MEMBERSHIP",
+    "LOCO STUDENTS PASS",
+    "MOMMY & ME SLIME SESSIONS",
+    "Current Offers",
+    "All Day Pass",
+    "All Access Pass",
+    "Week Day Offers",
+    "Turbo Tuesday",
+    "Loco Baddies",
+    "WEEK DAY OFFERS",
+    "LOCO BADDIES",
+    "CURIOUS? LET’S TALK",
+    "Feeling FOMO?"
+   ]
+  },
   "https://locobear.ae/winter-camp-dubai": {
    "ok": true,
    "url": "https://locobear.ae/winter-camp-dubai",
    "title": "Kids winter camp in dubai | Ages 5–14, 12+ Activities | Loco Bear",
+   "h1": "Kids Winter Camp in Dubai",
    "description": "Winter camp in Dubai for kids aged 5–14 at Loco Bear, Al Quoz. 12+ winter camp activities, meals & supervision included. 14 Dec–1 Jan. From AED 199/day. Book now!",
    "prices": {},
    "offers": {},
+   "dates": {
+    "winter camp dates timings  ages 14 dec  1 jan 2026": {
+     "what": "WINTER CAMP DATES, TIMINGS & AGES",
+     "when": "14 Dec - 1 Jan 2026"
+    }
+   },
    "headings": [
     "Kids Winter Camp in Dubai",
     "Book your Child’s spot today!",
@@ -253,10 +518,1098 @@
    "ok": true,
    "url": "https://locobear.ae/book-spot",
    "title": "Book Your Spot | Loco Bear Dubai",
+   "h1": "",
    "description": "Book your spot at Loco Bear Dubai and get ready for an unforgettable experience. Reserve your visit in advance and enjoy exciting attractions, games, and entertainment.",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games": {
+   "ok": true,
+   "url": "https://locobear.ae/games",
+   "title": "Indoor Games & Fun Entertainment Activities in Dubai | Loco Bear Dubai",
+   "h1": "All Activities",
+   "description": "Explore exciting indoor games and entertainment attractions at Loco Bear Dubai featuring arcade games, VR adventures, bowling, laser tag, trampoline park, wall climbing, and nonstop fun for all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "All Activities",
+    "ONE VENUE, ENDLESS ACTIVITIES FOR ALL AGE GROUPS",
+    "ACTIVITIES",
+    "Arcade Games",
+    "Bowling",
+    "Laser Tag",
+    "Wall Climbing",
+    "Soft Play",
+    "Slime Universe",
+    "Trampoline",
+    "VR Experience",
+    "Darts",
+    "FAQ",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/trampoline": {
+   "ok": true,
+   "url": "https://locobear.ae/trampoline",
+   "title": "Indoor Trampoline Park in Dubai for Kids & Adults | Loco Bear Al Quoz",
+   "h1": "TRAMPOLINE & NINJA COURSE",
+   "description": "Jump across 9 zones at Loco Bear's indoor trampoline park in Al Quoz 2, Dubai. Two-storey ninja course, foam pit and dodgeball for kids and adults. From AED 99.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "TRAMPOLINE & NINJA COURSE",
+    "WHAT IS THE TRAMPOLINE PARK AT LOCO BEAR DUBAI?",
+    "TRAMPOLINE PRICING",
+    "Best Offers",
+    "9 ZONES INSIDE OUR INDOOR TRAMPOLINE PARK",
+    "Free Jump Arena",
+    "Two-Storey Ninja Course",
+    "Foam Pit Zone",
+    "Wipeout Zone",
+    "Basketball Dunk Zone",
+    "Dodgeball Area",
+    "Parkour Zone",
+    "Adrenaline Slides",
+    "Interactive Game Walls",
+    "SAFETY, HEIGHT & WHAT TO WEAR",
+    "HEIGHT RULES",
+    "Before You Jump",
+    "WHY JUMP AT LOCO BEAR DUBAI",
+    "More than jumping",
+    "Built for every age",
+    "Part of a bigger day out",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "ARCADE GAMES",
+    "What Guests Say",
+    "Trampoline park gallery",
+    "Ready to Jump?",
+    "GROUP EXPERIENCES",
+    "TRAMPOLINE PARK FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/softplay": {
+   "ok": true,
+   "url": "https://locobear.ae/softplay",
+   "title": "Soft Play Area in Dubai | Kids Play Area Al Quoz | Loco Bear",
+   "h1": "SOFT PLAY AREA In Dubai",
+   "description": "Soft play in Al Quoz, Dubai for toddlers and kids up to 160 cm. Padded slides, ball pits and climbing frames with trained supervisors. From AED 75. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SOFT PLAY AREA In Dubai",
+    "WHAT IS SOFT PLAY AT LOCO BEAR DUBAI?",
+    "INSIDE OUR INDOOR PLAYGROUND",
+    "Climbing Frames",
+    "Multi-Lane Slides",
+    "Ball Pits",
+    "Crawl Tunnels",
+    "SOFT PLAY PRICING",
+    "HEIGHT: UNDER 108 CM",
+    "HEIGHT: ABOVE 108 CM",
+    "Best Offers",
+    "Safe, Clean & Ready to Play",
+    "SAFETY & HYGIENE",
+    "Before You Visit",
+    "WHY PARENTS CHOOSE LOCO BEAR",
+    "Loved by Dubai Parents",
+    "Parents Can Relax",
+    "9 Activities, One Roof",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "ARCADE GAMES",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Soft Play Gallery",
+    "Ready to Dive In?",
+    "GROUP EXPERIENCES",
+    "SOFT PLAY AREA FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/arcade-games": {
+   "ok": true,
+   "url": "https://locobear.ae/games/arcade-games",
+   "title": "Indoor Arcade Games in Dubai for Adults & Kids - Al Quoz | Loco Bear",
+   "h1": "ARCADE GAMES IN Dubai",
+   "description": "Explore exciting arcade games at Loco Bear in Al Quoz, Dubai. From racing and claw machines to VR and redemption games, there’s plenty to enjoy for both adults and kids. Check out our latest offers.",
+   "prices": {
+    "all prices in credits 1 credit ": {
+     "label": "All prices in credits. 1 credit =",
+     "prices": [
+      1
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ARCADE GAMES IN Dubai",
+    "WHAT IS THE ARCADE AT LOCO BEAR DUBAI?",
+    "30+ ARCADE GAMES TO PLAY",
+    "Video Games",
+    "Ticket Games",
+    "Fun Picks",
+    "ARCADE PRICING",
+    "ARCADE GAMES",
+    "Best Offers",
+    "Other Activities",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME LAB",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Arcade games gallery",
+    "Ready to Level Up?",
+    "GROUP EXPERIENCES",
+    "ARCADE FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/bowling-in-Dubai": {
+   "ok": true,
+   "url": "https://locobear.ae/games/bowling-in-Dubai",
+   "title": "Bowling alley in Dubai - Al Quoz Lanes & Prices | Loco Bear",
+   "h1": "Bowling Alley in Dubai",
+   "description": "Enjoy bowling at Loco Bear in Al Quoz, Dubai. Hit our neon-lit lanes, play arcade games and enjoy great food - perfect for friends, families and group outings. Check bowling prices and book your lane.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Bowling Alley in Dubai",
+    "WHAT IS BOWLING AT LOCO BEAR?",
+    "WAYS TO BOWL AT LOCO BEAR",
+    "Standard Bowling",
+    "Group Bowling",
+    "Hyper Bowling",
+    "Bumper Bowling",
+    "BOWLING PRICING",
+    "BOWLING",
+    "BOWLING (GROUP)",
+    "HYPER BOWLING",
+    "Best Offers",
+    "WHY BOWL AT LOCO BEAR",
+    "Food & Drinks to Your Lane",
+    "Bowling Plus 8 More Activities",
+    "Other Activities",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "ARCADE GAMES",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Bowling gallery",
+    "Ready to Bowl?",
+    "GROUP EXPERIENCES",
+    "BOWLING FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/darts": {
+   "ok": true,
+   "url": "https://locobear.ae/darts",
+   "title": "Play Darts in Dubai | Interactive Darts Game at Loco Bear",
+   "h1": "DARTS IN Dubai",
+   "description": "Play darts in Dubai at Loco Bear, Al Quoz 2. Interactive electronic dartboards, 2 to 5 players per board, starting from AED 99. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "DARTS IN Dubai",
+    "WHAT IS INTERACTIVE DARTS AT LOCO BEAR?",
+    "DARTS PRICING",
+    "DARTS",
+    "Best Offers",
+    "WHY PLAY DARTS AT LOCO BEAR?",
+    "ONE BOARD, UP TO 5 PLAYERS",
+    "SCORING DONE FOR YOU",
+    "PART OF A BIGGER HUB",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME LAB",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "ARCADE GAMES",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Darts gallery",
+    "READY TO AIM FOR THE BULLSEYE?",
+    "GROUP EXPERIENCES",
+    "DARTS FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/laser-tag": {
+   "ok": true,
+   "url": "https://locobear.ae/games/laser-tag",
+   "title": "Action-Packed Laser Tag Arena in Dubai | Loco Bear Dubai",
+   "h1": "Laser Tag in Dubai",
+   "description": "Play laser tag in Dubai at Loco Bear's tactical arena, two battle zones, 30 or 60-min sessions, up to 40 players, ages 7+. Book online in Al Quoz 2.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Laser Tag in Dubai",
+    "WHAT IS LASER TAG AT LOCO BEAR?",
+    "LASER TAG PRICING",
+    "BATTLE ISLAND",
+    "STAR SHIELD",
+    "Best Offers",
+    "SAFETY, AGES & WHAT TO WEAR",
+    "THE ESSENTIALS",
+    "BEFORE YOU PLAY",
+    "WHY PLAY LASER TAG AT LOCO BEAR?",
+    "Multiple Tactical Arenas",
+    "Built for Bigger Groups",
+    "Part of a Bigger Hub",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME UNIVERSE",
+    "ARCADE GAMES",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Laser tag gallery",
+    "Ready to Suit Up?",
+    "GROUP EXPERIENCES",
+    "LASER TAG FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/wall-climbing": {
+   "ok": true,
+   "url": "https://locobear.ae/games/wall-climbing",
+   "title": "Indoor Wall Climbing & Fun Rock Climbing in Dubai | Loco Bear Dubai",
+   "h1": "Wall Climbing in Dubai",
+   "description": "Challenge yourself with exciting indoor rock and wall climbing experiences at Loco Bear Dubai featuring fun climbing walls, adventure zones, and action-packed activities for all skill levels.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Wall Climbing in Dubai",
+    "WHAT IS WALL CLIMBING AT LOCO BEAR DUBAI?",
+    "7 CLIMBING WALLS, 7 DIFFERENT CHALLENGES",
+    "Tunnel",
+    "Leap Of Faith",
+    "Stairway To Heaven",
+    "Musical",
+    "Wave",
+    "Cube",
+    "Astro",
+    "WALL CLIMBING PRICING",
+    "WALL CLIMBING",
+    "Best Offers",
+    "SAFETY, HEIGHT & WHAT TO WEAR",
+    "THE ESSENTIALS",
+    "Before You Climb",
+    "WHY WALL CLIMBING AT LOCO BEAR",
+    "Seven Walls, Seven Challenges",
+    "Built for All Ages",
+    "Part of a Bigger Day Out",
+    "Other activities at Loco Bear",
+    "ARCADE GAMES",
+    "SOFT PLAY",
+    "SLIME UNIVESRE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Wall climbing gallery",
+    "Ready to Reach the Top?",
+    "GROUP EXPERIENCES",
+    "WALL CLIMBING FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/softplay": {
+   "ok": true,
+   "url": "https://locobear.ae/games/softplay",
+   "title": "Soft Play Area in Dubai | Kids Play Area Al Quoz | Loco Bear",
+   "h1": "SOFT PLAY AREA In Dubai",
+   "description": "Soft play in Al Quoz, Dubai for toddlers and kids up to 160 cm. Padded slides, ball pits and climbing frames with trained supervisors. From AED 75. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SOFT PLAY AREA In Dubai",
+    "WHAT IS SOFT PLAY AT LOCO BEAR DUBAI?",
+    "INSIDE OUR INDOOR PLAYGROUND",
+    "Climbing Frames",
+    "Multi-Lane Slides",
+    "Ball Pits",
+    "Crawl Tunnels",
+    "SOFT PLAY PRICING",
+    "HEIGHT: UNDER 108 CM",
+    "HEIGHT: ABOVE 108 CM",
+    "Best Offers",
+    "Safe, Clean & Ready to Play",
+    "SAFETY & HYGIENE",
+    "Before You Visit",
+    "WHY PARENTS CHOOSE LOCO BEAR",
+    "Loved by Dubai Parents",
+    "Parents Can Relax",
+    "9 Activities, One Roof",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "ARCADE GAMES",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Soft Play Gallery",
+    "Ready to Dive In?",
+    "GROUP EXPERIENCES",
+    "SOFT PLAY AREA FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/slime-universe": {
+   "ok": true,
+   "url": "https://locobear.ae/games/slime-universe",
+   "title": "Kids' Slime Making & Slime Universe in Al Quoz 2 - Loco Bear",
+   "h1": "Slime Universe in Dubai",
+   "description": "Create colorful slime, explore interactive slime activities, and enjoy hands-on creative fun at Loco Bear’s Slime Universe in Al Quoz, Dubai - perfect for kids, creative play, birthday parties",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Slime Universe in Dubai",
+    "WHAT IS SLIME UNIVERSE AT LOCO BEAR DUBAI?",
+    "CHOOSE YOUR SLIME EXPERIENCE",
+    "SLIME LAB",
+    "GLOW IN THE DARK",
+    "SLIME UNIVERSE PRICING",
+    "SLIME UNIVERSE",
+    "Best Offers",
+    "Safety and What to wear",
+    "THE ESSENTIALS",
+    "Before You Play",
+    "WHY MAKE SLIME AT LOCO BEAR?",
+    "Two Ways to Play",
+    "Guided, Not Chaotic",
+    "Part of a Bigger Day Out",
+    "Other Activities",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "ARCADE GAMES",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Slime universe gallery",
+    "Ready to Get Slimy?",
+    "GROUP EXPERIENCES",
+    "LIVE UNIVERSE FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/trampoline": {
+   "ok": true,
+   "url": "https://locobear.ae/games/trampoline",
+   "title": "Indoor Trampoline Park in Dubai for Kids & Adults | Loco Bear Al Quoz",
+   "h1": "TRAMPOLINE & NINJA COURSE",
+   "description": "Jump across 9 zones at Loco Bear's indoor trampoline park in Al Quoz 2, Dubai. Two-storey ninja course, foam pit and dodgeball for kids and adults. From AED 99.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "TRAMPOLINE & NINJA COURSE",
+    "WHAT IS THE TRAMPOLINE PARK AT LOCO BEAR DUBAI?",
+    "TRAMPOLINE PRICING",
+    "Best Offers",
+    "9 ZONES INSIDE OUR INDOOR TRAMPOLINE PARK",
+    "Free Jump Arena",
+    "Two-Storey Ninja Course",
+    "Foam Pit Zone",
+    "Wipeout Zone",
+    "Basketball Dunk Zone",
+    "Dodgeball Area",
+    "Parkour Zone",
+    "Adrenaline Slides",
+    "Interactive Game Walls",
+    "SAFETY, HEIGHT & WHAT TO WEAR",
+    "HEIGHT RULES",
+    "Before You Jump",
+    "WHY JUMP AT LOCO BEAR DUBAI",
+    "More than jumping",
+    "Built for every age",
+    "Part of a bigger day out",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "ARCADE GAMES",
+    "What Guests Say",
+    "Trampoline park gallery",
+    "Ready to Jump?",
+    "GROUP EXPERIENCES",
+    "TRAMPOLINE PARK FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/vr-games": {
+   "ok": true,
+   "url": "https://locobear.ae/games/vr-games",
+   "title": "Top VR Games & Virtual Reality Experiences in Dubai | Loco Bear Dubai",
+   "h1": "VR Experience in Dubai",
+   "description": "Step into immersive VR games and virtual reality experiences at Loco Bear in Al Quoz, Dubai with action-packed adventures, exciting fun for friends, families, and gamers.",
+   "prices": {
+    "all prices in credits 1 credit ": {
+     "label": "All prices in credits. 1 credit =",
+     "prices": [
+      1
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "VR Experience in Dubai",
+    "VR EXPERIENCE AT LOCO BEAR",
+    "10 VR GAME MODES ON MOTION SEATS",
+    "Story Worlds",
+    "Sci-Fi and Deep Sea",
+    "Epic Quests",
+    "VR GAMES PRICING",
+    "VR EXPERIENCE",
+    "Best Offers",
+    "WHY PLAY VR AT LOCO BEAR?",
+    "10 DIFFERENT WORLDS",
+    "SEATED MOTION RIDE",
+    "PART OF A BIGGER VISIT",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME LAB",
+    "LASER TAG",
+    "ARCADE GAMES",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "VR games gallery",
+    "Ready to ride?",
+    "GROUP EXPERIENCES",
+    "VR EXPERIENCE FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/games/darts": {
+   "ok": true,
+   "url": "https://locobear.ae/games/darts",
+   "title": "Play Darts in Dubai | Interactive Darts Game at Loco Bear",
+   "h1": "DARTS IN Dubai",
+   "description": "Play darts in Dubai at Loco Bear, Al Quoz 2. Interactive electronic dartboards, 2 to 5 players per board, starting from AED 99. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "DARTS IN Dubai",
+    "WHAT IS INTERACTIVE DARTS AT LOCO BEAR?",
+    "DARTS PRICING",
+    "DARTS",
+    "Best Offers",
+    "WHY PLAY DARTS AT LOCO BEAR?",
+    "ONE BOARD, UP TO 5 PLAYERS",
+    "SCORING DONE FOR YOU",
+    "PART OF A BIGGER HUB",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME LAB",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "ARCADE GAMES",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Darts gallery",
+    "READY TO AIM FOR THE BULLSEYE?",
+    "GROUP EXPERIENCES",
+    "DARTS FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/trampoline/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/trampoline/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/trampoline/birthday-party": {
+   "ok": true,
+   "url": "https://locobear.ae/trampoline/birthday-party",
+   "title": "Kids Birthday Party Venue & Packages in Dubai, Al Quoz | Loco Bear",
+   "h1": "birthday party packages in dubai",
+   "description": "Make your birthday celebration one to remember at Loco Bear, Al Quoz. Enjoy bowling, laser tag, trampolines, arcade games and more, with customizable party packages for kids and teens.",
+   "prices": {
+    "dynamic duo": {
+     "label": "Dynamic Duo",
+     "prices": [
+      265
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      265
+     ]
+    },
+    "showdown": {
+     "label": "Showdown",
+     "prices": [
+      220
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "birthday party packages in dubai",
+    "Book Your Party Today!",
+    "Why families choose Loco Bear for birthday parties in Dubai",
+    "Download birthday party packages & menu",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our most popular birthday party packages",
+    "Dynamic Duo",
+    "Loco Rush",
+    "Showdown",
+    "Birthday celebration moments at Loco Bear",
+    "What Guests Say",
+    "Book Your Birthday Party",
+    "Your Birthday Party Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/trampoline/team-building": {
+   "ok": true,
+   "url": "https://locobear.ae/trampoline/team-building",
+   "title": "The Best Corporate Team Building Activities in Dubai | Loco Bear Dubai",
+   "h1": "Team building activities in Dubai",
+   "description": "Host exciting corporate team building activities in Dubai at Loco Bear featuring bowling, laser tag, arcade games, VR experiences, group challenges, food, and indoor entertainment for teams of all sizes.",
+   "prices": {
+    "the office olympics": {
+     "label": "The Office Olympics",
+     "prices": [
+      225
+     ]
+    },
+    "loco competition": {
+     "label": "Loco Competition",
+     "prices": [
+      200
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      180
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Team building activities in Dubai",
+    "Book Your Teams’ Spot Today!",
+    "Team building activities with a LOCO twist",
+    "Corporate event brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our Team Building Packages",
+    "The Office Olympics",
+    "Loco Competition",
+    "Loco Rush",
+    "Corporate Visited Us",
+    "Corporate team building gallery",
+    "What Guests Say",
+    "Ready to plan your next corporate team building event?",
+    "Your Team Building Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/trampoline/school-trips": {
+   "ok": true,
+   "url": "https://locobear.ae/trampoline/school-trips",
+   "title": "Fun School Trip in Dubai | Perfect for School Student Group Activities | Loco Bear Dubai",
+   "h1": "School Field Trips",
+   "description": "Plan exciting school field trips at Loco Bear Dubai with interactive games, team challenges, adventure activities, and safe indoor experiences designed for student groups, school outings, and fun learning beyond the classroom.",
+   "prices": {
+    "junior adventure": {
+     "label": "Junior Adventure",
+     "prices": [
+      130
+     ]
+    },
+    "explorers quest": {
+     "label": "Explorer's Quest",
+     "prices": [
+      200
+     ]
+    },
+    "teen escape": {
+     "label": "Teen Escape",
+     "prices": [
+      250
+     ]
+    }
+   },
+   "offers": {
+    "do teachers get free entry during school visits": "Do teachers get free entry during school visits?",
+    "yes  teachers enjoy free entry in line with the moe studenttoteacher ratio pod assistant t": "Yes — teachers enjoy free entry in line with the MOE student-to-teacher ratio. POD assistant teachers also receive complimentary tickets. This is included as part of every school package at no extra cost."
+   },
+   "dates": {
+    "package durations range from hours depending on the package chosen junior adventure runs f": {
+     "what": "Package durations range from hours depending on the package chosen. Junior Adventure runs for approximately 2.5 hours, while Explorer’s Quest and Teen Escape ea",
+     "when": "2.5 to 3.5"
+    }
+   },
+   "headings": [
+    "School Field Trips",
+    "Book Your School Field Trip",
+    "Why choose Loco Bear for school field trips in Dubai",
+    "School field trip brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our school field trip pricing",
+    "Junior Adventure",
+    "Explorer's Quest",
+    "Teen Escape",
+    "Schools That Went Loco",
+    "School field trip gallery",
+    "What Guests Say",
+    "Ready to book your school field trip in Dubai?",
+    "School field trip FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/softplay/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/softplay/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/softplay/birthday-party": {
+   "ok": true,
+   "url": "https://locobear.ae/softplay/birthday-party",
+   "title": "Kids Birthday Party Venue & Packages in Dubai, Al Quoz | Loco Bear",
+   "h1": "birthday party packages in dubai",
+   "description": "Make your birthday celebration one to remember at Loco Bear, Al Quoz. Enjoy bowling, laser tag, trampolines, arcade games and more, with customizable party packages for kids and teens.",
+   "prices": {
+    "dynamic duo": {
+     "label": "Dynamic Duo",
+     "prices": [
+      265
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      265
+     ]
+    },
+    "showdown": {
+     "label": "Showdown",
+     "prices": [
+      220
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "birthday party packages in dubai",
+    "Book Your Party Today!",
+    "Why families choose Loco Bear for birthday parties in Dubai",
+    "Download birthday party packages & menu",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our most popular birthday party packages",
+    "Dynamic Duo",
+    "Loco Rush",
+    "Showdown",
+    "Birthday celebration moments at Loco Bear",
+    "What Guests Say",
+    "Book Your Birthday Party",
+    "Your Birthday Party Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/softplay/team-building": {
+   "ok": true,
+   "url": "https://locobear.ae/softplay/team-building",
+   "title": "The Best Corporate Team Building Activities in Dubai | Loco Bear Dubai",
+   "h1": "Team building activities in Dubai",
+   "description": "Host exciting corporate team building activities in Dubai at Loco Bear featuring bowling, laser tag, arcade games, VR experiences, group challenges, food, and indoor entertainment for teams of all sizes.",
+   "prices": {
+    "the office olympics": {
+     "label": "The Office Olympics",
+     "prices": [
+      225
+     ]
+    },
+    "loco competition": {
+     "label": "Loco Competition",
+     "prices": [
+      200
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      180
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Team building activities in Dubai",
+    "Book Your Teams’ Spot Today!",
+    "Team building activities with a LOCO twist",
+    "Corporate event brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our Team Building Packages",
+    "The Office Olympics",
+    "Loco Competition",
+    "Loco Rush",
+    "Corporate Visited Us",
+    "Corporate team building gallery",
+    "What Guests Say",
+    "Ready to plan your next corporate team building event?",
+    "Your Team Building Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/softplay/school-trips": {
+   "ok": true,
+   "url": "https://locobear.ae/softplay/school-trips",
+   "title": "Fun School Trip in Dubai | Perfect for School Student Group Activities | Loco Bear Dubai",
+   "h1": "School Field Trips",
+   "description": "Plan exciting school field trips at Loco Bear Dubai with interactive games, team challenges, adventure activities, and safe indoor experiences designed for student groups, school outings, and fun learning beyond the classroom.",
+   "prices": {
+    "junior adventure": {
+     "label": "Junior Adventure",
+     "prices": [
+      130
+     ]
+    },
+    "explorers quest": {
+     "label": "Explorer's Quest",
+     "prices": [
+      200
+     ]
+    },
+    "teen escape": {
+     "label": "Teen Escape",
+     "prices": [
+      250
+     ]
+    }
+   },
+   "offers": {
+    "do teachers get free entry during school visits": "Do teachers get free entry during school visits?",
+    "yes  teachers enjoy free entry in line with the moe studenttoteacher ratio pod assistant t": "Yes — teachers enjoy free entry in line with the MOE student-to-teacher ratio. POD assistant teachers also receive complimentary tickets. This is included as part of every school package at no extra cost."
+   },
+   "dates": {
+    "package durations range from hours depending on the package chosen junior adventure runs f": {
+     "what": "Package durations range from hours depending on the package chosen. Junior Adventure runs for approximately 2.5 hours, while Explorer’s Quest and Teen Escape ea",
+     "when": "2.5 to 3.5"
+    }
+   },
+   "headings": [
+    "School Field Trips",
+    "Book Your School Field Trip",
+    "Why choose Loco Bear for school field trips in Dubai",
+    "School field trip brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our school field trip pricing",
+    "Junior Adventure",
+    "Explorer's Quest",
+    "Teen Escape",
+    "Schools That Went Loco",
+    "School field trip gallery",
+    "What Guests Say",
+    "Ready to book your school field trip in Dubai?",
+    "School field trip FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/arcade-games/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/arcade-games/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/arcade-games/birthday-party": {
+   "ok": true,
+   "url": "https://locobear.ae/arcade-games/birthday-party",
+   "title": "Kids Birthday Party Venue & Packages in Dubai, Al Quoz | Loco Bear",
+   "h1": "birthday party packages in dubai",
+   "description": "Make your birthday celebration one to remember at Loco Bear, Al Quoz. Enjoy bowling, laser tag, trampolines, arcade games and more, with customizable party packages for kids and teens.",
+   "prices": {
+    "dynamic duo": {
+     "label": "Dynamic Duo",
+     "prices": [
+      265
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      265
+     ]
+    },
+    "showdown": {
+     "label": "Showdown",
+     "prices": [
+      220
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "birthday party packages in dubai",
+    "Book Your Party Today!",
+    "Why families choose Loco Bear for birthday parties in Dubai",
+    "Download birthday party packages & menu",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our most popular birthday party packages",
+    "Dynamic Duo",
+    "Loco Rush",
+    "Showdown",
+    "Birthday celebration moments at Loco Bear",
+    "What Guests Say",
+    "Book Your Birthday Party",
+    "Your Birthday Party Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/arcade-games/team-building": {
+   "ok": true,
+   "url": "https://locobear.ae/arcade-games/team-building",
+   "title": "The Best Corporate Team Building Activities in Dubai | Loco Bear Dubai",
+   "h1": "Team building activities in Dubai",
+   "description": "Host exciting corporate team building activities in Dubai at Loco Bear featuring bowling, laser tag, arcade games, VR experiences, group challenges, food, and indoor entertainment for teams of all sizes.",
+   "prices": {
+    "the office olympics": {
+     "label": "The Office Olympics",
+     "prices": [
+      225
+     ]
+    },
+    "loco competition": {
+     "label": "Loco Competition",
+     "prices": [
+      200
+     ]
+    },
+    "loco rush": {
+     "label": "Loco Rush",
+     "prices": [
+      180
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Team building activities in Dubai",
+    "Book Your Teams’ Spot Today!",
+    "Team building activities with a LOCO twist",
+    "Corporate event brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our Team Building Packages",
+    "The Office Olympics",
+    "Loco Competition",
+    "Loco Rush",
+    "Corporate Visited Us",
+    "Corporate team building gallery",
+    "What Guests Say",
+    "Ready to plan your next corporate team building event?",
+    "Your Team Building Questions Answered",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/arcade-games/school-trips": {
+   "ok": true,
+   "url": "https://locobear.ae/arcade-games/school-trips",
+   "title": "Fun School Trip in Dubai | Perfect for School Student Group Activities | Loco Bear Dubai",
+   "h1": "School Field Trips",
+   "description": "Plan exciting school field trips at Loco Bear Dubai with interactive games, team challenges, adventure activities, and safe indoor experiences designed for student groups, school outings, and fun learning beyond the classroom.",
+   "prices": {
+    "junior adventure": {
+     "label": "Junior Adventure",
+     "prices": [
+      130
+     ]
+    },
+    "explorers quest": {
+     "label": "Explorer's Quest",
+     "prices": [
+      200
+     ]
+    },
+    "teen escape": {
+     "label": "Teen Escape",
+     "prices": [
+      250
+     ]
+    }
+   },
+   "offers": {
+    "do teachers get free entry during school visits": "Do teachers get free entry during school visits?",
+    "yes  teachers enjoy free entry in line with the moe studenttoteacher ratio pod assistant t": "Yes — teachers enjoy free entry in line with the MOE student-to-teacher ratio. POD assistant teachers also receive complimentary tickets. This is included as part of every school package at no extra cost."
+   },
+   "dates": {
+    "package durations range from hours depending on the package chosen junior adventure runs f": {
+     "what": "Package durations range from hours depending on the package chosen. Junior Adventure runs for approximately 2.5 hours, while Explorer’s Quest and Teen Escape ea",
+     "when": "2.5 to 3.5"
+    }
+   },
+   "headings": [
+    "School Field Trips",
+    "Book Your School Field Trip",
+    "Why choose Loco Bear for school field trips in Dubai",
+    "School field trip brochures & packages",
+    "Brochure",
+    "Packages",
+    "Menu",
+    "Our school field trip pricing",
+    "Junior Adventure",
+    "Explorer's Quest",
+    "Teen Escape",
+    "Schools That Went Loco",
+    "School field trip gallery",
+    "What Guests Say",
+    "Ready to book your school field trip in Dubai?",
+    "School field trip FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/bowling-in-dubai/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/bowling-in-dubai/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
     "Feeling FOMO?"
    ]
   }
@@ -269,35 +1622,88 @@
   "linkedin": "https://www.linkedin.com/company/locobear-dxb"
  },
  "allPaths": [
+  "https://locobear.ae",
   "https://locobear.ae/about-us",
   "https://locobear.ae/arcade-games",
+  "https://locobear.ae/arcade-games/birthday-party",
+  "https://locobear.ae/arcade-games/school-trips",
+  "https://locobear.ae/arcade-games/team-building",
+  "https://locobear.ae/arcade-games/venue-privatization",
+  "https://locobear.ae/author/anil",
+  "https://locobear.ae/author/sarang",
   "https://locobear.ae/author/sujit",
   "https://locobear.ae/birthday-party",
   "https://locobear.ae/book-spot",
   "https://locobear.ae/bowling-in-dubai",
+  "https://locobear.ae/bowling-in-dubai/birthday-party",
+  "https://locobear.ae/bowling-in-dubai/school-trips",
+  "https://locobear.ae/bowling-in-dubai/team-building",
+  "https://locobear.ae/bowling-in-dubai/venue-privatization",
+  "https://locobear.ae/campus-goes-loco-brochure",
   "https://locobear.ae/contact-us",
+  "https://locobear.ae/darts",
   "https://locobear.ae/darts-dubai",
+  "https://locobear.ae/darts-dubai/birthday-party",
+  "https://locobear.ae/darts-dubai/school-trips",
+  "https://locobear.ae/darts-dubai/team-building",
+  "https://locobear.ae/darts-dubai/venue-privatization",
   "https://locobear.ae/faqs",
   "https://locobear.ae/gallery",
   "https://locobear.ae/games",
+  "https://locobear.ae/games/arcade-games",
+  "https://locobear.ae/games/bowling-in-Dubai",
+  "https://locobear.ae/games/darts",
+  "https://locobear.ae/games/laser-tag",
+  "https://locobear.ae/games/slime-universe",
+  "https://locobear.ae/games/softplay",
+  "https://locobear.ae/games/trampoline",
+  "https://locobear.ae/games/vr-games",
+  "https://locobear.ae/games/wall-climbing",
+  "https://locobear.ae/half-term-camp",
   "https://locobear.ae/house-rules",
   "https://locobear.ae/kids-freestyle-academy",
   "https://locobear.ae/laser-tag",
+  "https://locobear.ae/laser-tag/birthday-party",
+  "https://locobear.ae/laser-tag/school-trips",
+  "https://locobear.ae/laser-tag/team-building",
+  "https://locobear.ae/laser-tag/venue-privatization",
   "https://locobear.ae/loco-lounge",
   "https://locobear.ae/offers",
   "https://locobear.ae/price",
+  "https://locobear.ae/price/offers",
   "https://locobear.ae/privacy-policy",
   "https://locobear.ae/safety-policy",
   "https://locobear.ae/school-trips",
   "https://locobear.ae/slime-universe",
+  "https://locobear.ae/slime-universe/birthday-party",
+  "https://locobear.ae/slime-universe/school-trips",
+  "https://locobear.ae/slime-universe/team-building",
+  "https://locobear.ae/slime-universe/venue-privatization",
   "https://locobear.ae/softplay",
+  "https://locobear.ae/softplay/birthday-party",
+  "https://locobear.ae/softplay/school-trips",
+  "https://locobear.ae/softplay/team-building",
+  "https://locobear.ae/softplay/venue-privatization",
+  "https://locobear.ae/summer-camp",
   "https://locobear.ae/team-building",
   "https://locobear.ae/termsandconditions",
   "https://locobear.ae/tourist-offers",
   "https://locobear.ae/trampoline",
+  "https://locobear.ae/trampoline/birthday-party",
+  "https://locobear.ae/trampoline/school-trips",
+  "https://locobear.ae/trampoline/team-building",
+  "https://locobear.ae/trampoline/venue-privatization",
   "https://locobear.ae/venue-privatization",
   "https://locobear.ae/vr-games",
+  "https://locobear.ae/vr-games/birthday-party",
+  "https://locobear.ae/vr-games/school-trips",
+  "https://locobear.ae/vr-games/team-building",
+  "https://locobear.ae/vr-games/venue-privatization",
   "https://locobear.ae/wall-climbing",
+  "https://locobear.ae/wall-climbing/birthday-party",
+  "https://locobear.ae/wall-climbing/school-trips",
+  "https://locobear.ae/wall-climbing/team-building",
+  "https://locobear.ae/wall-climbing/venue-privatization",
   "https://locobear.ae/winter-camp-dubai"
  ],
  "owner": "",
@@ -402,6 +1808,68 @@
   "https://locobear.ae/loco-lounge/": "2026-12-09T12:17:24+00:00",
   "https://locobear.ae/campus-goes-loco-brochure/": "2026-12-10T12:31:19+00:00"
  },
+ "knownUrls": [
+  "https://locobear.ae/about-us",
+  "https://locobear.ae/arcade-games",
+  "https://locobear.ae/author/sujit",
+  "https://locobear.ae/birthday-party",
+  "https://locobear.ae/book-spot",
+  "https://locobear.ae/bowling-in-dubai",
+  "https://locobear.ae/contact-us",
+  "https://locobear.ae/darts-dubai",
+  "https://locobear.ae/faqs",
+  "https://locobear.ae/gallery",
+  "https://locobear.ae/games",
+  "https://locobear.ae/house-rules",
+  "https://locobear.ae/kids-freestyle-academy",
+  "https://locobear.ae/laser-tag",
+  "https://locobear.ae/loco-lounge",
+  "https://locobear.ae/offers",
+  "https://locobear.ae/price",
+  "https://locobear.ae/privacy-policy",
+  "https://locobear.ae/safety-policy",
+  "https://locobear.ae/school-trips",
+  "https://locobear.ae/slime-universe",
+  "https://locobear.ae/softplay",
+  "https://locobear.ae/team-building",
+  "https://locobear.ae/termsandconditions",
+  "https://locobear.ae/tourist-offers",
+  "https://locobear.ae/trampoline",
+  "https://locobear.ae/venue-privatization",
+  "https://locobear.ae/vr-games",
+  "https://locobear.ae/wall-climbing",
+  "https://locobear.ae/winter-camp-dubai",
+  "https://locobear.ae",
+  "https://locobear.ae/summer-camp",
+  "https://locobear.ae/half-term-camp",
+  "https://locobear.ae/campus-goes-loco-brochure",
+  "https://locobear.ae/author/anil",
+  "https://locobear.ae/author/sarang",
+  "https://locobear.ae/price/offers",
+  "https://locobear.ae/games/arcade-games",
+  "https://locobear.ae/games/bowling-in-Dubai",
+  "https://locobear.ae/darts",
+  "https://locobear.ae/games/laser-tag",
+  "https://locobear.ae/games/wall-climbing",
+  "https://locobear.ae/games/softplay",
+  "https://locobear.ae/games/slime-universe",
+  "https://locobear.ae/games/trampoline",
+  "https://locobear.ae/games/vr-games",
+  "https://locobear.ae/games/darts",
+  "https://locobear.ae/trampoline/venue-privatization",
+  "https://locobear.ae/trampoline/birthday-party",
+  "https://locobear.ae/trampoline/team-building",
+  "https://locobear.ae/trampoline/school-trips",
+  "https://locobear.ae/softplay/venue-privatization",
+  "https://locobear.ae/softplay/birthday-party",
+  "https://locobear.ae/softplay/team-building",
+  "https://locobear.ae/softplay/school-trips",
+  "https://locobear.ae/arcade-games/venue-privatization",
+  "https://locobear.ae/arcade-games/birthday-party",
+  "https://locobear.ae/arcade-games/team-building",
+  "https://locobear.ae/arcade-games/school-trips",
+  "https://locobear.ae/bowling-in-dubai/venue-privatization"
+ ],
  "seen": {
   "prices": [
    "dynamic duo",
@@ -411,132 +1879,30 @@
    "for groups couples and friends travelling together the double loco pass and double loco mi",
    "buy 1 adult all access pass and get 1 kids all access pass free",
    "30 off",
-   "go loco winter camp is an indoor holiday camp for kids aged 5 to 14 running monday to frid"
+   "go loco winter camp is an indoor holiday camp for kids aged 5 to 14 running monday to frid",
+   "full day 830 am  400 pm  day or 9week",
+   "half day 830 am  130 pm  day or week",
+   "all prices in credits 1 credit ",
+   "the office olympics",
+   "loco competition",
+   "junior adventure",
+   "explorers quest",
+   "teen escape"
   ],
   "offers": [
    "special offers",
    "unlimited fun all day long",
    "jump climb bowl and explore endless adventures with unlimited trampoline and soft play plu",
    "play more and save more  get 50 off on weekdays  20 off on weekends on game credits only f",
-   "30 off"
+   "30 off",
+   "do teachers get free entry during school visits",
+   "yes  teachers enjoy free entry in line with the moe studenttoteacher ratio pod assistant t"
   ],
-  "headings": [
-   "go loco winter camp 2026",
-   "go wild go loco",
-   "discover",
-   "a truly unique entertainment park in dubai",
-   "dubais ultimate indoor theme park",
-   "activities at loco bear",
-   "trampoline park",
-   "soft play",
-   "laser tag",
-   "hyper bowling",
-   "bowling",
-   "slime universe",
-   "wall climbing",
-   "arcade games",
-   "vr experience",
-   "unbeatable loco offers",
-   "group experiences",
-   "go loco together",
-   "what guests say",
-   "blogs news  articles",
-   "faq",
-   "feeling fomo",
-   "birthday party packages in dubai",
-   "book your party today",
-   "why families choose loco bear for birthday parties in dubai",
-   "download birthday party packages  menu",
-   "brochure",
-   "packages",
-   "menu",
-   "our most popular birthday party packages",
-   "dynamic duo",
-   "loco rush",
-   "showdown",
-   "birthday celebration moments at loco bear",
-   "book your birthday party",
-   "your birthday party questions answered",
-   "private event venue in dubai",
-   "book your private event today",
-   "exclusive private event venue for your most special occasions",
-   "private event gallery",
-   "testimonials",
-   "perfect spots for private events",
-   "best place for gatherings",
-   "ready to book your private event in dubai make it loco",
-   "private event faqs",
-   "offers",
-   "anniversary offers",
-   "birthday cashback",
-   "buy 1 get 1 pizza",
-   "go loco  aed 17",
-   "go extra loco",
-   "price drop alert",
-   "special events",
-   "special offers",
-   "all day pass",
-   "all access pass",
-   "the more the merrier",
-   "loco combos",
-   "funtastic 4",
-   "225 credits",
-   "boss baby",
-   "140 credits",
-   "laser tag warriors",
-   "349 credits",
-   "loco challenge",
-   "165 credits",
-   "179 credits",
-   "loco loaded",
-   "current offers",
-   "birthday freebie",
-   "loco fiesta",
-   "loco 1",
-   "soft play monthly membership",
-   "loco students pass",
-   "mommy  me slime sessions",
-   "week day offers",
-   "turbo tuesday",
-   "loco baddies",
-   "curious lets talk",
-   "pricing",
-   "pay",
-   "bonus",
-   "get",
-   "activity prices at loco bear",
-   "darts",
-   "go loco in dubai",
-   "claim your offer today",
-   "going to dubai then go loco",
-   "kids play free",
-   "double loco minicombo",
-   "double loco",
-   "gallery",
-   "terms  conditons",
-   "kids winter camp in dubai",
-   "book your childs spot today",
-   "what is go loco kids winter camp",
-   "winter camp activities for kids",
-   "trampoline",
-   "slime  crafts",
-   "team challenges",
-   "kids winter camp prices in dubai",
-   "half  day",
-   "full  day",
-   "1 week  half day",
-   "1 week  full day",
-   "winter camp dates timings  ages",
-   "why families choose loco bear for winter camp in dubai",
-   "one clear price",
-   "12 activities under one roof",
-   "flexible holiday cover",
-   "typical day at go loco kids winter camp",
-   "moments from kids winter camp",
-   "what families say",
-   "book your kids winter camp today",
-   "your winter camp questions answered",
-   "go loco winter camp"
+  "dates": [
+   "dates timings  ages at a glance 29 june  28 august 2026",
+   "halfterm camp dates timings  ages 1216 october 2026",
+   "winter camp dates timings  ages 14 dec  1 jan 2026",
+   "package durations range from hours depending on the package chosen junior adventure runs f"
   ]
  }
 }

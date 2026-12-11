@@ -1,38 +1,57 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
-  "https://www.kidszone.ae/": {
+  "https://www.kidszone.ae": {
    "ok": true,
-   "url": "https://www.kidszone.ae/",
+   "url": "https://www.kidszone.ae",
    "title": "Kids Zone Dubai | Indoor Play & Parties near Dubai Mall",
+   "h1": "Kids Play Area & Birthday Parties next to Dubai Mall",
    "description": "Top-rated indoor play area at Souk Al Bahar, steps from Dubai Mall. Birthday parties, workshops and daily fun. Open 365 days, book your visit today!",
    "prices": {
-    "from hr": {
-     "label": "From /hr",
+    "indoor play area  from hr": {
+     "label": "Indoor Play Area — From /hr",
      "prices": [
       100
      ]
     },
-    "from child": {
-     "label": "From /child",
+    "birthday parties  from child": {
+     "label": "Birthday Parties — From /child",
      "prices": [
       120
      ]
     },
-    "from 0": {
-     "label": "From 0",
+    "party anywhere  from 0": {
+     "label": "Party Anywhere — From 0",
      "prices": [
       2.3
      ]
     },
-    "from session": {
-     "label": "From /session",
+    "ready for school playgroup  from session": {
+     "label": "Ready for School Playgroup — From /session",
      "prices": [
       87.5
+     ]
+    },
+    "drop  shop  from hr": {
+     "label": "Drop & Shop — From /hr",
+     "prices": [
+      120
+     ]
+    },
+    "workshops  from child": {
+     "label": "Workshops — From /child",
+     "prices": [
+      75
      ]
     }
    },
    "offers": {},
+   "dates": {
+    " christmas party with santa sat  4 to 7 pm book your childs place   christmas party venue ": {
+     "what": "🎅 Christmas Party with Santa, Sat , 4 to 7 PM. Book your child's place → 🎄 Christmas party venue in Dubai: kids, families and companies, here or at your place",
+     "when": "19 Dec"
+    }
+   },
    "headings": [
     "Kids Play Area & Birthday Parties next to Dubai Mall",
     "Kids Activities & Entertainment in Dubai",
@@ -56,10 +75,1381 @@
     "Hi there! Let's chat"
    ]
   },
+  "https://www.kidszone.ae/girls-theme-party": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/girls-theme-party",
+   "title": "Birthday Themes for Girls Dubai - 37+ Ideas | Kids Zone",
+   "h1": "Girls Birthday Party Themes",
+   "description": "Girls' birthday party themes: Barbie, Frozen, Unicorn & more. All-inclusive from AED 120/child at Kids Zone, Dubai. Book your party now!",
+   "prices": {
+    "vip theme bash per child 2 hours 2 hosts any theme from the gallery": {
+     "label": "VIP Theme Bash, per child: 2 hours, 2 hosts, any theme from the gallery.",
+     "prices": [
+      155
+     ]
+    },
+    "royal custom bash per child 25 hours a fully custom theme with extra decor": {
+     "label": "Royal Custom Bash, per child: 2.5 hours, a fully custom theme with extra decor.",
+     "prices": [
+      218
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Girls Birthday Party Themes",
+    "Every Girl Deserves a Fairy-Tale Party",
+    "Birthday themes for girls in Dubai: what girls are choosing",
+    "How a girls theme party works at Kids Zone",
+    "Girls theme party prices",
+    "Ready to Book Her Dream Party?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/boys-theme-party": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/boys-theme-party",
+   "title": "Boys Birthday Party Themes Dubai | Kids Zone",
+   "h1": "Boys Birthday Party Themes",
+   "description": "32 boys birthday party themes: Superhero, Spider-Man, Cars, Dinosaur, Paw Patrol and more. From AED 120/child at Kids Zone, Souk Al Bahar. Rated 4.2 stars.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Boys Birthday Party Themes",
+    "Every Boy Deserves an Epic Party",
+    "Ready to Book His Dream Party?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/deluxe-surprise-bag": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+   "title": "Deluxe Goodie Bags Dubai | Return Gifts | Kids Zone",
+   "h1": "Deluxe Surprise Bag",
+   "description": "Our most loved goodie bag: a real toy, colour pens, a fun pen, stickers and sweet treats in a... AED 45. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "deluxe surprise bag  each": {
+     "label": "Deluxe Surprise Bag — each",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Deluxe Surprise Bag",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/classic-party-bag": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/classic-party-bag",
+   "title": "Party Bags Dubai | Classic Goodie Bag | Kids Zone",
+   "h1": "Classic Party Bag",
+   "description": "A sweet thank-you for every guest: treats and a small surprise in a bright party bag with a... AED 25. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "classic party bag  each": {
+     "label": "Classic Party Bag — each",
+     "prices": [
+      25
+     ]
+    },
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Classic Party Bag",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/ceramic-painting-kit": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/ceramic-painting-kit",
+   "title": "Ceramic Painting Kit for Kids Dubai | Kids Zone",
+   "h1": "Ceramic Painting Kit",
+   "description": "Our Pottery Palace workshop, packed for home: a ready-to-paint ceramic piece, paints, a brush... AED 45. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "ceramic painting kit  each": {
+     "label": "Ceramic Painting Kit — each",
+     "prices": [
+      45
+     ]
+    },
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Ceramic Painting Kit",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/bracelet-jewelry-kit": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/bracelet-jewelry-kit",
+   "title": "Bracelet Making Kit for Kids Dubai | Kids Zone",
+   "h1": "Bracelet & Jewelry Making Kit",
+   "description": "Beads, letter beads, charms and cord to make friendship bracelets, a necklace and a keychain... AED 45. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "bracelet  jewelry making kit  each": {
+     "label": "Bracelet & Jewelry Making Kit — each",
+     "prices": [
+      45
+     ]
+    },
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Bracelet & Jewelry Making Kit",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us"
+   ]
+  },
+  "https://www.kidszone.ae/shop/slime-lab-kit": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/slime-lab-kit",
+   "title": "Slime Kit for Kids Dubai | DIY Slime Making Kit | Kids Zone",
+   "h1": "Slime Lab Kit",
+   "description": "Make a glitter slime and a fluffy slime with our child-safe activator, cups and mixing sticks... AED 45. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "slime lab kit  each": {
+     "label": "Slime Lab Kit — each",
+     "prices": [
+      45
+     ]
+    },
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Slime Lab Kit",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/rock-painting-kit": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/rock-painting-kit",
+   "title": "Rock Painting Kit for Kids Dubai | Kids Zone",
+   "h1": "Rock Painting Kit",
+   "description": "Smooth painting stones, paint pens and glow-in-the-dark paint to make pet rocks, garden stones... AED 45. Buy online, collect at Kids Zone, Souk Al Bahar.",
+   "prices": {
+    "rock painting kit  each": {
+     "label": "Rock Painting Kit — each",
+     "prices": [
+      45
+     ]
+    },
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "ready from sun 2 days to prepare 13 dec": {
+     "what": "Ready from Sun (2 days to prepare).",
+     "when": "13 Dec"
+    }
+   },
+   "headings": [
+    "Rock Painting Kit",
+    "What's inside",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/shop/party-in-a-box": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/shop/party-in-a-box",
+   "title": "Party in a Box Dubai | Kids Party Kit | Kids Zone",
+   "h1": "Party in a Box",
+   "description": "Party in a Box for a kids birthday at home in Dubai: theme decorations, games plan and party favours for 10 to 15 children. Ask Kids Zone for a quote.",
+   "prices": {
+    "deluxe surprise bag": {
+     "label": "Deluxe Surprise Bag",
+     "prices": [
+      45
+     ]
+    },
+    "classic party bag": {
+     "label": "Classic Party Bag",
+     "prices": [
+      25
+     ]
+    },
+    "ceramic painting kit": {
+     "label": "Ceramic Painting Kit",
+     "prices": [
+      45
+     ]
+    },
+    "bracelet  jewelry kit": {
+     "label": "Bracelet & Jewelry Kit",
+     "prices": [
+      45
+     ]
+    },
+    "slime lab kit": {
+     "label": "Slime Lab Kit",
+     "prices": [
+      45
+     ]
+    },
+    "rock painting kit": {
+     "label": "Rock Painting Kit",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Party in a Box",
+    "Questions",
+    "You may also like",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/bouncy-castle-birthday-party-ideas-for-dubai-kids": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/bouncy-castle-birthday-party-ideas-for-dubai-kids",
+   "title": "Bouncy Castle Birthday Party Ideas for Dubai Kids",
+   "h1": "Bouncy Castle Birthday Party Ideas for Dubai Kids",
+   "description": "Planning a bouncy castle birthday party in Dubai? Discover outdoor party ideas, tips, and packages from Kids Zone Dubai with 17+ years of experience.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Bouncy Castle Birthday Party Ideas for Dubai Kids",
+    "Why a Bouncy Castle Birthday Party Is a Hit with Dubai Kids",
+    "Outdoor Birthday Party Packages That Come to You",
+    "What to Expect from a Bouncy Castle Outdoor Birthday Setup",
+    "Making Your Bouncy Castle Party Even More Special",
+    "Frequently Asked Questions",
+    "Can Kids Zone bring a bouncy castle birthday party to my home or chosen venue in Dubai?",
+    "What age group is a bouncy castle birthday party suitable for?",
+    "How far in advance should I book an outdoor birthday party in Dubai?",
+    "Do I need to worry about Dubai's weather for an outdoor party?",
+    "Can younger siblings join the party, and is there anything for them to do?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/what-is-messy-play-for-kids-a-parent-s-guide": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/what-is-messy-play-for-kids-a-parent-s-guide",
+   "title": "What Is Messy Play for Kids? A Parent's Guide",
+   "h1": "What Is Messy Play for Kids? A Parent's Guide",
+   "description": "Wondering what is messy play for kids? Discover the benefits, what to expect and where to find the best messy play sessions in Dubai at Kids Zone.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What Is Messy Play for Kids? A Parent's Guide",
+    "What Is Messy Play for Kids, Exactly?",
+    "Messy Play vs Sensory Play: Is There a Difference?",
+    "Why Messy Play Matters for Child Development",
+    "What Happens During a Messy Play Session at Kids Zone Dubai?",
+    "Messy Play Tips for Parents: Making the Most of the Experience",
+    "Frequently Asked Questions",
+    "What age is messy play suitable for?",
+    "Is messy play safe for children who put things in their mouths?",
+    "What should my child wear to a messy play session?",
+    "Can messy play help a child who is sensitive to textures?",
+    "Can I book messy play as part of a birthday party?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/after-school-activities-in-dubai-your-kids-will-love": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/after-school-activities-in-dubai-your-kids-will-love",
+   "title": "After School Activities in Dubai Your Kids Will Love",
+   "h1": "After School Activities in Dubai Your Kids Will Love",
+   "description": "Looking for after school activities in Dubai? Kids Zone Dubai at Souk Al Bahar offers a trusted Kids Day Programme for families across Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "After School Activities in Dubai Your Kids Will Love",
+    "Why After School Activities in Dubai Matter More Than Ever",
+    "What Makes a Good After School Programme for Kids in Dubai",
+    "After School Activities at Kids Zone Dubai: What to Expect",
+    "A Programme That Balances Play and Learning",
+    "Planning Around the School Calendar: Holidays and Special Days",
+    "Frequently Asked Questions",
+    "What age group is the Kids Day Programme suitable for?",
+    "Where exactly is Kids Zone Dubai located?",
+    "Is the after school programme available every day of the week?",
+    "Can I drop my child off and come back later?",
+    "How do I book or find out more about pricing?",
+    "Ready to Sort Your After School Routine?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/best-toddler-activities-dubai-a-parent-s-day-planner": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/best-toddler-activities-dubai-a-parent-s-day-planner",
+   "title": "Best Toddler Activities Dubai: A Parent's Day Planner",
+   "h1": "Best Toddler Activities Dubai: A Parent's Day Planner",
+   "description": "Looking for the best toddler activities Dubai offers? Sensory play, gentle workshops and a simple day plan from Kids Zone at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Best Toddler Activities Dubai: A Parent's Day Planner",
+    "How to Choose the Best Toddler Activities in Dubai for Your Child",
+    "Sensory Toddler Activities in Dubai That Keep Little Hands Busy",
+    "Why Messy Activities Help Toddlers Learn",
+    "Creative Workshops: Toddler Activities in Dubai With a Little Guidance",
+    "Planning a Full Day of Toddler Activities Near Dubai Mall",
+    "Looking Ahead: Toddler Activities for Birthdays and Special Days",
+    "Frequently Asked Questions",
+    "What are the best toddler activities in Dubai during summer?",
+    "How long should a toddler activity last?",
+    "Are workshops suitable for toddlers?",
+    "Should I stay with my toddler during activities?",
+    "Where can I find toddler activities near Dubai Mall?",
+    "Ready to Try Something New With Your Toddler?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/uae-national-day-activities-for-toddlers-in-downtown-dubai": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/uae-national-day-activities-for-toddlers-in-downtown-dubai",
+   "title": "UAE National Day Activities for Toddlers in Downtown Dubai",
+   "h1": "UAE National Day Activities for Toddlers in Downtown Dubai",
+   "description": "Looking for UAE National Day activities for toddlers in Downtown Dubai? Easy, toddler-friendly ideas and a safe indoor play area at Souk Al Bahar.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "UAE National Day Activities for Toddlers in Downtown Dubai",
+    "Plan Your Toddler's National Day Around Their Rhythm",
+    "A simple toddler-friendly shape for the day",
+    "Easy National Day Activities for Toddlers You Can Do in Downtown Dubai",
+    "Why an Indoor Play Area Works So Well for Toddlers on National Day",
+    "Making It a Family Celebration",
+    "Frequently Asked Questions",
+    "What are the best UAE National Day activities for toddlers in Downtown Dubai?",
+    "Is Kids Zone Dubai open on UAE National Day?",
+    "Where is Kids Zone Dubai located?",
+    "Is the play area suitable for toddlers?",
+    "Do I need to avoid the crowds on National Day?",
+    "Celebrate National Day With Your Little One at Kids Zone Dubai",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/play-date-or-playdate-meaning-and-ideas-for-dubai-parents": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/play-date-or-playdate-meaning-and-ideas-for-dubai-parents",
+   "title": "Play Date or Playdate? Meaning and Ideas for Dubai Parents",
+   "h1": "Play Date or Playdate? Meaning and Ideas for Dubai Parents",
+   "description": "Play date or playdate? Both spellings work. Learn what a playdate is, how to plan one, and where to host it at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Play Date or Playdate? Meaning and Ideas for Dubai Parents",
+    "Play Date or Playdate: Which Spelling Is Correct?",
+    "What Counts as a Playdate?",
+    "Why Playdates Matter for Young Children",
+    "Where to Host a Playdate in Dubai When It Is Too Hot Outside",
+    "Playdate Ideas by Age",
+    "How to Plan a Playdate That Runs Smoothly",
+    "Playdate, Party or Drop-Off: Which One Do You Need?",
+    "Frequently Asked Questions",
+    "Is it \"play date\" or \"playdate\"?",
+    "What age should children start having playdates?",
+    "How many children should I invite?",
+    "Do I stay during a playdate?",
+    "Where can I host a playdate near Dubai Mall?",
+    "Plan Your Next Playdate With Us",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/gender-reveal-decorations-ideas-for-a-dubai-party": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/gender-reveal-decorations-ideas-for-a-dubai-party",
+   "title": "Gender Reveal Decorations: Ideas for a Dubai Party",
+   "h1": "Gender Reveal Decorations: Ideas for a Dubai Party",
+   "description": "Gender reveal decorations made simple: easy ideas, colour tips and party planning advice for Dubai parents, from Kids Zone at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Gender Reveal Decorations: Ideas for a Dubai Party",
+    "Start With a Simple Gender Reveal Decorations Plan",
+    "Gender Reveal Decoration Ideas That Photograph Well",
+    "Gender Reveal Decorations for a Small Family Gathering",
+    "Choosing Gender Reveal Decorations for Indoor or Outdoor Parties",
+    "Making the Reveal Moment Safe and Stress-Free",
+    "Frequently Asked Questions",
+    "What are the easiest gender reveal decorations to set up?",
+    "Should the decorations show pink and blue before the reveal?",
+    "Can children attend a gender reveal party?",
+    "When should I start planning my gender reveal decorations?",
+    "Where can I hold a gender reveal near Dubai Mall?",
+    "Ready to Plan Your Reveal?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/coffee-morning-ideas-for-dubai-parents-with-little-ones": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/coffee-morning-ideas-for-dubai-parents-with-little-ones",
+   "title": "Coffee Morning Ideas for Dubai Parents with Little Ones",
+   "h1": "Coffee Morning Ideas for Dubai Parents with Little Ones",
+   "description": "Planning a coffee morning with kids in Dubai? Friendly tips for relaxed meet-ups at Souk Al Bahar, Downtown Dubai, beside Dubai Mall. Read the guide.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Coffee Morning Ideas for Dubai Parents with Little Ones",
+    "Why a Coffee Morning With Kids Works Best When Children Have Space to Play",
+    "Planning a Coffee Morning in Dubai Without the Stress",
+    "Choosing the Right Location for Your Coffee Morning",
+    "Keeping the Group Small and Friendly",
+    "Making a Coffee Morning Fun for Toddlers and Preschoolers",
+    "Beyond the Coffee Morning: Turning Meet-Ups Into Memories",
+    "Frequently Asked Questions",
+    "What is a coffee morning for parents?",
+    "Where is Kids Zone Dubai?",
+    "Is a coffee morning suitable for toddlers?",
+    "Are you open every day?",
+    "How do I find out about prices and availability?",
+    "Plan Your Coffee Morning With Us",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/outdoor-birthday-party-activities-for-dubai-kids-by-age": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/outdoor-birthday-party-activities-for-dubai-kids-by-age",
+   "title": "Outdoor Party Games and Activities for Kids by Age",
+   "h1": "Outdoor Party Games and Activities for Kids by Age",
+   "description": "Outdoor birthday party activities for Dubai kids, sorted by age: toddler play, treasure hunts, relay games and heat-smart planning tips from Kids Zone...",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Outdoor Party Games and Activities for Kids by Age",
+    "Outdoor Birthday Party Activities for Toddlers (Ages 1 to 3)",
+    "Keep the Toddler Zone Separate",
+    "Outdoor Birthday Party Activities for Ages 4 to 7",
+    "Outdoor Kids Party Games for Ages 8 to 10",
+    "Planning Your Outdoor Birthday Party Day in Dubai Weather",
+    "Frequently Asked Questions",
+    "What are the best outdoor birthday party activities for a mixed age group?",
+    "How long should an outdoor kids party last?",
+    "Can you set up the party at my villa or garden?",
+    "What if it is too hot or windy on the day?",
+    "How do I book or ask about a party?",
+    "Let Us Bring the Party to You",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/what-to-do-with-kids-at-dubai-mall-a-parent-s-checklist": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/what-to-do-with-kids-at-dubai-mall-a-parent-s-checklist",
+   "title": "What to Do With Kids at Dubai Mall: A Parent's Checklist",
+   "h1": "What to Do With Kids at Dubai Mall: A Parent's Checklist",
+   "description": "Planning dubai mall kids activities? Our parent's checklist covers pacing the day, what to pack and a play stop at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What to Do With Kids at Dubai Mall: A Parent's Checklist",
+    "Dubai Mall Kids Activities: Plan the Day Around Energy Levels",
+    "Match the Plan to Your Child's Age",
+    "Where to Take Kids Near Dubai Mall When They Need to Burn Energy",
+    "Kids Activities Dubai Mall Families Often Forget to Plan",
+    "Dubai Mall Kids Activities Checklist: What to Pack",
+    "Frequently Asked Questions",
+    "Is Kids Zone inside Dubai Mall?",
+    "What ages is the play area for?",
+    "Are you open on weekends and holidays?",
+    "Can I leave my child while I shop?",
+    "How do I contact you before visiting?",
+    "Ready for a Relaxed Break Between Dubai Mall Adventures?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/seasonal-events-ideas-for-dubai-parents-a-year-guide": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/seasonal-events-ideas-for-dubai-parents-a-year-guide",
+   "title": "Seasonal Events Ideas for Dubai Parents: A Year Guide",
+   "h1": "Seasonal Events Ideas for Dubai Parents: A Year Guide",
+   "description": "Seasonal events ideas for Dubai parents: a month-by-month guide to Halloween, National Day, Christmas and more, with age tips and a checklist.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Seasonal Events Ideas for Dubai Parents: A Year Guide",
+    "Seasonal Events Ideas for Dubai Parents: Start With the Calendar",
+    "Choosing the Right Seasonal Event Idea for Your Child's Age",
+    "Seasonal ideas for toddlers (ages 1 to 3)",
+    "Seasonal ideas for ages 4 to 10",
+    "Where to Host Seasonal Events: Home, Venue or Outdoors",
+    "A Simple Planning Checklist for Seasonal Events in Dubai",
+    "Frequently Asked Questions",
+    "When should I start planning a seasonal event for my child?",
+    "What are good seasonal event ideas for toddlers?",
+    "Is it better to host at home or at a venue?",
+    "Can I celebrate a seasonal theme in summer?",
+    "Where is Kids Zone Dubai located?",
+    "Ready to Plan Your Next Seasonal Celebration?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/best-kids-activities-dubai": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/best-kids-activities-dubai",
+   "title": "Best Kids Activities in Dubai: Fun Near Dubai Mall (2026)",
+   "h1": "Best Kids Activities Dubai: Drop & Shop at Kids Zone",
+   "description": "Looking for kids activities in Dubai? Indoor play, messy play, workshops and Drop & Shop at Kids Zone, Souk Al Bahar, next to Dubai Mall. Open 365 days.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Best Kids Activities Dubai: Drop & Shop at Kids Zone",
+    "What Makes Kids Zone Dubai a Top Choice for Kids Activities",
+    "Drop and Shop: The Kids Activity in Dubai That Parents Love",
+    "More Ways to Keep Kids Entertained",
+    "Birthday Party Venue",
+    "Outdoor Birthday Parties",
+    "Christmas Parties",
+    "Why Downtown Dubai Parents Trust Kids Zone",
+    "Frequently Asked Questions",
+    "What age groups does Kids Zone cater to?",
+    "How long is a typical session?",
+    "Is the venue safe for young children?",
+    "Do I need to book in advance?",
+    "What other services does Kids Zone offer?",
+    "Ready to Explore Kids Zone?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/drop-shop-ideas-for-parents-make-the-most-of-2-hours": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/drop-shop-ideas-for-parents-make-the-most-of-2-hours",
+   "title": "Drop & Shop Ideas for Parents: Make the Most of 2 Hours",
+   "h1": "Drop & Shop Ideas for Parents: Make the Most of 2 Hours",
+   "description": "Drop & shop ideas for parents in Downtown Dubai: what to do with your free time, how to prepare your child and what to ask, at Kids Zone, Souk Al Bahar.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Drop & Shop Ideas for Parents: Make the Most of 2 Hours",
+    "What Is Drop & Shop, and Who Is It For?",
+    "Practical Drop & Shop Ideas for Parents",
+    "Planning a Birthday? Use Drop & Shop to Prepare",
+    "How to Prepare Your Child for a Drop & Shop Visit",
+    "Drop & Shop Ideas for Parents: Making It a Treat for Your Child Too",
+    "Frequently Asked Questions",
+    "What can I do while my child is in Drop & Shop?",
+    "Where is Kids Zone Dubai?",
+    "What should I bring for my child?",
+    "Is it a good idea for a first-time visit?",
+    "Are you open every day?",
+    "Ready to Take a Break?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-to-start-a-children-s-indoor-play-area-business": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-to-start-a-children-s-indoor-play-area-business",
+   "title": "How to Start a Children's Indoor Play Area Business",
+   "h1": "How to Start a Children's Indoor Play Area Business",
+   "description": "How to start a children's indoor play area business in the UAE: location, layout, staffing and income lines, from a Dubai venue running since 2009.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Start a Children's Indoor Play Area Business",
+    "Why a Children's Indoor Play Area Business Makes Sense in the UAE",
+    "Choosing a Location for Your Indoor Play Area",
+    "Mall, Community Centre or Standalone Unit",
+    "Layout, Safety and Staffing",
+    "How a Play Centre Earns: Build More Than One Income Line",
+    "Systems That Keep a Play Centre Running",
+    "Frequently Asked Questions",
+    "How much does it cost to start a children's indoor play area?",
+    "How much space do I need?",
+    "Can I convert an existing play centre instead of starting from scratch?",
+    "Do I need childcare or education experience?",
+    "What is the biggest mistake new play centre owners make?",
+    "Next Step",
+    "Thinking About a Kids Zone Franchise?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-12-simple-activities-to-try": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-12-simple-activities-to-try",
+   "title": "Playgroup Ideas for Parents: 12 Simple Activities to Try",
+   "h1": "Playgroup Ideas for Parents: 12 Simple Activities to Try",
+   "description": "Playgroup ideas for parents: simple sensory, music and school-readiness activities to try at home or with friends, plus tips for Dubai families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Playgroup Ideas for Parents: 12 Simple Activities to Try",
+    "What Makes a Good Playgroup Session?",
+    "Playgroup Ideas for Parents at Home",
+    "Sensory and Messy Playgroup Ideas",
+    "Music and Movement Ideas",
+    "Playgroup Activities That Prepare Children for School",
+    "Playgroup Ideas for Dubai Families in Hot Weather",
+    "How to Run a Playgroup With Friends: A Quick Checklist",
+    "Frequently Asked Questions",
+    "What age is a playgroup suitable for?",
+    "How long should a playgroup session be?",
+    "What should I bring to a playgroup?",
+    "How can I help my child settle into playgroup?",
+    "Does playgroup help with starting school?",
+    "Want a Team to Lead the Playgroup for You?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/messy-play-ideas-for-toddlers-and-young-kids": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/messy-play-ideas-for-toddlers-and-young-kids",
+   "title": "Messy Play Ideas for Toddlers and Young Kids",
+   "h1": "Messy Play Ideas for Toddlers and Young Kids",
+   "description": "Looking for the best messy play ideas? Easy, safe ideas for toddlers and older kids, plus tips from Kids Zone Dubai at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Messy Play Ideas for Toddlers and Young Kids",
+    "Best Messy Play Ideas to Try at Home",
+    "Easy Messy Play Ideas for Toddlers and Younger Children",
+    "Taste-safe messy play ideas for babies and toddlers",
+    "Messy Play Ideas for Older Kids",
+    "How to Keep Messy Play Ideas Stress-Free",
+    "Frequently Asked Questions",
+    "What are the best messy play ideas for a 1 year old?",
+    "Is messy play good for child development?",
+    "How do I clean up after messy play?",
+    "What if my child does not like getting messy?",
+    "Can I leave my child while I shop at Dubai Mall?",
+    "Want Someone Else to Handle the Mess?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-to-start-an-indoor-playground-business-site-and-footfall": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-to-start-an-indoor-playground-business-site-and-footfall",
+   "title": "How to Start an Indoor Playground Business: Site and Footfall",
+   "h1": "How to Start an Indoor Playground Business: Site and Footfall",
+   "description": "How to start an indoor playground business: how to choose a site, plan footfall, build several income lines and staff a play centre, from 17 years in...",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Start an Indoor Playground Business: Site and Footfall",
+    "Start With the Market, Not the Equipment",
+    "Choosing a Location for an Indoor Play Centre",
+    "How an Indoor Playground Business Earns Money",
+    "The income lines worth planning for",
+    "Layout, Safety and Staffing",
+    "Systems That Keep a Small Venue Running",
+    "Frequently Asked Questions",
+    "How much does it cost to start an indoor playground business?",
+    "How long does it take to open?",
+    "Do I need experience in childcare or entertainment?",
+    "Can I convert an existing play centre instead of starting from scratch?",
+    "Is an indoor playground business profitable?",
+    "Talk to Us About Your Plans",
+    "Thinking About a Kids Zone Franchise?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-to-plan-a-kids-birthday-celebration-without-the-stress": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-to-plan-a-kids-birthday-celebration-without-the-stress",
+   "title": "How to Plan a Kids Birthday Celebration Without the Stress",
+   "h1": "How to Plan a Kids Birthday Celebration Without the Stress",
+   "description": "Planning a kids birthday celebration in Dubai? A calm, practical guide to choosing the venue, activities and timeline, from Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Plan a Kids Birthday Celebration Without the Stress",
+    "Start With Your Child, Not the Theme: Planning a Kids Birthday Celebration in Dubai",
+    "Choosing Where to Hold a Kids Birthday Celebration in Dubai",
+    "At a Play Venue",
+    "At Home or Outdoors",
+    "Activities That Keep Every Age Happy at a Kids Birthday Celebration",
+    "A Simple Timeline for Your Kids Birthday Celebration",
+    "Frequently Asked Questions",
+    "How far ahead should I book a kids birthday celebration in Dubai?",
+    "What age is best for a birthday party at a play venue?",
+    "Can I bring my own cake and decorations?",
+    "Do you only host parties at your venue?",
+    "Is Kids Zone Dubai inside Dubai Mall?",
+    "Ready to Plan Your Child's Day?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-to-choose-a-great-play-session-for-your-kids-in-dubai": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-to-choose-a-great-play-session-for-your-kids-in-dubai",
+   "title": "How to Choose a Great Play Session for Your Kids in Dubai",
+   "h1": "How to Choose a Great Play Session for Your Kids in Dubai",
+   "description": "Searching for the best kids play in Dubai? Use this parent's guide to match play to your child's age, check what matters and plan a stress-free day.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Choose a Great Play Session for Your Kids in Dubai",
+    "What Makes the Best Kids Play in Dubai? Start With Your Child",
+    "Ages 1 to 10 Need Different Things",
+    "Indoor Kids Play in Dubai: What to Check Before You Go",
+    "Beyond Free Play: Kids Play Ideas That Keep Them Learning",
+    "Planning Kids Play Around Your Own Day",
+    "Frequently Asked Questions",
+    "What age is a kids play area suitable for?",
+    "Is it better to go on a weekday or a weekend?",
+    "What should I bring for my child?",
+    "Where is Kids Zone Dubai located?",
+    "How can I check details before visiting?",
+    "Ready to Let Your Little Ones Play?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-do-uae-children-s-entertainment-centers-earn": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-do-uae-children-s-entertainment-centers-earn",
+   "title": "How Do UAE Children's Entertainment Centers Earn?",
+   "h1": "How Do UAE Children's Entertainment Centers Earn?",
+   "description": "How does the UAE children entertainment centers market work? See the income lines, location factors and systems that shape a successful kids play business.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How Do UAE Children's Entertainment Centers Earn?",
+    "The UAE Children Entertainment Centers Market: What Drives Demand",
+    "How a Children's Entertainment Centre Earns: Multiple Income Lines",
+    "Why repeat visits matter more than one-off footfall",
+    "Location, Space and Running Costs in the Market",
+    "Operating a Play Centre: Systems, Staffing and Trust",
+    "Frequently Asked Questions",
+    "Is the UAE children entertainment centers market growing?",
+    "How much does it cost to open a play centre in the UAE?",
+    "What formats are available for a kids business?",
+    "Do I need childcare or hospitality experience?",
+    "Can an existing play centre owner convert to a stronger model?",
+    "Next Step",
+    "Thinking About a Kids Zone Franchise?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/what-to-do-with-a-free-afternoon-a-parent-s-checklist": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/what-to-do-with-a-free-afternoon-a-parent-s-checklist",
+   "title": "What to Do With a Free Afternoon: A Parent's Checklist",
+   "h1": "What to Do With a Free Afternoon: A Parent's Checklist",
+   "description": "Drop & shop ideas for parents: a simple checklist to plan your free hours, prepare your child and enjoy supervised play at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What to Do With a Free Afternoon: A Parent's Checklist",
+    "Drop & Shop Ideas for Parents: Plan the Time Before You Leave",
+    "Getting Your Child Ready for a Drop and Shop Visit",
+    "Talk it through at home",
+    "What to bring",
+    "Where Your Child Plays While You Shop",
+    "Making Your Drop and Shop Time Count",
+    "Frequently Asked Questions",
+    "Is drop and shop a good first step for a child who has never been left before?",
+    "Where is Kids Zone Dubai?",
+    "What ages can come?",
+    "Can I reach someone if I want to ask a question first?",
+    "What should I tell the staff when I drop my child off?",
+    "Ready to Enjoy Some Free Time?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/how-to-find-the-best-daycare-for-your-child-a-checklist": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/how-to-find-the-best-daycare-for-your-child-a-checklist",
+   "title": "How to Find the Best Daycare for Your Child: A Checklist",
+   "h1": "How to Find the Best Daycare for Your Child: A Checklist",
+   "description": "How to find the best daycare for your child: a parent's checklist of what to look for, what to ask and which red flags to avoid, from Souk Al Bahar...",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Find the Best Daycare for Your Child: A Checklist",
+    "Start With What Your Family Actually Needs",
+    "The Daycare Visit Checklist: What to Look For",
+    "Safety and Supervision",
+    "Staff and Atmosphere",
+    "Questions to Ask a Daycare Before You Decide",
+    "Matching the Right Type of Daycare to Your Child",
+    "Red Flags and Green Flags When Choosing Daycare",
+    "Frequently Asked Questions",
+    "How early should I start looking for a daycare?",
+    "How many daycares should I visit before choosing?",
+    "Is it okay to do a trial session first?",
+    "What should I pack for my child's first day?",
+    "How do I know my child is happy there?",
+    "Ready to See What a Supervised Day Can Look Like?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae",
+   "title": "Is an Indoor Playground Business Worth It in the UAE?",
+   "h1": "Is an Indoor Playground Business Worth It in the UAE?",
+   "description": "Thinking of an indoor playground business in the UAE? An honest look at demand, income lines, rent, staffing and systems from a Dubai play centre...",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Is an Indoor Playground Business Worth It in the UAE?",
+    "Why the Market Supports an Indoor Playground Business",
+    "What Makes an Indoor Playground Business Work Day to Day",
+    "Several income lines, one space",
+    "Staffing and safety are the product",
+    "Costs, Rent and Returns: What to Expect",
+    "Running an Indoor Playground Business With the Right Systems",
+    "Frequently Asked Questions",
+    "Is an indoor playground business suitable for first-time business owners?",
+    "How much does it cost to open one?",
+    "What is the biggest risk?",
+    "Can I convert my existing play centre?",
+    "Do I need to be in Dubai?",
+    "Next Step",
+    "Thinking About a Kids Zone Franchise?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one",
+   "title": "Workshop Ideas for Parents: How to Pick the Right One",
+   "h1": "Workshop Ideas for Parents: How to Pick the Right One",
+   "description": "Looking for workshops ideas for parents? Simple ways to choose creative, messy and STEAM sessions by age, from our team at Souk Al Bahar, Downtown Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Workshop Ideas for Parents: How to Pick the Right One",
+    "Workshop Ideas for Parents: Start With Your Child, Not the Activity",
+    "Creative Workshop Ideas for Parents to Try",
+    "Sensory and Messy Ideas for Younger Children",
+    "How to Choose Among Workshop Ideas for Parents of Different Ages",
+    "Turning a Workshop Into a Celebration",
+    "Frequently Asked Questions",
+    "What are good workshop ideas for parents with toddlers?",
+    "What should my child wear to a workshop?",
+    "Do I need to stay with my child during the session?",
+    "Can I book a workshop on the same day as other activities?",
+    "Is there somewhere to leave my child while I run errands?",
+    "Ready to Pick a Workshop?",
+    "Ready to Create Happy Memories?",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/offers/gitex-play-pass": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/offers/gitex-play-pass",
+   "title": "Your kids play. You GITEX. | Kids Zone Dubai",
+   "h1": "Your kids play. You GITEX.",
+   "description": "3 hours in every play zone for AED 150, 6 to 10 October only.",
+   "prices": {
+    "3 hours in every play zone for  6 to 10 october only": {
+     "label": "3 hours in every play zone for , 6 to 10 October only.",
+     "prices": [
+      150
+     ]
+    },
+    "your kids play you gitex": {
+     "label": "Your kids play. You GITEX.",
+     "prices": [
+      150
+     ]
+    },
+    "under 3 drop  shop onetoone care per hour book 24 hours ahead": {
+     "label": "Under 3: Drop & Shop one-to-one care, per hour (book 24 hours ahead)",
+     "prices": [
+      120
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "3 hours in every play zone for aed 150 only 6 to 10 october": {
+     "what": "3 hours in every play zone for AED 150, only.",
+     "when": "6 to 10 October"
+    },
+    "use it any time we are open 6 to 10 october": {
+     "what": "Use it any time we are open",
+     "when": "6 to 10 October"
+    }
+   },
+   "headings": [
+    "Your kids play. You GITEX.",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/offers/halloween-spooky-play-pass": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/offers/halloween-spooky-play-pass",
+   "title": "Costumes on. Screens off. | Kids Zone Dubai",
+   "h1": "Costumes on. Screens off.",
+   "description": "2 hours of play plus a spooky craft for AED 125, 24 to 31 October.",
+   "prices": {
+    "2 hours of play plus a spooky craft for  24 to 31 october": {
+     "label": "2 hours of play plus a spooky craft for , 24 to 31 October.",
+     "prices": [
+      125
+     ]
+    },
+    "costumes on screens off": {
+     "label": "Costumes on. Screens off.",
+     "prices": [
+      125
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "2 hours of play plus a spooky craft for aed 125 24 to 31 october": {
+     "what": "2 hours of play plus a spooky craft for AED 125",
+     "when": "24 to 31 October."
+    }
+   },
+   "headings": [
+    "Costumes on. Screens off.",
+    "Our Services",
+    "Quick Links",
+    "Contact Us"
+   ]
+  },
+  "https://www.kidszone.ae/offers/halloween-night": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/offers/halloween-night",
+   "title": "Costumes on. Lights down. | Kids Zone Dubai",
+   "h1": "Costumes on. Lights down.",
+   "description": "Dubai's kids' Halloween night at Souk Al Bahar, since 2016. AED 159 per child (normally AED 189). Limited spots, book early.",
+   "prices": {
+    "costumes on lights down": {
+     "label": "Costumes on. Lights down.",
+     "prices": [
+      159
+     ]
+    },
+    " siblings 10 off every extra child on the same order": {
+     "label": "👧👦 Siblings 10% off: every extra child on the same order",
+     "prices": [
+      143.1
+     ]
+    }
+   },
+   "offers": {
+    " siblings 10 off every extra child on the same order aed 14310": "👧👦 Siblings 10% off: every extra child on the same order AED 143.10"
+   },
+   "dates": {
+    "thursday  5 to 8 pm 29 october": {
+     "what": "Thursday , 5 to 8 PM",
+     "when": "29 October"
+    }
+   },
+   "headings": [
+    "Costumes on. Lights down.",
+    "10 years of Halloween at Kids Zone",
+    "Our Services",
+    "Quick Links",
+    "Contact Us"
+   ]
+  },
+  "https://www.kidszone.ae/offers/play-and-pamper": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/offers/play-and-pamper",
+   "title": "Play for them, pamper yourself | Kids Zone Dubai",
+   "h1": "Play for them, pamper yourself",
+   "description": "Leave the little ones with us for 2 hours of play (AED 100) and treat yourself at Beauty Lounge, right next door, with 15% off. Valid 1 November to 31 Dece",
+   "prices": {
+    "play for them pamper yourself": {
+     "label": "Play for them, pamper yourself",
+     "prices": [
+      100
+     ]
+    },
+    "2 hours of play in every zone per child normally ": {
+     "label": "2 hours of play in every zone, per child (normally )",
+     "prices": [
+      100,
+      130
+     ]
+    }
+   },
+   "offers": {
+    "leave the little ones with us for 2 hours of play aed 100 and treat yourself at beauty lou": "Leave the little ones with us for 2 hours of play (AED 100) and treat yourself at Beauty Lounge, right next door, with 15% off. Valid 1 November to 31 December 2026.",
+    "15 off eligible salon services at beauty lounge right next door the same day drop the kids": "15% off eligible salon services at Beauty Lounge, right next door, the same day: drop the kids with us and enjoy your treatment while they play",
+    "bonus 10 off your next kids zone play emailed after your visit": "Bonus: 10% off your next Kids Zone play, emailed after your visit"
+   },
+   "dates": {
+    "leave the little ones with us for 2 hours of play aed 100 and treat yourself at beauty lou": {
+     "what": "Leave the little ones with us for 2 hours of play (AED 100) and treat yourself at Beauty Lounge, right next door, with 15% off. Valid .",
+     "when": "1 November to 31 December 2026"
+    }
+   },
+   "headings": [
+    "Play for them, pamper yourself",
+    "Good to know",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
   "https://www.kidszone.ae/kids-play-zone-dubai": {
    "ok": true,
    "url": "https://www.kidszone.ae/kids-play-zone-dubai",
    "title": "Indoor Playground & Play Area near Dubai Mall | Kids Zone",
+   "h1": "Kids Play Area near Dubai Mall",
    "description": "Indoor kids play area next to Dubai Mall at Souk Al Bahar, Level 2, Downtown Dubai. Ages 1 to 10, three play zones, open 365 days. Plan your visit today!",
    "prices": {
     "walkin hour": {
@@ -68,21 +1458,36 @@
       100
      ]
     },
-    "from hr per child": {
-     "label": "From /hr per child",
+    "pricing  from hr per child": {
+     "label": "Pricing — From /hr per child",
      "prices": [
       100
      ]
     },
-    "from per hour for 1 child": {
-     "label": "From per hour for 1 child",
+    "library corner  from per hour for 1 child": {
+     "label": "Library corner — From per hour for 1 child",
      "prices": [
       100
      ]
     }
    },
    "offers": {
-    "do you offer free entry for people of determination": "Do you offer free entry for People of Determination?"
+    "do you offer free entry for people of determination": "Do you offer free entry for People of Determination?",
+    "yes families who visit often can choose an unlimited monthly play area membership with pri": "Yes. Families who visit often can choose an unlimited monthly play area membership with priority entry and workshop discounts."
+   },
+   "dates": {
+    "google review 26 november 20": {
+     "what": "Google review, 26",
+     "when": "November 20"
+    },
+    "google review 26 october 20": {
+     "what": "Google review, 26",
+     "when": "October 20"
+    },
+    "google review 26 september 20": {
+     "what": "Google review, 26",
+     "when": "September 20"
+    }
    },
    "headings": [
     "Kids Play Area near Dubai Mall",
@@ -119,6 +1524,7 @@
    "ok": true,
    "url": "https://www.kidszone.ae/birthday-party",
    "title": "Kids Birthday Party Venue & Packages Dubai | Kids Zone",
+   "h1": "Kids Birthday Party in Dubai",
    "description": "Plan the ultimate kids birthday party in Dubai at Kids Zone, Souk Al Bahar. 40+ themes, catering and entertainment. Easy booking, reserve your date now!",
    "prices": {
     "burj khalifa theme bash": {
@@ -141,6 +1547,20 @@
     }
    },
    "offers": {},
+   "dates": {
+    "google review 26 november 20": {
+     "what": "Google review, 26",
+     "when": "November 20"
+    },
+    "google review 26 october 20": {
+     "what": "Google review, 26",
+     "when": "October 20"
+    },
+    "google review 26 august 20": {
+     "what": "Google review, 26",
+     "when": "August 20"
+    }
+   },
    "headings": [
     "Kids Birthday Party in Dubai",
     "Plan Your Birthday Party",
@@ -614,10 +2034,36 @@
  },
  "allPaths": [
   "https://kidszone.ae",
+  "https://www.kidszone.ae",
   "https://www.kidszone.ae/about-us",
   "https://www.kidszone.ae/birthday-club",
   "https://www.kidszone.ae/birthday-party",
   "https://www.kidszone.ae/blog",
+  "https://www.kidszone.ae/blog/after-school-activities-in-dubai-your-kids-will-love",
+  "https://www.kidszone.ae/blog/best-kids-activities-dubai",
+  "https://www.kidszone.ae/blog/best-toddler-activities-dubai-a-parent-s-day-planner",
+  "https://www.kidszone.ae/blog/bouncy-castle-birthday-party-ideas-for-dubai-kids",
+  "https://www.kidszone.ae/blog/coffee-morning-ideas-for-dubai-parents-with-little-ones",
+  "https://www.kidszone.ae/blog/drop-shop-ideas-for-parents-make-the-most-of-2-hours",
+  "https://www.kidszone.ae/blog/gender-reveal-decorations-ideas-for-a-dubai-party",
+  "https://www.kidszone.ae/blog/how-do-uae-children-s-entertainment-centers-earn",
+  "https://www.kidszone.ae/blog/how-to-choose-a-great-play-session-for-your-kids-in-dubai",
+  "https://www.kidszone.ae/blog/how-to-find-the-best-daycare-for-your-child-a-checklist",
+  "https://www.kidszone.ae/blog/how-to-plan-a-kids-birthday-celebration-without-the-stress",
+  "https://www.kidszone.ae/blog/how-to-start-a-children-s-indoor-play-area-business",
+  "https://www.kidszone.ae/blog/how-to-start-an-indoor-playground-business-site-and-footfall",
+  "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae",
+  "https://www.kidszone.ae/blog/messy-play-ideas-for-toddlers-and-young-kids",
+  "https://www.kidszone.ae/blog/outdoor-birthday-party-activities-for-dubai-kids-by-age",
+  "https://www.kidszone.ae/blog/play-date-or-playdate-meaning-and-ideas-for-dubai-parents",
+  "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-12-simple-activities-to-try",
+  "https://www.kidszone.ae/blog/seasonal-events-ideas-for-dubai-parents-a-year-guide",
+  "https://www.kidszone.ae/blog/uae-national-day-activities-for-toddlers-in-downtown-dubai",
+  "https://www.kidszone.ae/blog/what-is-messy-play-for-kids-a-parent-s-guide",
+  "https://www.kidszone.ae/blog/what-to-do-with-a-free-afternoon-a-parent-s-checklist",
+  "https://www.kidszone.ae/blog/what-to-do-with-kids-at-dubai-mall-a-parent-s-checklist",
+  "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one",
+  "https://www.kidszone.ae/boys-theme-party",
   "https://www.kidszone.ae/christmas-party-planning-decorations-dubai",
   "https://www.kidszone.ae/coffee-morning",
   "https://www.kidszone.ae/contact-us",
@@ -628,6 +2074,7 @@
   "https://www.kidszone.ae/gallery",
   "https://www.kidszone.ae/gender-reveal-party-dubai",
   "https://www.kidszone.ae/gift-cards",
+  "https://www.kidszone.ae/girls-theme-party",
   "https://www.kidszone.ae/halloween-party-decorations-dubai",
   "https://www.kidszone.ae/join-kids-zone-team",
   "https://www.kidszone.ae/kids-day-programme-dubai",
@@ -636,6 +2083,10 @@
   "https://www.kidszone.ae/messy-play",
   "https://www.kidszone.ae/offers",
   "https://www.kidszone.ae/offers/christmas-party",
+  "https://www.kidszone.ae/offers/gitex-play-pass",
+  "https://www.kidszone.ae/offers/halloween-night",
+  "https://www.kidszone.ae/offers/halloween-spooky-play-pass",
+  "https://www.kidszone.ae/offers/play-and-pamper",
   "https://www.kidszone.ae/party-anywhere-dubai",
   "https://www.kidszone.ae/people-of-determination",
   "https://www.kidszone.ae/play-passes",
@@ -644,6 +2095,13 @@
   "https://www.kidszone.ae/privacy-policy",
   "https://www.kidszone.ae/ready-for-school-playgroup-dubai",
   "https://www.kidszone.ae/shop",
+  "https://www.kidszone.ae/shop/bracelet-jewelry-kit",
+  "https://www.kidszone.ae/shop/ceramic-painting-kit",
+  "https://www.kidszone.ae/shop/classic-party-bag",
+  "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "https://www.kidszone.ae/shop/party-in-a-box",
+  "https://www.kidszone.ae/shop/rock-painting-kit",
+  "https://www.kidszone.ae/shop/slime-lab-kit",
   "https://www.kidszone.ae/terms-and-conditions",
   "https://www.kidszone.ae/uae-national-day",
   "https://www.kidszone.ae/workshops"
@@ -657,32 +2115,32 @@
    "w": 800
   },
   {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958331289_18658724404060780_5416925492446735832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0Oj0Nhdh8S0Q7kNvwEptbLw&_nc_oc=Adoytzf7yjjwOKrfkY29w3NXioCrLgibjNno2pENie8xIcLpiv3qfmHx_Fn_ropFQic&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQLI4HApbv2KgkzHVCr39LS_U6ZQqch54tOzUpROiRL80k7nD22lDu7UK9fMBwyoQ_miDL4QYwFVdA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUtj27F9jTvxMyNO9icmusmJNFBmDAktQlK2gf1yX-WMg&oe=6B21A58B",
+   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/958331289_18658724404060780_5416925492446735832_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=0Oj0Nhdh8S0Q7kNvwEptbLw&_nc_oc=Adoytzf7yjjwOKrfkY29w3NXioCrLgibjNno2pENie8xIcLpiv3qfmHx_Fn_ropFQic&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_tpa=Q5bMBQIm5U7oJWk_szyi3spgvR1dcpGxvwfYyvbdkTxNPSAqEBMGyNdASNrxT_z4_H4gJdd_3gNPcXOEsg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUEx4CVKgg635GOMwKOdXDsR9jbYWp9yFSxuBHbMwIGAA&oe=6B21A58B",
    "alt": "Dubai Mall day with the little ones? 🛍️\nThey play at Kids Zone and burn off all that energy. You sho",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952267257_18658317193060780_7857547198386109233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aDKA_OKWIXYQ7kNvwGLBR-e&_nc_oc=AdrUaY1Qm_6GZeCHdHDo3CrJ3fB6VgZ-gJ6KXJKAxyO52zvizqYj-c_mrxnwmm6ICDs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQLj51dIdVY6gd_xXw2JHbrswKxr3r4WR4qsnH41x-7ypJHbJ10ri2kb-H4WXSkzBpKxhYV0Z0KskQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWuHwryuPiEBC75IWdQ-4-Z1_AU2HIBtay_t5qn9JzXFA&oe=6B219983",
+   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/952267257_18658317193060780_7857547198386109233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=aDKA_OKWIXYQ7kNvwGLBR-e&_nc_oc=AdrUaY1Qm_6GZeCHdHDo3CrJ3fB6VgZ-gJ6KXJKAxyO52zvizqYj-c_mrxnwmm6ICDs&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_tpa=Q5bMBQLQaC450CAMACLHRtPn3NseO4PA-ehox9JeNzuQnVklaNo57Ec25vuCMT0uuo8PyFpN4rgyvAKm5g&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWrehoZC2YzXEWKTrrJ7ztbkH5sTutWDH1FjwHAqc0qnQ&oe=6B219983",
    "alt": "Planning a birthday in Dubai? Come and see 🎉\nYour theme set up before the guests arrive, games, musi",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/948791046_18657879688060780_3294538812021436034_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VjYzniUGpUcQ7kNvwFodBem&_nc_oc=AdpwkHWKwGKabVvPIoJm0xZkAc7J0n6AVg9lSOOEYAQaNBv6eaLULB81c3cG2Lvifxg&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQJ_-YqSjuwSgC9pwMYGcraX7qV0HsBplUhT9gLAc9bCM_i1bwb0X90dwZXI_2nF5N5IGDADOlJpJQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVaCtQd1mI1nF3RmkqOV4XTvwYA7CteZZNgL3EJyfyffg&oe=6B21A5E0",
+   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/948791046_18657879688060780_3294538812021436034_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=VjYzniUGpUcQ7kNvwFodBem&_nc_oc=AdpwkHWKwGKabVvPIoJm0xZkAc7J0n6AVg9lSOOEYAQaNBv6eaLULB81c3cG2Lvifxg&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_tpa=Q5bMBQKK0eoCH1Z2oOAv09m7TvMOb0Zj3HqW38bcC8KdIpmW9Q1annLRqsU1XQAj8Uif902H7mNWZl58BA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXkxMxzgaSozq45zSWj6jmiffBBzpC1O_u_9i4OC-v0Mw&oe=6B21A5E0",
    "alt": "OK little one, today you're the boss 🎨\nFinger painting, sand and water, squishy dough... or all of i",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/950731621_18657609085060780_289645125524269871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nuWtgYMb0ZEQ7kNvwFtrzqV&_nc_oc=AdrhIzvNlihXGA0l17NMou9dy_EIPcUhoiExT9qKh3_Y79gL7Y_yAPEZhe4aPdOSGHA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUAZlwL6_yq-PUUb6qBBVvDfjZ9sgjKd92fkGxCCJiCUQ&oe=6B21AFAC",
+   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/950731621_18657609085060780_289645125524269871_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nuWtgYMb0ZEQ7kNvwFtrzqV&_nc_oc=AdrhIzvNlihXGA0l17NMou9dy_EIPcUhoiExT9qKh3_Y79gL7Y_yAPEZhe4aPdOSGHA&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUHs7wXkaRQKfdZ_ZHgTn8w1OFgImx51xmqPX9IkJrAiA&oe=6B21AFAC",
    "alt": "Save the dates: December at Kids Zone 🎄\n\nOur Christmas Party with Santa on Saturday 19 December (4 t",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/945415268_18657452041060780_1197554351186480801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5r288gkz0QYQ7kNvwEESLuU&_nc_oc=AdqqeoR7bN3TF2SGSMuLG7HIdOY8G1r0D75vo_emw_S-ELNYdoZkVhmzBgNN7SP1G_k&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQL2UWILSB0URQDbKTbiV4jnXz2c2dhNBYvkccMpFAZvwKEFxJZ9lddzO0hbpJRHem72J5RXy3VOzQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQV6RQdJl1mIjF0hHWiIHx1tN7UKtUv41taMTE2lpmU_bQ&oe=6B21BE21",
+   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/945415268_18657452041060780_1197554351186480801_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5r288gkz0QYQ7kNvwEESLuU&_nc_oc=AdqqeoR7bN3TF2SGSMuLG7HIdOY8G1r0D75vo_emw_S-ELNYdoZkVhmzBgNN7SP1G_k&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_tpa=Q5bMBQIwazF79q053XhjTMqR8Y_aV4k5Iox4rhAEYaLgKBJjXP6x2gsaIm0ZGGARyV8WfCgGoEw93kddLQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXLK8EklQJK0F_RH2PDZH6XmjzlrP4EwKS62V9GSEzjwQ&oe=6B21BE21",
    "alt": "Happy birthday Candice!\nThank you for choosing Kids Zone to celebrate your special day! We hope your",
    "w": 828
   },
   {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/945399635_18657387877060780_949321391900015630_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=D5_JGK6C1fEQ7kNvwFmZ__O&_nc_oc=AdpmZPwkNGxuEMzNWDgUAOsE_TbmWTlcV1X-MKtP9oL8ZnOr_D5l3ExXA_hjXeE3fW4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rfZUdUecPbloFEphGxlyzA&_nc_tpa=Q5bMBQK4zj_lMxeIZu3DrEcn0ZltIqAMs7zZZfS-wkG8MeCvCAIMyeOjmZ5XRQw8fT7GxDt6iqhxrI83sA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVOgoAygc2mvs83QPzviOP60xln_6dQ_J8NCQNiWoaNGA&oe=6B21B255",
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/945399635_18657387877060780_949321391900015630_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=D5_JGK6C1fEQ7kNvwFmZ__O&_nc_oc=AdpmZPwkNGxuEMzNWDgUAOsE_TbmWTlcV1X-MKtP9oL8ZnOr_D5l3ExXA_hjXeE3fW4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=m2obHd6nTJ9M7G5DKK3EAA&_nc_tpa=Q5bMBQJ1a6yFLu44Sc7N8pLZQkrRNHoIDZ75o9bYOBSKRaJ4dYzivk7aAoMdFHypkbCYfTRQf2NHCNDWXw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVbEq4Z2l7wh0sShi7UcPuqMT4I6efTZJFdr4lg-L0I4g&oe=6B21B255",
    "alt": "Your home, your villa, your favourite park.\nKZ Events brings the full party setup to you.\nDecoration",
    "w": 1080
   }
@@ -761,6 +2219,80 @@
   "https://www.kidszone.ae/offers/halloween-night/": "2026-10-17",
   "https://www.kidszone.ae/offers/play-and-pamper/": "2026-10-15"
  },
+ "knownUrls": [
+  "https://kidszone.ae",
+  "https://www.kidszone.ae/about-us",
+  "https://www.kidszone.ae/birthday-club",
+  "https://www.kidszone.ae/birthday-party",
+  "https://www.kidszone.ae/blog",
+  "https://www.kidszone.ae/christmas-party-planning-decorations-dubai",
+  "https://www.kidszone.ae/coffee-morning",
+  "https://www.kidszone.ae/contact-us",
+  "https://www.kidszone.ae/drop-and-shop",
+  "https://www.kidszone.ae/easter-party-services-decoration-activities",
+  "https://www.kidszone.ae/field-trips",
+  "https://www.kidszone.ae/franchise",
+  "https://www.kidszone.ae/gallery",
+  "https://www.kidszone.ae/gender-reveal-party-dubai",
+  "https://www.kidszone.ae/gift-cards",
+  "https://www.kidszone.ae/halloween-party-decorations-dubai",
+  "https://www.kidszone.ae/join-kids-zone-team",
+  "https://www.kidszone.ae/kids-day-programme-dubai",
+  "https://www.kidszone.ae/kids-play-zone-dubai",
+  "https://www.kidszone.ae/loyalty-program",
+  "https://www.kidszone.ae/messy-play",
+  "https://www.kidszone.ae/offers",
+  "https://www.kidszone.ae/offers/christmas-party",
+  "https://www.kidszone.ae/party-anywhere-dubai",
+  "https://www.kidszone.ae/people-of-determination",
+  "https://www.kidszone.ae/play-passes",
+  "https://www.kidszone.ae/playarea-membership",
+  "https://www.kidszone.ae/playdate-dxb",
+  "https://www.kidszone.ae/privacy-policy",
+  "https://www.kidszone.ae/ready-for-school-playgroup-dubai",
+  "https://www.kidszone.ae/shop",
+  "https://www.kidszone.ae/terms-and-conditions",
+  "https://www.kidszone.ae/uae-national-day",
+  "https://www.kidszone.ae/workshops",
+  "https://www.kidszone.ae",
+  "https://www.kidszone.ae/girls-theme-party",
+  "https://www.kidszone.ae/boys-theme-party",
+  "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "https://www.kidszone.ae/shop/classic-party-bag",
+  "https://www.kidszone.ae/shop/ceramic-painting-kit",
+  "https://www.kidszone.ae/shop/bracelet-jewelry-kit",
+  "https://www.kidszone.ae/shop/slime-lab-kit",
+  "https://www.kidszone.ae/shop/rock-painting-kit",
+  "https://www.kidszone.ae/shop/party-in-a-box",
+  "https://www.kidszone.ae/blog/bouncy-castle-birthday-party-ideas-for-dubai-kids",
+  "https://www.kidszone.ae/blog/what-is-messy-play-for-kids-a-parent-s-guide",
+  "https://www.kidszone.ae/blog/after-school-activities-in-dubai-your-kids-will-love",
+  "https://www.kidszone.ae/blog/best-toddler-activities-dubai-a-parent-s-day-planner",
+  "https://www.kidszone.ae/blog/uae-national-day-activities-for-toddlers-in-downtown-dubai",
+  "https://www.kidszone.ae/blog/play-date-or-playdate-meaning-and-ideas-for-dubai-parents",
+  "https://www.kidszone.ae/blog/gender-reveal-decorations-ideas-for-a-dubai-party",
+  "https://www.kidszone.ae/blog/coffee-morning-ideas-for-dubai-parents-with-little-ones",
+  "https://www.kidszone.ae/blog/outdoor-birthday-party-activities-for-dubai-kids-by-age",
+  "https://www.kidszone.ae/blog/what-to-do-with-kids-at-dubai-mall-a-parent-s-checklist",
+  "https://www.kidszone.ae/blog/seasonal-events-ideas-for-dubai-parents-a-year-guide",
+  "https://www.kidszone.ae/blog/best-kids-activities-dubai",
+  "https://www.kidszone.ae/blog/drop-shop-ideas-for-parents-make-the-most-of-2-hours",
+  "https://www.kidszone.ae/blog/how-to-start-a-children-s-indoor-play-area-business",
+  "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-12-simple-activities-to-try",
+  "https://www.kidszone.ae/blog/messy-play-ideas-for-toddlers-and-young-kids",
+  "https://www.kidszone.ae/blog/how-to-start-an-indoor-playground-business-site-and-footfall",
+  "https://www.kidszone.ae/blog/how-to-plan-a-kids-birthday-celebration-without-the-stress",
+  "https://www.kidszone.ae/blog/how-to-choose-a-great-play-session-for-your-kids-in-dubai",
+  "https://www.kidszone.ae/blog/how-do-uae-children-s-entertainment-centers-earn",
+  "https://www.kidszone.ae/blog/what-to-do-with-a-free-afternoon-a-parent-s-checklist",
+  "https://www.kidszone.ae/blog/how-to-find-the-best-daycare-for-your-child-a-checklist",
+  "https://www.kidszone.ae/blog/is-an-indoor-playground-business-worth-it-in-the-uae",
+  "https://www.kidszone.ae/blog/workshop-ideas-for-parents-how-to-pick-the-right-one",
+  "https://www.kidszone.ae/offers/gitex-play-pass",
+  "https://www.kidszone.ae/offers/halloween-spooky-play-pass",
+  "https://www.kidszone.ae/offers/halloween-night",
+  "https://www.kidszone.ae/offers/play-and-pamper"
+ ],
  "seen": {
   "prices": [
    "from hr",
@@ -820,7 +2352,38 @@
    "come three times a week and each visit costs under  with up to 2 hours of play every time",
    "one hour of play is at the door members who come three times a week pay under a visit and ",
    "join the kids zone membership today for month unlimited visits priority entry and exclusiv",
-   "per child  parents stay free  siblings 10 off"
+   "per child  parents stay free  siblings 10 off",
+   "indoor play area  from hr",
+   "birthday parties  from child",
+   "party anywhere  from 0",
+   "ready for school playgroup  from session",
+   "drop  shop  from hr",
+   "workshops  from child",
+   "vip theme bash per child 2 hours 2 hosts any theme from the gallery",
+   "royal custom bash per child 25 hours a fully custom theme with extra decor",
+   "deluxe surprise bag  each",
+   "classic party bag",
+   "ceramic painting kit",
+   "bracelet  jewelry kit",
+   "slime lab kit",
+   "rock painting kit",
+   "classic party bag  each",
+   "deluxe surprise bag",
+   "ceramic painting kit  each",
+   "bracelet  jewelry making kit  each",
+   "slime lab kit  each",
+   "rock painting kit  each",
+   "3 hours in every play zone for  6 to 10 october only",
+   "your kids play you gitex",
+   "under 3 drop  shop onetoone care per hour book 24 hours ahead",
+   "2 hours of play plus a spooky craft for  24 to 31 october",
+   "costumes on screens off",
+   "costumes on lights down",
+   " siblings 10 off every extra child on the same order",
+   "play for them pamper yourself",
+   "2 hours of play in every zone per child normally ",
+   "pricing  from hr per child",
+   "library corner  from per hour for 1 child"
   ],
   "offers": [
    "do you offer free entry for people of determination",
@@ -838,179 +2401,25 @@
    "unlimited play awaits",
    "join the kids zone membership today for aed 950month unlimited visits priority entry and e",
    "we will reach out before your childs birthday with their special offers and treats you do ",
-   "aed 159 per child aed 189  parents stay free  siblings 10 off"
+   "aed 159 per child aed 189  parents stay free  siblings 10 off",
+   " siblings 10 off every extra child on the same order aed 14310",
+   "leave the little ones with us for 2 hours of play aed 100 and treat yourself at beauty lou",
+   "15 off eligible salon services at beauty lounge right next door the same day drop the kids",
+   "bonus 10 off your next kids zone play emailed after your visit",
+   "yes families who visit often can choose an unlimited monthly play area membership with pri"
   ],
-  "headings": [
-   "kids play area  birthday parties next to dubai mall",
-   "kids activities  entertainment in dubai",
-   "indoor play area",
-   "birthday parties",
-   "party anywhere",
-   "ready for school playgroup",
-   "drop  shop",
-   "workshops",
-   "dubais most trusted childrens play area",
-   "safe  clean",
-   "expert staff",
-   "next to burj khalifa",
-   "17 years experience",
-   "what parents are saying",
-   "ready to create unforgettable memories",
-   "visit kids zone dubai",
-   "our services",
-   "quick links",
-   "contact us",
-   "hi there lets chat",
-   "kids play area near dubai mall",
-   "visit us",
-   "our indoor playground",
-   "explore kids zone",
-   "soft play and trampoline",
-   "arts and craft area",
-   "little ones and role play",
-   "why families love kids zone",
-   "safe  supervised",
-   "clean  hygienic",
-   "qualified staff",
-   "ages 1 to 10",
-   "open 365 days",
-   "near dubai mall",
-   "getting here from dubai mall",
-   "on foot from dubai mall",
-   "by car",
-   "by metro",
-   "find us on the map",
-   "free play for people of determination",
-   "frequently asked questions",
-   "ready for playtime",
-   "indoor playground in dubai for kids",
-   "kids birthday party in dubai",
-   "plan your birthday party",
-   "book your birthday party",
-   "our indoor birthday party venue in downtown dubai",
-   "birthday party themes for boys and girls",
-   "what is included in every kids birthday party",
-   "kids birthday party packages in dubai",
-   "burj khalifa theme bash",
-   "vip theme bash",
-   "royal custom bash",
-   "party times and how to book",
-   "pick your date",
-   "choose your package",
-   "pay the deposit date confirmed",
-   "ready to plan your childs dream birthday",
-   "kids birthday party dubai  indoor venue at souk al bahar",
-   "we bring the party to you",
-   "book party at your venue",
-   "our outdoor party setups",
-   "how party anywhere works",
-   "addons  upgrades",
-   "kids entertainment",
-   "fun munching corner",
-   "fun attractions",
-   "furniture rental",
-   "kids workshops",
-   "free delivery across dubai",
-   "faq",
-   "ready to plan your childs outdoor birthday",
-   "outdoor birthday party packages in dubai",
-   "gender reveal party",
-   "plan your gender reveal",
-   "book your gender reveal",
-   "gender reveal decor ideas",
-   "gender reveal party packages",
-   "sweet reveal",
-   "family reveal",
-   "grand reveal",
-   "outdoor decoration package",
-   "how it works",
-   "we decorate",
-   "celebrate together",
-   "the big reveal",
-   "choose your venue",
-   "at souk al bahar",
-   "at your location",
-   "ready for the big reveal",
-   "kids play passes  membership",
-   "play pass questions",
-   "play area membership",
-   "membership details",
-   "membership benefits",
-   "unlimited visits",
-   "priority entry",
-   "birthday discount",
-   "workshop discount",
-   "why membership makes sense",
-   "unlimited play awaits",
-   "birthday club",
-   "register for birthday club",
-   "what birthday club members get",
-   "free birthday visit",
-   "party booking discount",
-   "birthday surprise  toy",
-   "early booking access",
-   "three simple steps",
-   "register",
-   "get notified",
-   "celebrate",
-   "it is completely free",
-   "join our team",
-   "why you will love working here",
-   "current openings",
-   "working at kids zone faq",
-   "halloween parties and decorations in dubai",
-   "everything for your halloween celebration",
-   "at our venue",
-   "at your home school or office",
-   "corporate and school events",
-   "themed decor and balloons",
-   "trickortreat stations",
-   "food and activities",
-   "halloween setups we have created",
-   "plan your halloween party",
-   "halloween party faq",
-   "christmas party venue in dubai",
-   "get your christmas party quote",
-   "everything for your christmas celebration",
-   "at your home or venue",
-   "corporate christmas parties",
-   "santa visit and entertainers",
-   "christmas party venue in dubai three ways to celebrate",
-   "saturday 19 december 4 to 7 pm",
-   "private party at our venue",
-   "christmas party ideas we set up in dubai",
-   "christmas setups we have created",
-   "christmas party faq",
-   "easter parties and egg hunts in dubai",
-   "everything for your easter celebration",
-   "corporate easter celebrations",
-   "easter bunny and entertainers",
-   "egg hunts and activities",
-   "spring decor and food",
-   "easter setups we have created",
-   "plan your easter party",
-   "easter party faq",
-   "kids zone dubai blog",
-   "how to choose a great play session for your kids in dubai",
-   "how to plan a kids birthday celebration without the stress",
-   "how to start an indoor playground business site and footfall",
-   "messy play ideas for toddlers and young kids",
-   "playgroup ideas for parents 12 simple activities to try",
-   "how to start a childrens indoor play area business",
-   "drop  shop ideas for parents make the most of 2 hours",
-   "seasonal events ideas for dubai parents a year guide",
-   "what to do with kids at dubai mall a parents checklist",
-   "outdoor party games and activities for kids by age",
-   "coffee morning ideas for dubai parents with little ones",
-   "gender reveal decorations ideas for a dubai party",
-   "play date or playdate meaning and ideas for dubai parents",
-   "uae national day activities for toddlers in downtown dubai",
-   "best toddler activities dubai a parents day planner",
-   "after school activities in dubai your kids will love",
-   "what is messy play for kids a parents guide",
-   "bouncy castle birthday party ideas for dubai kids",
-   "best kids activities in dubai fun near dubai mall 2026",
-   "stay in the loop"
+  "dates": [
+   " christmas party with santa sat  4 to 7 pm book your childs place   christmas party venue ",
+   "ready from sun 2 days to prepare 13 dec",
+   "3 hours in every play zone for aed 150 only 6 to 10 october",
+   "use it any time we are open 6 to 10 october",
+   "2 hours of play plus a spooky craft for aed 125 24 to 31 october",
+   "thursday  5 to 8 pm 29 october",
+   "leave the little ones with us for 2 hours of play aed 100 and treat yourself at beauty lou",
+   "google review 26 november 20",
+   "google review 26 october 20",
+   "google review 26 september 20",
+   "google review 26 august 20"
   ]
  }
 }

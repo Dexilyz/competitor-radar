@@ -1,6 +1,30 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
- "pages": {},
+ "checkedAt": "2026-12-11T11:16:42.423Z",
+ "pages": {
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
+   "ok": false,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+   "status": 403,
+   "error": "blocked"
+  }
+ },
  "social": {},
- "allPaths": []
+ "allPaths": [
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi"
+ ],
+ "owner": "",
+ "home": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+ "images": [],
+ "ogImage": "",
+ "logo": "",
+ "icon": "",
+ "sitemap": null,
+ "knownUrls": [
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi"
+ ],
+ "seen": {
+  "prices": [],
+  "offers": [],
+  "dates": []
+ }
 }

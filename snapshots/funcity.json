@@ -1,10 +1,11 @@
 {
- "checkedAt": "2026-12-11T10:50:08.342Z",
+ "checkedAt": "2026-12-11T11:16:42.423Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae",
    "title": "Fun City | Indoor Play Area in UAE | Dubai | Abu Dhabi",
+   "h1": "",
    "description": "Discover Fun City UAE, a fun-filled indoor play area for kids featuring exciting rides, games, soft play and family entertainment. Find your nearest location and plan your visit today!",
    "prices": {
     "more joy in every tap 26 plays for ": {
@@ -23,6 +24,7 @@
    "offers": {
     "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
    },
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Pricing",
@@ -50,10 +52,99 @@
     "CONTACT"
    ]
   },
+  "https://funcityarabia.com/en-ae/contact": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/contact",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "We would love to hear from you",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/mombassador": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/mombassador",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {
+    "as a mombassador you will get the chance to advocate for our brands on your social platfor": "As a Mombassador, you will get the chance to advocate for our brands on your social platform and be the first to access a whole world of unlimited fun!"
+   },
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Mombassador 2026",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/share-a-toy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/share-a-toy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Page not found",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Privacy Policy",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "last updated sept 11 2026": {
+     "what": "Last updated",
+     "when": "SEPT 11, 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Privacy Policy",
+    "Last updated: SEPT 11, 2026",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
   "https://funcityarabia.com/en-ae/packages": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/packages",
    "title": "Kids Play Packages & Deals in UAE | Fun City",
+   "h1": "",
    "description": "Explore kids' play packages and exclusive deals at Fun City UAE. Enjoy play credits, Funday Tuesday offers and Playzone fun. Shop online and save!",
    "prices": {
     "fun made easy 12 plays at ": {
@@ -88,6 +179,7 @@
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Exclusive Online Packages For You",
@@ -121,9 +213,11 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions",
    "title": "Kids Attractions, Rides & Games in UAE | Fun City",
+   "h1": "Play, Explore, Laugh, Repeat!",
    "description": "Discover exciting kids' attractions at Fun City UAE, from indoor play areas and thrilling rides to video games and fun challenges. Visit us today for endless family fun!",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Play, Explore, Laugh, Repeat!",
@@ -146,6 +240,7 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/promotions",
    "title": "Fun City Promotions & Offers in UAE | Exclusive Deals",
+   "h1": "Save Big, Play Bigger.",
    "description": "Explore Fun City UAE promotions and exclusive kids’ play offers. Enjoy exciting deals, play packages and membership benefits. Find your next deal today!",
    "prices": {
     "reimagine your tuesdays by indulging your kids in fun for just ": {
@@ -156,6 +251,7 @@
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Save Big, Play Bigger.",
@@ -176,6 +272,7 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/birthdays",
    "title": "Kids Birthday Party Packages in UAE | Fun City",
+   "h1": "Make Every Birthday Special With Us!",
    "description": "Celebrate with Fun City's kids' birthday party packages in the UAE. Enjoy games, playtime and fun-filled celebrations. Explore packages and book today!",
    "prices": {
     "mon  thur": {
@@ -218,6 +315,7 @@
    "offers": {
     "cafe works 20 off on total bill": "Cafe Works 20% off on total bill"
    },
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Make Every Birthday Special With Us!",
@@ -238,9 +336,11 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/play-area",
    "title": "Funcity",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Play Area",
@@ -258,9 +358,11 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
    "title": "Funcity",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Redemption & Novelty games",
@@ -278,9 +380,11 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
    "title": "Funcity",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Balls & Walls",
@@ -298,6 +402,7 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
    "title": "Funcity",
+   "h1": "",
    "description": "",
    "prices": {
     "with funday tuesday enjoy kiddie rides for just each": {
@@ -308,6 +413,7 @@
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Kiddie Rides",
@@ -325,6 +431,7 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/big-rides",
    "title": "Funcity",
+   "h1": "Take your seat, buckle up, and get ready for nonstop fun with Big Rides at Fun City!",
    "description": "",
    "prices": {
     "with funday tuesday enjoy big rides for just each": {
@@ -335,6 +442,7 @@
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Big Rides",
@@ -352,14 +460,407 @@
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/video-games",
    "title": "Funcity",
+   "h1": "",
    "description": "",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Your Shopping Cart",
     "Video Games",
     "Turn That Game Mode On!",
     "Video Games Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/play-membership": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/play-membership",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {
+    "gripped socks need to be purchased at each": {
+     "label": "Gripped socks need to be purchased at each.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {
+    "get your fun city play area membership for just aed 175month and enjoy unlimited access to": "Get your Fun City Play Area Membership for just AED 175/month and enjoy unlimited access to our huge indoor soft play zone. From ball pools to giant slides, every area sparks imagination, learning, and social fun.",
+    "renew your existing play membership to continue unlimited access to our soft play area the": "Renew your existing Play Membership to continue unlimited access to our soft play area (The Playzone)."
+   },
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Play Membership",
+    "Explore Our Play Membership Packages",
+    "175.00",
+    "Play Membership - Renewal",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/double-deal": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/double-deal",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {
+    "a replacement fee of applies if your powercard is lost or damaged": {
+     "label": "A replacement fee of applies if your Powercard is lost or damaged.",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Double Deal",
+    "Explore Our Double Deal Packages",
+    "360.00",
+    "Double Deal!",
+    "450.00",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/promotions/funday-tuesday": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {
+    "12000": {
+     "label": "120.00",
+     "prices": [
+      120
+     ]
+    },
+    "17500": {
+     "label": "175.00",
+     "prices": [
+      175
+     ]
+    },
+    "30000": {
+     "label": "300.00",
+     "prices": [
+      300
+     ]
+    },
+    "enjoy unlimited fun for ": {
+     "label": "Enjoy Unlimited Fun for !",
+     "prices": [
+      1
+     ]
+    }
+   },
+   "offers": {
+    "enjoy unlimited fun for aed 1": "Enjoy Unlimited Fun for AED 1!"
+   },
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Funday Tuesday",
+    "Explore Our Funday Tuesday Packages",
+    "120.00",
+    "AED 120 + 30",
+    "175.00",
+    "AED 175 + 75",
+    "300.00",
+    "AED 300 + 150",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "The Parents’ Guide to Stress-Free Playdates at Fun City",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "The Parents’ Guide to Stress-Free Playdates at Fun City",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/blogs/whats-new": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/blogs/whats-new",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "What’s New at Fun City: New Stores and an Upgraded Experience!",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "What’s New at Fun City: New Stores and an Upgraded Experience!",
+    "Updated Store Design: Brighter Spaces and Modern Interiors",
+    "Immersive Experience and Instagram-Worthy Spots",
+    "Easy Booking Process Through the Website",
+    "Gift Fun Experiences to Loved Ones",
+    "Premium Yet Affordable",
+    "Conclusion",
+    "FAQs",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/blogs/importance-of-active-play-in-kids": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/blogs/importance-of-active-play-in-kids",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Importance of Active Play in Kids",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Importance of Active Play in Kids",
+    "What is Active Play?",
+    "Importance of Active Play",
+    "Physical Development",
+    "Mental Development",
+    "Personality Development",
+    "Conclusion",
+    "FAQs",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/contact": {
+   "ok": true,
+   "url": "https://funcityarabia.com/contact",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "We would love to hear from you",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/storelocator": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/storelocator",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/about": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/about",
+   "title": "About Fun City UAE | Kids Entertainment & Family Fun",
+   "h1": "",
+   "description": "Learn about Fun City UAE, a family entertainment destination offering exciting rides, games and indoor play experiences for kids. Discover the fun we bring to families across the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "its all began in 1999 july 19": {
+     "what": "Its all began in 1999",
+     "when": "July 19"
+    },
+    "the fun journey of fun city began with its first ever location at oasis mall dubai uae und": {
+     "what": "The fun journey of Fun City began with it's first ever location at Oasis Mall, Dubai, UAE, under Landmark Leisure.",
+     "when": "May 20"
+    },
+    "fun city opened its doors at oasis mall sohar marking its exciting debut in oman may 20": {
+     "what": "Fun City opened its doors at Oasis Mall, Sohar, marking its exciting debut in Oman.",
+     "when": "May 20"
+    },
+    "the expansion continued with fun city launching its first store in oasis mall bahrain augu": {
+     "what": "The expansion continued with Fun City launching it's first store in Oasis Mall, Bahrain.",
+     "when": "August 20"
+    },
+    "landmark leisure expanded its footprint into gcc with the launch of our fun ville store in": {
+     "what": "Landmark Leisure expanded its footprint into GCC with the launch of our Fun Ville store in Ezdan Mall, Gharaffa.",
+     "when": "July 20"
+    },
+    "fun city made a grand entrance into kuwait with its launch at the renowed gate mall februa": {
+     "what": "Fun City made a grand entrance into Kuwait with its launch at the renowed Gate Mall.",
+     "when": "February 20"
+    },
+    "fun works debuted at yas mall abu dhabi uae featuring a twostorey arena and an innovative ": {
+     "what": "Fun Works debuted at Yas Mall, Abu Dhabi, UAE, featuring a two-storey arena and an innovative edutainment concept.",
+     "when": "September 20"
+    },
+    "expanding the leisure brand portfolio jumble the first of its kind indoor adventure park w": {
+     "what": "Expanding the leisure brand portfolio, Jumble, the first of its kind indoor adventure park was launched in Dubai, UAE.",
+     "when": "September 20"
+    },
+    "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting ": {
+     "what": "Fun Block at Oasis Mall, Sharjah, was revamped and rebranded with fresh new look, reflecting the all new Fun City.",
+     "when": "November 20"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Your Kids’ Ultimate Indoor FUN Destination",
+    "About Us",
+    "Landmark Leisure is the entertainment division of the iconic",
+    "Fun City",
+    "Let's Rewind the clock",
+    "July 1999",
+    "May 2012",
+    "May 2013",
+    "August 2013",
+    "July 2014",
+    "February 2015",
+    "September 2015",
+    "June 2018",
+    "December 2018",
+    "September 2023",
+    "November 2024",
+    "The Fun Continues!",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/faq": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/faq",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "FAQs",
+   "description": "Funcity",
+   "prices": {
+    "a fee of inclusive of vat applies when topping up below for new cards": {
+     "label": "A fee of (inclusive of VAT) applies when topping up below for new cards.",
+     "prices": [
+      5,
+      120
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "FAQs",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Privacy Policy",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "last updated sept 11 2026": {
+     "what": "Last updated",
+     "when": "SEPT 11, 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Privacy Policy",
+    "Last updated: SEPT 11, 2026",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/play-by-the-rules": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/play-by-the-rules",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {
+    "will be charged for new card if load value is below lowest package": {
+     "label": "will be charged for new card if load value is below lowest package",
+     "prices": [
+      5
+     ]
+    },
+    "will be charged for card replacement": {
+     "label": "will be charged for card replacement",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Play by the Rules",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -376,6 +877,7 @@
  },
  "allPaths": [
   "https://funcityarabia.com/contact",
+  "https://funcityarabia.com/en-ae",
   "https://funcityarabia.com/en-ae/about",
   "https://funcityarabia.com/en-ae/attractions",
   "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
@@ -388,9 +890,13 @@
   "https://funcityarabia.com/en-ae/blogs/importance-of-active-play-in-kids",
   "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city",
   "https://funcityarabia.com/en-ae/blogs/whats-new",
+  "https://funcityarabia.com/en-ae/contact",
   "https://funcityarabia.com/en-ae/faq",
   "https://funcityarabia.com/en-ae/packages",
+  "https://funcityarabia.com/en-ae/page/mombassador",
   "https://funcityarabia.com/en-ae/page/play-by-the-rules",
+  "https://funcityarabia.com/en-ae/page/share-a-toy",
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
   "https://funcityarabia.com/en-ae/promotions",
   "https://funcityarabia.com/en-ae/promotions/double-deal",
   "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
@@ -487,6 +993,35 @@
   "https://funcityarabia.com/en-ae/page/share-a-toy": "",
   "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy": ""
  },
+ "knownUrls": [
+  "https://funcityarabia.com/contact",
+  "https://funcityarabia.com/en-ae/about",
+  "https://funcityarabia.com/en-ae/attractions",
+  "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
+  "https://funcityarabia.com/en-ae/attractions/big-rides",
+  "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
+  "https://funcityarabia.com/en-ae/attractions/play-area",
+  "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
+  "https://funcityarabia.com/en-ae/attractions/video-games",
+  "https://funcityarabia.com/en-ae/birthdays",
+  "https://funcityarabia.com/en-ae/blogs/importance-of-active-play-in-kids",
+  "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city",
+  "https://funcityarabia.com/en-ae/blogs/whats-new",
+  "https://funcityarabia.com/en-ae/faq",
+  "https://funcityarabia.com/en-ae/packages",
+  "https://funcityarabia.com/en-ae/page/play-by-the-rules",
+  "https://funcityarabia.com/en-ae/promotions",
+  "https://funcityarabia.com/en-ae/promotions/double-deal",
+  "https://funcityarabia.com/en-ae/promotions/funday-tuesday",
+  "https://funcityarabia.com/en-ae/promotions/play-membership",
+  "https://funcityarabia.com/en-ae/storelocator",
+  "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy",
+  "https://funcityarabia.com/en-ae",
+  "https://funcityarabia.com/en-ae/contact",
+  "https://funcityarabia.com/en-ae/page/mombassador",
+  "https://funcityarabia.com/en-ae/page/share-a-toy",
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy"
+ ],
  "seen": {
   "prices": [
    "more joy in every tap 26 plays for ",
@@ -507,78 +1042,33 @@
    "every visit is a chance to play explore and create unforgettable gaming memories that your",
    "get your fun city play area membership for just month and enjoy unlimited access to our hu",
    "gripped socks need to be purchased at each",
-   "a replacement fee of applies if your powercard is lost or damaged"
+   "a replacement fee of applies if your powercard is lost or damaged",
+   "12000",
+   "17500",
+   "30000",
+   "enjoy unlimited fun for ",
+   "a fee of inclusive of vat applies when topping up below for new cards",
+   "will be charged for new card if load value is below lowest package",
+   "will be charged for card replacement"
   ],
   "offers": [
    "renew your existing play membership to continue unlimited access to our soft play area the",
    "cafe works 20 off on total bill",
-   "get your fun city play area membership for just aed 175month and enjoy unlimited access to"
+   "get your fun city play area membership for just aed 175month and enjoy unlimited access to",
+   "as a mombassador you will get the chance to advocate for our brands on your social platfor",
+   "enjoy unlimited fun for aed 1"
   ],
-  "headings": [
-   "your shopping cart",
-   "pricing",
-   "winter special",
-   "20400",
-   "play membership  renewal",
-   "17500",
-   "28800",
-   "creating everlasting smiles since 1999",
-   "our attractions",
-   "lets make your birthday party funtastic",
-   "great savings at funcity",
-   "play membership",
-   "double deal",
-   "funday tuesday",
-   "the fun journal",
-   "download our app now",
-   "receive the latest news from the fun city",
-   "explore",
-   "play",
-   "help",
-   "contact",
-   "exclusive online packages for you",
-   "play packages",
-   "12 plays",
-   "12000",
-   "16300",
-   "funday tuesday packages",
-   "aed 120  30",
-   "aed 300  150",
-   "30000",
-   "aed 175  75",
-   "playzone",
-   "play explore laugh repeat",
-   "our exciting atrractions",
-   "play area",
-   "redemption  novelty games",
-   "balls  walls",
-   "kiddie rides",
-   "big rides",
-   "video games",
-   "save big play bigger",
-   "active promotions",
-   "make every birthday special with us",
-   "our birthday packages",
-   "awesome party package",
-   "fun party package",
-   "wow party packages",
-   "epic party packages",
-   "unleash the craziness in your kid",
-   "play area available at",
-   "let every win count",
-   "redemption  novelty games available at",
-   "immersive games like no other",
-   "balls  walls available at",
-   "big fun for little ones at fun city",
-   "kiddie rides available at",
-   "take your seat buckle up and get ready for nonstop fun with big rides at fun city",
-   "big rides available at",
-   "turn that game mode on",
-   "video games available at",
-   "explore our play membership packages",
-   "explore our double deal packages",
-   "36000",
-   "45000"
+  "dates": [
+   "last updated sept 11 2026",
+   "its all began in 1999 july 19",
+   "the fun journey of fun city began with its first ever location at oasis mall dubai uae und",
+   "fun city opened its doors at oasis mall sohar marking its exciting debut in oman may 20",
+   "the expansion continued with fun city launching its first store in oasis mall bahrain augu",
+   "landmark leisure expanded its footprint into gcc with the launch of our fun ville store in",
+   "fun city made a grand entrance into kuwait with its launch at the renowed gate mall februa",
+   "fun works debuted at yas mall abu dhabi uae featuring a twostorey arena and an innovative ",
+   "expanding the leisure brand portfolio jumble the first of its kind indoor adventure park w",
+   "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting "
   ]
  }
 }

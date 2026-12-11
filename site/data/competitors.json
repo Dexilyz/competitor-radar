@@ -67,16 +67,22 @@
     "The Avenues, Bahrain",
     "City Centre Bahrain"
    ],
-   "site": "https://www.magicplanetmena.com",
+   "site": "https://www.magicplanetmena.com/en-ae",
    "pages": [
     "https://www.magicplanetmena.com"
    ],
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/magicplanetmena"
+   },
    "news": "\"Magic Planet\" UAE",
    "distinct": true,
    "country": "UAE, Bahrain",
    "fromPrice": 35,
-   "fromPriceNote": "Soft play 1 hour, Bahrain BHD 3.6"
+   "fromPriceNote": "Soft play 1 hour, Bahrain BHD 3.6",
+   "scope": [
+    "/en-ae",
+    "/en-bh"
+   ]
   },
   {
    "id": "explorers",
@@ -191,14 +197,17 @@
    "pages": [],
    "fromPrice": 139,
    "fromPriceNote": "adult + child (Gulf News, Jun 2026)",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/woohoouae"
+   },
    "news": "\"Woo-Hoo\" Dubai",
    "match": [
     "Woo-Hoo",
     "WooHoo",
     "Woo Hoo"
    ],
-   "country": "UAE"
+   "country": "UAE",
+   "site": "https://woo-hoo.ae"
   },
   {
    "id": "gogovillage",
@@ -275,7 +284,8 @@
    "news": "\"Adventure HQ\" UAE",
    "distinct": true,
    "country": "UAE",
-   "noCrawl": true
+   "noCrawl": true,
+   "noPrices": true
   },
   {
    "id": "activate",
@@ -305,23 +315,22 @@
    "name": "Mission: Play!",
    "operator": "Mattel",
    "category": {
-    "en": "Branded active play park",
-    "ru": "Игровой парк бренда Mattel"
+    "en": "Mattel active play park (watching its page on The Galleria site)",
+    "ru": "Активный парк Mattel (следим за его страницей на сайте The Galleria)"
    },
    "locations": [
     "The Galleria Al Maryah Island, Abu Dhabi"
    ],
-   "site": "https://missionplay.com",
-   "pages": [
-    "https://missionplay.com"
-   ],
+   "site": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
+   "pages": [],
    "social": {},
    "news": "\"Mission: Play\" Mattel Abu Dhabi",
    "match": [
     "Mission: Play",
     "Mission Play"
    ],
-   "country": "UAE"
+   "country": "UAE",
+   "noCrawl": true
   },
   {
    "id": "blackbunny",
@@ -349,8 +358,8 @@
    "id": "fabyland",
    "name": "Fabyland",
    "category": {
-    "en": "Family entertainment centres",
-    "ru": "Семейные развлекательные центры"
+    "en": "Family entertainment centres (own site offline, watching the mall page)",
+    "ru": "Семейные развлекательные центры (их сайт не работает, следим за страницей в ТЦ)"
    },
    "locations": [
     "Nakheel Mall, Palm Jumeirah",
@@ -358,7 +367,7 @@
     "Silicon Central Mall",
     "Dana Mall, Bahrain"
    ],
-   "site": "https://fabyland.ae",
+   "site": "https://nakheelmall.ae/en/shops/fabyland",
    "pages": [
     "https://fabyland.ae"
    ],
@@ -366,7 +375,8 @@
    "news": "Fabyland",
    "distinct": true,
    "country": "UAE, Bahrain",
-   "operator": "Fun World International"
+   "operator": "Fun World International",
+   "noCrawl": true
   },
   {
    "id": "houseofhype",
@@ -378,12 +388,15 @@
    "locations": [
     "The Dubai Mall"
    ],
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/househype"
+   },
    "news": "\"House of Hype\" Dubai",
    "distinct": true,
    "country": "UAE",
    "fromPrice": 149,
-   "fromPriceNote": "Electric Carnival ticket (summer 2026)"
+   "fromPriceNote": "Electric Carnival ticket (summer 2026)",
+   "site": "https://www.house-of-hype.com"
   },
   {
    "id": "sparkys",
@@ -395,13 +408,16 @@
    "locations": [
     "The Galleria Al Maryah Island, Abu Dhabi"
    ],
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/sparkysme"
+   },
    "news": "\"Sparky's\" Abu Dhabi",
    "match": [
     "Sparky's",
     "Sparkys"
    ],
-   "country": "UAE"
+   "country": "UAE",
+   "site": "https://ae.sparkysme.com"
   },
   {
    "id": "cheekymonkeys",
@@ -480,9 +496,12 @@
     "Dalma Mall"
    ],
    "country": "UAE",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/kidoos_uae"
+   },
    "news": "Kidoos Abu Dhabi",
-   "distinct": true
+   "distinct": true,
+   "site": "https://www.kidoos-uae.com"
   },
   {
    "id": "zeal",
@@ -495,11 +514,14 @@
     "Dalma Mall, Abu Dhabi"
    ],
    "country": "UAE",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/zealentertainmentcentre"
+   },
    "news": "\"Zeal Entertainment\"",
    "match": [
     "Zeal"
-   ]
+   ],
+   "site": "https://zealcentre.ae"
   },
   {
    "id": "kidzfactory",
@@ -512,9 +534,12 @@
     "Dalma Mall, Abu Dhabi"
    ],
    "country": "UAE",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/kidzfactoryuae"
+   },
    "news": "\"Kidz Factory\" Abu Dhabi",
-   "distinct": true
+   "distinct": true,
+   "site": "https://kidzfactory-uae.com"
   },
   {
    "id": "wahooo",
@@ -581,7 +606,9 @@
     "Galleria Mall"
    ],
    "country": "Bahrain",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/adventurehubme"
+   },
    "news": "\"Adventure Hub\" Bahrain",
    "distinct": true
   },
@@ -593,10 +620,12 @@
     "ru": "Мягкая игровая"
    },
    "locations": [
-    "Seef Mall"
+    "Souq Al Baraha, Diyar Al Muharraq"
    ],
    "country": "Bahrain",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/hawa.bahrain"
+   },
    "news": "Hawa \"Seef Entertainment\"",
    "match": [
     "Hawa",
@@ -615,7 +644,9 @@
     "Wadi Al Sail Mall"
    ],
    "country": "Bahrain",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/yellowsubmarinebh"
+   },
    "news": "\"Yellow Submarine\" Bahrain kids",
    "match": [
     "Yellow Submarine"
@@ -734,12 +765,15 @@
     "Al Wahda Mall, Abu Dhabi"
    ],
    "country": "UAE",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/orangewheelsuae"
+   },
    "news": "\"Orange Wheels\" Dubai OR \"Orange Wheels\" Abu Dhabi",
    "distinct": true,
    "match": [
     "Orange Wheels"
-   ]
+   ],
+   "site": "https://orangewheels.com/en"
   },
   {
    "id": "madcap",
@@ -793,12 +827,18 @@
     "Reem Mall, Abu Dhabi"
    ],
    "country": "UAE",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/snowauh"
+   },
    "news": "\"Snow Abu Dhabi\"",
    "distinct": true,
    "fromPrice": 165,
    "fromPriceNote": "kids Snow Park pass (2025 guide)",
-   "operator": "Majid Al Futtaim"
+   "operator": "Majid Al Futtaim",
+   "site": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+   "scope": [
+    "/en-ae/snow-abu-dhabi"
+   ]
   },
   {
    "id": "theblast",
@@ -852,13 +892,19 @@
     "The Avenues, Bahrain"
    ],
    "country": "Bahrain",
-   "social": {},
+   "social": {
+    "instagram": "https://www.instagram.com/360play.me"
+   },
    "news": "\"360 Play\" Bahrain",
    "distinct": true,
    "fromPrice": 54,
    "fromPriceNote": "BHD 5.5 (listing ended Jun 2026)",
    "match": [
     "360 Play"
+   ],
+   "site": "https://360-play.me/bahrain",
+   "scope": [
+    "/bahrain"
    ]
   }
  ],
