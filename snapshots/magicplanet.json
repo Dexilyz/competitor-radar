@@ -1,38 +1,1081 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://www.magicplanetmena.com/en-ae": {
-   "ok": false,
+   "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae",
-   "status": 403,
-   "error": "blocked"
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "Online Exclusive Packages",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {
+    "pay": {
+     "label": "PAY",
+     "prices": [
+      350
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "RECHARGE ONLINE. SKIP THE QUEUE",
+    "LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS WRISTBAND",
+    "INTEREST-FREE PAYMENT: PAY IN 3 INSTALMENTS",
+    "GO CARDLESS WITH E-GAME CARD!",
+    "Online Exclusive Packages",
+    "AED 350",
+    "AED 525",
+    "How It Works",
+    "Get Card",
+    "Top up & Play",
+    "Collect Tickets",
+    "Redeem Prizes",
+    "Explore Magic Planet",
+    "Games",
+    "Rides",
+    "Attractions",
+    "Softplay",
+    "Go Cardless",
+    "Join the Fun",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
   },
   "https://www.magicplanetmena.com": {
-   "ok": false,
+   "ok": true,
    "url": "https://www.magicplanetmena.com",
-   "status": 403,
-   "error": "blocked"
+   "title": "Magic Planet UAE - Games, Indoor Rides, Attractions",
+   "h1": "",
+   "description": "Enjoy a day out with family or friends at Magic Planet. Explore our games, indoor rides, attractions and more! Find out more online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.magicplanetmena.com/en-ae/": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "Online Exclusive Packages",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {
+    "pay": {
+     "label": "PAY",
+     "prices": [
+      350
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "RECHARGE ONLINE. SKIP THE QUEUE",
+    "LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS WRISTBAND",
+    "INTEREST-FREE PAYMENT: PAY IN 3 INSTALMENTS",
+    "GO CARDLESS WITH E-GAME CARD!",
+    "Online Exclusive Packages",
+    "AED 350",
+    "AED 525",
+    "How It Works",
+    "Get Card",
+    "Top up & Play",
+    "Collect Tickets",
+    "Redeem Prizes",
+    "Explore Magic Planet",
+    "Games",
+    "Rides",
+    "Attractions",
+    "Softplay",
+    "Go Cardless",
+    "Join the Fun",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/locations-and-timings": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+   "title": "Magic Planet UAE Locations & Timings | Magic Planet UAE",
+   "h1": "Search for Location",
+   "description": "Find Magic Planet UAE locations, opening hours, and store information. Plan your visit to enjoy arcade games, attractions, and family entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Search for Location",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/contact-us": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/contact-us",
+   "title": "Contact Magic Planet UAE | Customer Support & Inquiries",
+   "h1": "Let's Get in Touch",
+   "description": "Get in touch with Magic Planet UAE for any questions, support, or inquiries. Our team is here to help and will get back to you as soon as possible.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Let's Get in Touch",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/how-it-works": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/how-it-works",
+   "title": "How It Works | Magic Planet Card & Gameplay Guide UAE",
+   "h1": "How it Works",
+   "description": "Learn how to use your Magic Planet UAE card to load credits, play games, collect tickets, and redeem exciting prizes in just a few simple steps.",
+   "prices": {
+    "at": {
+     "label": "AT",
+     "prices": [
+      5
+     ]
+    },
+    "pay": {
+     "label": "PAY",
+     "prices": [
+      525
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "EASY STEPS TO NON-STOP FUN.",
+    "How it Works",
+    "Get Card",
+    "Buy Magic Planet Cards & Game Credits",
+    "Top up & Play",
+    "Card Credit Top Up Packages",
+    "AED 525",
+    "AED 165",
+    "Collect Tickets",
+    "Redeem Prizes",
+    "Go Cardless!",
+    "Interest Free Payments",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties",
+   "title": "Groups & Parties at Magic Planet UAE – Fun for Everyone",
+   "h1": "Group and Parties",
+   "description": "Celebrate birthdays, school trips, and corporate events at Magic Planet UAE with exciting games, rides, and activities!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "HOST A MAGICAL PARTY AND EVENTS!",
+    "Group and Parties",
+    "School Visits",
+    "Birthday Parties",
+    "Corporate & Group Events",
+    "Never Miss an Update!",
+    "Planning a Party or Event?",
+    "When and where will you hold your event?",
+    "How many people are you going to be inviting? final headcount?",
+    "What sort of activities will you want to do?",
+    "What’s your budget?",
+    "Do you want any added extras?",
+    "Make Your Event Magical!",
+    "What Our Guests Are Saying ⭐⭐⭐",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions",
+   "title": "Arcade Gaming & Ride Deals & Promotions | Magic Planet UAE",
+   "h1": "Offers & Promotions",
+   "description": "Discover the latest offers, exclusive deals, and exciting promotions at Magic Planet UAE. Enjoy more entertainment, games, rides, and family fun for less.",
+   "prices": {
+    "from": {
+     "label": "From",
+     "prices": [
+      200
+     ]
+    }
+   },
+   "offers": {
+    "unlock the fun with special offers": "UNLOCK THE FUN WITH SPECIAL OFFERS",
+    "get 20 off with fazaa card": "Get 20% off with Fazaa Card."
+   },
+   "dates": {},
+   "headings": [
+    "UNLOCK THE FUN WITH SPECIAL OFFERS",
+    "Offers & Promotions",
+    "Magic Planet Outdoor",
+    "SHARE Members Offer",
+    "Unlock Free Points",
+    "Emirates NBD Offer",
+    "Charms Bracelet",
+    "Fazaa Discount",
+    "Never Miss an Update!",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions",
+   "title": "Leagues & Competitions UAE",
+   "h1": "Leagues & Competitions",
+   "description": "Compete, climb the leaderboard, and win exciting prizes at Magic Planet UAE leagues!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "STEP IN. COMPETE. BE A CHAMPION.",
+    "Leagues & Competitions",
+    "Cruise N Blast League",
+    "Dayatona Race",
+    "Never Miss an Update!",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/share": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/share",
+   "title": "Magic Planet UAE | Earn & Redeem SHARE Rewards in UAE",
+   "h1": "Your Exciting World of SHARE",
+   "description": "Join SHARE and earn cashback points while enjoying games at Magic Planet UAE, shopping at Carrefour, or visiting VOX Cinemas. Redeem points, & unlock offers.",
+   "prices": {
+    " 1 share pts": {
+     "label": "= 1 SHARE Pts",
+     "prices": [
+      10
+     ]
+    }
+   },
+   "offers": {
+    "once youre part of share you will also regularly receive special offers discounts and cont": "Once you’re part of SHARE, you will also regularly receive special offers, discounts, and contest opportunities that you can enjoy – plus SHARE with others."
+   },
+   "dates": {},
+   "headings": [
+    "EARN AND REDEEM SHARE POINTS AT MAGIC PLANET",
+    "Your Exciting World of SHARE",
+    "WHAT IS SHARE?",
+    "EARN & REDEEM SHARE POINTS",
+    "SHARE FAQS",
+    "What is SHARE?",
+    "How does SHARE work at Magic Planet",
+    "Where do I find my SHARE ID?",
+    "How do I join SHARE if I’m new to Magic Planet?",
+    "How many SHARE points do I earn at Magic Planet?",
+    "Do my SHARE points expire?",
+    "How do I redeem my SHARE points at Magic Planet?",
+    "Is it possible to pay using part points and part credit card when purchasing online?",
+    "Can I exchange my points for cash?",
+    "Does SHARE have a dedicated team that I can contact?",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/topup": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/topup",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Quick top up",
+    "Buy new card"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/e-wallet": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/e-wallet",
+   "title": "Magic Planet Digital Game Card | Add to Wallet – UAE",
+   "h1": "Tap, Play, Reload & Repeat!",
+   "description": "The first FEC in EMEA with digital game cards. Add your Magic Planet UAE card to your mobile wallet in minutes.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "YOUR PHONE IS YOUR GAME CARD",
+    "Tap, Play, Reload & Repeat!",
+    "Add Your Card to Your E-Wallet",
+    "Frequently Asked Questions",
+    "1. How many Magic Planet cards can I add to my e-wallet?",
+    "2. Can I add more than one card to my e-wallet?",
+    "3. Can I add an online-purchased card without collecting the physical card?",
+    "4. What if I don’t have Google Pay installed on my Android phone?",
+    "5. Why can’t I add my card to my e-wallet?",
+    "6. What happens if my card is reissued?",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/auth": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/auth",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.magicplanetmena.com/en-ae/about-us": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/about-us",
+   "title": "About Magic Planet | Magic Planet UAE",
+   "h1": "About Magic Planet",
+   "description": "Magic Planet UAE is the leading family entertainment centre in the region. Enjoy a rewarding adventure with our selection of arcade games, rides & attractions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "About Magic Planet",
+    "Thrill Seekers Unite!",
+    "For the Young Adventurers",
+    "Magic Planet's History",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/terms-and-conditions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/terms-and-conditions",
+   "title": "Terms and Conditions | Magic Planet UAE",
+   "h1": "Our Terms & Conditions",
+   "description": "View Magic Planet UAE’s terms, including booking, payment, cancellation, and attraction policies.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Our Terms & Conditions",
+    "Joining",
+    "Intellectual Property",
+    "Linking",
+    "Conduct",
+    "Security and Accuracy of Information",
+    "Third party sites",
+    "General",
+    "Disputes",
+    "Disclaimer",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/fraud-disclaimer": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/fraud-disclaimer",
+   "title": "Magic Planet UAE | Fraud Alert & Important Customer Notice",
+   "h1": "",
+   "description": "Magic Planet UAE warns customers about fraudulent activities using its name, logo, or address. Learn how to report suspected fraud and protect yourself.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ANTI-FRAUD DISCLAIMER",
+    "PHISHING",
+    "RECRUITING",
+    "INVESTMENT FRAUD",
+    "MONEY / WIRE TRANSFER FRAUD",
+    "PRIZE / PROMOTION FRAUD",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/tabby": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/tabby",
+   "title": "Tabby UAE | Pay Later at Magic Planet",
+   "h1": "Experience Magic Now, Pay Later at Magic Planet with Tabby.",
+   "description": "Use Tabby at Magic Planet UAE to split your payments and enjoy flexible, interest-free installments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PAY 25% NOW AND THE REST IN 3 MONTHS!",
+    "Experience Magic Now, Pay Later at Magic Planet with Tabby.",
+    "Making Payments with Tabby",
+    "About Tabby",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/card-terms": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/card-terms",
+   "title": "Card Balance Terms and Conditions | Magic Planet UAE",
+   "h1": "",
+   "description": "View Magic Planet Card terms, including booking, payment, cancellation, and attraction policies.",
+   "prices": {
+    "there is a charge of for a new swipe card and for new wristband": {
+     "label": "There is a charge of for a new swipe card and for new wristband.",
+     "prices": [
+      5,
+      35
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Card Balance Terms & Conditions",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/sitemap": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/sitemap",
+   "title": "",
+   "h1": "SITEMAP",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SITEMAP",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/profile": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/profile",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.magicplanetmena.com/en-ae/profile/my-cards": {
+   "ok": false,
+   "url": "https://www.magicplanetmena.com/en-ae/profile/my-cards",
+   "status": 0,
+   "error": "The operation was aborted due to timeout"
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games",
+   "title": "Arcade Games | Magic Planet UAE Games & Attractions",
+   "h1": "Explore Magic Planet",
+   "description": "Explore arcade games at Magic Planet UAE including video, skill, merchandise, and redemption games. Enjoy fun gaming experiences for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Video Games In Dubai UAE",
+    "Multi Player Skill Games",
+    "Redemption Games",
+    "Merchandising Games",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides",
+   "title": "Thrilling Rides & Kiddie Rides | Magic Planet UAE",
+   "h1": "Explore Magic Planet",
+   "description": "Experience thrilling rides, games, and nonstop arcade fun at Magic Planet UAE. Perfect entertainment destination for families and kids of all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Kiddie Rides",
+    "Rides & Roller Coasters",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet",
+   "title": "Magic Planet UAE – Games, Rides & Soft Play",
+   "h1": "Explore Magic Planet",
+   "description": "Enjoy endless fun at Magic Planet UAE with thrilling games, exciting rides, and a vibrant soft play area for the whole family!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Video Games In Dubai UAE",
+    "Multi Player Skill Games",
+    "Redemption Games",
+    "Merchandising Games",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
+   "title": "Magic Planet UAE Attractions & Yalla! Bowling",
+   "h1": "Explore Magic Planet",
+   "description": "Discover exciting attractions at Magic Planet UAE including Yalla! Bowling, trampolines, climbing walls, and fun indoor experiences for kids and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Yalla! Bowling Dubai & Sharjah",
+    "Highway 66",
+    "Air Park",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay",
+   "title": "Indoor Soft Play Areas For Kids In Dubai | Magic Planet UAE",
+   "h1": "Indoor Soft Play Area",
+   "description": "Explore safe soft play zones and engaging indoor activities for kids at Magic Planet UAE. Fun experiences designed for toddlers, children, and families.",
+   "prices": {
+    "all day pass  per child": {
+     "label": "All Day Pass — Per child",
+     "prices": [
+      40
+     ]
+    },
+    "socks are available for purchase at soft play for ": {
+     "label": "Socks are available for purchase at Soft Play for .",
+     "prices": [
+      5
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "CLIMB. SLIDE. LAUGH. REPEAT.",
+    "Indoor Soft Play Area",
+    "DUBAI - BURJUMAN",
+    "PRICING",
+    "Height Limit:140 cm",
+    "Age Limit:Min 3yrs - 12 yrs",
+    "Capacity:145 Children",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits",
+   "title": "School Trips in UAE | Magic Planet",
+   "h1": "School Visits",
+   "description": "Plan an exciting and memorable school trip at Magic Planet UAE. Tailored packages, fun games, and safe group experiences for students across the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "School Visits",
+    "MEMORABLE SCHOOL TRIPS AT MAGIC PLANET",
+    "Available Locations",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties",
+   "title": "Kids Birthday Party Packages In Dubai | Magic Planet UAE",
+   "h1": "Birthday Parties",
+   "description": "Celebrate unforgettable kids birthday parties at Magic Planet UAE with exciting party packages, arcade games, attractions, and fun-filled family experiences.",
+   "prices": {
+    "per child": {
+     "label": "per child",
+     "prices": [
+      90
+     ]
+    },
+    "custom theme decoration from party zone  ": {
+     "label": "Custom Theme decoration from Party Zone ( )",
+     "prices": [
+      300
+     ]
+    },
+    "candy filled pinata game  ": {
+     "label": "Candy Filled Pinata Game ( )",
+     "prices": [
+      250
+     ]
+    },
+    "bookings are confirmed upon receipt of nonrefundable deposit": {
+     "label": "Bookings are confirmed upon receipt of non-refundable deposit",
+     "prices": [
+      300
+     ]
+    }
+   },
+   "offers": {
+    "free entry for celebrant": "Free entry for celebrant"
+   },
+   "dates": {},
+   "headings": [
+    "Birthday Parties",
+    "MAGIC PLANET BIRTHDAY PARTIES IN UAE",
+    "Kids Birthday Packages In Dubai",
+    "MAGIC PLANET ADD ONS",
+    "Available Locations",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events",
+   "title": "Corporate Events & Team Building Activities In Dubai UAE",
+   "h1": "Corporate & Group Events",
+   "description": "Host memorable corporate events and team activities at Magic Planet UAE. Enjoy engaging entertainment, group experiences, arcade games, and indoor attractions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Corporate & Group Events",
+    "CORPORATE TEAM BUILDING EVENTS",
+    "BRING YOUR TEAM TO THE LANES",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/birthday-enquiry": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+   "title": "Birthday Enquiry Form",
+   "h1": "Birthday Enquiry",
+   "description": "Get in touch with us for questions, support, or inquiries. We’re here to help and will respond as soon as possible.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthday Enquiry",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/profile/buy-card": {
+   "ok": false,
+   "url": "https://www.magicplanetmena.com/en-ae/profile/buy-card",
+   "status": 0,
+   "error": "The operation was aborted due to timeout"
+  },
+  "https://www.magicplanetmena.com/en-ae/topup/select": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/topup/select",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
+   "title": "Magic Planet Outdoor is Back!",
+   "h1": "Magic Planet Outdoor is Back!",
+   "description": "Get ready for more outdoor fun! Enjoy your favourite games, exciting activities and unforgettable moments at Magic Planet Outdoor",
+   "prices": {
+    "spend and get 14 free games  1hour free air park access": {
+     "label": "Spend and get 14 FREE Games + 1-hour FREE Air Park access.",
+     "prices": [
+      315
+     ]
+    },
+    "spend and get 26 free games  free fullday air park access": {
+     "label": "Spend and get 26 FREE Games + FREE full-day Air Park access.",
+     "prices": [
+      525
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Magic Planet Outdoor is Back!",
+    "Magic Planet Outdoor",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer",
+   "title": "SHARE UAE Offers at Magic Planet | Get Extra Games",
+   "h1": "Get 50% EXTRA Privilege Games!",
+   "description": "Play more with SHARE at Magic Planet UAE. Top up selected packages and enjoy extra free games, exclusive offers, and more arcade fun.",
+   "prices": {
+    "pay": {
+     "label": "PAY",
+     "prices": [
+      315
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Get 50% EXTRA Privilege Games!",
+    "SHARE Packages",
+    "AED 315",
+    "AED 225",
+    "AED 525",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account",
+   "title": "Online Exclusive UAE: Get 25 Free Points",
+   "h1": "Link Your Card",
+   "description": "Link your Magic Planet UAE card or buy a new card online through your profile and get 25 free points instantly.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Link Your Card",
+    "Buy New Card",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank",
+   "title": "Emirates NBD Offer | Magic Planet UAE",
+   "h1": "Emirates NBD Offer",
+   "description": "Enjoy exclusive Emirates NBD discounts at Magic Planet UAE. Save on games, rides, and family fun when you pay with your Emirates NBD card.",
+   "prices": {},
+   "offers": {
+    "emirates nbd cardholders can enjoy special offer on": "Emirates NBD cardholders can enjoy special offer on:"
+   },
+   "dates": {},
+   "headings": [
+    "Emirates NBD Offer",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
+   "title": "Collect Magic Planet UAE | Charms Bracelet Experience",
+   "h1": "LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS",
+   "description": "Level up your arcade adventure with Magic Planet UAE Charms. Collect unique charms on your bracelet and celebrate every exciting play.",
+   "prices": {
+    "magic band  1 set of charms  per set": {
+     "label": "Magic Band + 1 set of charms: — Per set",
+     "prices": [
+      45
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS",
+    "BUY CHARMS BRACELET ONLINE",
+    "Exclusive Online Price",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer",
+   "title": "Fazaa 20% Discount at Magic Planet UAE",
+   "h1": "Fazaa 20% Discount at Magic Planet",
+   "description": "Fazaa members enjoy 20% off at Magic Planet UAE. Present your Fazaa card and save on games, rides, and family entertainment across all locations.",
+   "prices": {},
+   "offers": {
+    "fazaa 20 discount at magic planet": "Fazaa 20% Discount at Magic Planet",
+    "magic planet is proud to offer an exclusive 20 discount for fazaa members across the uae": "Magic Planet is proud to offer an exclusive 20% discount for Fazaa members across the UAE."
+   },
+   "dates": {},
+   "headings": [
+    "Fazaa 20% Discount at Magic Planet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league",
+   "title": "Magic Planet Cruis’n Blast UAE League | Arcade Competition",
+   "h1": "Cruise N Blast League",
+   "description": "Get ready for the Magic Planet UAE Cruis’n Blast League. Race on the exciting Cruis’n Blast arcade machines and register your interest to join the competition.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Cruise N Blast League",
+    "Coming Soon",
+    "League FAQs",
+    "What is the Magic Planet Cruis’n Blast League?",
+    "Who can participate in the league?",
+    "How can I join the Cruis’n Blast League?",
+    "Will there be prizes for the league winners?",
+    "المواقع المتاحة",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race",
+   "title": "Magic Planet UAE Daytona Race League | Arcade Competition",
+   "h1": "Dayatona Race",
+   "description": "Magic Planet UAE is hosting the Daytona Race League. Compete on legendary Daytona arcade machines, challenge racers.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dayatona Race",
+    "Coming Soon",
+    "League FAQs",
+    "What is the Magic Planet Daytona Race League?",
+    "Who can participate in the league?",
+    "How can I join the Daytona Race League?",
+    "Will there be prizes for the league winners?",
+    "Available Locations",
+    "المواقع المتاحة",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
   }
  },
- "social": {},
+ "social": {
+  "facebook": "https://www.facebook.com/magicplanetmena",
+  "instagram": "https://www.instagram.com/magicplanetmena",
+  "x": "https://x.com/MagicPlanetMENA"
+ },
  "allPaths": [
   "https://www.magicplanetmena.com",
-  "https://www.magicplanetmena.com/en-ae"
+  "https://www.magicplanetmena.com/en-ae",
+  "https://www.magicplanetmena.com/en-ae/",
+  "https://www.magicplanetmena.com/en-ae/about-us",
+  "https://www.magicplanetmena.com/en-ae/auth",
+  "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+  "https://www.magicplanetmena.com/en-ae/card-terms",
+  "https://www.magicplanetmena.com/en-ae/contact-us",
+  "https://www.magicplanetmena.com/en-ae/e-wallet",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions/air-park",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions/highway-66",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions/yalla-bowling",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/merchandising-games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/redemption-games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/skill-games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/video-games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides/kiddie-rides",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides/rides",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay",
+  "https://www.magicplanetmena.com/en-ae/fraud-disclaimer",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits",
+  "https://www.magicplanetmena.com/en-ae/how-it-works",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race",
+  "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer",
+  "https://www.magicplanetmena.com/en-ae/profile",
+  "https://www.magicplanetmena.com/en-ae/profile/buy-card",
+  "https://www.magicplanetmena.com/en-ae/profile/link-card",
+  "https://www.magicplanetmena.com/en-ae/profile/my-cards",
+  "https://www.magicplanetmena.com/en-ae/share",
+  "https://www.magicplanetmena.com/en-ae/sitemap",
+  "https://www.magicplanetmena.com/en-ae/tabby",
+  "https://www.magicplanetmena.com/en-ae/terms-and-conditions",
+  "https://www.magicplanetmena.com/en-ae/topup",
+  "https://www.magicplanetmena.com/en-ae/topup/select"
  ],
  "owner": "",
  "home": "https://www.magicplanetmena.com/en-ae",
- "images": [],
+ "images": [
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2Fae_05a2848d94_24c732fcbd.png&w=576&q=75",
+   "alt": "flag",
+   "w": 512
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2F1450x490_AR_1_1_251f8b9964.jpg&w=1600&q=75",
+   "alt": "",
+   "w": 1160
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2FDesktop_Banner_4_fe62091537.jpg&w=1600&q=75",
+   "alt": "",
+   "w": 1162
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2FDesktop_Banner_3_f376b66af6.jpg&w=1600&q=75",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2FArtboard_43_549f339e37.jpg&w=1600&q=75",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2FArtboard_43_0ab3de28d1.png&w=1600&q=75",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2FGet_Started_Desktop_1_bd6d02d7ec.png&w=1600&q=75",
+   "alt": "",
+   "w": 1280
+  },
+  {
+   "src": "https://www.magicplanetmena.com/assets/wallets_1fa1b7f6bc.gif",
+   "alt": "Widget Icon",
+   "w": 500
+  }
+ ],
  "ogImage": "",
- "logo": "",
+ "logo": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2Flogo_compact_5030cf2965_58fe0d82f4.png&w=256&q=100",
  "icon": "",
  "sitemap": null,
  "knownUrls": [
   "https://www.magicplanetmena.com/en-ae",
-  "https://www.magicplanetmena.com"
+  "https://www.magicplanetmena.com",
+  "https://www.magicplanetmena.com/en-ae/",
+  "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+  "https://www.magicplanetmena.com/en-ae/contact-us",
+  "https://www.magicplanetmena.com/en-ae/how-it-works",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions",
+  "https://www.magicplanetmena.com/en-ae/share",
+  "https://www.magicplanetmena.com/en-ae/topup",
+  "https://www.magicplanetmena.com/en-ae/e-wallet",
+  "https://www.magicplanetmena.com/en-ae/auth",
+  "https://www.magicplanetmena.com/en-ae/about-us",
+  "https://www.magicplanetmena.com/en-ae/terms-and-conditions",
+  "https://www.magicplanetmena.com/en-ae/fraud-disclaimer",
+  "https://www.magicplanetmena.com/en-ae/tabby",
+  "https://www.magicplanetmena.com/en-ae/card-terms",
+  "https://www.magicplanetmena.com/en-ae/sitemap",
+  "https://www.magicplanetmena.com/en-ae/profile",
+  "https://www.magicplanetmena.com/en-ae/profile/my-cards",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties",
+  "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events",
+  "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+  "https://www.magicplanetmena.com/en-ae/profile/buy-card",
+  "https://www.magicplanetmena.com/en-ae/topup/select",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
+  "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league",
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race"
  ],
  "seen": {
-  "prices": [],
-  "offers": [],
+  "prices": [
+   "pay",
+   "at",
+   "from",
+   " 1 share pts",
+   "there is a charge of for a new swipe card and for new wristband",
+   "all day pass  per child",
+   "socks are available for purchase at soft play for ",
+   "per child",
+   "custom theme decoration from party zone  ",
+   "candy filled pinata game  ",
+   "bookings are confirmed upon receipt of nonrefundable deposit",
+   "spend and get 14 free games  1hour free air park access",
+   "spend and get 26 free games  free fullday air park access",
+   "magic band  1 set of charms  per set"
+  ],
+  "offers": [
+   "unlock the fun with special offers",
+   "get 20 off with fazaa card",
+   "once youre part of share you will also regularly receive special offers discounts and cont",
+   "free entry for celebrant",
+   "emirates nbd cardholders can enjoy special offer on",
+   "fazaa 20 discount at magic planet",
+   "magic planet is proud to offer an exclusive 20 discount for fazaa members across the uae"
+  ],
   "dates": []
  }
 }

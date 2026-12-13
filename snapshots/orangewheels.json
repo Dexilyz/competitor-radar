@@ -1,9 +1,28 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://orangewheels.com/en": {
    "ok": true,
    "url": "https://orangewheels.com/en",
+   "title": "Orange Wheels | Best Indoor Play Area for Kids in UAE",
+   "h1": "",
+   "description": "UAE's favourite indoor play area for children aged 6 months to 8 years. Locations across the UAE — safe, screen-free fun with play zones, birthday parties & membership options.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We’re a magical place where children can Play, Discover, and Create while having fun",
+    "Experience Orange Wheels",
+    "Stay N Play",
+    "Orange Café",
+    "Playmates",
+    "Workshops",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com": {
+   "ok": true,
+   "url": "https://orangewheels.com",
    "title": "Orange Wheels | Best Indoor Play Area for Kids in UAE",
    "h1": "",
    "description": "UAE's favourite indoor play area for children aged 6 months to 8 years. Locations across the UAE — safe, screen-free fun with play zones, birthday parties & membership options.",
@@ -113,6 +132,24 @@
     "FOLLOW US"
    ]
   },
+  "https://orangewheels.com/parenting": {
+   "ok": true,
+   "url": "https://orangewheels.com/parenting",
+   "title": "Parent Engagement Sessions | Orange Wheels UAE",
+   "h1": "",
+   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Parenting with Confidence: Guiding little ones starts with empowering parents",
+    "Guiding little ones starts with empowering parents",
+    "Understanding Children's Behavior Through Communications",
+    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
+    "Building Social Skills in Young Children",
+    "FOLLOW US"
+   ]
+  },
   "https://orangewheels.com/promotions": {
    "ok": true,
    "url": "https://orangewheels.com/promotions",
@@ -124,6 +161,81 @@
    "dates": {},
    "headings": [
     "Latest Promotions",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/about": {
+   "ok": true,
+   "url": "https://orangewheels.com/about",
+   "title": "About Orange Wheels | Safe Indoor Play for Kids",
+   "h1": "",
+   "description": "Learn about Orange Wheels, UAE's leading indoor play center for children aged 6 months to 8 years. Safe, hygienic, and fun edutainment across locations in the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Playmates",
+    "Safety",
+    "Hygiene",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/contact": {
+   "ok": true,
+   "url": "https://orangewheels.com/contact",
+   "title": "Contact Us for Children's Play Areas & Birthday Parties in Dubai & Abu Dhabi",
+   "h1": "Find Us",
+   "description": "Contact us for inquiries about our children's play areas, birthday party packages, or memberships. Call: 800 ORANGE (672 643) or visit our locations to connect with our team.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Find Us",
+    "Al Raha Mall, Raha Beach",
+    "Al Wahda Mall, Al Nahyan",
+    "Reem Mall, Reem Island",
+    "Al Ain Tower, Khalidiyah",
+    "Circle Mall, JVC",
+    "Palm Jumeirah Mall",
+    "Town Centre Jumeirah",
+    "Nad Al Sheba Mall",
+    "Dubai Mall - Zabeel Extension",
+    "Global Village - Gate of the World Entrance",
+    "JBR",
+    "Al Mamsha, Sharjah",
+    "800 ORANGE (672 643)",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/privacy-policy": {
+   "ok": true,
+   "url": "https://orangewheels.com/privacy-policy",
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "Privacy Policy",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/terms-and-conditions": {
+   "ok": true,
+   "url": "https://orangewheels.com/terms-and-conditions",
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "Terms & Conditions",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {
+    " benefits members gain entry to orange wheels across uae members also receive 10 off any p": "– Benefits: Members gain entry to Orange Wheels across UAE. Members also receive 10% off any purchase at Orange Wheels and 20% off on birthday party packages for the cardholder only.",
+    " discounts orange club members receive 20 off birthday party packages": "– Discounts: Orange Club members receive 20% off birthday party packages.",
+    " discounts orange club members receive 10 off purchases at the café and retail shop": "– Discounts: Orange Club members receive 10% off purchases at the café and retail shop."
+   },
+   "dates": {},
+   "headings": [
+    "Terms & Conditions",
     "FOLLOW US"
    ]
   },
@@ -196,6 +308,46 @@
     "FOLLOW US"
    ]
   },
+  "https://orangewheels.com/pages/school-trip": {
+   "ok": true,
+   "url": "https://orangewheels.com/pages/school-trip",
+   "title": "School Trips | Educational Kids Experiences | Orange Wheels UAE",
+   "h1": "",
+   "description": "Book a school trip to Orange Wheels for a fun, safe and educational experience. Engaging play-based activities designed to inspire creativity and learning for children across the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Plan Your Perfect School Trip at Orange Wheels!",
+    "Book Your School Trip Now",
+    "Here’s Why Schools Love Us!",
+    "Safe and Clean Environment",
+    "Highly Trained Playmates",
+    "Unique Play Areas",
+    "Educational and Fun Activities",
+    "Frequently Asked Questions",
+    "A Glimpse Into the Ultimate School Trip!",
+    "FOLLOW US"
+   ]
+  },
+  "https://orangewheels.com/en/parenting": {
+   "ok": true,
+   "url": "https://orangewheels.com/en/parenting",
+   "title": "Parent Engagement Sessions | Orange Wheels UAE",
+   "h1": "",
+   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Parenting with Confidence: Guiding little ones starts with empowering parents",
+    "Guiding little ones starts with empowering parents",
+    "Understanding Children's Behavior Through Communications",
+    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
+    "Building Social Skills in Young Children",
+    "FOLLOW US"
+   ]
+  },
   "https://orangewheels.com/en/membership": {
    "ok": true,
    "url": "https://orangewheels.com/en/membership",
@@ -252,10 +404,31 @@
    ]
   },
   "https://orangewheels.com/promotions/half-price-tuesday": {
-   "ok": false,
+   "ok": true,
    "url": "https://orangewheels.com/promotions/half-price-tuesday",
-   "status": 403,
-   "error": null
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {
+    " under 18 months": {
+     "label": "👶 (Under 18 months)",
+     "prices": [
+      32.5
+     ]
+    },
+    " 18 months  above": {
+     "label": "🧒 (18 months & above)",
+     "prices": [
+      62.5
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Half Price Tuesday is here!",
+    "FOLLOW US"
+   ]
   },
   "https://orangewheels.com/promotions/partner-offers": {
    "ok": true,
@@ -458,10 +631,20 @@
    ]
   },
   "https://orangewheels.com/promotions/teachers-offer": {
-   "ok": false,
+   "ok": true,
    "url": "https://orangewheels.com/promotions/teachers-offer",
-   "status": 403,
-   "error": null
+   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
+   "h1": "",
+   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
+   "prices": {},
+   "offers": {
+    "were celebrating educators with special offers designed for moments of play relaxation and": "We’re celebrating educators with special offers designed for moments of play, relaxation, and well-deserved breaks with your loved ones. 🧡"
+   },
+   "dates": {},
+   "headings": [
+    "Teachers's Exclusive Offers",
+    "FOLLOW US"
+   ]
   },
   "https://orangewheels.com/en/pages/winter-camp": {
    "ok": true,
@@ -532,182 +715,6 @@
     "FOLLOW US"
    ]
   },
-  "https://orangewheels.com/en/promotions/parenting": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/promotions/parenting",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com/en/pages/pages/winter-camp": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/pages/pages/winter-camp",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com/en/promotions/pages/winter-camp": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/promotions/pages/winter-camp",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com": {
-   "ok": true,
-   "url": "https://orangewheels.com",
-   "title": "Orange Wheels | Best Indoor Play Area for Kids in UAE",
-   "h1": "",
-   "description": "UAE's favourite indoor play area for children aged 6 months to 8 years. Locations across the UAE — safe, screen-free fun with play zones, birthday parties & membership options.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "We’re a magical place where children can Play, Discover, and Create while having fun",
-    "Experience Orange Wheels",
-    "Stay N Play",
-    "Orange Café",
-    "Playmates",
-    "Workshops",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/parenting": {
-   "ok": true,
-   "url": "https://orangewheels.com/parenting",
-   "title": "Parent Engagement Sessions | Orange Wheels UAE",
-   "h1": "",
-   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Parenting with Confidence: Guiding little ones starts with empowering parents",
-    "Guiding little ones starts with empowering parents",
-    "Understanding Children's Behavior Through Communications",
-    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
-    "Building Social Skills in Young Children",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/about": {
-   "ok": true,
-   "url": "https://orangewheels.com/about",
-   "title": "About Orange Wheels | Safe Indoor Play for Kids",
-   "h1": "",
-   "description": "Learn about Orange Wheels, UAE's leading indoor play center for children aged 6 months to 8 years. Safe, hygienic, and fun edutainment across locations in the UAE.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Playmates",
-    "Safety",
-    "Hygiene",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/contact": {
-   "ok": true,
-   "url": "https://orangewheels.com/contact",
-   "title": "Contact Us for Children's Play Areas & Birthday Parties in Dubai & Abu Dhabi",
-   "h1": "Find Us",
-   "description": "Contact us for inquiries about our children's play areas, birthday party packages, or memberships. Call: 800 ORANGE (672 643) or visit our locations to connect with our team.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Find Us",
-    "Al Raha Mall, Raha Beach",
-    "Al Wahda Mall, Al Nahyan",
-    "Reem Mall, Reem Island",
-    "Al Ain Tower, Khalidiyah",
-    "Circle Mall, JVC",
-    "Palm Jumeirah Mall",
-    "Town Centre Jumeirah",
-    "Nad Al Sheba Mall",
-    "Dubai Mall - Zabeel Extension",
-    "Global Village - Gate of the World Entrance",
-    "JBR",
-    "Al Mamsha, Sharjah",
-    "800 ORANGE (672 643)",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/privacy-policy": {
-   "ok": true,
-   "url": "https://orangewheels.com/privacy-policy",
-   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
-   "h1": "Privacy Policy",
-   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Privacy Policy",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/terms-and-conditions": {
-   "ok": true,
-   "url": "https://orangewheels.com/terms-and-conditions",
-   "title": "Orange Wheels - Play Discover Create | Best Indoor Play Area in UAE | Edutainment",
-   "h1": "Terms & Conditions",
-   "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
-   "prices": {},
-   "offers": {
-    " benefits members gain entry to orange wheels across uae members also receive 10 off any p": "– Benefits: Members gain entry to Orange Wheels across UAE. Members also receive 10% off any purchase at Orange Wheels and 20% off on birthday party packages for the cardholder only.",
-    " discounts orange club members receive 20 off birthday party packages": "– Discounts: Orange Club members receive 20% off birthday party packages.",
-    " discounts orange club members receive 10 off purchases at the café and retail shop": "– Discounts: Orange Club members receive 10% off purchases at the café and retail shop."
-   },
-   "dates": {},
-   "headings": [
-    "Terms & Conditions",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/pages/school-trip": {
-   "ok": true,
-   "url": "https://orangewheels.com/pages/school-trip",
-   "title": "School Trips | Educational Kids Experiences | Orange Wheels UAE",
-   "h1": "",
-   "description": "Book a school trip to Orange Wheels for a fun, safe and educational experience. Engaging play-based activities designed to inspire creativity and learning for children across the UAE.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Plan Your Perfect School Trip at Orange Wheels!",
-    "Book Your School Trip Now",
-    "Here’s Why Schools Love Us!",
-    "Safe and Clean Environment",
-    "Highly Trained Playmates",
-    "Unique Play Areas",
-    "Educational and Fun Activities",
-    "Frequently Asked Questions",
-    "A Glimpse Into the Ultimate School Trip!",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/en/parenting": {
-   "ok": true,
-   "url": "https://orangewheels.com/en/parenting",
-   "title": "Parent Engagement Sessions | Orange Wheels UAE",
-   "h1": "",
-   "description": "Designed to support families through meaningful conversations, expert insights, and practical guidance on child development, behavior, learning, and emotional wellbeing. These sessions create a space where parents can gain knowledge, ask questions, and feel more confident in supporting their child’s growth journey.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Parenting with Confidence: Guiding little ones starts with empowering parents",
-    "Guiding little ones starts with empowering parents",
-    "Understanding Children's Behavior Through Communications",
-    "Positive Parenting: A Guide To Becoming The Parent You Want To Be",
-    "Building Social Skills in Young Children",
-    "FOLLOW US"
-   ]
-  },
-  "https://orangewheels.com/en/pages/parenting": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/pages/parenting",
-   "status": 403,
-   "error": null
-  },
   "https://orangewheels.com/en/pages/phoneme": {
    "ok": true,
    "url": "https://orangewheels.com/en/pages/phoneme",
@@ -777,6 +784,30 @@
     "Register Now",
     "FOLLOW US"
    ]
+  },
+  "https://orangewheels.com/en/pages/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/parenting",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/promotions/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/parenting",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/pages/winter-camp",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/promotions/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/pages/winter-camp",
+   "status": 403,
+   "error": null
   }
  },
  "social": {
@@ -858,7 +889,9 @@
    "monthly membership offer  instead of 739",
    "monthly membership offer instead of 739",
    "13 adcb touchpoints offer customers  for 1 touchpoint",
-   " 1 mile"
+   " 1 mile",
+   " under 18 months",
+   " 18 months  above"
   ],
   "offers": [
    "15 discount on ultra birthday party package",
@@ -891,7 +924,8 @@
    " entertainer bogo drop n shop  2 hours",
    " benefits members gain entry to orange wheels across uae members also receive 10 off any p",
    " discounts orange club members receive 20 off birthday party packages",
-   " discounts orange club members receive 10 off purchases at the café and retail shop"
+   " discounts orange club members receive 10 off purchases at the café and retail shop",
+   "were celebrating educators with special offers designed for moments of play relaxation and"
   ],
   "dates": [
    "winter camp for ages 310   wheely has never seen snow so your child is going to show him 1",

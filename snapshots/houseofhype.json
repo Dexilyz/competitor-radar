@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://www.house-of-hype.com": {
    "ok": true,
@@ -38,6 +38,44 @@
     "Contact Us"
    ]
   },
+  "https://www.house-of-hype.com/about": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/about",
+   "title": "About House of Hype Dubai | Indoor Attractions in Dubai Mall",
+   "h1": "What is House of Hype?",
+   "description": "Learn about House of Hype Dubai, one of the most exciting indoor attractions in Dubai Mall featuring immersive experiences, live shows, and interactive entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What is House of Hype?"
+   ]
+  },
+  "https://www.house-of-hype.com/experiences": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/experiences",
+   "title": "Dubai Experiences | House of Hype Dubai Mall Attractions",
+   "h1": "Discover the Experiences",
+   "description": "Explore 100+ immersive Dubai experiences at House of Hype in Dubai Mall. Discover fun things to do in Dubai with interactive worlds, live shows, and unique attractions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Discover the Experiences",
+    "Bodegamart",
+    "Satoshi's Laundromat",
+    "The Box",
+    "Starmakers",
+    "Omnipop",
+    "Simlandia",
+    "Electric Jungle",
+    "Kawaii Kave",
+    "Pixel Garden",
+    "Hypercade",
+    "Drip Fits",
+    "Neon Dreams"
+   ]
+  },
   "https://www.house-of-hype.com/news": {
    "ok": true,
    "url": "https://www.house-of-hype.com/news",
@@ -61,6 +99,19 @@
     "House of Hype: Dubai Mall gets a 100,000 sq ft digital amusement park",
     "A Quirky Digital Entertainment Park With Over 100 Experiences Is Opening In Dubai Mall",
     "House Of Hype To Open In February At Dubai Mall With 100 Experiences, Content Stages, Gaming & More"
+   ]
+  },
+  "https://www.house-of-hype.com/faqs": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/faqs",
+   "title": "FAQs | House of Hype Dubai Mall Experience",
+   "h1": "Know before you go",
+   "description": "Find answers to frequently asked questions about House of Hype Dubai, including tickets, timings, entry requirements, bookings, and visitor information.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Know before you go"
    ]
   },
   "https://www.house-of-hype.com/birthday": {
@@ -99,6 +150,79 @@
     "Ready to Plan an Unforgettable Birthday?"
    ]
   },
+  "https://www.house-of-hype.com/payment": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/payment",
+   "title": "Secure Payment | House of Hype Dubai",
+   "h1": "Choose Your Adventure",
+   "description": "Complete your House of Hype Dubai booking securely online. Enjoy a seamless payment experience and get ready for one of the most exciting attractions in Dubai Mall.",
+   "prices": {
+    "general admission": {
+     "label": "General Admission",
+     "prices": [
+      149
+     ]
+    },
+    "family pass": {
+     "label": "Family Pass",
+     "prices": [
+      449
+     ]
+    },
+    "discover pass": {
+     "label": "Discover Pass",
+     "prices": [
+      225
+     ]
+    },
+    "winter wonderverse": {
+     "label": "Winter Wonderverse",
+     "prices": [
+      149
+     ]
+    },
+    "the walkin price is ": {
+     "label": "The walk-in price is .",
+     "prices": [
+      149
+     ]
+    }
+   },
+   "offers": {
+    "one ticket unlimited access": "One ticket. Unlimited access.",
+    "limited time only": "Limited time only"
+   },
+   "dates": {},
+   "headings": [
+    "Choose Your Adventure",
+    "General Admission",
+    "AED 149",
+    "Full access ticket.",
+    "Family Pass",
+    "AED 449",
+    "Discover Pass",
+    "AED 225",
+    "Winter Wonderverse",
+    "Important Notes",
+    "The walk-in price is AED 149."
+   ]
+  },
+  "https://www.house-of-hype.com/winter-wonderverse": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/winter-wonderverse",
+   "title": "The Winter Wonderverse at House of Hype Dubai Mall | Tickets AED 149",
+   "h1": "",
+   "description": "The Winter Wonderverse at House of Hype, Dubai Mall - 25 immersive worlds, live parades & AI photo moments. Dec 4 2026 - Jan 3 2027. Tickets from AED 149.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "dubais most chaotic christmas party runs from  december 4 to january 3": {
+     "what": "Dubai’s most chaotic Christmas party runs from .",
+     "when": "December 4 to January 3"
+    }
+   },
+   "headings": []
+  },
   "https://www.house-of-hype.com/blog": {
    "ok": true,
    "url": "https://www.house-of-hype.com/blog",
@@ -119,6 +243,32 @@
     "Indoor Things to Do in Dubai",
     "7 Days in Dubai That Felt Like Living Inside a Dream",
     "Dubai Mall Isn’t Just a Mall"
+   ]
+  },
+  "https://www.house-of-hype.com/terms": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/terms",
+   "title": "Terms & Conditions | House of Hype Dubai",
+   "h1": "Terms Of Use",
+   "description": "Review the terms and conditions for visiting House of Hype Dubai, including ticket policies, bookings, visitor guidelines, and usage terms.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Terms Of Use"
+   ]
+  },
+  "https://www.house-of-hype.com/privacy": {
+   "ok": true,
+   "url": "https://www.house-of-hype.com/privacy",
+   "title": "Privacy Policy | House of Hype Dubai",
+   "h1": "Privacy Policy",
+   "description": "Learn how House of Hype Dubai collects, uses, and protects your personal information. Read our privacy policy for details on data security and user rights.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
    ]
   },
   "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why": {
@@ -505,156 +655,6 @@
    "headings": [
     "Page Not Found"
    ]
-  },
-  "https://www.house-of-hype.com/about": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/about",
-   "title": "About House of Hype Dubai | Indoor Attractions in Dubai Mall",
-   "h1": "What is House of Hype?",
-   "description": "Learn about House of Hype Dubai, one of the most exciting indoor attractions in Dubai Mall featuring immersive experiences, live shows, and interactive entertainment.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "What is House of Hype?"
-   ]
-  },
-  "https://www.house-of-hype.com/experiences": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/experiences",
-   "title": "Dubai Experiences | House of Hype Dubai Mall Attractions",
-   "h1": "Discover the Experiences",
-   "description": "Explore 100+ immersive Dubai experiences at House of Hype in Dubai Mall. Discover fun things to do in Dubai with interactive worlds, live shows, and unique attractions.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Discover the Experiences",
-    "Bodegamart",
-    "Satoshi's Laundromat",
-    "The Box",
-    "Starmakers",
-    "Omnipop",
-    "Simlandia",
-    "Electric Jungle",
-    "Kawaii Kave",
-    "Pixel Garden",
-    "Hypercade",
-    "Drip Fits",
-    "Neon Dreams"
-   ]
-  },
-  "https://www.house-of-hype.com/faqs": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/faqs",
-   "title": "FAQs | House of Hype Dubai Mall Experience",
-   "h1": "Know before you go",
-   "description": "Find answers to frequently asked questions about House of Hype Dubai, including tickets, timings, entry requirements, bookings, and visitor information.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Know before you go"
-   ]
-  },
-  "https://www.house-of-hype.com/payment": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/payment",
-   "title": "Secure Payment | House of Hype Dubai",
-   "h1": "Choose Your Adventure",
-   "description": "Complete your House of Hype Dubai booking securely online. Enjoy a seamless payment experience and get ready for one of the most exciting attractions in Dubai Mall.",
-   "prices": {
-    "general admission": {
-     "label": "General Admission",
-     "prices": [
-      149
-     ]
-    },
-    "family pass": {
-     "label": "Family Pass",
-     "prices": [
-      449
-     ]
-    },
-    "discover pass": {
-     "label": "Discover Pass",
-     "prices": [
-      225
-     ]
-    },
-    "winter wonderverse": {
-     "label": "Winter Wonderverse",
-     "prices": [
-      149
-     ]
-    },
-    "the walkin price is ": {
-     "label": "The walk-in price is .",
-     "prices": [
-      149
-     ]
-    }
-   },
-   "offers": {
-    "one ticket unlimited access": "One ticket. Unlimited access.",
-    "limited time only": "Limited time only"
-   },
-   "dates": {},
-   "headings": [
-    "Choose Your Adventure",
-    "General Admission",
-    "AED 149",
-    "Full access ticket.",
-    "Family Pass",
-    "AED 449",
-    "Discover Pass",
-    "AED 225",
-    "Winter Wonderverse",
-    "Important Notes",
-    "The walk-in price is AED 149."
-   ]
-  },
-  "https://www.house-of-hype.com/winter-wonderverse": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/winter-wonderverse",
-   "title": "The Winter Wonderverse at House of Hype Dubai Mall | Tickets AED 149",
-   "h1": "",
-   "description": "The Winter Wonderverse at House of Hype, Dubai Mall - 25 immersive worlds, live parades & AI photo moments. Dec 4 2026 - Jan 3 2027. Tickets from AED 149.",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "dubais most chaotic christmas party runs from  december 4 to january 3": {
-     "what": "Dubai’s most chaotic Christmas party runs from .",
-     "when": "December 4 to January 3"
-    }
-   },
-   "headings": []
-  },
-  "https://www.house-of-hype.com/terms": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/terms",
-   "title": "Terms & Conditions | House of Hype Dubai",
-   "h1": "Terms Of Use",
-   "description": "Review the terms and conditions for visiting House of Hype Dubai, including ticket policies, bookings, visitor guidelines, and usage terms.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Terms Of Use"
-   ]
-  },
-  "https://www.house-of-hype.com/privacy": {
-   "ok": true,
-   "url": "https://www.house-of-hype.com/privacy",
-   "title": "Privacy Policy | House of Hype Dubai",
-   "h1": "Privacy Policy",
-   "description": "Learn how House of Hype Dubai collects, uses, and protects your personal information. Read our privacy policy for details on data security and user rights.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Privacy Policy"
-   ]
   }
  },
  "social": {
@@ -742,12 +742,12 @@
    "w": 1280
   },
   {
-   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DbkcX7UH8gb8Q7kNvwEqiFUD%26_nc_oc%3DAdo5-l8T5S09L-6KqNYARyZ_snU2hVUqRMQoNKjCACxqEWKG6YTvbAANGntGt-gSEl0%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DAy5oxDF-5BldEVRJPzLqjA%26_nc_tpa%3DQ5bMBQLxlKEmd3uyrpPMSK936ZtmGxTeaT4BQL826lqPy6V0EQGJonztbbvnp95p2ODnUMTC8SpcI1BY%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQVKrjP0jjfAkSIre8s66gtylBaE0WAGTlsdOF3ANd4TUw%26oe%3D6B21B4B0&w=1920&q=75",
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DbkcX7UH8gb8Q7kNvwESVC3W%26_nc_oc%3DAdpWB2TLAPw029x9bp4A-1U9KyUKwstev5uP3BBqyXb-j3NtUUnQbBq0lSTC9yg-NIU%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DX9UzsJDt5Goi3QOgREvc8w%26_nc_tpa%3DQ5bMBQKBqNyM1qNAo_wOI8MKNz0pfLfhyPh3W5wyT4X51bhit44QCgmXi5QtcwqHojfArVXXOEhpvzgv%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQVAs1CyXbOT4-t-nQ5WShKfUKTTkwA7bIZg1bbpX09mJA%26oe%3D6B24C830&w=1920&q=75",
    "alt": "insta post",
    "w": 800
   },
   {
-   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad6-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F931605608_18112333418627131_6005465259335730499_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DQVbhx-tIfvMQ7kNvwFXEIyq%26_nc_oc%3DAdoaiKUCEmx3_dzixHNvbdRltTDYt6MuZFK7rJtrkdwPInJ3E2BJOXnLW3DDvB6_ZaM%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad6-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DAy5oxDF-5BldEVRJPzLqjA%26_nc_tpa%3DQ5bMBQIYXQGSMNk-nB4c6aFzf3scfsRjka0OzA_vs2-1e4BUBcAW1vMKhKpBI9lOm_0FaiPHGoEBqew0%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQVFCqU5cKbeFG0trxxiSzaz8WTaomdyPQlBZ7mIOoBelw%26oe%3D6B219380&w=1920&q=75",
+   "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad6-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F931605608_18112333418627131_6005465259335730499_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26_nc_map%3Durlgen_bucketless%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DQVbhx-tIfvMQ7kNvwFyitEQ%26_nc_oc%3DAdrOKJIqceWXcqKWibzJTF5R2VxZ5qjukJtWeo6PzfhM2uw5sDEQOcCmabkOREAWeXY%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad6-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DX9UzsJDt5Goi3QOgREvc8w%26_nc_tpa%3DQ5bMBQJ5F3CdVWCq-DNv9TnSFcfAxUaK7GSsou3xMrBo_37slFryftktvdASpSsqkye3jMkrY5wjnErx%26_nc_ct%3DFQQ1Ciw8FQoVAgAAAA%26oh%3D00_AQXuYnOKPZQ9bRTBTelLE1Q98zXiRRgD6ZqudGllmY1vRw%26oe%3D6B24A700&w=1920&q=75",
    "alt": "insta post",
    "w": 1066
   }
@@ -765,7 +765,7 @@
   "https://www.house-of-hype.com/blog": "",
   "https://www.house-of-hype.com/privacy": "",
   "https://www.house-of-hype.com/terms": "",
-  "https://www.house-of-hype.com/winter-wonderverse": "2026-12-10T15:04:09.917Z",
+  "https://www.house-of-hype.com/winter-wonderverse": "2026-12-13T18:24:08.667Z",
   "https://www.house-of-hype.com/news/everyones-talking-house-hype-dubai-mall-know-exactly-why": "",
   "https://www.house-of-hype.com/news/experience-creativity-at-the-house-of-hype-dubai-mall": "",
   "https://www.house-of-hype.com/news/house-of-hype-lives-up-to-the-hype": "",

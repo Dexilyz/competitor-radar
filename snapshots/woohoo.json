@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://woo-hoo.ae": {
    "ok": true,
@@ -180,6 +180,32 @@
     "ENQUIRE ABOUT MEMBERSHIP"
    ]
   },
+  "https://woo-hoo.ae/galleries": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/galleries",
+   "title": "Galleries | woo-hoo! Children's Museum Dubai",
+   "h1": "Uncover what’s inside woo-hoo! galleries",
+   "description": "Explore the immersive, hands-on galleries at woo-hoo! Children's Museum Dubai — from imaginative play to discovery-led learning experiences for every age.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Uncover what’s inside woo-hoo! galleries",
+    "Colour Flow Studio",
+    "Expression Studio",
+    "Miners' Trove",
+    "Toddler's Treehouse",
+    "Cave Explorer",
+    "Splash Lab",
+    "Clever Climber",
+    "A-Maze",
+    "Amplify",
+    "Creator Space",
+    "Up & Away",
+    "woo-town!",
+    "Splatter Studio"
+   ]
+  },
   "https://woo-hoo.ae/birthdays": {
    "ok": true,
    "url": "https://woo-hoo.ae/birthdays",
@@ -255,32 +281,6 @@
     "Please fill out the questions below to help us plan your party."
    ]
   },
-  "https://woo-hoo.ae/galleries": {
-   "ok": true,
-   "url": "https://woo-hoo.ae/galleries",
-   "title": "Galleries | woo-hoo! Children's Museum Dubai",
-   "h1": "Uncover what’s inside woo-hoo! galleries",
-   "description": "Explore the immersive, hands-on galleries at woo-hoo! Children's Museum Dubai — from imaginative play to discovery-led learning experiences for every age.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Uncover what’s inside woo-hoo! galleries",
-    "Colour Flow Studio",
-    "Expression Studio",
-    "Miners' Trove",
-    "Toddler's Treehouse",
-    "Cave Explorer",
-    "Splash Lab",
-    "Clever Climber",
-    "A-Maze",
-    "Amplify",
-    "Creator Space",
-    "Up & Away",
-    "woo-town!",
-    "Splatter Studio"
-   ]
-  },
   "https://woo-hoo.ae/school-trips": {
    "ok": true,
    "url": "https://woo-hoo.ae/school-trips",
@@ -300,45 +300,6 @@
    "headings": [
     "School Trips",
     "Please fill out the questions below to help us plan your school trip."
-   ]
-  },
-  "https://woo-hoo.ae/membership/terms-and-conditions": {
-   "ok": true,
-   "url": "https://woo-hoo.ae/membership/terms-and-conditions",
-   "title": "woo-hoo! Membership Terms & Conditions | woo-hoo! Children's Museum Dubai",
-   "h1": "WOO-HOO! MEMBERSHIPS",
-   "description": "Terms and conditions for woo-hoo! Children's Museum Dubai Monthly and Annual Memberships.",
-   "prices": {},
-   "offers": {
-    "woohoo monthly aed 599 30 consecutive days  one calendar month unlimited visits daily time": "woo-hoo! Monthly AED 599 30 consecutive days / one calendar month Unlimited visits; daily time limit: 2 hours. Available & valid at both woo-hoo! Al Quoz and woo-hoo! at X Distrikt, Dubai Festival City Mall. N/A No"
-   },
-   "dates": {},
-   "headings": [
-    "WOO-HOO! MEMBERSHIPS",
-    "PART A — PRODUCT SCHEDULE",
-    "1. Common product inclusions",
-    "2. Brand-specific access rules",
-    "2.1 woo-hoo!",
-    "PART B — GENERAL TERMS",
-    "3. Supplier and contract",
-    "4. Definitions and scope",
-    "5. Registration and credentials",
-    "6. Term, visits and unused access",
-    "7. Bookings, capacity and fair use",
-    "8. Discounts and member events",
-    "9. Complimentary nanny access for Annual Memberships",
-    "10. Upgrades and product changes",
-    "12. Price, payment and renewal",
-    "13. Cancellation and refunds",
-    "14. Safety, health and supervision",
-    "15. Operational changes, closures and force majeure",
-    "16. Conduct and property",
-    "17. Suspension and termination",
-    "18. Personal data, CCTV and media",
-    "19. Liability",
-    "20. Complaints and consumer rights",
-    "21. Changes to Terms, notices and general provisions",
-    "22. Governing law and courts"
    ]
   },
   "https://woo-hoo.ae/contact": {
@@ -378,6 +339,45 @@
    "dates": {},
    "headings": [
     "T&C"
+   ]
+  },
+  "https://woo-hoo.ae/membership/terms-and-conditions": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/membership/terms-and-conditions",
+   "title": "woo-hoo! Membership Terms & Conditions | woo-hoo! Children's Museum Dubai",
+   "h1": "WOO-HOO! MEMBERSHIPS",
+   "description": "Terms and conditions for woo-hoo! Children's Museum Dubai Monthly and Annual Memberships.",
+   "prices": {},
+   "offers": {
+    "woohoo monthly aed 599 30 consecutive days  one calendar month unlimited visits daily time": "woo-hoo! Monthly AED 599 30 consecutive days / one calendar month Unlimited visits; daily time limit: 2 hours. Available & valid at both woo-hoo! Al Quoz and woo-hoo! at X Distrikt, Dubai Festival City Mall. N/A No"
+   },
+   "dates": {},
+   "headings": [
+    "WOO-HOO! MEMBERSHIPS",
+    "PART A — PRODUCT SCHEDULE",
+    "1. Common product inclusions",
+    "2. Brand-specific access rules",
+    "2.1 woo-hoo!",
+    "PART B — GENERAL TERMS",
+    "3. Supplier and contract",
+    "4. Definitions and scope",
+    "5. Registration and credentials",
+    "6. Term, visits and unused access",
+    "7. Bookings, capacity and fair use",
+    "8. Discounts and member events",
+    "9. Complimentary nanny access for Annual Memberships",
+    "10. Upgrades and product changes",
+    "12. Price, payment and renewal",
+    "13. Cancellation and refunds",
+    "14. Safety, health and supervision",
+    "15. Operational changes, closures and force majeure",
+    "16. Conduct and property",
+    "17. Suspension and termination",
+    "18. Personal data, CCTV and media",
+    "19. Liability",
+    "20. Complaints and consumer rights",
+    "21. Changes to Terms, notices and general provisions",
+    "22. Governing law and courts"
    ]
   },
   "https://woo-hoo.ae/en/galleries/miners-trove_gallery": {

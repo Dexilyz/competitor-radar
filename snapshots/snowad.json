@@ -1,30 +1,523 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
-   "ok": false,
+   "ok": true,
    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
-   "status": 403,
-   "error": "blocked"
+   "title": "Enjoy the Snow & Experience the Snow Park Rides | Snow Abu Dhabi",
+   "h1": "",
+   "description": "Enjoy the snow and embark on a magical journey with Snow Abu Dhabi. You can watch live shows or get an adrenaline rush on our rides. Click here for more.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "on his way  lands 14 dec": {
+     "what": "ON HIS WAY · LANDS",
+     "when": "14 DEC"
+    },
+    "meet santa from grab limitedtime passes now 14 to 25 december": {
+     "what": "Meet Santa from Grab limited-time Passes now!",
+     "when": "14 to 25 December."
+    }
+   },
+   "headings": [
+    "WELCOME TO A WORLD OF SNOW!",
+    "ADVENTURE AWAITS!",
+    "CREATE MEMORIES IN THE SNOW",
+    "EMBARK ON A JOURNEY OF WONDER",
+    "EVEN MORE MAGICAL",
+    "EXPERIENCE THE ULTIMATE BIRTHDAY BASH",
+    "REFUEL WHILE HAVING FUN",
+    "FOOD THAT WARMS YOU FROM THE HEART"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties",
+   "title": "Birthday Party Packages in Abu Dhabi | Snow Abu Dhabi",
+   "h1": "KIDS' BIRTHDAY PACKAGES",
+   "description": "Plan the most unique birthday party in Abu Dhabi with our special birthday party packages. Find out more information through the Snow Abu Dhabi website!",
+   "prices": {
+    "kids meal from the lodge restaurant": {
+     "label": "Kid’s Meal From The Lodge Restaurant",
+     "prices": [
+      2700
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "KIDS' BIRTHDAY PACKAGES"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+   "title": "Check Out Our Snowtastic Offers Online | Snow Abu Dhabi",
+   "h1": "SNOWTASTIC OFFERS",
+   "description": "Prepare for your visit to Snow Abu Dhabi's Snow Park with some of our Snowtastic Offers. Find out more through the Snow Abu Dhabi website today.",
+   "prices": {
+    "view details ": {
+     "label": "View details ⟶",
+     "prices": [
+      199
+     ]
+    }
+   },
+   "offers": {
+    "special offers and discounts": "SPECIAL OFFERS AND DISCOUNTS",
+    "unlimited snow park rides and attractions": "Unlimited Snow Park Rides And Attractions",
+    "20 discount for share members": "20% Discount For SHARE Members",
+    "enjoy 20 off your total bill at the lodge restaurant": "Enjoy 20% Off Your Total Bill At The Lodge Restaurant"
+   },
+   "dates": {},
+   "headings": [
+    "SNOWTASTIC OFFERS",
+    "Catch our ice-cool offers and get ready to enjoy the snow",
+    "SPECIAL OFFERS AND DISCOUNTS",
+    "More fun to come"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us",
+   "title": "Contact Us - Get in Touch with Our Team | Snow Abu Dhabi",
+   "h1": "GET IN TOUCH",
+   "description": "Fill out our contact form to get in touch with the team about any questions or inquiries you may have about Snow Abu Dhabi, our packages and activities.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GET IN TOUCH",
+    "We are bringing Snow to the middle of the desert"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/school-group": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/school-group",
+   "title": "School Trip Packages, After School Activities & More | Snow Abu Dhabi",
+   "h1": "SCHOOL GROUP PACKAGES",
+   "description": "Treat your students to a fun day at Snow Abu Dhabi with our packages. Choose from team building, after school activities and educational programs.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SCHOOL GROUP PACKAGES"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/corporate-group": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/corporate-group",
+   "title": "Team Building Activities & Corporate Packages | Snow Abu Dhabi",
+   "h1": "CORPORATE GROUPS",
+   "description": "Take a break from the office and spend a corporate fun day and Snow Abu Dhabi with your team - we've got team building activities, games and more.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "CORPORATE GROUPS"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/interest-free-payments": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/interest-free-payments",
+   "title": "Global Snow",
+   "h1": "",
+   "description": "Global Snow",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage",
+   "title": "Discover Our Restaurant, Cafe and Hot Chocolate Cart | Snow Abu Dhabi",
+   "h1": "FOOD AND DRINK",
+   "description": "Enjoy dishes at our restaurant, take a break at the Enchanted Café, or keep warm with our Hot Chocolate Cart. Find out more on the Snow Abu Dhabi website.",
+   "prices": {
+    "meal at the lodge": {
+     "label": "Meal At The Lodge",
+     "prices": [
+      199
+     ]
+    }
+   },
+   "offers": {
+    "unlimited snow park rides and attractions": "Unlimited Snow Park Rides And Attractions"
+   },
+   "dates": {},
+   "headings": [
+    "FOOD AND DRINK"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/share": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/share",
+   "title": "Global Snow",
+   "h1": "",
+   "description": "Global Snow",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "IT SEEMS THE PAGE YOU'RE LOOKING FOR HAS BEEN SNOWED UNDER."
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog",
+   "title": "Snow Abu Dhabi Blog | Winter Fun & Family Adventures in the UAE",
+   "h1": "SNOW ABU DHABI BLOG",
+   "description": "Discover Snow Abu Dhabi's latest blog updates, events, and family-friendly tips. Explore winter fun, celebrations, and guides to make the most of your visit to the UAE’s coolest indoor snow park.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SNOW ABU DHABI BLOG",
+    "Our hub for news and inspiration",
+    "PLAN YOUR VISIT ABU DHABI",
+    "MAKE THE MOST OF YOUR EXPERIENCE"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sustainability": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/sustainability",
+   "title": "Snow Abu Dhabi's Sustainability Initiative | Snow Abu Dhabi",
+   "h1": "SUSTAINABILITY",
+   "description": "Find out more about what Snow Abu Dhabi is doing to reduce emissions for a cleaner earth through our sustainability initiative. Read more on the website.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SUSTAINABILITY"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/health-safety": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/health-safety",
+   "title": "",
+   "h1": "HEALTH AND SAFETY",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "HEALTH AND SAFETY",
+    "YOUR SAFETY IS OUR PRIORITY!",
+    "SNOW ABU DHABI FAQS"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sitemap": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/sitemap",
+   "title": "Sitemap",
+   "h1": "SNOW ABU DHABI SITEMAP",
+   "description": "Sitemap",
+   "prices": {},
+   "offers": {
+    "annual pass": "Annual pass"
+   },
+   "dates": {},
+   "headings": [
+    "SNOW ABU DHABI SITEMAP",
+    "Passes & Packages",
+    "Come Prepared",
+    "Your Guide",
+    "Food and Drink"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/anti-fraud-disclaimer": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/anti-fraud-disclaimer",
+   "title": "Anti Fraud Disclaimer",
+   "h1": "ANTI-FRAUD DISCLAIMER",
+   "description": "Anti Fraud Disclaimer",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ANTI-FRAUD DISCLAIMER",
+    "Phishing"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/terms-conditions": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/terms-conditions",
+   "title": "Terms And Conditions",
+   "h1": "TERMS AND CONDITIONS",
+   "description": "Terms And Conditions",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "TERMS AND CONDITIONS"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
+   "title": "Buy Your Snow Park Annual Pass Online | Snow Abu Dhabi",
+   "h1": "SNOW PARK ANNUAL PASS",
+   "description": "Enjoy 365 magical days with our Snow Park Annual Pass. Book online through the Snow Abu Dhabi website and enjoy unlimited access to our park rides.",
+   "prices": {
+    "back": {
+     "label": "Back",
+     "prices": [
+      795
+     ]
+    }
+   },
+   "offers": {
+    "snow park annual pass": "SNOW PARK ANNUAL PASS",
+    "get seriously cool unlimited snow time and awesome discounts with our annual pass": "Get seriously cool unlimited snow time and awesome discounts with our annual pass.",
+    "enjoy 365 magical snowfilled days all year round with our annual pass get unlimited access": "Enjoy 365 magical, snow-filled days all year ‘round with our Annual Pass. Get unlimited access to all our rides and attractions plus exclusive discounts on retail and dining for just AED 795.",
+    "2 unlimited access to all park rides": "2. Unlimited access to all Park rides:",
+    "3 20 off dining": "3. 20% off Dining",
+    "4 15 off retail": "4. 15% off Retail",
+    "5 10 off hot chocolate": "5. 10% off Hot Chocolate",
+    "lost stolen or damaged annual pass cards may be replaced upon payment of a nonrefundable r": "Lost, stolen, or damaged Annual Pass cards may be replaced upon payment of a non-refundable replacement fee of AED 100."
+   },
+   "dates": {
+    "the flight of the snowy owl has a height restriction of m and weight restriction of 30120k": {
+     "what": "The Flight of the Snowy Owl has a height restriction of m and weight restriction of 30-120kg.",
+     "when": "1.2-2.0"
+    },
+    "graupels summit escape and ice  floes toboggan race have a height restriction of m and wei": {
+     "what": "Graupel’s Summit Escape and Ice & Floe’s Toboggan Race have a height restriction of m and weight restriction of 40-100kg.",
+     "when": "1.25-2.0"
+    }
+   },
+   "headings": [
+    "SNOW PARK ANNUAL PASS",
+    "Get seriously cool unlimited snow time and awesome discounts with our annual pass."
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking",
+   "title": "Find your booking on Snow Abu Dhabi",
+   "h1": "LET'S FIND YOUR BOOKING",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "LET'S FIND YOUR BOOKING",
+    "Want to know more about your upcoming visit to Snow Abu Dhabi? Enter your booking reference below, and we'll dig it out of the snow for you.",
+    "Enter your booking reference"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+   "title": "Buy Snow Park Tickets & Passes Online | Snow Abu Dhabi",
+   "h1": "BEGIN YOUR ADVENTURE",
+   "description": "Begin your adventure with us and book your Snow Abu Dhabi tickets and passes through our website, from single Snow Park passes to multi-day passes.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BEGIN YOUR ADVENTURE"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
+   "title": "Get in touch",
+   "h1": "GET IN TOUCH",
+   "description": "Get in touch",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GET IN TOUCH",
+    "We are here to help"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends",
+   "title": "Global Snow",
+   "h1": "BEGIN YOUR ADVENTURE",
+   "description": "Global Snow",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BEGIN YOUR ADVENTURE"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared",
+   "title": "Snow Abu Dhabi Location, Gear Rental & More | Snow Abu Dhabi",
+   "h1": "SNOW MUCH TO DO, SNOW LITTLE TIME!",
+   "description": "Prepare for your trip to Snow Abu Dhabi with our guide of what to expect, from location information to gear rental and more. Find out more on the website.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "SNOW MUCH TO DO, SNOW LITTLE TIME!",
+    "SELECT YOUR SIZES",
+    "WHEN TO ARRIVE FOR YOUR BOOKING",
+    "GETTING TO SNOW ABU DHABI",
+    "AGE GROUPS",
+    "RULES AND REGULATIONS",
+    "ADMISSIONS",
+    "GRAB A BITE",
+    "FIND A MEMENTO",
+    "TAKE HOME PHOTOS",
+    "COME BACK FOR MORE"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide",
+   "title": "Your Guide - Things to do at Snow Abu Dhabi | Snow Abu Dhabi",
+   "h1": "ADVENTURE AWAITS!",
+   "description": "Explore all the fun and exciting things to do at Snow Abu Dhabi. Check out our guide and pick your favorite activities on the Snow Abu Dhabi website.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ADVENTURE AWAITS!",
+    "Enter a world of snowy enchantment at Snow Abu Dhabi",
+    "EMBARK ON A MAGICAL JOURNEY",
+    "IT ALL BEGINS IN THE SNOWFLAKE GARDEN…",
+    "CRYSTAL CAROUSEL",
+    "POLAR EXPRESS TRAIN",
+    "EXPLORE FLURRIES' MOUNTAIN",
+    "ENCHANTED TREE",
+    "ICE AND FLOE'S BUMPER TUBES",
+    "FLURRIES' TREE TOWERS",
+    "CLIMB GRAUPEL’S PEAK",
+    "TROLL BOWL",
+    "FLIGHT OF THE SNOWY OWL",
+    "DRIFT'S DOWNHILL RUN"
+   ]
   }
  },
- "social": {},
+ "social": {
+  "facebook": "https://facebook.com/@snowauh",
+  "instagram": "https://instagram.com/snowauh",
+  "youtube": "https://youtube.com/@snowauh",
+  "tiktok": "https://www.tiktok.com/@snow_auh",
+  "x": "https://twitter.com/snow_auh"
+ },
  "allPaths": [
-  "https://www.skidxb.com/en-ae/snow-abu-dhabi"
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/anti-fraud-disclaimer",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/corporate-group",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/health-safety",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/interest-free-payments",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/school-group",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/share",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sitemap",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sustainability",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/terms-conditions"
  ],
  "owner": "",
  "home": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
- "images": [],
+ "images": [
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/vector-(2)936c227c-087a-4122-aebe-f65a7deedabd.png?sfvrsn=1ce25d11_1",
+   "alt": "",
+   "w": 512
+  },
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/facebook460b131a-b24e-4e0a-b0fc-70518377697c.png?sfvrsn=4d8612f5_1",
+   "alt": "snow-ab-dhabi-facebook",
+   "w": 512
+  },
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/instagram82868aab-ffde-47f2-be22-8ba6534ed4d7.png?sfvrsn=e0cf8e45_1",
+   "alt": "snow-abu-dhabi-instagram",
+   "w": 512
+  },
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/youtube863a7dc9-4dc9-4fff-a9c5-6fe9d34ff49d.png?sfvrsn=2f8b1b5c_1",
+   "alt": "",
+   "w": 512
+  },
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/tiktok.png?sfvrsn=b51c9df5_1",
+   "alt": "",
+   "w": 512
+  },
+  {
+   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/snapchat.png?sfvrsn=b428919d_3",
+   "alt": "snow-abu-dhabi-snapchat",
+   "w": 512
+  }
+ ],
  "ogImage": "",
  "logo": "",
- "icon": "",
+ "icon": "https://www.skidxb.com/apple-touch-icon.png",
  "sitemap": null,
  "knownUrls": [
-  "https://www.skidxb.com/en-ae/snow-abu-dhabi"
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/school-group",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/corporate-group",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/interest-free-payments",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/share",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sustainability",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/health-safety",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/sitemap",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/anti-fraud-disclaimer",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/terms-conditions",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide"
  ],
  "seen": {
-  "prices": [],
-  "offers": [],
-  "dates": []
+  "prices": [
+   "kids meal from the lodge restaurant",
+   "view details ",
+   "meal at the lodge",
+   "back"
+  ],
+  "offers": [
+   "special offers and discounts",
+   "unlimited snow park rides and attractions",
+   "20 discount for share members",
+   "enjoy 20 off your total bill at the lodge restaurant",
+   "annual pass",
+   "snow park annual pass",
+   "get seriously cool unlimited snow time and awesome discounts with our annual pass",
+   "enjoy 365 magical snowfilled days all year round with our annual pass get unlimited access",
+   "2 unlimited access to all park rides",
+   "3 20 off dining",
+   "4 15 off retail",
+   "5 10 off hot chocolate",
+   "lost stolen or damaged annual pass cards may be replaced upon payment of a nonrefundable r"
+  ],
+  "dates": [
+   "on his way  lands 14 dec",
+   "meet santa from grab limitedtime passes now 14 to 25 december",
+   "the flight of the snowy owl has a height restriction of m and weight restriction of 30120k",
+   "graupels summit escape and ice  floes toboggan race have a height restriction of m and wei"
+  ]
  }
 }

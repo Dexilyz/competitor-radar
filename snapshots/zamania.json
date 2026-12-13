@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://zamania.ae": {
    "ok": true,
@@ -31,117 +31,17 @@
     "CHINA COURT | IBN BATTUTA MALL"
    ]
   },
-  "https://zamania.ae/ticketsandbooking": {
+  "https://zamania.ae/zamania-whatsapp": {
    "ok": true,
-   "url": "https://zamania.ae/ticketsandbooking",
-   "title": "Buy Tickets Online | Zamania Sportainment Park Dubai",
-   "h1": "",
-   "description": "",
-   "prices": {
-    "frisun": {
-     "label": "(Fri-Sun)",
-     "prices": [
-      85
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "BOOK RIGHT NOW!",
-    ""
-   ]
-  },
-  "https://zamania.ae/privacy-policy": {
-   "ok": true,
-   "url": "https://zamania.ae/privacy-policy",
-   "title": "USER AGREEMENT - Zamania park",
-   "h1": "Privacy Policy",
-   "description": "",
+   "url": "https://zamania.ae/zamania-whatsapp",
+   "title": "Zamania WhatsApp - Zamania park",
+   "h1": "Book Their Dream Birthday Party!",
+   "description": "Weekend slots are filling up fast!",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "Privacy Policy",
-    "Definitions",
-    "BOOK RIGHT NOW!",
-    ""
-   ]
-  },
-  "https://zamania.ae/privacy": {
-   "ok": true,
-   "url": "https://zamania.ae/privacy",
-   "title": "PRIVACY POLICY - Zamania park",
-   "h1": "Privacy Policy",
-   "description": "",
-   "prices": {},
-   "offers": {
-    "when you use the app rewards promo codes feedback support requests notification settings": "When you use the App: rewards, promo codes, feedback, support requests, notification settings.",
-    "programme data coins level rewards promo codes purchases at our parks park date and time p": "Programme data: Coins, level, rewards, promo codes, purchases at our parks (park, date and time, products and amounts), online ticket purchases, visits, feedback and ratings, support requests."
-   },
-   "dates": {
-    "last updated 4 december 2026": {
-     "what": "Last updated",
-     "when": "4 December 2026"
-    }
-   },
-   "headings": [
-    "Privacy Policy",
-    "1. Who we are",
-    "2. Who is this Policy for?",
-    "3. How do we collect your data?",
-    "4. What data do we process?",
-    "5. Why do we process your data, and on what legal basis?",
-    "6. Children",
-    "7. How long do we keep your data?",
-    "8. Who do we share your data with?",
-    "9. Joint controllers",
-    "10. Where is your data stored?",
-    "11. How do we protect your data?",
-    "12. What are your rights?",
-    "13. Links to other services",
-    "14. Your obligations",
-    "15. Changes to this Policy",
-    "16. Contact us",
-    "Delete your account",
-    "Terms of Use",
-    "1. Who can join",
-    "2. Your account",
-    "3. Family profile",
-    "4. Coins",
-    "5. Levels and rewards",
-    "6. Refunds and corrections",
-    "7. Fair use",
-    "8. Using the App",
-    "9. Trademarks and content",
-    "10. Park visits and waiver",
-    "11. Communications",
-    "12. Promotions and prize draws",
-    "13. Third-party services and links",
-    "14. Changes to the App, the Programme and these Terms",
-    "15. Closing your account; ending the Programme",
-    "16. Liability",
-    "17. Apple and Google",
-    "18. General",
-    "19. Governing law",
-    "20. Contact us",
-    "BOOK RIGHT NOW!",
-    ""
-   ]
-  },
-  "https://zamania.ae/main-2": {
-   "ok": true,
-   "url": "https://zamania.ae/main-2",
-   "title": "Main - Zamania park",
-   "h1": "Main",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Main",
-    "BOOK RIGHT NOW!",
-    ""
+    "Book Their Dream Birthday Party!"
    ]
   },
   "https://zamania.ae/kids-park": {
@@ -228,19 +128,6 @@
     "BE THE FIRST TO KNOW",
     "WHAT GUESTS SAY ABOUT THE PARK",
     "BOOK RIGHT NOW!"
-   ]
-  },
-  "https://zamania.ae/zamania-whatsapp": {
-   "ok": true,
-   "url": "https://zamania.ae/zamania-whatsapp",
-   "title": "Zamania WhatsApp - Zamania park",
-   "h1": "Book Their Dream Birthday Party!",
-   "description": "Weekend slots are filling up fast!",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Book Their Dream Birthday Party!"
    ]
   },
   "https://zamania.ae/restaurant": {
@@ -357,6 +244,119 @@
     "18. General",
     "19. Governing law",
     "20. Contact us",
+    "BOOK RIGHT NOW!",
+    ""
+   ]
+  },
+  "https://zamania.ae/ticketsandbooking": {
+   "ok": true,
+   "url": "https://zamania.ae/ticketsandbooking",
+   "title": "Buy Tickets Online | Zamania Sportainment Park Dubai",
+   "h1": "",
+   "description": "",
+   "prices": {
+    "frisun": {
+     "label": "(Fri-Sun)",
+     "prices": [
+      85
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BOOK RIGHT NOW!",
+    ""
+   ]
+  },
+  "https://zamania.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://zamania.ae/privacy-policy",
+   "title": "USER AGREEMENT - Zamania park",
+   "h1": "Privacy Policy",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy",
+    "Definitions",
+    "BOOK RIGHT NOW!",
+    ""
+   ]
+  },
+  "https://zamania.ae/privacy": {
+   "ok": true,
+   "url": "https://zamania.ae/privacy",
+   "title": "PRIVACY POLICY - Zamania park",
+   "h1": "Privacy Policy",
+   "description": "",
+   "prices": {},
+   "offers": {
+    "when you use the app rewards promo codes feedback support requests notification settings": "When you use the App: rewards, promo codes, feedback, support requests, notification settings.",
+    "programme data coins level rewards promo codes purchases at our parks park date and time p": "Programme data: Coins, level, rewards, promo codes, purchases at our parks (park, date and time, products and amounts), online ticket purchases, visits, feedback and ratings, support requests."
+   },
+   "dates": {
+    "last updated 4 december 2026": {
+     "what": "Last updated",
+     "when": "4 December 2026"
+    }
+   },
+   "headings": [
+    "Privacy Policy",
+    "1. Who we are",
+    "2. Who is this Policy for?",
+    "3. How do we collect your data?",
+    "4. What data do we process?",
+    "5. Why do we process your data, and on what legal basis?",
+    "6. Children",
+    "7. How long do we keep your data?",
+    "8. Who do we share your data with?",
+    "9. Joint controllers",
+    "10. Where is your data stored?",
+    "11. How do we protect your data?",
+    "12. What are your rights?",
+    "13. Links to other services",
+    "14. Your obligations",
+    "15. Changes to this Policy",
+    "16. Contact us",
+    "Delete your account",
+    "Terms of Use",
+    "1. Who can join",
+    "2. Your account",
+    "3. Family profile",
+    "4. Coins",
+    "5. Levels and rewards",
+    "6. Refunds and corrections",
+    "7. Fair use",
+    "8. Using the App",
+    "9. Trademarks and content",
+    "10. Park visits and waiver",
+    "11. Communications",
+    "12. Promotions and prize draws",
+    "13. Third-party services and links",
+    "14. Changes to the App, the Programme and these Terms",
+    "15. Closing your account; ending the Programme",
+    "16. Liability",
+    "17. Apple and Google",
+    "18. General",
+    "19. Governing law",
+    "20. Contact us",
+    "BOOK RIGHT NOW!",
+    ""
+   ]
+  },
+  "https://zamania.ae/main-2": {
+   "ok": true,
+   "url": "https://zamania.ae/main-2",
+   "title": "Main - Zamania park",
+   "h1": "Main",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Main",
     "BOOK RIGHT NOW!",
     ""
    ]

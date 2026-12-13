@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -32,6 +32,824 @@
     "Catch Us on Our Feed",
     "WHAT THE BOUNCE FANS HAVE TO SAY",
     "READY TO JUMP IN?"
+   ]
+  },
+  "https://bounce.ae/ar/offers-and-pricing": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/offers-and-pricing",
+   "title": "أسعار وعروض الترامبولين – باقات متعددة | باونس",
+   "h1": "عروض وأسعار أكثر",
+   "description": "استمتع بعروض لفترة محدودة وباقات متعددة تمنحك قفزاً أكثر ومتعة أكبر ومكافآت يومية",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "عروض وأسعار أكثر",
+    "سارع لاغتنام العروض!",
+    "ساعتان + آيسي 🥤",
+    "نادي ما بعد المدرسة",
+    "العرض المزدوج 🇦🇪",
+    "بطاقة زيارات متعددة",
+    "أسعار بطاقات باونس",
+    "بطاقة ساعة واحدة",
+    "بطاقة ساعة واحدة – منطقة ميني باونس",
+    "بطاقة زيارات متعددة لمنطقة ميني باونس",
+    "اقفز على عروض ميني باونس هذي!",
+    "ساعة واحدة + فشار",
+    "باقة الساعتين 🇦🇪",
+    "أسعار بطاقات ميني باونس",
+    "جاهز للمزيد؟ يلا نبدأ النط!"
+   ]
+  },
+  "https://bounce.ae/ar/field-trips": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/field-trips",
+   "title": "الرحلات المدرسية في الإمارات | متعة وحركة | باونس",
+   "h1": "أكثر من مجرد رحلة مدرسية",
+   "description": "نظّم رحلات مدرسية مليئة بالحركة والتعلّم والعمل الجماعي في دبي وأبوظبي والشارقة بإشراف فريق باونس",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أكثر من مجرد رحلة مدرسية",
+    "هيك تكون الرحلات المدرسية الصح!",
+    "رحلات مدرسية لا تُنسى",
+    "مناطق مليئة بالحركة",
+    "شاملة للجميع",
+    "موثوق ومُجرب",
+    "برنامج باونس التعليمي",
+    "موثوق من المدارس، ومحبوب من الطلاب",
+    "اطلب مكالمة",
+    "آراء المعلمين عن الرحلات"
+   ]
+  },
+  "https://bounce.ae/book-now/reem-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now/reem-mall-abu-dhabi",
+   "title": "Trampoline Booking - Reem Mall, Abu Dhabi | Bounce",
+   "h1": "Reem Mall, Abu Dhabi",
+   "description": "Experience next-level fun at miniBOUNCE Reem Mall! Trampolines, freestyle zones, and high-energy activities make this Abu Dhabi spot a must-visit for all ages.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Reem Mall, Abu Dhabi",
+    "HAVE A QUESTION? | GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/programs-activities/summer-camp": {
+   "ok": true,
+   "url": "https://bounce.ae/programs-activities/summer-camp",
+   "title": "BOUNCE | Summer Camps across Dubai, Abu Dhabi, Sharjah",
+   "h1": "SUMMER CAMP IN DUBAI, ABU DHABI & SHARJAH",
+   "description": "Looking for a summer camp in the UAE? BOUNCE Summer Camps keep kids active, social, and moving during school breaks in Dubai, Abu Dhabi and Sharjah",
+   "prices": {
+    "half day full day": {
+     "label": "Half Day: Full Day",
+     "prices": [
+      210,
+      300
+     ]
+    },
+    "half day full day ": {
+     "label": "Half Day: Full Day: .",
+     "prices": [
+      840,
+      1100
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "summer camp dates 6th july  28th august 2026": {
+     "what": "SUMMER CAMP DATES",
+     "when": "6th July – 28th August 2026"
+    }
+   },
+   "headings": [
+    "SUMMER CAMP IN DUBAI, ABU DHABI & SHARJAH",
+    "SUMMER CAMP DATES",
+    "TIMINGS",
+    "PRICING",
+    "WHY BOUNCE SUMMER CAMP IS LEGENDARY?",
+    "STAY SOCIAL",
+    "PROGRESS & DEVELOP",
+    "COMPETITIVE FUN",
+    "ACTIVITY SCHEDULE",
+    "EPIC CAMP HIGHLIGHTS",
+    "LET THE ADVENTURE BEGIN!",
+    "EXHAUSTED CAMPERS, HAPPY PARENTS",
+    "HAVE MORE QUESTIONS?"
+   ]
+  },
+  "https://bounce.ae/book-now/arabian-center-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now/arabian-center-dubai",
+   "title": "Trampoline Booking - Arabian Center, Dubai - miniBOUNCE",
+   "h1": "Arabian Center, Dubai",
+   "description": "Visit miniBOUNCE at Arabian Center Dubai. Enjoy safe indoor play for little adventurers with giant air bags, mini trampolines, climbing fun, slides, and playful zones designed just for them.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Arabian Center, Dubai",
+    "HAVE A QUESTION? | GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/locations/arabian-center-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/locations/arabian-center-dubai",
+   "title": "miniBOUNCE Arabian Center is now open! | Bounce UAE",
+   "h1": "MINIBOUNCE ARABIAN CENTER",
+   "description": "miniBOUNCE at Arabian Center is now open. A safe, exciting indoor play space designed for soft play fun, movement, and big smiles for little ones.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "play snack and celebrate get 2 hours of playtime  popcorn  a drink for aed 120 valid until": {
+     "what": "Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for AED 120. Valid until",
+     "when": "13th Dec"
+    }
+   },
+   "headings": [
+    "MINIBOUNCE ARABIAN CENTER",
+    "BIG FUN FOR THE LITTLE ONES, NOW OPEN AT ARABIAN CENTER",
+    "Sign Up to be the first to visit",
+    "REFUEL AT THE BOUNCE CAFE",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+    "1 HOUR + POPCORN 🍿",
+    "2 HOURS COMBO 🇦🇪",
+    "MULTI VISIT PASS",
+    "READY FOR MORE AT MINIBOUNCE ARABIAN CENTER?"
+   ]
+  },
+  "https://bounce.ae/ar/freestyle-academy": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/freestyle-academy",
+   "title": "أكاديمية الترامبولين للأطفال في الإمارات | باونس",
+   "h1": "ابدأ من هنا… وانطلق إلى أي مكان",
+   "description": "حصص ترامبولين منظمة تساعد الأطفال على تطوير المهارات، الثقة، والتناسق في أجواء ممتعة، مناسبة للمبتدئين ولمن يطوّرون مستواهم",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ابدأ من هنا… وانطلق إلى أي مكان",
+    "تاريخ الفصل والسعر",
+    "احجز مبكراً ووفر ٢٠٪",
+    "عطلات نهاية الأسبوع للتسجيل",
+    "مواعيد التسجيل والجلسات التجريبية المجانية",
+    "برامج لكل مستوى مهاري",
+    "فلايت سكواد",
+    "فري ستايل سكواد",
+    "باونس سكواد",
+    "ميني سكواد",
+    "مزايا أكاديمية فري ستايل",
+    "ثقة تدوم وتكبر",
+    "مهارات تتخطى باونس",
+    "أصدقاء، تركيز، ومرح!",
+    "ابدأ رحلة الفري ستايل",
+    "الفري ستايلرز وقت الجد!",
+    "اطلب مكالمة",
+    "تطور يوضح نفسه!"
+   ]
+  },
+  "https://bounce.ae/ar/minibounce": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/minibounce",
+   "title": "ميني باونس | منطقة لعب داخلية للأطفال دون ٦ سنوات في الإمارات",
+   "h1": "حيث كل لعبة تنمّي مهارات كبيرة",
+   "description": "ميني باونس مصمم للأطفال الصغار مع ترامبولين ومناطق لعب ناعمة تركز على الحركة الآمنة والتوازن والتسلق",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "حيث كل لعبة تنمّي مهارات كبيرة",
+    "مصمم لأبطالنا الصغار",
+    "أمان أكثر، دائمًا",
+    "ثقة تنمو مع كل قفزة",
+    "راحة مستحقة للأهالي",
+    "الأهالي، خذوا راحتكم!",
+    "كل المرح في مكان واحد",
+    "حفلات ميني باونس",
+    "مخيم ميني باونس",
+    "تايني تومبلرز",
+    "لحظات ميني باونس",
+    "اقفز على عروض ميني باونس هذي!",
+    "ساعة واحدة + فشار",
+    "باقة الساعتين 🇦🇪",
+    "بطاقة زيارات متعددة",
+    "جاهز لمزيد من مرح ميني باونس؟",
+    "الدليل إن المرح حقيقي زي ما تشوفه!"
+   ]
+  },
+  "https://bounce.ae/minibounce/pilates-and-play": {
+   "ok": true,
+   "url": "https://bounce.ae/minibounce/pilates-and-play",
+   "title": "Pilates & Play in Dubai | miniBOUNCE x TULA Pilates",
+   "h1": "PILATES AND PLAY AT MINIBOUNCE",
+   "description": "Enjoy Pilates & Play at miniBOUNCE Dubai with TULA Pilates. AED 199 includes a 50-minute Pilates class, kids' playtime and breakfast. Every Saturday at 8AM!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PILATES AND PLAY AT MINIBOUNCE",
+    "YOUR 50 MIN OF PILATES",
+    "THEIR 60 MIN OF PLAY",
+    "BREAKFAST TOGETHER",
+    "SATURDAY MORNINGS, BETTER TOGETHER."
+   ]
+  },
+  "https://bounce.ae/ar/programs-activities": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/programs-activities",
+   "title": "برامج وأنشطة ممتعة لجميع الأعمار | باونس",
+   "h1": "البرامج والمرح",
+   "description": "من الأطفال الصغار إلى المراهقين والبالغين، يقدم باونس برامج وأنشطة تناسب جميع الأعمار",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "البرامج والمرح",
+    "مواعيد مخيم الشتاء",
+    "المواعيد",
+    "تعلّم حركات جديدة وابقَ نشيطاً!",
+    "يبدأ الفصل الجديد في ١٤ سبتمبر ٢٠٢٦",
+    "متعة حقيقية. تطوّر فعلي.",
+    "التطوّر يبدأ من هنا",
+    "مهارات حماسية بيحبّوا يتعلّموها",
+    "مدرّبون يساعدونك على التقدّم",
+    "المزيد من المرح"
+   ]
+  },
+  "https://bounce.ae/ar/unfiltered": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/unfiltered",
+   "title": "باونس أنفلترِد الإمارات | دبي وأبوظبي",
+   "h1": "هذي مو ليلتكم العادية.",
+   "description": "عيش أجواء باونس أنفلترِد! انط وارقص واحتفل مع دي جي مباشر، موسيقى متواصلة، ألعاب، تحديات، جوائز وبيتزا.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "هذي مو ليلتكم العادية.",
+    "ليش باونس أنفلترِد غير عن أي ليلة ثانية؟",
+    "أجواء بدون حدود",
+    "حماس وطاقة طول الليل",
+    "هذا هو التواصل الحقيقي",
+    "مستعدين تعيشونها بدون فلاتر؟"
+   ]
+  },
+  "https://bounce.ae/ar/offers-and-pricing/summer-offer": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/offers-and-pricing/summer-offer",
+   "title": "أسعار وعروض الترامبولين – باقات متعددة | باونس",
+   "h1": "عروض وأسعار أكثر",
+   "description": "استمتع بعروض لفترة محدودة وباقات متعددة تمنحك قفزاً أكثر ومتعة أكبر ومكافآت يومية",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "عروض وأسعار أكثر",
+    "سارع لاغتنام العروض!",
+    "ساعتان + آيسي 🥤",
+    "نادي ما بعد المدرسة",
+    "العرض المزدوج 🇦🇪",
+    "بطاقة زيارات متعددة",
+    "أسعار بطاقات باونس",
+    "بطاقة ساعة واحدة",
+    "بطاقة ساعة واحدة – منطقة ميني باونس",
+    "بطاقة زيارات متعددة لمنطقة ميني باونس",
+    "اقفزعلىعروضمينيباونسهذي!",
+    "ساعة واحدة + فشار",
+    "باقة الساعتين 🇦🇪",
+    "أسعار بطاقات ميني باونس",
+    "جاهز للمزيد؟ يلا نبدأ النط!"
+   ]
+  },
+  "https://bounce.ae/ar/minibounce/abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/minibounce/abu-dhabi",
+   "title": "miniBOUNCE Indoor Fun for Kids Under 6 Years in Abu Dhabi",
+   "h1": "الضحكة الكبيرة تبدأ من ميني باونس أبوظبي",
+   "description": "miniBOUNCE venues in Abu Dhabi are the ultimate safe, soft-play trampoline park where kids under 6 explore movement, build skills, and bounce freely in a fun-filled zone.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الضحكة الكبيرة تبدأ من ميني باونس أبوظبي",
+    "مصمم لأبطالنا الصغار",
+    "أمان أكثر، دائمًا",
+    "ثقة تنمو مع كل قفزة",
+    "راحة مستحقة للأهالي",
+    "أقدام صغيرة في كل أبوظبي",
+    "ميني باونس دلما مول",
+    "ميني باونس ريم مول",
+    "اقفز على عروض ميني باونس هذي!",
+    "ساعة واحدة + فشار",
+    "باقة الساعتين 🇦🇪",
+    "بطاقة زيارات متعددة",
+    "جاهز لمزيد من مرح ميني باونس؟",
+    "الدليل إن المرح حقيقي زي ما تشوفه!​"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/aljada-sharjah": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/aljada-sharjah",
+   "title": "الجادة، الشارقة - Bounce",
+   "h1": "الجادة، الشارقة",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الجادة، الشارقة",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/khalifa-city-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/khalifa-city-abu-dhabi",
+   "title": "مدينة خليفة، أبوظبي - Bounce",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/minibounce/12-days-of-giveaways": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/minibounce/12-days-of-giveaways",
+   "title": "ميني باونس ١٢ يوم من الهدايا | هدية مفاجأة مع كل زيارة",
+   "h1": "ميني باونس ١٢ يوم من الهدايا",
+   "description": "احتفلوا بالموسم في ميني باونس! من ١٤ إلى ٢٥ ديسمبر، كل زيارة تكشف هدية يومية ممتعة. مزيد من الضحك، مزيد من المفاجآت، مزيد من أجواء الموسم السحرية.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ميني باونس ١٢ يوم من الهدايا",
+    "كيفية الحصول على الهدايا",
+    "جاهزين لـ١٢ يوم من السحر؟",
+    "Tiny Tumblers in Action"
+   ]
+  },
+  "https://bounce.ae/ar/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/cafe",
+   "title": "استرخِ وتزوّد بالطاقة في كافيه باونس | باونس",
+   "h1": "اشحن طاقتك في مقهى باونس",
+   "description": "استعد طاقتك مع أطعمة طازجة وأجواء ممتعة وإطلالات رائعة في كافيه باونس، المكان المثالي للاسترخاء بعد القفز",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "اشحن طاقتك في مقهى باونس",
+    "ألذّ الوجبات لدينا",
+    "قهوة",
+    "بيتزا",
+    "تورنادو تويست",
+    "آيس كريم",
+    "سلاش",
+    "تندرز الدجاج",
+    "سلطات",
+    "أصابع موزاريلا",
+    "ماتشا",
+    "لقطات من المقهى",
+    "تخطط لحفلة أو مناسبة؟",
+    "جاهز لمزيد من المرح؟! || لننطلق بالقفز"
+   ]
+  },
+  "https://bounce.ae/parties-and-events/minibounce-parties": {
+   "ok": true,
+   "url": "https://bounce.ae/parties-and-events/minibounce-parties",
+   "title": "Page not found - Bounce",
+   "h1": "404",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "OOPS..."
+   ]
+  },
+  "https://bounce.ae/minibounce/freestyle-academy": {
+   "ok": true,
+   "url": "https://bounce.ae/minibounce/freestyle-academy",
+   "title": "Tiny Tumblers - Skills Development for 2-6 Year Olds | Bounce",
+   "h1": "TINY TUMBLERS WHERE DEVELOPMENT BEGINS",
+   "description": "Let Todlers take their first steps into the world of Freestyle with Tiny Tumblers! Designed for ages 2-6, it’s all about movement, fun, and confidence in a safe, playful space.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "new term starts on 21st september 2026": {
+     "what": "New Term Starts on",
+     "when": "21st September 2026"
+    }
+   },
+   "headings": [
+    "TINY TUMBLERS WHERE DEVELOPMENT BEGINS",
+    "TINY TUMBLERS IN ACTION",
+    "AGES & CLASS SIZE",
+    "PROGRAM OVERVIEW",
+    "CLASS STRUCTURE",
+    "WELCOME PACK",
+    "GET A CALL BACK"
+   ]
+  },
+  "https://bounce.ae/minibounce/12-days-of-giveaways": {
+   "ok": true,
+   "url": "https://bounce.ae/minibounce/12-days-of-giveaways",
+   "title": "miniBOUNCE 12 Days of Giveaways | A surprise gift with every visit",
+   "h1": "MINIBOUNCE 12 DAYS OF GIVEAWAYS",
+   "description": "Celebrate the season at miniBOUNCE! From 14-25 December, every visit unlocks a fun daily gift giveaways. More giggles, more surprises, more festive magic.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "from the 14th to the  your visit could unlock a fun surprise even for you a playful treat ": {
+     "what": "From the 14th to the , your visit could unlock a fun surprise (even for you), a playful treat, or something your little one will love taking home. Each day brin",
+     "when": "25th of December"
+    },
+    "every minibounce ticket from the qualifies 1425 december": {
+     "what": "Every miniBOUNCE ticket from the qualifies.",
+     "when": "14–25 December"
+    }
+   },
+   "headings": [
+    "MINIBOUNCE 12 DAYS OF GIVEAWAYS",
+    "HOW TO GET THE GIVEAWAYS",
+    "READY FOR 12 DAYS OF MAGIC?",
+    "Tiny Tumblers in Action"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/springs-souk-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/springs-souk-dubai",
+   "title": "حجز ترامبولين – سبرينغز سوق دبي | ميني باونس",
+   "h1": "سوق الينابيع، دبي",
+   "description": "ترامبولين من جدار إلى جدار ومتعة بلا توقف للأطفال والعائلات.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "سوق الينابيع، دبي",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/dalma-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/dalma-mall-abu-dhabi",
+   "title": "حجز ترامبولين – دالما مول أبوظبي | باونس",
+   "h1": "دلما مول، أبوظبي",
+   "description": "الوجهة الداخلية المثالية للأطفال والعائلات",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "دلما مول، أبوظبي",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi",
+   "title": "حجز ترامبولين – ريم مول أبوظبي | ميني باونس",
+   "h1": "ريم مول، أبوظبي",
+   "description": "ترامبولين، مناطق فري ستايل، وأنشطة مليئة بالطاقة تناسب جميع الأعمار",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ريم مول، أبوظبي",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/marina-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/marina-mall-abu-dhabi",
+   "title": "حجز ترامبولين – مارينا مول أبوظبي | باونس",
+   "h1": "Marina Mall ||Abu Dhabi",
+   "description": "متعة عالية مع مناطق قفز، ملاعب دودجبول، وتجربة عائلية رائعة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Marina Mall ||Abu Dhabi",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/alquoz-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/alquoz-dubai",
+   "title": "حجز ترامبولين – القوز دبي | باونس",
+   "h1": "القوز، دبي",
+   "description": "زر أول منتزه ترامبولين في دبي واستمتع بمناطق مليئة بالحركة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "القوز، دبي",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/festival-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/festival-city-dubai",
+   "title": "حجز ترامبولين – دبي فستفال ستي مول | باونس",
+   "h1": "دبي فستيفال سيتي مول",
+   "description": "ادخل عالم باونس إكس مع الإضاءة، المؤثرات الصوتية، وتجربة فري ستايل متطورة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "دبي فستيفال سيتي مول",
+    "عندك سؤال؟ تواصل معنا!"
+   ]
+  },
+  "https://bounce.ae/ar/book-now/motor-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/book-now/motor-city-dubai",
+   "title": "حجز ترامبولين – موتور سيتي دبي | باونس",
+   "h1": "موتور سيتي، دبي",
+   "description": "زر باونس موتور سيتي واستمتع بمناطق فري ستايل، سلام دانك، وتجربة مليئة بالحركة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "موتور سيتي، دبي",
+    "HAVE A QUESTION? || GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/ar/about-us/safety": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/about-us/safety",
+   "title": "اقفز بأمان مع قواعد ونصائح الترامبولين | باونس",
+   "h1": "قواعد وإرشادات السلامة",
+   "description": "تعرّف على أهم نصائح وقواعد السلامة لتجربة قفز ممتعة وآمنة للجميع",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "قواعد وإرشادات السلامة",
+    "شخص واحد لكل ترامبولين",
+    "اقفز حسب مستواك",
+    "لا تهبط على يديك",
+    "لا تقفز أو تهبط على الحواف",
+    "اقفز دائمًا ضمن حدود قدراتك",
+    "قواعد السلامة العامة",
+    "المزيد من المرح!",
+    "سياسة السلامة",
+    "جاهز للمزيد؟ لنبدأ القفز!"
+   ]
+  },
+  "https://bounce.ae/ar/freestyle-academy/freestyle-squad": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/freestyle-academy/freestyle-squad",
+   "title": "فري ستايل سكواد للأطفال ٧+ | قفز وتسلق",
+   "h1": "فريق الفري ستايل – مخصص للأساطير",
+   "description": "امنح الأطفال من عمر ٧ سنوات فما فوق فرصة تطوير مهاراتهم في الفري ستايل مع تدريب احترافي على القفز، التسلق، والحركات الهوائية",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "فريق الفري ستايل – مخصص للأساطير",
+    "تفاصيل سريعة",
+    "المستويات",
+    "١. لمن هذا البرنامج؟",
+    "٢. مهارات خرافية",
+    "٣. تفاصيل الحصص",
+    "٤. المعدات والهدايا",
+    "اطلب مكالمة",
+    "طرق أكثر للتقدّم",
+    "فلايت سكواد",
+    "ميني باونس سكواد",
+    "باونس سكواد"
+   ]
+  },
+  "https://bounce.ae/ar/freestyle-academy/flight-squad": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/freestyle-academy/flight-squad",
+   "title": "فلايت سكواد للأطفال ٧+ | تعلّم الحركات الهوائية",
+   "h1": "حلّق معنا!",
+   "description": "فلايت سكواد هو المسار المثالي لتطوير مهارات الفري ستايل للأطفال من عمر ٧ سنوات فما فوق بإشراف مدربين معتمدين",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "حلّق معنا!",
+    "تفاصيل سريعة",
+    "المستويات",
+    "تفاصيل فلايت سكواد",
+    "١. لمن هذا البرنامج؟",
+    "تقدم مدروس",
+    "تفاصيل الحصص",
+    "المعدات والهدايا",
+    "اطلب مكالمة",
+    "طرق أكثر للتقدّم",
+    "فري ستايل سكواد",
+    "ميني باونس سكواد",
+    "باونس سكواد"
+   ]
+  },
+  "https://bounce.ae/ar/freestyle-academy/bounce-squad": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/freestyle-academy/bounce-squad",
+   "title": "باونس سكواد للأطفال ٤–٦ | تعلّم والعب",
+   "h1": "ثقة أكثر، مرح أكثر",
+   "description": "باونس سكواد برنامج مثالي للأطفال من عمر ٤–٦ سنوات لتطوير التوازن، القوة، والثقة من خلال أنشطة ترامبولين منظمة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ثقة أكثر، مرح أكثر",
+    "تفاصيل باونس سكواد",
+    "الأعمار وحجم الفصل",
+    "حركة ولعب",
+    "تفاصيل الحصص",
+    "حقيبة الترحيب",
+    "اطلب مكالمة",
+    "طرق أكثر للتقدّم",
+    "ميني باونس سكواد",
+    "فلايت سكواد",
+    "فري ستايل سكواد"
+   ]
+  },
+  "https://bounce.ae/ar/programs-activities/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/programs-activities/cafe",
+   "title": "استرخِ وتزوّد بالطاقة في كافيه باونس | باونس",
+   "h1": "اشحن طاقتك في مقهى باونس",
+   "description": "استعد طاقتك مع أطعمة طازجة وأجواء ممتعة وإطلالات رائعة في كافيه باونس، المكان المثالي للاسترخاء بعد القفز",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "اشحن طاقتك في مقهى باونس",
+    "ألذّ الوجبات لدينا",
+    "قهوة",
+    "بيتزا",
+    "تورنادو تويست",
+    "سلطات",
+    "أصابع موزاريلا",
+    "ماتشا",
+    "لقطات من المقهى",
+    "تخطط لحفلة أو مناسبة؟",
+    "جاهز لمزيد من المرح؟! || لننطلق بالقفز"
+   ]
+  },
+  "https://bounce.ae/ar/parties-events/trick-night": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/parties-events/trick-night",
+   "title": "أظهر مهاراتك في تريك نايت كل جمعة | باونس",
+   "h1": "خليها نار في ليلة التريكس!",
+   "description": "انضم إلينا كل جمعة في تريك نايت مع باونس، جلسة فري ستايل مليئة بالحركات، الاستعراضات، الموسيقى، والطاقة العالية.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "خليها نار في ليلة التريكس!",
+    "ليلة التريكس بدون فلتر",
+    "ليش ليلة التريكس تضرب غير؟",
+    "الويكند يبدأ من هنا",
+    "مود الحفلة شغال",
+    "كل الأساليب، بدون حدود",
+    "امتلك الليلة",
+    "وش يقولوا الفريستايلرز؟"
+   ]
+  },
+  "https://bounce.ae/ar/freestyle-academy/minibounce-squad": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/freestyle-academy/minibounce-squad",
+   "title": "ميني باونس سكواد للأعمار ٢–٤ | بداية الفري ستايل",
+   "h1": "ميني باونس سكواد لنبدأ الفري ستايل",
+   "description": "ابدأ رحلة الفري ستايل لطفلك مع ميني باونس سكواد، برنامج مصمم للأعمار ٢–٤ يركز على الحركة، المرح، وبناء الثقة في مساحة آمنة ومليئة باللعب",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ميني باونس سكواد لنبدأ الفري ستايل",
+    "الأعمار وحجم الفصل",
+    "لمحة حول البرنامج",
+    "تفاصيل الحصص",
+    "حقيبة الترحيب",
+    "اطلب مكالمة",
+    "طرق أخرى للتقدّم",
+    "باونس سكواد",
+    "فلايت سكواد",
+    "فري ستايل سكواد"
+   ]
+  },
+  "https://bounce.ae/ar/programs-activities/activities": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/programs-activities/activities",
+   "title": "أنشطة ممتعة في دبي وأبوظبي والشارقة مع باونس",
+   "h1": "الأنشطة",
+   "description": "اختبر حدودك في مناطق إكس رن وسَمِت مع تجارب مليئة بالتحدي لعشاق الحركة والمغامرة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الأنشطة",
+    "إكس-رن",
+    "ذا ساميت",
+    "القفز عن الحافة",
+    "البيغ باغ",
+    "الأداء",
+    "سلام دانك",
+    "ذا وول",
+    "زحاليق السرعة",
+    "دودج بول",
+    "مناطق ميني باونس",
+    "ليلة التريكات",
+    "جاهز للمزيد؟ لنبدأ القفز!"
+   ]
+  },
+  "https://bounce.ae/ar/parties-events/team-building": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/parties-events/team-building",
+   "title": "أنشطة بناء الفرق في الإمارات | فريق أقوى مع باونس",
+   "h1": "بناء الفرق مع طاقة أكثر",
+   "description": "قرّب فريقك من خلال تحديات حركية تعزز التواصل، ترفع المعنويات، وتخلق إنجازات مشتركة في دبي وأبوظبي والشارقة",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "بناء الفرق مع طاقة أكثر",
+    "اكسبوا النقاط مع فريقكم!",
+    "ترابط بطاقة عالية",
+    "كل شيء محسوب",
+    "يوم استثنائي",
+    "شركات كبرى وثقت بنا!",
+    "جاهز نخطط ليوم الفريق؟",
+    "نعمل بجد، ونمرح أكثر!",
+    "اطلب مكالمة",
+    "شو قالوا محبّي أيام الفريق؟"
+   ]
+  },
+  "https://bounce.ae/ar/locations/festival-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/locations/festival-city-dubai",
+   "title": "باونس إكس في دبي فستفال ستي مول | مصمم للحركة",
+   "h1": "باونس إكس – دبي فستيفال سيتي مول",
+   "description": "باونس إكس هو مركز المغامرات الداخلية الجديد في دبي، يضم مناطق فري ستايل وتجارب مليئة بالإثارة في دبي فستفال ستي مول",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "باونس إكس – دبي فستيفال سيتي مول",
+    "مصمم لحركة ونشاط أكثر",
+    "الموقع والمواعيد",
+    "المزيد من المرح!",
+    "تحكّمي بليلة البنات في باونس!",
+    "استراحة العائلة في مقهى باونس",
+    "سارع لاغتنام العروض!",
+    "ساعتان + آيسي 🥤",
+    "بطاقة اليوم الكامل",
+    "بطاقة زيارات متعددة",
+    "جاهز للمزيد في باونس إكس؟"
+   ]
+  },
+  "https://bounce.ae/ar/locations/aljada-sharjah": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/locations/aljada-sharjah",
+   "title": "ترامبولين الشارقة – الجادة | باونس",
+   "h1": "باونس الشارقة",
+   "description": "أروع مكان للقفز والدوران في الشارقة. باونس الجادة يقدم مناطق مليئة بالحماس وتجارب ترامبولين تناسب جميع الأعمار والمستويات",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "باونس الشارقة",
+    "المزيد من المرح للجميع",
+    "الموقع والمواعيد",
+    "تحكّمي بليلة البنات في باونس!",
+    "استراحة العائلة في مقهى باونس",
+    "سارع لاغتنام العروض!",
+    "ساعتان + آيسي 🥤",
+    "بطاقة اليوم الكامل",
+    "بطاقة زيارات متعددة",
+    "جاهز للمزيد في باونس الشارقة؟"
+   ]
+  },
+  "https://bounce.ae/ar/locations/marina-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/locations/marina-mall-abu-dhabi",
+   "title": "منتزه ترامبولين أبوظبي – مارينا مول | باونس",
+   "h1": "",
+   "description": "باونس أبوظبي هو الوجهة المثالية للترامبولين واللعب الداخلي، مع السوبر سلايد الضخم، البيغ باغ، ومنطقة ميني باونس المخصصة للأطفال",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الموقع والمواعيد",
+    "المزيد من المرح!",
+    "استراحة العائلة في مقهى باونس",
+    "سارع لاغتنام العروض!",
+    "ساعتان + آيسي 🥤",
+    "بطاقة اليوم الكامل",
+    "بطاقة زيارات متعددة",
+    "جاهز للمزيد في باونس أبوظبي؟"
    ]
   },
   "https://bounce.ae/bounce-parties-booklet": {
@@ -1200,6 +2018,7 @@
   "https://bounce.ae/about-us/careers",
   "https://bounce.ae/about-us/safety",
   "https://bounce.ae/ar",
+  "https://bounce.ae/ar//12-days-of-giveaways",
   "https://bounce.ae/ar/about-us",
   "https://bounce.ae/ar/about-us/careers",
   "https://bounce.ae/ar/about-us/safety",
@@ -1215,6 +2034,7 @@
   "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi",
   "https://bounce.ae/ar/book-now/springs-souk-dubai",
   "https://bounce.ae/ar/bounce-parties-booklet",
+  "https://bounce.ae/ar/cafe",
   "https://bounce.ae/ar/faq",
   "https://bounce.ae/ar/field-trips",
   "https://bounce.ae/ar/freestyle-academy",
@@ -1225,6 +2045,8 @@
   "https://bounce.ae/ar/gift-of-flight",
   "https://bounce.ae/ar/inclusivity",
   "https://bounce.ae/ar/kids-activities",
+  "https://bounce.ae/ar/location/dalma-mall-abu-dhabi",
+  "https://bounce.ae/ar/location/reem-mall-abu-dhabi",
   "https://bounce.ae/ar/locations",
   "https://bounce.ae/ar/locations/aljada-sharjah",
   "https://bounce.ae/ar/locations/alquoz-dubai",
@@ -1246,7 +2068,6 @@
   "https://bounce.ae/ar/offers-and-pricing",
   "https://bounce.ae/ar/offers-and-pricing/summer-offer",
   "https://bounce.ae/ar/parties-events",
-  "https://bounce.ae/ar/parties-events/bounce-parties",
   "https://bounce.ae/ar/parties-events/ladies-night",
   "https://bounce.ae/ar/parties-events/olympians",
   "https://bounce.ae/ar/parties-events/parties",
@@ -1267,8 +2088,6 @@
   "https://bounce.ae/blog/best-indoor-summer-activity-uae",
   "https://bounce.ae/blog/bounce-first-visit-guide-for-parents",
   "https://bounce.ae/blog/bounce-holiday-camp-vs-staying-home-what-your-kids-actually-want",
-  "https://bounce.ae/blog/category/birthdays",
-  "https://bounce.ae/blog/category/bounce",
   "https://bounce.ae/blog/health-benefits-of-trampolining-for-kids",
   "https://bounce.ae/blog/how-to-plan-an-unforgettable-company-team-outing",
   "https://bounce.ae/blog/how-trampolining-builds-confidence-and-physical-courage-in-children",
@@ -1299,8 +2118,6 @@
   "https://bounce.ae/gift-of-flight",
   "https://bounce.ae/inclusivity",
   "https://bounce.ae/kids-activities",
-  "https://bounce.ae/location/dalma-mall-abu-dhabi",
-  "https://bounce.ae/location/reem-mall-abu-dhabi",
   "https://bounce.ae/locations",
   "https://bounce.ae/locations/aljada-sharjah",
   "https://bounce.ae/locations/alquoz-dubai",
@@ -1313,6 +2130,7 @@
   "https://bounce.ae/locations/reem-mall-abu-dhabi",
   "https://bounce.ae/locations/springs-souk-dubai",
   "https://bounce.ae/minibounce",
+  "https://bounce.ae/minibounce/12-days-of-giveaways",
   "https://bounce.ae/minibounce/abu-dhabi",
   "https://bounce.ae/minibounce/freestyle-academy",
   "https://bounce.ae/minibounce/fun-fest",
@@ -1323,7 +2141,6 @@
   "https://bounce.ae/offers-and-pricing",
   "https://bounce.ae/offers-and-pricing/summer-offer",
   "https://bounce.ae/parties-and-events/minibounce-parties",
-  "https://bounce.ae/parties-and-events/parties",
   "https://bounce.ae/parties-events",
   "https://bounce.ae/parties-events/birthday-parties-abu-dhabi",
   "https://bounce.ae/parties-events/birthday-parties-dubai",
@@ -1336,7 +2153,6 @@
   "https://bounce.ae/parties-events/trick-night",
   "https://bounce.ae/privacy-policy",
   "https://bounce.ae/program-activities/activities",
-  "https://bounce.ae/program-activities/cafe",
   "https://bounce.ae/programs-activities",
   "https://bounce.ae/programs-activities/activities",
   "https://bounce.ae/programs-activities/cafe",
@@ -1526,7 +2342,8 @@
   "https://bounce.ae/unfiltered/": "2026-12-01T06:51:42+00:00",
   "https://bounce.ae/ar/unfiltered/": "2026-12-01T07:45:57+00:00",
   "https://bounce.ae/parties-events/parties/": "2026-12-09T15:39:56+00:00",
-  "https://bounce.ae/locations/alquoz-dubai/": "2026-12-11T05:37:30+00:00"
+  "https://bounce.ae/locations/alquoz-dubai/": "2026-12-11T05:37:30+00:00",
+  "https://bounce.ae/ar/parties-events/parties/": "2026-12-11T11:31:38+00:00"
  },
  "knownUrls": [
   "https://bounce.ae/about-us",
@@ -1618,7 +2435,46 @@
   "https://bounce.ae/ar/about-us",
   "https://bounce.ae/ar/book-now",
   "https://bounce.ae/ar/locations",
-  "https://bounce.ae/ar/kids-activities"
+  "https://bounce.ae/ar/kids-activities",
+  "https://bounce.ae/ar/offers-and-pricing",
+  "https://bounce.ae/ar/field-trips",
+  "https://bounce.ae/book-now/reem-mall-abu-dhabi",
+  "https://bounce.ae/programs-activities/summer-camp",
+  "https://bounce.ae/book-now/arabian-center-dubai",
+  "https://bounce.ae/locations/arabian-center-dubai",
+  "https://bounce.ae/ar/freestyle-academy",
+  "https://bounce.ae/ar/minibounce",
+  "https://bounce.ae/minibounce/pilates-and-play",
+  "https://bounce.ae/ar/programs-activities",
+  "https://bounce.ae/ar/unfiltered",
+  "https://bounce.ae/ar/offers-and-pricing/summer-offer",
+  "https://bounce.ae/ar/minibounce/abu-dhabi",
+  "https://bounce.ae/ar/book-now/aljada-sharjah",
+  "https://bounce.ae/ar/book-now/khalifa-city-abu-dhabi",
+  "https://bounce.ae/ar/minibounce/12-days-of-giveaways",
+  "https://bounce.ae/ar/cafe",
+  "https://bounce.ae/parties-and-events/minibounce-parties",
+  "https://bounce.ae/minibounce/freestyle-academy",
+  "https://bounce.ae/minibounce/12-days-of-giveaways",
+  "https://bounce.ae/ar/book-now/springs-souk-dubai",
+  "https://bounce.ae/ar/book-now/dalma-mall-abu-dhabi",
+  "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi",
+  "https://bounce.ae/ar/book-now/marina-mall-abu-dhabi",
+  "https://bounce.ae/ar/book-now/alquoz-dubai",
+  "https://bounce.ae/ar/book-now/festival-city-dubai",
+  "https://bounce.ae/ar/book-now/motor-city-dubai",
+  "https://bounce.ae/ar/about-us/safety",
+  "https://bounce.ae/ar/freestyle-academy/freestyle-squad",
+  "https://bounce.ae/ar/freestyle-academy/flight-squad",
+  "https://bounce.ae/ar/freestyle-academy/bounce-squad",
+  "https://bounce.ae/ar/programs-activities/cafe",
+  "https://bounce.ae/ar/parties-events/trick-night",
+  "https://bounce.ae/ar/freestyle-academy/minibounce-squad",
+  "https://bounce.ae/ar/programs-activities/activities",
+  "https://bounce.ae/ar/parties-events/team-building",
+  "https://bounce.ae/ar/locations/festival-city-dubai",
+  "https://bounce.ae/ar/locations/aljada-sharjah",
+  "https://bounce.ae/ar/locations/marina-mall-abu-dhabi"
  ],
  "seen": {
   "prices": [
@@ -1649,7 +2505,11 @@
   ],
   "dates": [
    "play snack and celebrate get 2 hours of playtime  popcorn  a drink for aed 120 valid until",
-   "updated november 18 2026"
+   "updated november 18 2026",
+   "summer camp dates 6th july  28th august 2026",
+   "new term starts on 21st september 2026",
+   "from the 14th to the  your visit could unlock a fun surprise even for you a playful treat ",
+   "every minibounce ticket from the qualifies 1425 december"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://kidzfactory-uae.com": {
    "ok": true,
@@ -32,111 +32,6 @@
     "Customer Service",
     "Marketing Inquiries"
    ]
-  },
-  "https://kidzfactory-uae.com/events": {
-   "ok": true,
-   "url": "https://kidzfactory-uae.com/events",
-   "title": "Events - Site Title",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Customer Reviews",
-    "Client 1",
-    "Client 2",
-    "Client 3",
-    "FAQs",
-    "Our Branches",
-    "Factory Times",
-    "Customer Service",
-    "Marketing Inquiries"
-   ]
-  },
-  "https://kidzfactory-uae.com/glimpse-of-birthdays": {
-   "ok": true,
-   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays",
-   "title": "Birthday Gallery - Site Title",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Birthday Gallery",
-    "Theme 01",
-    "Theme 02",
-    "Theme 03",
-    "Theme 04",
-    "Customer Reviews",
-    "FAQs",
-    "Our Branches",
-    "Factory Times",
-    "Customer Service",
-    "Marketing Inquiries"
-   ]
-  },
-  "https://kidzfactory-uae.com/events-gallery": {
-   "ok": true,
-   "url": "https://kidzfactory-uae.com/events-gallery",
-   "title": "Events Gallery - Site Title",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Events Gallery",
-    "Outdoor Camps",
-    "Community Events",
-    "Festive Events",
-    "Brunches",
-    "Teambuilding Events",
-    "Kids Activations",
-    "Customer Reviews",
-    "FAQs",
-    "Our Branches",
-    "Factory Times",
-    "Customer Service",
-    "Marketing Inquiries"
-   ]
-  },
-  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-   "status": 404,
-   "error": null
   },
   "https://kidzfactory-uae.com/how-it-began": {
    "ok": true,
@@ -263,6 +158,50 @@
     "Marketing Inquiries"
    ]
   },
+  "https://kidzfactory-uae.com/events": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/events",
+   "title": "Events - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Customer Reviews",
+    "Client 1",
+    "Client 2",
+    "Client 3",
+    "FAQs",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays",
+   "title": "Birthday Gallery - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthday Gallery",
+    "Theme 01",
+    "Theme 02",
+    "Theme 03",
+    "Theme 04",
+    "Customer Reviews",
+    "FAQs",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
   "https://kidzfactory-uae.com/items-listings": {
    "ok": true,
    "url": "https://kidzfactory-uae.com/items-listings",
@@ -298,6 +237,31 @@
     "Venues​ 4",
     "Venues​ 5",
     "Venues​ 6",
+    "Our Branches",
+    "Factory Times",
+    "Customer Service",
+    "Marketing Inquiries"
+   ]
+  },
+  "https://kidzfactory-uae.com/events-gallery": {
+   "ok": true,
+   "url": "https://kidzfactory-uae.com/events-gallery",
+   "title": "Events Gallery - Site Title",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Events Gallery",
+    "Outdoor Camps",
+    "Community Events",
+    "Festive Events",
+    "Brunches",
+    "Teambuilding Events",
+    "Kids Activations",
+    "Customer Reviews",
+    "FAQs",
     "Our Branches",
     "Factory Times",
     "Customer Service",
@@ -381,6 +345,18 @@
    "status": 404,
    "error": null
   },
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
   "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D": {
    "ok": false,
    "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
@@ -429,18 +405,6 @@
    "status": 404,
    "error": null
   },
-  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
   "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D": {
    "ok": false,
    "url": "https://kidzfactory-uae.com/services-3/%7B%7B%7B%20data.url%20%7D%7D%7D",
@@ -453,6 +417,54 @@
    "status": 404,
    "error": null
   },
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/glimpse-of-birthdays/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/items-listings/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.url%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
+  "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
+   "ok": false,
+   "url": "https://kidzfactory-uae.com/events-gallery/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+   "status": 404,
+   "error": null
+  },
   "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D": {
    "ok": false,
    "url": "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D",
@@ -462,18 +474,6 @@
   "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
    "ok": false,
    "url": "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D",
-   "status": 404,
-   "error": null
-  },
-  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D": {
-   "ok": false,
-   "url": "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
    "status": 404,
    "error": null
   }
@@ -590,7 +590,9 @@
   "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.url%20%7D%7D%7D",
   "https://kidzfactory-uae.com/schools/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
   "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.url%20%7D%7D%7D",
-  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D"
+  "https://kidzfactory-uae.com/hotels/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.url%20%7D%7D%7D",
+  "https://kidzfactory-uae.com/corporate/%7B%7B%7B%20data.editLink%20%7D%7D%7D"
  ],
  "seen": {
   "prices": [],

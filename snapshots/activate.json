@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,6 +20,526 @@
     "THE GAMES AWAIT"
    ]
   },
+  "https://playactivate.com/location/raleigh": {
+   "ok": true,
+   "url": "https://playactivate.com/location/raleigh",
+   "title": "Activate Raleigh | Active Games in North Carolina",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Raleigh, NC. Game rooms like Press and Hoops, for friends, families and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pembroke-pines": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pembroke-pines",
+   "title": "Activate Pembroke Pines | Active Games in Florida",
+   "h1": "",
+   "description": "Activate Pembroke Pines, FL has 14 interactive game rooms, including Mega Grid and Strike. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/oxnard": {
+   "ok": true,
+   "url": "https://playactivate.com/location/oxnard",
+   "title": "Activate Oxnard | Active Games in California",
+   "h1": "",
+   "description": "Activate Oxnard, CA has 12 interactive game rooms, including Mega Laser and Portals. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pointe-orlando": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pointe-orlando",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodbridge": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodbridge",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill": {
+   "ok": false,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/union-square": {
+   "ok": true,
+   "url": "https://playactivate.com/location/union-square",
+   "title": "Activate Manhattan | Active Games in New York",
+   "h1": "",
+   "description": "Play Mega Grid, Strike and more at Activate Manhattan, NY. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/louisville": {
+   "ok": true,
+   "url": "https://playactivate.com/location/louisville",
+   "title": "Activate Louisville | Active Games in Kentucky",
+   "h1": "",
+   "description": "Take on Scan, Grid and more at Activate Louisville, KY, then see where you land on the leaderboard. Easy to play, hard to beat.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/lexington": {
+   "ok": true,
+   "url": "https://playactivate.com/location/lexington",
+   "title": "Activate Lexington | Active Games in Kentucky",
+   "h1": "Play Today at Lexington",
+   "description": "Play, compete and sweat a little at Activate Lexington, KY. Game rooms like Push and Laser, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Lexington",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Lexington",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Lexington",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/las-vegas-town-square": {
+   "ok": false,
+   "url": "https://playactivate.com/location/las-vegas-town-square",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/kansas-city": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/fishers": {
+   "ok": true,
+   "url": "https://playactivate.com/location/fishers",
+   "title": "Activate Indianapolis | Active Games in Indiana",
+   "h1": "Play Today at Indianapolis (Fishers)",
+   "description": "Play Hide, Control and more at Activate Indianapolis, IN. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Indianapolis (Fishers)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Indianapolis (Fishers)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Indianapolis (Fishers)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/woodlands": {
+   "ok": true,
+   "url": "https://playactivate.com/location/woodlands",
+   "title": "Activate The Woodlands | Active Games in Houston, TX",
+   "h1": "Play Today at Houston (The Woodlands)",
+   "description": "Play, compete and sweat a little at Activate The Woodlands in Houston, TX. Game rooms like Mega Grid and Strike, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Houston (The Woodlands)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Houston (The Woodlands)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Houston (The Woodlands)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/katy": {
+   "ok": true,
+   "url": "https://playactivate.com/location/katy",
+   "title": "Activate Katy | Active Games in Houston, TX",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Katy in Houston, TX. Game rooms like Hoops and Mega Grid, for friends, families and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/americandream": {
+   "ok": false,
+   "url": "https://playactivate.com/location/americandream",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/dublin": {
+   "ok": false,
+   "url": "https://playactivate.com/location/dublin",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/detroit": {
+   "ok": false,
+   "url": "https://playactivate.com/location/detroit",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/university-park": {
+   "ok": true,
+   "url": "https://playactivate.com/location/university-park",
+   "title": "Activate University Park | Active Games in Dallas, TX",
+   "h1": "Play Today at Dallas-Fort Worth (University Park)",
+   "description": "Play Strike, Scan and more at Activate University Park in Dallas, TX. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Dallas-Fort Worth (University Park)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Dallas-Fort Worth (University Park)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Dallas-Fort Worth (University Park)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/southlake": {
+   "ok": true,
+   "url": "https://playactivate.com/location/southlake",
+   "title": "Activate Southlake | Active Games in Dallas, TX",
+   "h1": "Play Today at Dallas-Fort Worth (Southlake)",
+   "description": "Play, compete and sweat a little at Activate Southlake in Dallas, TX. Game rooms like Strike and Hoops, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Dallas-Fort Worth (Southlake)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Dallas-Fort Worth (Southlake)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Dallas-Fort Worth (Southlake)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/plano": {
+   "ok": true,
+   "url": "https://playactivate.com/location/plano",
+   "title": "Activate Plano | Active Games in Dallas, TX",
+   "h1": "Play Today at Dallas-Fort Worth (Plano)",
+   "description": "Play, compete and sweat a little at Activate Plano in Dallas, TX. Game rooms like Grid and Pipes, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Dallas-Fort Worth (Plano)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Dallas-Fort Worth (Plano)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Dallas-Fort Worth (Plano)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/culver-city": {
+   "ok": false,
+   "url": "https://playactivate.com/location/culver-city",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/columbus": {
+   "ok": true,
+   "url": "https://playactivate.com/location/columbus",
+   "title": "Activate Columbus | Active Games in Ohio",
+   "h1": "Play Today at Columbus (Polaris)",
+   "description": "Play, compete and sweat a little at Activate Columbus, OH. Game rooms like Mega Grid and Strike, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Columbus (Polaris)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Columbus (Polaris)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Columbus (Polaris)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/strongsville": {
+   "ok": true,
+   "url": "https://playactivate.com/location/strongsville",
+   "title": "Activate Cleveland | Active Games in Ohio",
+   "h1": "Play Today at Cleveland (Strongsville)",
+   "description": "Play Pipes, Mega Laser and more at Activate Cleveland, OH. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {},
+   "headings": [
+    "Play Today at Cleveland (Strongsville)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Cleveland (Strongsville)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Cleveland (Strongsville)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/cincinnati": {
+   "ok": true,
+   "url": "https://playactivate.com/location/cincinnati",
+   "title": "Activate Cincinnati | Active Games in Ohio",
+   "h1": "",
+   "description": "Take on Press, Hide and more at Activate Cincinnati, OH, then see where you land on the leaderboard. Easy to play, hard to beat.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/river-north": {
+   "ok": false,
+   "url": "https://playactivate.com/location/river-north",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/oakbrook": {
+   "ok": false,
+   "url": "https://playactivate.com/location/oakbrook",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/naperville": {
+   "ok": false,
+   "url": "https://playactivate.com/location/naperville",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/charlotte": {
+   "ok": true,
+   "url": "https://playactivate.com/location/charlotte",
+   "title": "Activate Charlotte | Active Games in North Carolina",
+   "h1": "Play Today at Charlotte",
+   "description": "Play, compete and sweat a little at Activate Charlotte, NC. Game rooms like Hide and Control, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {
+    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25": {
+     "what": "LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .",
+     "when": "Dec 25"
+    }
+   },
+   "headings": [
+    "Play Today at Charlotte",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Charlotte",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Charlotte",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/boston-south-bay": {
+   "ok": true,
+   "url": "https://playactivate.com/location/boston-south-bay",
+   "title": "Activate South Bay | Active Games in Boston, MA",
+   "h1": "Play Today at Boston (South Bay)",
+   "description": "Play, compete and sweat a little at Activate South Bay in Boston, MA. Game rooms like Pipes and Mega Laser, for friends, families and work teams.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {
+    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25": {
+     "what": "LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .",
+     "when": "Dec 25"
+    }
+   },
+   "headings": [
+    "Play Today at Boston (South Bay)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Boston (South Bay)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Boston (South Bay)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/boston-burlington": {
+   "ok": true,
+   "url": "https://playactivate.com/location/boston-burlington",
+   "title": "Activate Burlington | Active Games in Massachusetts",
+   "h1": "Play Today at Boston (Burlington)",
+   "description": "Play Hide, Control and more at Activate Games in Burlington, MA. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {
+    "how do i apply a promo code": "How do I apply a promo code?"
+   },
+   "dates": {
+    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25": {
+     "what": "LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .",
+     "when": "Dec 25"
+    }
+   },
+   "headings": [
+    "Play Today at Boston (Burlington)",
+    "Ways to Play",
+    "Open Mode",
+    "Plan your first visit",
+    "Level-up your next event",
+    "Boston (Burlington)",
+    "Sign up for emails from Activate Games",
+    "Game Rooms at Boston (Burlington)",
+    "Player Leaderboard",
+    "Frequently Asked Questions"
+   ]
+  },
+  "https://playactivate.com/location/mallofamerica": {
+   "ok": true,
+   "url": "https://playactivate.com/location/mallofamerica",
+   "title": "Activate Bloomington | Active Games in Minnesota",
+   "h1": "",
+   "description": "14 interactive game rooms at Activate Bloomington, MN. Take on Portals, Hoops and the rest, then see where you land on the leaderboard.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/baltimorewhitemarsh": {
+   "ok": true,
+   "url": "https://playactivate.com/location/baltimorewhitemarsh",
+   "title": "Activate Baltimore | Active Games in Maryland",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Baltimore, MD. Game rooms like Press and Hoops, for friends, families and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/domain": {
+   "ok": false,
+   "url": "https://playactivate.com/location/domain",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/aurora": {
+   "ok": false,
+   "url": "https://playactivate.com/location/aurora",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/buckhead": {
+   "ok": false,
+   "url": "https://playactivate.com/location/buckhead",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/alpharetta": {
+   "ok": false,
+   "url": "https://playactivate.com/location/alpharetta",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/winnipeg-west": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-west",
+   "title": "Activate Winnipeg West | Active Games in Winnipeg, MB",
+   "h1": "",
+   "description": "12 interactive game rooms at Activate Winnipeg West in Winnipeg, MB. Take on Mega Laser, Press and the rest, then see where you land on the leaderboard.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/winnipeg-east": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-east",
+   "title": "Activate Winnipeg East | Active Games in Winnipeg, MB",
+   "h1": "location.hero.bullet",
+   "description": "Activate Winnipeg East in Winnipeg, MB has 12 interactive game rooms, including Laser and Grid. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "location.hero.bullet",
+    "Ways to Play",
+    "Open Mode",
+    "Ready to play today?",
+    "Level-up your next event",
+    "Winnipeg (East)",
+    "Sign up for emails from Activate",
+    "Play with perks",
+    "location.gameRoomsHeadline",
+    "Where do you rank?",
+    "People love us",
+    "FAQ's"
+   ]
+  },
+  "https://playactivate.com/location/toronto-stockyards": {
+   "ok": true,
+   "url": "https://playactivate.com/location/toronto-stockyards",
+   "title": "Activate Stock Yards | Active Games in Toronto, ON",
+   "h1": "",
+   "description": "Activate Stock Yards in Toronto, ON has 18 interactive game rooms, including Grid and Mega Laser. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
   "https://playactivate.com/fall-free-90-minute-admission-terms-and-conditions": {
    "ok": true,
    "url": "https://playactivate.com/fall-free-90-minute-admission-terms-and-conditions",
@@ -30,12 +550,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/e-commerce-website-disclosures": {
-   "ok": false,
-   "url": "https://playactivate.com/e-commerce-website-disclosures",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/hq-birthday-packages-terms-and-conditions": {
    "ok": true,
@@ -85,24 +599,6 @@
     "Washington"
    ]
   },
-  "https://playactivate.com/quebec-terms-and-conditions": {
-   "ok": false,
-   "url": "https://playactivate.com/quebec-terms-and-conditions",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/privacy-policy-quebec": {
-   "ok": false,
-   "url": "https://playactivate.com/privacy-policy-quebec",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/about": {
-   "ok": false,
-   "url": "https://playactivate.com/about",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes": {
    "ok": true,
    "url": "https://playactivate.com/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
@@ -113,30 +609,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/media-pass": {
-   "ok": false,
-   "url": "https://playactivate.com/media-pass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media-assets": {
-   "ok": false,
-   "url": "https://playactivate.com/media-assets",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/london": {
-   "ok": false,
-   "url": "https://playactivate.com/london",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/holiday-group-party-2026": {
-   "ok": false,
-   "url": "https://playactivate.com/holiday-group-party-2026",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/locations": {
    "ok": true,
@@ -171,24 +643,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/promotion/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/promotion/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/terms_and_conditions/Player-of-the-game": {
-   "ok": false,
-   "url": "https://playactivate.com/terms_and_conditions/Player-of-the-game",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/promotion/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/promotion/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/miami": {
    "ok": true,
    "url": "https://playactivate.com/location/miami",
@@ -211,12 +665,6 @@
     "FAQ's"
    ]
   },
-  "https://playactivate.com/location/houston-baybrook": {
-   "ok": false,
-   "url": "https://playactivate.com/location/houston-baybrook",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/location/ontario-ontario-mills": {
    "ok": true,
    "url": "https://playactivate.com/location/ontario-ontario-mills",
@@ -234,12 +682,6 @@
     "Open Mode",
     "Sign Up To Save 50%"
    ]
-  },
-  "https://playactivate.com/location/roosevelt-field": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roosevelt-field",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/altamonte-springs": {
    "ok": true,
@@ -296,24 +738,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/milwaukee": {
-   "ok": false,
-   "url": "https://playactivate.com/location/milwaukee",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/jacksonville": {
-   "ok": false,
-   "url": "https://playactivate.com/location/jacksonville",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/buffalo-amherst": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buffalo-amherst",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/ottawa": {
    "ok": true,
    "url": "https://playactivate.com/location/ottawa",
@@ -325,12 +749,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/saskatoon": {
-   "ok": false,
-   "url": "https://playactivate.com/location/saskatoon",
-   "status": 200,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/westminster": {
    "ok": true,
    "url": "https://playactivate.com/location/westminster",
@@ -341,24 +759,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/tustin": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tustin",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sterling": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sterling",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/st-louis": {
-   "ok": false,
-   "url": "https://playactivate.com/location/st-louis",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/tukwila-seattle": {
    "ok": true,
@@ -405,18 +805,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/salt-lake-city": {
-   "ok": false,
-   "url": "https://playactivate.com/location/salt-lake-city",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sacramento": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sacramento",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/roseville": {
    "ok": true,
@@ -1414,6 +1802,8 @@
   "https://playactivate.com/leagues/season-info": "",
   "https://playactivate.com/leagues/leaderboard": "",
   "https://playactivate.com/leagues/schedule": "",
+  "https://playactivate.com/location/milwaukee": "2026-12-11",
+  "https://playactivate.com/location/jacksonville": "2026-12-11",
   "https://playactivate.com/location/miami": "2026-12-11",
   "https://playactivate.com/location/houston-baybrook": "2026-12-11",
   "https://playactivate.com/location/ontario-ontario-mills": "2026-12-09",
@@ -1421,8 +1811,6 @@
   "https://playactivate.com/location/altamonte-springs": "2026-12-08",
   "https://playactivate.com/location/sanjosestevenscreek": "2026-12-08",
   "https://playactivate.com/location/san-diego-the-valley": "2026-12-08",
-  "https://playactivate.com/location/milwaukee": "2026-12-08",
-  "https://playactivate.com/location/jacksonville": "2026-12-08",
   "https://playactivate.com/location/buffalo-amherst": "2026-12-08",
   "https://playactivate.com/location/ottawa": "2026-12-08",
   "https://playactivate.com/location/saskatoon": "2026-12-08",
@@ -1728,6 +2116,14 @@
   "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location": "2026-09-29",
   "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year": "2026-09-25",
   "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend": "2026-09-07",
+  "https://playactivate.com/location/milwaukee/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/milwaukee/birthday-parties": "2026-10-02",
+  "https://playactivate.com/location/milwaukee/school-groups": "2026-10-21",
+  "https://playactivate.com/location/milwaukee/corporate-events": "2026-10-21",
+  "https://playactivate.com/location/jacksonville/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/jacksonville/birthday-parties": "2026-10-21",
+  "https://playactivate.com/location/jacksonville/school-groups": "2026-10-21",
+  "https://playactivate.com/location/jacksonville/corporate-events": "2026-10-21",
   "https://playactivate.com/location/miami/groups-parties": "2026-10-21",
   "https://playactivate.com/location/miami/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/miami/school-groups": "2026-10-21",
@@ -1746,14 +2142,6 @@
   "https://playactivate.com/location/altamonte-springs/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/altamonte-springs/school-groups": "2026-10-02",
   "https://playactivate.com/location/altamonte-springs/corporate-events": "2026-10-21",
-  "https://playactivate.com/location/milwaukee/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/milwaukee/birthday-parties": "2026-10-02",
-  "https://playactivate.com/location/milwaukee/school-groups": "2026-10-21",
-  "https://playactivate.com/location/milwaukee/corporate-events": "2026-10-21",
-  "https://playactivate.com/location/jacksonville/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/jacksonville/birthday-parties": "2026-10-21",
-  "https://playactivate.com/location/jacksonville/school-groups": "2026-10-21",
-  "https://playactivate.com/location/jacksonville/corporate-events": "2026-10-21",
   "https://playactivate.com/location/ottawa/groups-parties": "2026-10-21",
   "https://playactivate.com/location/ottawa/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/ottawa/school-groups": "2026-10-21",
@@ -2108,6 +2496,8 @@
   "https://playactivate.com/fr-ca/ligues/information-saison": "",
   "https://playactivate.com/fr-ca/ligues/classement": "",
   "https://playactivate.com/fr-ca/ligues/calendrier": "",
+  "https://playactivate.com/fr-ca/emplacement/milwaukee": "2026-12-11",
+  "https://playactivate.com/fr-ca/emplacement/jacksonville": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/miami": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/houston-baybrook": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/ontario-ontario-mills": "2026-12-09",
@@ -2115,8 +2505,6 @@
   "https://playactivate.com/fr-ca/emplacement/altamonte-springs": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/sanjosestevenscreek": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/san-diego-the-valley": "2026-12-08",
-  "https://playactivate.com/fr-ca/emplacement/milwaukee": "2026-12-08",
-  "https://playactivate.com/fr-ca/emplacement/jacksonville": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/buffalo-amherst": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/ottawa": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/saskatoon": "2026-12-08",
@@ -2272,14 +2660,56 @@
   "https://playactivate.com/location/san-francisco-stonestown",
   "https://playactivate.com/location/salt-lake-city",
   "https://playactivate.com/location/sacramento",
-  "https://playactivate.com/location/roseville"
+  "https://playactivate.com/location/roseville",
+  "https://playactivate.com/location/raleigh",
+  "https://playactivate.com/location/pembroke-pines",
+  "https://playactivate.com/location/oxnard",
+  "https://playactivate.com/location/pointe-orlando",
+  "https://playactivate.com/location/woodbridge",
+  "https://playactivate.com/location/new-jersey-cherry-hill",
+  "https://playactivate.com/location/union-square",
+  "https://playactivate.com/location/louisville",
+  "https://playactivate.com/location/lexington",
+  "https://playactivate.com/location/las-vegas-town-square",
+  "https://playactivate.com/location/kansas-city",
+  "https://playactivate.com/location/fishers",
+  "https://playactivate.com/location/woodlands",
+  "https://playactivate.com/location/katy",
+  "https://playactivate.com/location/americandream",
+  "https://playactivate.com/location/dublin",
+  "https://playactivate.com/location/detroit",
+  "https://playactivate.com/location/university-park",
+  "https://playactivate.com/location/southlake",
+  "https://playactivate.com/location/plano",
+  "https://playactivate.com/location/culver-city",
+  "https://playactivate.com/location/columbus",
+  "https://playactivate.com/location/strongsville",
+  "https://playactivate.com/location/cincinnati",
+  "https://playactivate.com/location/river-north",
+  "https://playactivate.com/location/oakbrook",
+  "https://playactivate.com/location/naperville",
+  "https://playactivate.com/location/charlotte",
+  "https://playactivate.com/location/boston-south-bay",
+  "https://playactivate.com/location/boston-burlington",
+  "https://playactivate.com/location/mallofamerica",
+  "https://playactivate.com/location/baltimorewhitemarsh",
+  "https://playactivate.com/location/domain",
+  "https://playactivate.com/location/aurora",
+  "https://playactivate.com/location/buckhead",
+  "https://playactivate.com/location/alpharetta",
+  "https://playactivate.com/location/winnipeg-west",
+  "https://playactivate.com/location/winnipeg-east",
+  "https://playactivate.com/location/toronto-stockyards"
  ],
  "seen": {
   "prices": [],
   "offers": [
    "get 50 off at opening",
-   "get 50 off at openingget 50 off at opening"
+   "get 50 off at openingget 50 off at opening",
+   "how do i apply a promo code"
   ],
-  "dates": []
+  "dates": [
+   "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25"
+  ]
  }
 }

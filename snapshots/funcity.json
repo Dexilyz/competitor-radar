@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-11T11:16:42.423Z",
+ "checkedAt": "2026-12-13T19:18:35.159Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -52,9 +52,9 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/en-ae/contact": {
+  "https://funcityarabia.com/contact": {
    "ok": true,
-   "url": "https://funcityarabia.com/en-ae/contact",
+   "url": "https://funcityarabia.com/contact",
    "title": "Fun City: The Ultimate Game Zone for Kids",
    "h1": "",
    "description": "Funcity",
@@ -64,74 +64,6 @@
    "headings": [
     "Your Shopping Cart",
     "We would love to hear from you",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/page/mombassador": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/page/mombassador",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {
-    "as a mombassador you will get the chance to advocate for our brands on your social platfor": "As a Mombassador, you will get the chance to advocate for our brands on your social platform and be the first to access a whole world of unlimited fun!"
-   },
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Mombassador 2026",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/page/share-a-toy": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/page/share-a-toy",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Page not found",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "Privacy Policy",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "last updated sept 11 2026": {
-     "what": "Last updated",
-     "when": "SEPT 11, 2026"
-    }
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Privacy Policy",
-    "Last updated: SEPT 11, 2026",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -223,11 +155,11 @@
     "Play, Explore, Laugh, Repeat!",
     "Our Exciting Atrractions",
     "Play Area",
-    "Redemption & Novelty games",
-    "Balls & Walls",
     "Kiddie Rides",
+    "Redemption & Novelty games",
     "Big Rides",
     "Video Games",
+    "Balls & Walls",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -332,12 +264,178 @@
     "CONTACT"
    ]
   },
+  "https://funcityarabia.com/en-ae/storelocator": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/storelocator",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/about": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/about",
+   "title": "About Fun City UAE | Kids Entertainment & Family Fun",
+   "h1": "",
+   "description": "Learn about Fun City UAE, a family entertainment destination offering exciting rides, games and indoor play experiences for kids. Discover the fun we bring to families across the UAE.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "its all began in 1999 july 19": {
+     "what": "Its all began in 1999",
+     "when": "July 19"
+    },
+    "the fun journey of fun city began with its first ever location at oasis mall dubai uae und": {
+     "what": "The fun journey of Fun City began with it's first ever location at Oasis Mall, Dubai, UAE, under Landmark Leisure.",
+     "when": "May 20"
+    },
+    "fun city opened its doors at oasis mall sohar marking its exciting debut in oman may 20": {
+     "what": "Fun City opened its doors at Oasis Mall, Sohar, marking its exciting debut in Oman.",
+     "when": "May 20"
+    },
+    "the expansion continued with fun city launching its first store in oasis mall bahrain augu": {
+     "what": "The expansion continued with Fun City launching it's first store in Oasis Mall, Bahrain.",
+     "when": "August 20"
+    },
+    "landmark leisure expanded its footprint into gcc with the launch of our fun ville store in": {
+     "what": "Landmark Leisure expanded its footprint into GCC with the launch of our Fun Ville store in Ezdan Mall, Gharaffa.",
+     "when": "July 20"
+    },
+    "fun city made a grand entrance into kuwait with its launch at the renowed gate mall februa": {
+     "what": "Fun City made a grand entrance into Kuwait with its launch at the renowed Gate Mall.",
+     "when": "February 20"
+    },
+    "fun works debuted at yas mall abu dhabi uae featuring a twostorey arena and an innovative ": {
+     "what": "Fun Works debuted at Yas Mall, Abu Dhabi, UAE, featuring a two-storey arena and an innovative edutainment concept.",
+     "when": "September 20"
+    },
+    "expanding the leisure brand portfolio jumble the first of its kind indoor adventure park w": {
+     "what": "Expanding the leisure brand portfolio, Jumble, the first of its kind indoor adventure park was launched in Dubai, UAE.",
+     "when": "September 20"
+    },
+    "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting ": {
+     "what": "Fun Block at Oasis Mall, Sharjah, was revamped and rebranded with fresh new look, reflecting the all new Fun City.",
+     "when": "November 20"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Your Kids’ Ultimate Indoor FUN Destination",
+    "About Us",
+    "Landmark Leisure is the entertainment division of the iconic",
+    "Fun City",
+    "Let's Rewind the clock",
+    "July 1999",
+    "May 2012",
+    "May 2013",
+    "August 2013",
+    "July 2014",
+    "February 2015",
+    "September 2015",
+    "June 2018",
+    "December 2018",
+    "September 2023",
+    "November 2024",
+    "The Fun Continues!",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/faq": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/faq",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "FAQs",
+   "description": "Funcity",
+   "prices": {
+    "a fee of inclusive of vat applies when topping up below for new cards": {
+     "label": "A fee of (inclusive of VAT) applies when topping up below for new cards.",
+     "prices": [
+      5,
+      120
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "FAQs",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Privacy Policy",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "last updated sept 11 2026": {
+     "what": "Last updated",
+     "when": "SEPT 11, 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Privacy Policy",
+    "Last updated: SEPT 11, 2026",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/contact": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/contact",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "We would love to hear from you",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
   "https://funcityarabia.com/en-ae/attractions/play-area": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/play-area",
-   "title": "Funcity",
+   "title": "Indoor Kids Play Area & Soft Play in UAE | Fun City",
    "h1": "",
-   "description": "",
+   "description": "Discover Fun City’s indoor play areas in the UAE with colourful ball pools, slides, climbing frames and exciting soft play activities for kids.",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -354,56 +452,12 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
-   "title": "Funcity",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Redemption & Novelty games",
-    "Let Every Win Count",
-    "Redemption & Novelty Games Available At",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/attractions/balls-and-walls": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
-   "title": "Funcity",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Balls & Walls",
-    "Immersive Games Like No Other",
-    "Balls & Walls Available At",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
   "https://funcityarabia.com/en-ae/attractions/kiddie-rides": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
-   "title": "Funcity",
+   "title": "Kiddie Rides & Indoor Rides for Kids in UAE | Fun City",
    "h1": "",
-   "description": "",
+   "description": "Discover exciting kiddie rides for toddlers and young children at Fun City UAE. Enjoy colourful indoor rides designed for little adventurers.",
    "prices": {
     "with funday tuesday enjoy kiddie rides for just each": {
      "label": "With Funday Tuesday, enjoy kiddie rides for just each!",
@@ -427,12 +481,34 @@
     "CONTACT"
    ]
   },
+  "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/attractions/redemption-and-novelty",
+   "title": "Redemption & Prize Arcade Games in UAE | Fun City",
+   "h1": "",
+   "description": "Play exciting redemption and novelty arcade games at Fun City UAE. Challenge your gaming skills, earn tickets and redeem them for exciting prizes.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Redemption & Novelty games",
+    "Let Every Win Count",
+    "Redemption & Novelty Games Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
   "https://funcityarabia.com/en-ae/attractions/big-rides": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/big-rides",
-   "title": "Funcity",
+   "title": "Big Rides UAE | Amusement Rides for Kids & Family - Fun City",
    "h1": "Take your seat, buckle up, and get ready for nonstop fun with Big Rides at Fun City!",
-   "description": "",
+   "description": "Discover exciting big rides at Fun City in UAE. Enjoy amusement rides and thrilling family activities for a fun-filled visit.",
    "prices": {
     "with funday tuesday enjoy big rides for just each": {
      "label": "With Funday Tuesday, enjoy big rides for just each!",
@@ -459,9 +535,9 @@
   "https://funcityarabia.com/en-ae/attractions/video-games": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/attractions/video-games",
-   "title": "Funcity",
+   "title": "Video Games & Arcade Gaming Zone in UAE | Fun City",
    "h1": "",
-   "description": "",
+   "description": "Discover exciting video games and arcade gaming experiences at Fun City UAE. Challenge your skills and enjoy interactive gaming fun with friends and family.",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -470,6 +546,28 @@
     "Video Games",
     "Turn That Game Mode On!",
     "Video Games Available At",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/attractions/balls-and-walls": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/attractions/balls-and-walls",
+   "title": "Balls & Walls – Interactive Kids Games UAE | Fun City",
+   "h1": "",
+   "description": "Discover Balls & Walls at Fun City Al Ain. Enjoy immersive interactive games combining physical activity, digital technology and exciting family entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Balls & Walls",
+    "Immersive Games Like No Other",
+    "Balls & Walls Available At",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -670,172 +768,6 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/contact": {
-   "ok": true,
-   "url": "https://funcityarabia.com/contact",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "We would love to hear from you",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/storelocator": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/storelocator",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/about": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/about",
-   "title": "About Fun City UAE | Kids Entertainment & Family Fun",
-   "h1": "",
-   "description": "Learn about Fun City UAE, a family entertainment destination offering exciting rides, games and indoor play experiences for kids. Discover the fun we bring to families across the UAE.",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "its all began in 1999 july 19": {
-     "what": "Its all began in 1999",
-     "when": "July 19"
-    },
-    "the fun journey of fun city began with its first ever location at oasis mall dubai uae und": {
-     "what": "The fun journey of Fun City began with it's first ever location at Oasis Mall, Dubai, UAE, under Landmark Leisure.",
-     "when": "May 20"
-    },
-    "fun city opened its doors at oasis mall sohar marking its exciting debut in oman may 20": {
-     "what": "Fun City opened its doors at Oasis Mall, Sohar, marking its exciting debut in Oman.",
-     "when": "May 20"
-    },
-    "the expansion continued with fun city launching its first store in oasis mall bahrain augu": {
-     "what": "The expansion continued with Fun City launching it's first store in Oasis Mall, Bahrain.",
-     "when": "August 20"
-    },
-    "landmark leisure expanded its footprint into gcc with the launch of our fun ville store in": {
-     "what": "Landmark Leisure expanded its footprint into GCC with the launch of our Fun Ville store in Ezdan Mall, Gharaffa.",
-     "when": "July 20"
-    },
-    "fun city made a grand entrance into kuwait with its launch at the renowed gate mall februa": {
-     "what": "Fun City made a grand entrance into Kuwait with its launch at the renowed Gate Mall.",
-     "when": "February 20"
-    },
-    "fun works debuted at yas mall abu dhabi uae featuring a twostorey arena and an innovative ": {
-     "what": "Fun Works debuted at Yas Mall, Abu Dhabi, UAE, featuring a two-storey arena and an innovative edutainment concept.",
-     "when": "September 20"
-    },
-    "expanding the leisure brand portfolio jumble the first of its kind indoor adventure park w": {
-     "what": "Expanding the leisure brand portfolio, Jumble, the first of its kind indoor adventure park was launched in Dubai, UAE.",
-     "when": "September 20"
-    },
-    "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting ": {
-     "what": "Fun Block at Oasis Mall, Sharjah, was revamped and rebranded with fresh new look, reflecting the all new Fun City.",
-     "when": "November 20"
-    }
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Your Kids’ Ultimate Indoor FUN Destination",
-    "About Us",
-    "Landmark Leisure is the entertainment division of the iconic",
-    "Fun City",
-    "Let's Rewind the clock",
-    "July 1999",
-    "May 2012",
-    "May 2013",
-    "August 2013",
-    "July 2014",
-    "February 2015",
-    "September 2015",
-    "June 2018",
-    "December 2018",
-    "September 2023",
-    "November 2024",
-    "The Fun Continues!",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/en-ae/faq": {
-   "ok": true,
-   "url": "https://funcityarabia.com/en-ae/faq",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "FAQs",
-   "description": "Funcity",
-   "prices": {
-    "a fee of inclusive of vat applies when topping up below for new cards": {
-     "label": "A fee of (inclusive of VAT) applies when topping up below for new cards.",
-     "prices": [
-      5,
-      120
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Your Shopping Cart",
-    "FAQs",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
-  "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy": {
-   "ok": true,
-   "url": "https://funcityarabia.com/page/terms-and-conditions-and-privacy-policy",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
-   "h1": "Privacy Policy",
-   "description": "Funcity",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "last updated sept 11 2026": {
-     "what": "Last updated",
-     "when": "SEPT 11, 2026"
-    }
-   },
-   "headings": [
-    "Your Shopping Cart",
-    "Privacy Policy",
-    "Last updated: SEPT 11, 2026",
-    "Download Our App Now",
-    "Receive the latest news from the Fun City",
-    "EXPLORE",
-    "PLAY",
-    "HELP",
-    "CONTACT"
-   ]
-  },
   "https://funcityarabia.com/en-ae/page/play-by-the-rules": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae/page/play-by-the-rules",
@@ -861,6 +793,74 @@
    "headings": [
     "Your Shopping Cart",
     "Play by the Rules",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/mombassador": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/mombassador",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {
+    "as a mombassador you will get the chance to advocate for our brands on your social platfor": "As a Mombassador, you will get the chance to advocate for our brands on your social platform and be the first to access a whole world of unlimited fun!"
+   },
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Mombassador 2026",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/share-a-toy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/share-a-toy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Shopping Cart",
+    "Page not found",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Privacy Policy",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "last updated sept 11 2026": {
+     "what": "Last updated",
+     "when": "SEPT 11, 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Privacy Policy",
+    "Last updated: SEPT 11, 2026",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -948,23 +948,23 @@
    "w": 1440
   },
   {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_redemption_kko8fYq3xF.jpg",
-   "alt": "Redemption & Novelty games",
-   "w": 1700
-  },
-  {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_balls___walls_MthX5X5xe.jpg",
-   "alt": "Balls & Walls",
-   "w": 1700
-  },
-  {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
    "alt": "Kiddie Rides",
    "w": 1700
   },
   {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_redemption_kko8fYq3xF.jpg",
+   "alt": "Redemption & Novelty games",
+   "w": 1700
+  },
+  {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_big_rides_GiNZ5GixAy.jpg",
    "alt": "Big Rides",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
+   "alt": "Video Games",
    "w": 1700
   }
  ],

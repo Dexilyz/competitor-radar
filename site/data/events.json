@@ -1,5 +1,4140 @@
 [
  {
+  "id": "dd0ab9a7c5a1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: عروض وأسعار أكثر",
+   "ru": "Bounce выложил новую страницу «عروض وأسعار أكثر»"
+  },
+  "url": "https://bounce.ae/ar/offers-and-pricing",
+  "key": "https://bounce.ae/ar/offers-and-pricing",
+  "where": "أسعار وعروض الترامبولين",
+  "items": []
+ },
+ {
+  "id": "c8b2f99344f7",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: Reem Mall, Abu Dhabi",
+   "ru": "Bounce выложил новую страницу «Reem Mall, Abu Dhabi»"
+  },
+  "url": "https://bounce.ae/book-now/reem-mall-abu-dhabi",
+  "key": "https://bounce.ae/book-now/reem-mall-abu-dhabi",
+  "where": "Trampoline Booking",
+  "items": []
+ },
+ {
+  "id": "77b3fd346d8c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: SUMMER CAMP IN DUBAI, ABU DHABI & SHARJAH — Half Day: Full Day 210 AED, Half Day: Full Day: . 840 AED · SUMMER CAMP DATES: 6th July – 28th August 2026",
+   "ru": "Bounce выложил новую страницу «SUMMER CAMP IN DUBAI, ABU DHABI & SHARJAH» — Half Day: Full Day 210 AED, Half Day: Full Day: . 840 AED · SUMMER CAMP DATES: 6th July – 28th August 2026"
+  },
+  "url": "https://bounce.ae/programs-activities/summer-camp",
+  "key": "https://bounce.ae/programs-activities/summer-camp",
+  "where": "BOUNCE",
+  "when": "6th July – 28th August 2026",
+  "items": [
+   {
+    "label": "Half Day: Full Day",
+    "prices": [
+     210,
+     300
+    ]
+   },
+   {
+    "label": "Half Day: Full Day: .",
+    "prices": [
+     840,
+     1100
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ab1467bc55f3",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: Arabian Center, Dubai",
+   "ru": "Bounce выложил новую страницу «Arabian Center, Dubai»"
+  },
+  "url": "https://bounce.ae/book-now/arabian-center-dubai",
+  "key": "https://bounce.ae/book-now/arabian-center-dubai",
+  "where": "Trampoline Booking",
+  "items": []
+ },
+ {
+  "id": "99bbe2469ef0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: MINIBOUNCE ARABIAN CENTER — Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for AED 120. Valid until: 13th Dec",
+   "ru": "Bounce выложил новую страницу «MINIBOUNCE ARABIAN CENTER» — Play, snack and celebrate! Get 2 hours of playtime + Popcorn & a drink for AED 120. Valid until: 13th Dec"
+  },
+  "url": "https://bounce.ae/locations/arabian-center-dubai",
+  "key": "https://bounce.ae/locations/arabian-center-dubai",
+  "where": "miniBOUNCE Arabian Center is now open!",
+  "when": "13th Dec",
+  "items": []
+ },
+ {
+  "id": "d363eec7c47c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: الجادة، الشارقة",
+   "ru": "Bounce выложил новую страницу «الجادة، الشارقة»"
+  },
+  "url": "https://bounce.ae/ar/book-now/aljada-sharjah",
+  "key": "https://bounce.ae/ar/book-now/aljada-sharjah",
+  "where": "الجادة، الشارقة",
+  "items": []
+ },
+ {
+  "id": "fc934fc2db20",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: مدينة خليفة، أبوظبي",
+   "ru": "Bounce выложил новую страницу «مدينة خليفة، أبوظبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/khalifa-city-abu-dhabi",
+  "key": "https://bounce.ae/ar/book-now/khalifa-city-abu-dhabi",
+  "where": "مدينة خليفة، أبوظبي",
+  "items": []
+ },
+ {
+  "id": "7ab5f5b3bff1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: TINY TUMBLERS WHERE DEVELOPMENT BEGINS — New Term Starts on: 21st September 2026",
+   "ru": "Bounce выложил новую страницу «TINY TUMBLERS WHERE DEVELOPMENT BEGINS» — New Term Starts on: 21st September 2026"
+  },
+  "url": "https://bounce.ae/minibounce/freestyle-academy",
+  "key": "https://bounce.ae/minibounce/freestyle-academy",
+  "where": "Tiny Tumblers",
+  "when": "21st September 2026",
+  "items": []
+ },
+ {
+  "id": "ba356b3c39a7",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: MINIBOUNCE 12 DAYS OF GIVEAWAYS — From the 14th to the , your visit could unlock a fun surprise (even for you), a playful treat, or something your little one will love taking home. Each day brin: 25th of December; Every miniBOUNCE ticket from the qualifies.: 14–25 December",
+   "ru": "Bounce выложил новую страницу «MINIBOUNCE 12 DAYS OF GIVEAWAYS» — From the 14th to the , your visit could unlock a fun surprise (even for you), a playful treat, or something your little one will love taking home. Each day brin: 25th of December; Every miniBOUNCE ticket from the qualifies.: 14–25 December"
+  },
+  "url": "https://bounce.ae/minibounce/12-days-of-giveaways",
+  "key": "https://bounce.ae/minibounce/12-days-of-giveaways",
+  "where": "miniBOUNCE 12 Days of Giveaways",
+  "when": "25th of December",
+  "items": []
+ },
+ {
+  "id": "df051eca07ca",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: سوق الينابيع، دبي",
+   "ru": "Bounce выложил новую страницу «سوق الينابيع، دبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/springs-souk-dubai",
+  "key": "https://bounce.ae/ar/book-now/springs-souk-dubai",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "2a98b2a16275",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: دلما مول، أبوظبي",
+   "ru": "Bounce выложил новую страницу «دلما مول، أبوظبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/dalma-mall-abu-dhabi",
+  "key": "https://bounce.ae/ar/book-now/dalma-mall-abu-dhabi",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "7fe5b79f20ec",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: ريم مول، أبوظبي",
+   "ru": "Bounce выложил новую страницу «ريم مول، أبوظبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi",
+  "key": "https://bounce.ae/ar/book-now/reem-mall-abu-dhabi",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "9dd76148ba47",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: Marina Mall ||Abu Dhabi",
+   "ru": "Bounce выложил новую страницу «Marina Mall ||Abu Dhabi»"
+  },
+  "url": "https://bounce.ae/ar/book-now/marina-mall-abu-dhabi",
+  "key": "https://bounce.ae/ar/book-now/marina-mall-abu-dhabi",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "0e8c252e85cb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: القوز، دبي",
+   "ru": "Bounce выложил новую страницу «القوز، دبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/alquoz-dubai",
+  "key": "https://bounce.ae/ar/book-now/alquoz-dubai",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "87bf715e41af",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: دبي فستيفال سيتي مول",
+   "ru": "Bounce выложил новую страницу «دبي فستيفال سيتي مول»"
+  },
+  "url": "https://bounce.ae/ar/book-now/festival-city-dubai",
+  "key": "https://bounce.ae/ar/book-now/festival-city-dubai",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "1eb4f3286f67",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: موتور سيتي، دبي",
+   "ru": "Bounce выложил новую страницу «موتور سيتي، دبي»"
+  },
+  "url": "https://bounce.ae/ar/book-now/motor-city-dubai",
+  "key": "https://bounce.ae/ar/book-now/motor-city-dubai",
+  "where": "حجز ترامبولين",
+  "items": []
+ },
+ {
+  "id": "f60884377404",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: خليها نار في ليلة التريكس!",
+   "ru": "Bounce выложил новую страницу «خليها نار في ليلة التريكس!»"
+  },
+  "url": "https://bounce.ae/ar/parties-events/trick-night",
+  "key": "https://bounce.ae/ar/parties-events/trick-night",
+  "where": "أظهر مهاراتك في تريك نايت كل جمعة",
+  "items": []
+ },
+ {
+  "id": "c97d1ef79eeb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: بناء الفرق مع طاقة أكثر",
+   "ru": "Bounce выложил новую страницу «بناء الفرق مع طاقة أكثر»"
+  },
+  "url": "https://bounce.ae/ar/parties-events/team-building",
+  "key": "https://bounce.ae/ar/parties-events/team-building",
+  "where": "أنشطة بناء الفرق في الإمارات",
+  "items": []
+ },
+ {
+  "id": "e1b238f6380e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: باونس إكس – دبي فستيفال سيتي مول",
+   "ru": "Bounce выложил новую страницу «باونس إكس – دبي فستيفال سيتي مول»"
+  },
+  "url": "https://bounce.ae/ar/locations/festival-city-dubai",
+  "key": "https://bounce.ae/ar/locations/festival-city-dubai",
+  "where": "باونس إكس في دبي فستفال ستي مول",
+  "items": []
+ },
+ {
+  "id": "6546499b048f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: باونس الشارقة",
+   "ru": "Bounce выложил новую страницу «باونس الشارقة»"
+  },
+  "url": "https://bounce.ae/ar/locations/aljada-sharjah",
+  "key": "https://bounce.ae/ar/locations/aljada-sharjah",
+  "where": "ترامبولين الشارقة",
+  "items": []
+ },
+ {
+  "id": "571defa7de0e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Bounce published a new page: منتزه ترامبولين أبوظبي",
+   "ru": "Bounce выложил новую страницу «منتزه ترامبولين أبوظبي»"
+  },
+  "url": "https://bounce.ae/ar/locations/marina-mall-abu-dhabi",
+  "key": "https://bounce.ae/ar/locations/marina-mall-abu-dhabi",
+  "where": "منتزه ترامبولين أبوظبي",
+  "items": []
+ },
+ {
+  "id": "2742bd8e6d24",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Search for Location",
+   "ru": "Magic Planet выложил новую страницу «Search for Location»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+  "key": "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+  "where": "Magic Planet UAE Locations & Timings",
+  "items": []
+ },
+ {
+  "id": "8cab7400be70",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Offers & Promotions",
+   "ru": "Magic Planet выложил новую страницу «Offers & Promotions»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions",
+  "where": "Arcade Gaming & Ride Deals & Promotions",
+  "items": []
+ },
+ {
+  "id": "e3ae41faed58",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Explore Magic Planet",
+   "ru": "Magic Planet выложил новую страницу «Explore Magic Planet»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides",
+  "key": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/rides",
+  "where": "Thrilling Rides & Kiddie Rides",
+  "items": []
+ },
+ {
+  "id": "b6d43dbd64fa",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Indoor Soft Play Area — All Day Pass — Per child 40 AED",
+   "ru": "Magic Planet выложил новую страницу «Indoor Soft Play Area» — All Day Pass — Per child 40 AED"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay",
+  "key": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/softplay",
+  "where": "Indoor Soft Play Areas For Kids In Dubai",
+  "items": [
+   {
+    "label": "All Day Pass — Per child",
+    "prices": [
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "id": "52684d0659f1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Birthday Parties — per child 90 AED, Custom Theme decoration from Party Zone ( ) 300 AED, Candy Filled Pinata Game ( ) 250 AED",
+   "ru": "Magic Planet выложил новую страницу «Birthday Parties» — per child 90 AED, Custom Theme decoration from Party Zone ( ) 300 AED, Candy Filled Pinata Game ( ) 250 AED"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties",
+  "key": "https://www.magicplanetmena.com/en-ae/groups-and-parties/birthday-parties",
+  "where": "Kids Birthday Party Packages In Dubai",
+  "items": [
+   {
+    "label": "per child",
+    "prices": [
+     90
+    ]
+   },
+   {
+    "label": "Custom Theme decoration from Party Zone ( )",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "Candy Filled Pinata Game ( )",
+    "prices": [
+     250
+    ]
+   },
+   {
+    "label": "Bookings are confirmed upon receipt of non-refundable deposit",
+    "prices": [
+     300
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ea187ad81434",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Corporate & Group Events",
+   "ru": "Magic Planet выложил новую страницу «Corporate & Group Events»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events",
+  "key": "https://www.magicplanetmena.com/en-ae/groups-and-parties/corporate-events",
+  "where": "Corporate Events & Team Building Activities In Dubai UAE",
+  "items": []
+ },
+ {
+  "id": "3a98b4b2d8b3",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Birthday Enquiry",
+   "ru": "Magic Planet выложил новую страницу «Birthday Enquiry»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+  "key": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+  "where": "Birthday Enquiry Form",
+  "items": []
+ },
+ {
+  "id": "ded181260127",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Magic Planet Outdoor is Back! — Spend and get 14 FREE Games + 1-hour FREE Air Park access. 315 AED, Spend and get 26 FREE Games + FREE full-day Air Park access. 525 AED",
+   "ru": "Magic Planet выложил новую страницу «Magic Planet Outdoor is Back!» — Spend and get 14 FREE Games + 1-hour FREE Air Park access. 315 AED, Spend and get 26 FREE Games + FREE full-day Air Park access. 525 AED"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
+  "where": "Magic Planet Outdoor is Back!",
+  "items": [
+   {
+    "label": "Spend and get 14 FREE Games + 1-hour FREE Air Park access.",
+    "prices": [
+     315
+    ]
+   },
+   {
+    "label": "Spend and get 26 FREE Games + FREE full-day Air Park access.",
+    "prices": [
+     525
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a752636dcdd4",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Get 50% EXTRA Privilege Games!",
+   "ru": "Magic Planet выложил новую страницу «Get 50% EXTRA Privilege Games!»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/share-offer",
+  "where": "SHARE UAE Offers at Magic Planet",
+  "items": []
+ },
+ {
+  "id": "c9fcd8e861d5",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Link Your Card",
+   "ru": "Magic Planet выложил новую страницу «Link Your Card»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/online-account",
+  "where": "Online Exclusive UAE: Get 25 Free Points",
+  "items": []
+ },
+ {
+  "id": "27f2753d518a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Emirates NBD Offer",
+   "ru": "Magic Planet выложил новую страницу «Emirates NBD Offer»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/emirates-nbd-bank",
+  "where": "Emirates NBD Offer",
+  "items": []
+ },
+ {
+  "id": "4ed6d7189338",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS — Magic Band + 1 set of charms: — Per set 45 AED",
+   "ru": "Magic Planet выложил новую страницу «LEVEL UP YOUR PLAY WITH MAGIC PLANET CHARMS» — Magic Band + 1 set of charms: — Per set 45 AED"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
+  "where": "Collect Magic Planet UAE",
+  "items": [
+   {
+    "label": "Magic Band + 1 set of charms: — Per set",
+    "prices": [
+     45
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f275551da017",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Magic Planet published a new page: Fazaa 20% Discount at Magic Planet",
+   "ru": "Magic Planet выложил новую страницу «Fazaa 20% Discount at Magic Planet»"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer",
+  "key": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/topup-offer",
+  "where": "Fazaa 20% Discount at Magic Planet UAE",
+  "items": []
+ },
+ {
+  "id": "1591d0871f73",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "magicplanet",
+  "name": "Magic Planet",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Magic Planet may be opening somewhere new: Search for Location",
+   "ru": "Magic Planet, похоже, открывает новое место: Search for Location"
+  },
+  "url": "https://www.magicplanetmena.com/en-ae/locations-and-timings",
+  "key": "https://www.magicplanetmena.com/en-ae/locations-and-timings"
+ },
+ {
+  "id": "a4594ab5c15b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Raleigh",
+   "ru": "Activate выложил новую страницу «Activate Raleigh»"
+  },
+  "url": "https://playactivate.com/location/raleigh",
+  "key": "https://playactivate.com/location/raleigh",
+  "where": "Activate Raleigh",
+  "items": []
+ },
+ {
+  "id": "8372402ad2ef",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Pembroke Pines",
+   "ru": "Activate выложил новую страницу «Activate Pembroke Pines»"
+  },
+  "url": "https://playactivate.com/location/pembroke-pines",
+  "key": "https://playactivate.com/location/pembroke-pines",
+  "where": "Activate Pembroke Pines",
+  "items": []
+ },
+ {
+  "id": "e5b355053511",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Oxnard",
+   "ru": "Activate выложил новую страницу «Activate Oxnard»"
+  },
+  "url": "https://playactivate.com/location/oxnard",
+  "key": "https://playactivate.com/location/oxnard",
+  "where": "Activate Oxnard",
+  "items": []
+ },
+ {
+  "id": "d12083921aeb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Manhattan",
+   "ru": "Activate выложил новую страницу «Activate Manhattan»"
+  },
+  "url": "https://playactivate.com/location/union-square",
+  "key": "https://playactivate.com/location/union-square",
+  "where": "Activate Manhattan",
+  "items": []
+ },
+ {
+  "id": "c641129df1b8",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Louisville",
+   "ru": "Activate выложил новую страницу «Activate Louisville»"
+  },
+  "url": "https://playactivate.com/location/louisville",
+  "key": "https://playactivate.com/location/louisville",
+  "where": "Activate Louisville",
+  "items": []
+ },
+ {
+  "id": "f7f2e27f3f35",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Lexington",
+   "ru": "Activate выложил новую страницу «Play Today at Lexington»"
+  },
+  "url": "https://playactivate.com/location/lexington",
+  "key": "https://playactivate.com/location/lexington",
+  "where": "Activate Lexington",
+  "items": []
+ },
+ {
+  "id": "4adaa4fa2e8d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Indianapolis (Fishers)",
+   "ru": "Activate выложил новую страницу «Play Today at Indianapolis (Fishers)»"
+  },
+  "url": "https://playactivate.com/location/fishers",
+  "key": "https://playactivate.com/location/fishers",
+  "where": "Activate Indianapolis",
+  "items": []
+ },
+ {
+  "id": "a4d6bd4f1142",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Houston (The Woodlands)",
+   "ru": "Activate выложил новую страницу «Play Today at Houston (The Woodlands)»"
+  },
+  "url": "https://playactivate.com/location/woodlands",
+  "key": "https://playactivate.com/location/woodlands",
+  "where": "Activate The Woodlands",
+  "items": []
+ },
+ {
+  "id": "3395d8831be1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Katy",
+   "ru": "Activate выложил новую страницу «Activate Katy»"
+  },
+  "url": "https://playactivate.com/location/katy",
+  "key": "https://playactivate.com/location/katy",
+  "where": "Activate Katy",
+  "items": []
+ },
+ {
+  "id": "04ea34d27011",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Dallas-Fort Worth (University Park)",
+   "ru": "Activate выложил новую страницу «Play Today at Dallas-Fort Worth (University Park)»"
+  },
+  "url": "https://playactivate.com/location/university-park",
+  "key": "https://playactivate.com/location/university-park",
+  "where": "Activate University Park",
+  "items": []
+ },
+ {
+  "id": "92a7e0bf1d72",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Dallas-Fort Worth (Southlake)",
+   "ru": "Activate выложил новую страницу «Play Today at Dallas-Fort Worth (Southlake)»"
+  },
+  "url": "https://playactivate.com/location/southlake",
+  "key": "https://playactivate.com/location/southlake",
+  "where": "Activate Southlake",
+  "items": []
+ },
+ {
+  "id": "8383fbee74df",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Dallas-Fort Worth (Plano)",
+   "ru": "Activate выложил новую страницу «Play Today at Dallas-Fort Worth (Plano)»"
+  },
+  "url": "https://playactivate.com/location/plano",
+  "key": "https://playactivate.com/location/plano",
+  "where": "Activate Plano",
+  "items": []
+ },
+ {
+  "id": "4a3e25e5858d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Columbus (Polaris)",
+   "ru": "Activate выложил новую страницу «Play Today at Columbus (Polaris)»"
+  },
+  "url": "https://playactivate.com/location/columbus",
+  "key": "https://playactivate.com/location/columbus",
+  "where": "Activate Columbus",
+  "items": []
+ },
+ {
+  "id": "b98d54cc765d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Cleveland (Strongsville)",
+   "ru": "Activate выложил новую страницу «Play Today at Cleveland (Strongsville)»"
+  },
+  "url": "https://playactivate.com/location/strongsville",
+  "key": "https://playactivate.com/location/strongsville",
+  "where": "Activate Cleveland",
+  "items": []
+ },
+ {
+  "id": "ce6c74800eaf",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Cincinnati",
+   "ru": "Activate выложил новую страницу «Activate Cincinnati»"
+  },
+  "url": "https://playactivate.com/location/cincinnati",
+  "key": "https://playactivate.com/location/cincinnati",
+  "where": "Activate Cincinnati",
+  "items": []
+ },
+ {
+  "id": "cc3d363d0a73",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Charlotte — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25",
+   "ru": "Activate выложил новую страницу «Play Today at Charlotte» — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25"
+  },
+  "url": "https://playactivate.com/location/charlotte",
+  "key": "https://playactivate.com/location/charlotte",
+  "where": "Activate Charlotte",
+  "when": "Dec 25",
+  "items": []
+ },
+ {
+  "id": "32e60cfc32b6",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Boston (South Bay) — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25",
+   "ru": "Activate выложил новую страницу «Play Today at Boston (South Bay)» — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25"
+  },
+  "url": "https://playactivate.com/location/boston-south-bay",
+  "key": "https://playactivate.com/location/boston-south-bay",
+  "where": "Activate South Bay",
+  "when": "Dec 25",
+  "items": []
+ },
+ {
+  "id": "8e4bbc557690",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play Today at Boston (Burlington) — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25",
+   "ru": "Activate выложил новую страницу «Play Today at Boston (Burlington)» — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25"
+  },
+  "url": "https://playactivate.com/location/boston-burlington",
+  "key": "https://playactivate.com/location/boston-burlington",
+  "where": "Activate Burlington",
+  "when": "Dec 25",
+  "items": []
+ },
+ {
+  "id": "ec2ef915b867",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Bloomington",
+   "ru": "Activate выложил новую страницу «Activate Bloomington»"
+  },
+  "url": "https://playactivate.com/location/mallofamerica",
+  "key": "https://playactivate.com/location/mallofamerica",
+  "where": "Activate Bloomington",
+  "items": []
+ },
+ {
+  "id": "c73d88e48f73",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Baltimore",
+   "ru": "Activate выложил новую страницу «Activate Baltimore»"
+  },
+  "url": "https://playactivate.com/location/baltimorewhitemarsh",
+  "key": "https://playactivate.com/location/baltimorewhitemarsh",
+  "where": "Activate Baltimore",
+  "items": []
+ },
+ {
+  "id": "16de85a9b6dd",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Winnipeg West",
+   "ru": "Activate выложил новую страницу «Activate Winnipeg West»"
+  },
+  "url": "https://playactivate.com/location/winnipeg-west",
+  "key": "https://playactivate.com/location/winnipeg-west",
+  "where": "Activate Winnipeg West",
+  "items": []
+ },
+ {
+  "id": "63f579764ec0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: location.hero.bullet",
+   "ru": "Activate выложил новую страницу «location.hero.bullet»"
+  },
+  "url": "https://playactivate.com/location/winnipeg-east",
+  "key": "https://playactivate.com/location/winnipeg-east",
+  "where": "Activate Winnipeg East",
+  "items": []
+ },
+ {
+  "id": "0216378708a6",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Stock Yards",
+   "ru": "Activate выложил новую страницу «Activate Stock Yards»"
+  },
+  "url": "https://playactivate.com/location/toronto-stockyards",
+  "key": "https://playactivate.com/location/toronto-stockyards",
+  "where": "Activate Stock Yards",
+  "items": []
+ },
+ {
+  "id": "965e238d922f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids",
+   "ru": "Boo Boo Laand выложил новую страницу «Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids",
+  "where": "Boo Boo Land",
+  "items": []
+ },
+ {
+  "id": "e84fa29648ed",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity",
+   "ru": "Boo Boo Laand выложил новую страницу «The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-importance-of-indoor-play-for-toddlers-in-dubai-engaging-activities-to-spark-creativity",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-importance-of-indoor-play-for-toddlers-in-dubai-engaging-activities-to-spark-creativity",
+  "where": "The Importance of Indoor Play for Toddlers in Dubai.",
+  "items": []
+ },
+ {
+  "id": "61b86a5101fb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+   "ru": "Boo Boo Laand выложил новую страницу «How Indoor Play in Dubai Can Reduce Screen Addiction in Children»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-in-dubai-can-reduce-screen-addiction-in-children",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-in-dubai-can-reduce-screen-addiction-in-children",
+  "where": "How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+  "items": []
+ },
+ {
+  "id": "c8e4bda92c71",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand",
+   "ru": "Boo Boo Laand выложил новую страницу «Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand",
+  "where": "Where Kids Love to Jump: Trampoline Park In Dubai Mall",
+  "items": []
+ },
+ {
+  "id": "65e98bf07656",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents",
+   "ru": "Boo Boo Laand выложил новую страницу «Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/dubai-birthday-party-packages-how-to-plan-a-stress-free-celebration-for-busy-parents",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/dubai-birthday-party-packages-how-to-plan-a-stress-free-celebration-for-busy-parents",
+  "where": "Dubai’s Best Birthday Party Packages for Stress",
+  "items": []
+ },
+ {
+  "id": "dc107510c62d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: 9 Fun Things To Do In Dubai With Family",
+   "ru": "Boo Boo Laand выложил новую страницу «9 Fun Things To Do In Dubai With Family»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/9-fun-things-to-do-in-dubai-with-family",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/9-fun-things-to-do-in-dubai-with-family",
+  "where": "9 Fun Things to Do in Dubai with Family",
+  "items": []
+ },
+ {
+  "id": "309b61e38d7b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life",
+   "ru": "Boo Boo Laand выложил новую страницу «From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/from-blueprints-to-laughter-how-an-indoor-kidsplayground-comes-to-life",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/from-blueprints-to-laughter-how-an-indoor-kidsplayground-comes-to-life",
+  "where": "How Dubai’s Best Kids Playgrounds Are Designed for Fun & Safety",
+  "items": []
+ },
+ {
+  "id": "4825ff6d2046",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Explore Boo Boo Laand!",
+   "ru": "Boo Boo Laand выложил новую страницу «Explore Boo Boo Laand!»"
+  },
+  "url": "https://www.booboolaand.com/ar/explore-our-zones",
+  "key": "https://www.booboolaand.com/ar/explore-our-zones",
+  "where": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+  "items": []
+ },
+ {
+  "id": "db90f1bca760",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Multi Visit Pass — Valid for 90 Days 750 AED, 700 — Save 50 AED, Valid for 180 Days 1500 AED",
+   "ru": "Boo Boo Laand выложил новую страницу «Multi Visit Pass» — Valid for 90 Days 750 AED, 700 — Save 50 AED, Valid for 180 Days 1500 AED"
+  },
+  "url": "https://www.booboolaand.com/ar/multi-visit-pass",
+  "key": "https://www.booboolaand.com/ar/multi-visit-pass",
+  "where": "Multi Visit Pass",
+  "items": [
+   {
+    "label": "Valid for 90 Days",
+    "prices": [
+     750
+    ]
+   },
+   {
+    "label": "700 — Save",
+    "prices": [
+     50
+    ]
+   },
+   {
+    "label": "Valid for 180 Days",
+    "prices": [
+     1500
+    ]
+   },
+   {
+    "label": "1,300 — Save",
+    "prices": [
+     200
+    ]
+   },
+   {
+    "label": "Valid for 365 Days",
+    "prices": [
+     3000
+    ]
+   },
+   {
+    "label": "2,300 — Save",
+    "prices": [
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dfe7c0e1097f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Celebrations at Boo Boo Laand — تمديد الوقت — per additional hour (Maximum 4 hours total) 190 AED",
+   "ru": "Boo Boo Laand выложил новую страницу «Celebrations at Boo Boo Laand» — تمديد الوقت — per additional hour (Maximum 4 hours total) 190 AED"
+  },
+  "url": "https://www.booboolaand.com/ar/drop-off-services",
+  "key": "https://www.booboolaand.com/ar/drop-off-services",
+  "where": "Drop Off Services",
+  "items": [
+   {
+    "label": "تمديد الوقت — per additional hour (Maximum 4 hours total)",
+    "prices": [
+     190
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f593910f570e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: احجز مغامرتك اليوم!",
+   "ru": "Boo Boo Laand выложил новую страницу «احجز مغامرتك اليوم!»"
+  },
+  "url": "https://www.booboolaand.com/ar/buy-tickets",
+  "key": "https://www.booboolaand.com/ar/buy-tickets",
+  "where": "Buy Tickets",
+  "items": []
+ },
+ {
+  "id": "fbab187b48ff",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Welcome to our magical world of laughter and play!",
+   "ru": "Boo Boo Laand выложил новую страницу «Welcome to our magical world of laughter and play!»"
+  },
+  "url": "https://www.booboolaand.com/ar/summer-camp",
+  "key": "https://www.booboolaand.com/ar/summer-camp",
+  "where": "Best Indoor Play Area in Dubai",
+  "items": []
+ },
+ {
+  "id": "ab3a6c339151",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Press & Media for Boo Boo Laand — 27 Best Things To Do In Dubai This Weekend: 14 – 16 February 2025; 12 Epic Things To Do In Dubai This Weekend: Oct 18 To 20",
+   "ru": "Boo Boo Laand выложил новую страницу «Press & Media for Boo Boo Laand» — 27 Best Things To Do In Dubai This Weekend: 14 – 16 February 2025; 12 Epic Things To Do In Dubai This Weekend: Oct 18 To 20"
+  },
+  "url": "https://www.booboolaand.com/ar/media",
+  "key": "https://www.booboolaand.com/ar/media",
+  "where": "Media",
+  "when": "14 – 16 February 2025",
+  "items": []
+ },
+ {
+  "id": "069bb66a4b43",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+   "ru": "Boo Boo Laand выложил новую страницу «Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day",
+  "where": "Top Kids Theme Party Ideas!",
+  "items": []
+ },
+ {
+  "id": "24150478d723",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore",
+   "ru": "Boo Boo Laand выложил новую страницу «Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/lets-celebrate-boo-boo-laand-the-kids-birthday-party-place-kids-adore",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/lets-celebrate-boo-boo-laand-the-kids-birthday-party-place-kids-adore",
+  "where": "Boo Boo Laand: Stunning Kids Birthday Party Places",
+  "items": []
+ },
+ {
+  "id": "aa42f13c7e31",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+   "ru": "Boo Boo Laand выложил новую страницу «Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/celebrate-easter-sunday-2025-with-an-eggstraordinary-day-at-booboolaand-dubai",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/celebrate-easter-sunday-2025-with-an-eggstraordinary-day-at-booboolaand-dubai",
+  "where": "Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+  "items": []
+ },
+ {
+  "id": "1d17ab8eea3d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Who Knew? Indoor Playgrounds Are Great for Adults Too",
+   "ru": "Boo Boo Laand выложил новую страницу «Who Knew? Indoor Playgrounds Are Great for Adults Too»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/who-knew-indoor-playgrounds-are-great-for-adults-too",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/who-knew-indoor-playgrounds-are-great-for-adults-too",
+  "where": "Happy Vibes for Parents and Kids",
+  "items": []
+ },
+ {
+  "id": "46c108c21e2e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: How Indoor Play Areas Promote Fitness and Well-Being in Kids",
+   "ru": "Boo Boo Laand выложил новую страницу «How Indoor Play Areas Promote Fitness and Well-Being in Kids»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-areas-promote-fitness-and-well-being-in-kids",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-areas-promote-fitness-and-well-being-in-kids",
+  "where": "Booboolaand Dubai Mall",
+  "items": []
+ },
+ {
+  "id": "edbded500ba3",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: The Hidden Dangers of YouTube Kids Content",
+   "ru": "Boo Boo Laand выложил новую страницу «The Hidden Dangers of YouTube Kids Content»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-dangers-of-youtube-kids-content",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-dangers-of-youtube-kids-content",
+  "where": "The Hidden Dangers of YouTube Kids Content",
+  "items": []
+ },
+ {
+  "id": "e610a2f3e84f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+   "ru": "Boo Boo Laand выложил новую страницу «Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/is-cocomelon-really-good-for-kids-heres-what-i-learned-as-a-parent-and-educator-in-dubai",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/is-cocomelon-really-good-for-kids-heres-what-i-learned-as-a-parent-and-educator-in-dubai",
+  "where": "Is Cocomelon Bad for Kids?",
+  "items": []
+ },
+ {
+  "id": "be5e3eae64a9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Why Sensory Play Is a Game-Changer for Kids",
+   "ru": "Boo Boo Laand выложил новую страницу «Why Sensory Play Is a Game-Changer for Kids»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/why-sensory-play-is-a-game-changer-for-kids",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/why-sensory-play-is-a-game-changer-for-kids",
+  "where": "Sensory Play for Kids in Dubai",
+  "items": []
+ },
+ {
+  "id": "cf8932f30b0b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+   "ru": "Boo Boo Laand выложил новую страницу «Fun With Maths – 5 Rare and Cool Ideas Kids Will Love»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/fun-with-maths-5-rare-and-cool-ideas-kids-will-love",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/fun-with-maths-5-rare-and-cool-ideas-kids-will-love",
+  "where": "Fun With Maths",
+  "items": []
+ },
+ {
+  "id": "47410d3c564c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+   "ru": "Boo Boo Laand выложил новую страницу «Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/ramadan-events-in-dubai-a-magical-family-experience-at-boo-boo-laand",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/ramadan-events-in-dubai-a-magical-family-experience-at-boo-boo-laand",
+  "where": "Ramadan Events in Dubai",
+  "items": []
+ },
+ {
+  "id": "d60de94147b7",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Top qualities to seek in a safe and entertaining Kids Playground",
+   "ru": "Boo Boo Laand выложил новую страницу «Top qualities to seek in a safe and entertaining Kids Playground»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/qualities-in-a-safe-kids-playground",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/qualities-in-a-safe-kids-playground",
+  "where": "Top Features to Look for in a Safe and Fun Kids Playground",
+  "items": []
+ },
+ {
+  "id": "96214f09eed5",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Nurturing Hobbies Through Play",
+   "ru": "Boo Boo Laand выложил новую страницу «Nurturing Hobbies Through Play»"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/nurturing-hobbies-through-play-how-booboolaand-sparks-future-careers",
+  "key": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/nurturing-hobbies-through-play-how-booboolaand-sparks-future-careers",
+  "where": "How Booboolaand Helps Kids Turn Hobbies Into Passions",
+  "items": []
+ },
+ {
+  "id": "2ac5523994b2",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Ramadan Events In Dubai For Family — Ramadan Family Pass 600 AED, Ramadan Royale Pass 375 AED · A season of creativity, family moments, and meaningful play.: 18 February – 20 March",
+   "ru": "Boo Boo Laand выложил новую страницу «Ramadan Events In Dubai For Family» — Ramadan Family Pass 600 AED, Ramadan Royale Pass 375 AED · A season of creativity, family moments, and meaningful play.: 18 February – 20 March"
+  },
+  "url": "https://booboolaand.com/ramadanevents",
+  "key": "https://booboolaand.com/ramadanevents",
+  "where": "Ramadan Events In Dubai For Family",
+  "when": "18 February – 20 March",
+  "items": [
+   {
+    "label": "Ramadan Family Pass",
+    "prices": [
+     600
+    ]
+   },
+   {
+    "label": "Ramadan Royale Pass",
+    "prices": [
+     375
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fcf0d4e0e462",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: New Year's Eve next to Burj Khalifa — Child day pass (16 months and above) 400 AED, Baby day pass (under 16 months) 300 AED, Adult day pass 300 AED · Thursday , 9 AM to midnight: 31 December; Play all day on , 9 AM to midnight, in every zone: 31 December",
+   "ru": "Kids Zone выложил новую страницу «New Year's Eve next to Burj Khalifa» — Child day pass (16 months and above) 400 AED, Baby day pass (under 16 months) 300 AED, Adult day pass 300 AED · Thursday , 9 AM to midnight: 31 December; Play all day on , 9 AM to midnight, in every zone: 31 December"
+  },
+  "url": "https://www.kidszone.ae/offers/new-years-eve",
+  "key": "https://www.kidszone.ae/offers/new-years-eve",
+  "where": "New Year's Eve next to Burj Khalifa",
+  "when": "31 December",
+  "items": [
+   {
+    "label": "Child day pass (16 months and above)",
+    "prices": [
+     400
+    ]
+   },
+   {
+    "label": "Baby day pass (under 16 months)",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "Adult day pass",
+    "prices": [
+     300
+    ]
+   },
+   {
+    "label": "+ — Total: for 1 ticket",
+    "prices": [
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5f938e3b8c74",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Kids Zone added a price: Book Party at Your Venue — Pay deposit to confirm your date — AED 500",
+   "ru": "Kids Zone: новая цена — Book Party at Your Venue — Pay deposit to confirm your date: 500 AED"
+  },
+  "url": "https://www.kidszone.ae/party-anywhere-dubai",
+  "key": "https://www.kidszone.ae/party-anywhere-dubaibook party at your venue  pay deposit to confirm your date",
+  "items": [
+   {
+    "label": "Book Party at Your Venue — Pay deposit to confirm your date",
+    "prices": [
+     500
+    ]
+   }
+  ],
+  "where": "Mobile Birthday Party Dubai"
+ },
+ {
+  "id": "4524d26a2384",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Kids Zone added a price: Christmas games and dancing — per child · parents stay free · siblings 10% off — AED 159",
+   "ru": "Kids Zone: новая цена — Christmas games and dancing — per child · parents stay free · siblings 10% off: 159 AED"
+  },
+  "url": "https://www.kidszone.ae/christmas-party-planning-decorations-dubai",
+  "key": "https://www.kidszone.ae/christmas-party-planning-decorations-dubaichristmas games and dancing  per child  parents stay free  siblings 10 off",
+  "items": [
+   {
+    "label": "Christmas games and dancing — per child · parents stay free · siblings 10% off",
+    "prices": [
+     159,
+     189
+    ]
+   }
+  ],
+  "where": "Christmas Party Venue in Dubai 2026"
+ },
+ {
+  "id": "a1b744b9b03f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Apply",
+   "ru": "Kids Zone выложил новую страницу «Apply»"
+  },
+  "url": "https://www.kidszone.ae/join-kids-zone-team/job",
+  "key": "https://www.kidszone.ae/join-kids-zone-team/job",
+  "where": "Apply",
+  "items": []
+ },
+ {
+  "id": "24fe6d2ba245",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Tue (2 days to prepare). — 15 Dec",
+   "ru": "Kids Zone: Ready from Tue (2 days to prepare). — 15 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from tue 2 days to prepare 15 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "15 Dec"
+ },
+ {
+  "id": "89cfa168688e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "The Hood added a price: Need a helping hand? Optional — hour — AED 75 (+1 more)",
+   "ru": "The Hood: новая цена — Need a helping hand? Optional — hour: 75 AED (ещё 1)"
+  },
+  "url": "https://thehood.ae",
+  "key": "https://thehood.aeneed a helping hand optional  hour,810  price",
+  "items": [
+   {
+    "label": "Need a helping hand? Optional — hour",
+    "prices": [
+     75
+    ]
+   },
+   {
+    "label": "8-10 — Price",
+    "prices": [
+     75
+    ]
+   }
+  ],
+  "where": "The Hood by Mamahood"
+ },
+ {
+  "id": "7b188ec684b0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/holistic-development-of-a-child",
+   "ru": "The Hood выложил новую страницу «/blog/holistic-development-of-a-child»"
+  },
+  "url": "https://thehood.ae/blog/holistic-development-of-a-child",
+  "key": "https://thehood.ae/blog/holistic-development-of-a-child",
+  "where": "/blog/holistic-development-of-a-child",
+  "items": []
+ },
+ {
+  "id": "09340a8fe645",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/newborn-sleep-and-feeding-schedule",
+   "ru": "The Hood выложил новую страницу «/blog/newborn-sleep-and-feeding-schedule»"
+  },
+  "url": "https://thehood.ae/blog/newborn-sleep-and-feeding-schedule",
+  "key": "https://thehood.ae/blog/newborn-sleep-and-feeding-schedule",
+  "where": "/blog/newborn-sleep-and-feeding-schedule",
+  "items": []
+ },
+ {
+  "id": "5257dc1a9949",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/3-month-old-baby-activities",
+   "ru": "The Hood выложил новую страницу «/blog/3-month-old-baby-activities»"
+  },
+  "url": "https://thehood.ae/blog/3-month-old-baby-activities",
+  "key": "https://thehood.ae/blog/3-month-old-baby-activities",
+  "where": "/blog/3-month-old-baby-activities",
+  "items": []
+ },
+ {
+  "id": "4e98a6947bba",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/baby-led-weaning",
+   "ru": "The Hood выложил новую страницу «/blog/baby-led-weaning»"
+  },
+  "url": "https://thehood.ae/blog/baby-led-weaning",
+  "key": "https://thehood.ae/blog/baby-led-weaning",
+  "where": "/blog/baby-led-weaning",
+  "items": []
+ },
+ {
+  "id": "bc0c5c251445",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/combine-breastfeeding-and-pumping",
+   "ru": "The Hood выложил новую страницу «/blog/combine-breastfeeding-and-pumping»"
+  },
+  "url": "https://thehood.ae/blog/combine-breastfeeding-and-pumping",
+  "key": "https://thehood.ae/blog/combine-breastfeeding-and-pumping",
+  "where": "/blog/combine-breastfeeding-and-pumping",
+  "items": []
+ },
+ {
+  "id": "5cb11624cea0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/family-wellbeing",
+   "ru": "The Hood выложил новую страницу «/blog/family-wellbeing»"
+  },
+  "url": "https://thehood.ae/blog/family-wellbeing",
+  "key": "https://thehood.ae/blog/family-wellbeing",
+  "where": "/blog/family-wellbeing",
+  "items": []
+ },
+ {
+  "id": "ba3f68f2326a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/first-aid-skills-for-parents",
+   "ru": "The Hood выложил новую страницу «/blog/first-aid-skills-for-parents»"
+  },
+  "url": "https://thehood.ae/blog/first-aid-skills-for-parents",
+  "key": "https://thehood.ae/blog/first-aid-skills-for-parents",
+  "where": "/blog/first-aid-skills-for-parents",
+  "items": []
+ },
+ {
+  "id": "97dd5b55e721",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/how-parental-classes-transform-parenting-journey",
+   "ru": "The Hood выложил новую страницу «/blog/how-parental-classes-transform-parenting-journey»"
+  },
+  "url": "https://thehood.ae/blog/how-parental-classes-transform-parenting-journey",
+  "key": "https://thehood.ae/blog/how-parental-classes-transform-parenting-journey",
+  "where": "/blog/how-parental-classes-transform-parenting-journey",
+  "items": []
+ },
+ {
+  "id": "74346e0c2c8c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/parenting-events-for-new-moms",
+   "ru": "The Hood выложил новую страницу «/blog/parenting-events-for-new-moms»"
+  },
+  "url": "https://thehood.ae/blog/parenting-events-for-new-moms",
+  "key": "https://thehood.ae/blog/parenting-events-for-new-moms",
+  "where": "/blog/parenting-events-for-new-moms",
+  "items": []
+ },
+ {
+  "id": "96c6b65b728a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/benefits-of-hosting-educational-events",
+   "ru": "The Hood выложил новую страницу «/blog/benefits-of-hosting-educational-events»"
+  },
+  "url": "https://thehood.ae/blog/benefits-of-hosting-educational-events",
+  "key": "https://thehood.ae/blog/benefits-of-hosting-educational-events",
+  "where": "/blog/benefits-of-hosting-educational-events",
+  "items": []
+ },
+ {
+  "id": "3807097d16e9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/venue-in-event-management",
+   "ru": "The Hood выложил новую страницу «/blog/venue-in-event-management»"
+  },
+  "url": "https://thehood.ae/blog/venue-in-event-management",
+  "key": "https://thehood.ae/blog/venue-in-event-management",
+  "where": "/blog/venue-in-event-management",
+  "items": []
+ },
+ {
+  "id": "8b6d9f7cf5a6",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/supervised-vs-unsupervised-play",
+   "ru": "The Hood выложил новую страницу «/blog/supervised-vs-unsupervised-play»"
+  },
+  "url": "https://thehood.ae/blog/supervised-vs-unsupervised-play",
+  "key": "https://thehood.ae/blog/supervised-vs-unsupervised-play",
+  "where": "/blog/supervised-vs-unsupervised-play",
+  "items": []
+ },
+ {
+  "id": "fa4c3a6f0b7f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/balancing-work-and-parenting-in-dubai",
+   "ru": "The Hood выложил новую страницу «/blog/balancing-work-and-parenting-in-dubai»"
+  },
+  "url": "https://thehood.ae/blog/balancing-work-and-parenting-in-dubai",
+  "key": "https://thehood.ae/blog/balancing-work-and-parenting-in-dubai",
+  "where": "/blog/balancing-work-and-parenting-in-dubai",
+  "items": []
+ },
+ {
+  "id": "dcee822a938e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/private-event-venue-in-dubai",
+   "ru": "The Hood выложил новую страницу «/blog/private-event-venue-in-dubai»"
+  },
+  "url": "https://thehood.ae/blog/private-event-venue-in-dubai",
+  "key": "https://thehood.ae/blog/private-event-venue-in-dubai",
+  "where": "/blog/private-event-venue-in-dubai",
+  "items": []
+ },
+ {
+  "id": "02e4b3e10e18",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/benefits-of-coworking-space",
+   "ru": "The Hood выложил новую страницу «/blog/benefits-of-coworking-space»"
+  },
+  "url": "https://thehood.ae/blog/benefits-of-coworking-space",
+  "key": "https://thehood.ae/blog/benefits-of-coworking-space",
+  "where": "/blog/benefits-of-coworking-space",
+  "items": []
+ },
+ {
+  "id": "995b0ac56f2a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/private-vs-corporate-event-spaces-uae",
+   "ru": "The Hood выложил новую страницу «/blog/private-vs-corporate-event-spaces-uae»"
+  },
+  "url": "https://thehood.ae/blog/private-vs-corporate-event-spaces-uae",
+  "key": "https://thehood.ae/blog/private-vs-corporate-event-spaces-uae",
+  "where": "/blog/private-vs-corporate-event-spaces-uae",
+  "items": []
+ },
+ {
+  "id": "807307618b9a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/how-to-organize-an-event",
+   "ru": "The Hood выложил новую страницу «/blog/how-to-organize-an-event»"
+  },
+  "url": "https://thehood.ae/blog/how-to-organize-an-event",
+  "key": "https://thehood.ae/blog/how-to-organize-an-event",
+  "where": "/blog/how-to-organize-an-event",
+  "items": []
+ },
+ {
+  "id": "0da574bd31bb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/what-is-third-space-concept-theory",
+   "ru": "The Hood выложил новую страницу «/blog/what-is-third-space-concept-theory»"
+  },
+  "url": "https://thehood.ae/blog/what-is-third-space-concept-theory",
+  "key": "https://thehood.ae/blog/what-is-third-space-concept-theory",
+  "where": "/blog/what-is-third-space-concept-theory",
+  "items": []
+ },
+ {
+  "id": "7cf0adeccd8f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/importance-of-self-care-for-parents",
+   "ru": "The Hood выложил новую страницу «/blog/importance-of-self-care-for-parents»"
+  },
+  "url": "https://thehood.ae/blog/importance-of-self-care-for-parents",
+  "key": "https://thehood.ae/blog/importance-of-self-care-for-parents",
+  "where": "/blog/importance-of-self-care-for-parents",
+  "items": []
+ },
+ {
+  "id": "ef98c41a4a83",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/what-is-event-planning",
+   "ru": "The Hood выложил новую страницу «/blog/what-is-event-planning»"
+  },
+  "url": "https://thehood.ae/blog/what-is-event-planning",
+  "key": "https://thehood.ae/blog/what-is-event-planning",
+  "where": "/blog/what-is-event-planning",
+  "items": []
+ },
+ {
+  "id": "f017e549e750",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/why-traditional-coworking-spaces-dont-work-for-parents",
+   "ru": "The Hood выложил новую страницу «/blog/why-traditional-coworking-spaces-dont-work-for-parents»"
+  },
+  "url": "https://thehood.ae/blog/why-traditional-coworking-spaces-dont-work-for-parents",
+  "key": "https://thehood.ae/blog/why-traditional-coworking-spaces-dont-work-for-parents",
+  "where": "/blog/why-traditional-coworking-spaces-dont-work-for-parents",
+  "items": []
+ },
+ {
+  "id": "3ed74a572b03",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/coworking-spaces-in-uae",
+   "ru": "The Hood выложил новую страницу «/blog/coworking-spaces-in-uae»"
+  },
+  "url": "https://thehood.ae/blog/coworking-spaces-in-uae",
+  "key": "https://thehood.ae/blog/coworking-spaces-in-uae",
+  "where": "/blog/coworking-spaces-in-uae",
+  "items": []
+ },
+ {
+  "id": "f19150083d21",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/role-of-boutique-retail-spaces",
+   "ru": "The Hood выложил новую страницу «/blog/role-of-boutique-retail-spaces»"
+  },
+  "url": "https://thehood.ae/blog/role-of-boutique-retail-spaces",
+  "key": "https://thehood.ae/blog/role-of-boutique-retail-spaces",
+  "where": "/blog/role-of-boutique-retail-spaces",
+  "items": []
+ },
+ {
+  "id": "5a6d1beea67e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/flexible-childcare-for-working-parents",
+   "ru": "The Hood выложил новую страницу «/blog/flexible-childcare-for-working-parents»"
+  },
+  "url": "https://thehood.ae/blog/flexible-childcare-for-working-parents",
+  "key": "https://thehood.ae/blog/flexible-childcare-for-working-parents",
+  "where": "/blog/flexible-childcare-for-working-parents",
+  "items": []
+ },
+ {
+  "id": "ddab5a2e19f5",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/what-is-supervised-play",
+   "ru": "The Hood выложил новую страницу «/blog/what-is-supervised-play»"
+  },
+  "url": "https://thehood.ae/blog/what-is-supervised-play",
+  "key": "https://thehood.ae/blog/what-is-supervised-play",
+  "where": "/blog/what-is-supervised-play",
+  "items": []
+ },
+ {
+  "id": "f8134c27f3b8",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/corporate-event-management",
+   "ru": "The Hood выложил новую страницу «/blog/corporate-event-management»"
+  },
+  "url": "https://thehood.ae/blog/corporate-event-management",
+  "key": "https://thehood.ae/blog/corporate-event-management",
+  "where": "/blog/corporate-event-management",
+  "items": []
+ },
+ {
+  "id": "63c37a21dd23",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/practical-tips-for-parents-in-dubai",
+   "ru": "The Hood выложил новую страницу «/blog/practical-tips-for-parents-in-dubai»"
+  },
+  "url": "https://thehood.ae/blog/practical-tips-for-parents-in-dubai",
+  "key": "https://thehood.ae/blog/practical-tips-for-parents-in-dubai",
+  "where": "/blog/practical-tips-for-parents-in-dubai",
+  "items": []
+ },
+ {
+  "id": "28ebda3c2714",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/hourly-meeting-room-in-dubai",
+   "ru": "The Hood выложил новую страницу «/blog/hourly-meeting-room-in-dubai»"
+  },
+  "url": "https://thehood.ae/blog/hourly-meeting-room-in-dubai",
+  "key": "https://thehood.ae/blog/hourly-meeting-room-in-dubai",
+  "where": "/blog/hourly-meeting-room-in-dubai",
+  "items": []
+ },
+ {
+  "id": "460dbadec93e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/coworking-spaces-with-childcare",
+   "ru": "The Hood выложил новую страницу «/blog/coworking-spaces-with-childcare»"
+  },
+  "url": "https://thehood.ae/blog/coworking-spaces-with-childcare",
+  "key": "https://thehood.ae/blog/coworking-spaces-with-childcare",
+  "where": "/blog/coworking-spaces-with-childcare",
+  "items": []
+ },
+ {
+  "id": "b6e472a1d4a3",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/play-area-in-dubai",
+   "ru": "The Hood выложил новую страницу «/blog/play-area-in-dubai»"
+  },
+  "url": "https://thehood.ae/blog/play-area-in-dubai",
+  "key": "https://thehood.ae/blog/play-area-in-dubai",
+  "where": "/blog/play-area-in-dubai",
+  "items": []
+ },
+ {
+  "id": "c22c6bd9663b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/parental-tips",
+   "ru": "The Hood выложил новую страницу «/blog/parental-tips»"
+  },
+  "url": "https://thehood.ae/blog/parental-tips",
+  "key": "https://thehood.ae/blog/parental-tips",
+  "where": "/blog/parental-tips",
+  "items": []
+ },
+ {
+  "id": "09a2a8fc84a5",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/how-to-stay-inspired-as-a-busy-parent",
+   "ru": "The Hood выложил новую страницу «/blog/how-to-stay-inspired-as-a-busy-parent»"
+  },
+  "url": "https://thehood.ae/blog/how-to-stay-inspired-as-a-busy-parent",
+  "key": "https://thehood.ae/blog/how-to-stay-inspired-as-a-busy-parent",
+  "where": "/blog/how-to-stay-inspired-as-a-busy-parent",
+  "items": []
+ },
+ {
+  "id": "975b64fba5fb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/tips-for-hosting-corporate-event",
+   "ru": "The Hood выложил новую страницу «/blog/tips-for-hosting-corporate-event»"
+  },
+  "url": "https://thehood.ae/blog/tips-for-hosting-corporate-event",
+  "key": "https://thehood.ae/blog/tips-for-hosting-corporate-event",
+  "where": "/blog/tips-for-hosting-corporate-event",
+  "items": []
+ },
+ {
+  "id": "f0255252268e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/soft-play-early-learning-benefits",
+   "ru": "The Hood выложил новую страницу «/blog/soft-play-early-learning-benefits»"
+  },
+  "url": "https://thehood.ae/blog/soft-play-early-learning-benefits",
+  "key": "https://thehood.ae/blog/soft-play-early-learning-benefits",
+  "where": "/blog/soft-play-early-learning-benefits",
+  "items": []
+ },
+ {
+  "id": "ebadb93a6159",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/how-play-helps-social-skills",
+   "ru": "The Hood выложил новую страницу «/blog/how-play-helps-social-skills»"
+  },
+  "url": "https://thehood.ae/blog/how-play-helps-social-skills",
+  "key": "https://thehood.ae/blog/how-play-helps-social-skills",
+  "where": "/blog/how-play-helps-social-skills",
+  "items": []
+ },
+ {
+  "id": "a5a7e5bf03d4",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/how-can-play-help-to-empower-children",
+   "ru": "The Hood выложил новую страницу «/blog/how-can-play-help-to-empower-children»"
+  },
+  "url": "https://thehood.ae/blog/how-can-play-help-to-empower-children",
+  "key": "https://thehood.ae/blog/how-can-play-help-to-empower-children",
+  "where": "/blog/how-can-play-help-to-empower-children",
+  "items": []
+ },
+ {
+  "id": "4f74f421638d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/tips-for-encouraging-creativity-in-children",
+   "ru": "The Hood выложил новую страницу «/blog/tips-for-encouraging-creativity-in-children»"
+  },
+  "url": "https://thehood.ae/blog/tips-for-encouraging-creativity-in-children",
+  "key": "https://thehood.ae/blog/tips-for-encouraging-creativity-in-children",
+  "where": "/blog/tips-for-encouraging-creativity-in-children",
+  "items": []
+ },
+ {
+  "id": "45e6fe96155d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Best Rental Space for Workshops in Dubai – Discover The Hood — Best Rental Space for Workshops in Dubai – Discover The Hood: March 27, 2025",
+   "ru": "The Hood выложил новую страницу «Best Rental Space for Workshops in Dubai – Discover The Hood» — Best Rental Space for Workshops in Dubai – Discover The Hood: March 27, 2025"
+  },
+  "url": "https://thehood.ae/blog/workshop-rental-space",
+  "key": "https://thehood.ae/blog/workshop-rental-space",
+  "where": "Best Workshop Rental Space in Dubai",
+  "when": "March 27, 2025",
+  "items": []
+ },
+ {
+  "id": "c672a2c854dc",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /blog/benefits-of-imaginative-play",
+   "ru": "The Hood выложил новую страницу «/blog/benefits-of-imaginative-play»"
+  },
+  "url": "https://thehood.ae/blog/benefits-of-imaginative-play",
+  "key": "https://thehood.ae/blog/benefits-of-imaginative-play",
+  "where": "/blog/benefits-of-imaginative-play",
+  "items": []
+ },
+ {
+  "id": "f71371c4aeba",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: FAMILY-FRIENDLY PLACES TO VISIT IN AL BARSHA — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «FAMILY-FRIENDLY PLACES TO VISIT IN AL BARSHA» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/family-friendly-places-to-visit-in-al-barsha",
+  "key": "https://kidshq.ae/family-friendly-places-to-visit-in-al-barsha",
+  "where": "Family",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "323acf24f939",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: WHAT ARE THE BEST SUMMER CAMPS FOR KIDS IN DUBAI? — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «WHAT ARE THE BEST SUMMER CAMPS FOR KIDS IN DUBAI?» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/best-summer-camps-for-kids-in-dubai",
+  "key": "https://kidshq.ae/best-summer-camps-for-kids-in-dubai",
+  "where": "Best Summer Camps for Kids in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "7ed97da0b5e8",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW CAN I KEEP MY CHILD BUSY DURING SCHOOL HOLIDAYS? — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW CAN I KEEP MY CHILD BUSY DURING SCHOOL HOLIDAYS?» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/how-to-keep-your-child-busy-during-school-holidays-in-dubai",
+  "key": "https://kidshq.ae/how-to-keep-your-child-busy-during-school-holidays-in-dubai",
+  "where": "How to Keep Your Child Busy During School Holidays in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "65b94ed4f7f4",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: BEST PARKS FOR KIDS NEAR AL-BARSHA — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «BEST PARKS FOR KIDS NEAR AL-BARSHA» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/best-parks-for-kids-near-al-barsha",
+  "key": "https://kidshq.ae/best-parks-for-kids-near-al-barsha",
+  "where": "Best Parks for Kids Near Al Barsha",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "4e3fba195f69",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: KIDS’ SOFT PLAY ACTIVITIES IN DUBAI — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «KIDS’ SOFT PLAY ACTIVITIES IN DUBAI» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/kids-soft-play-activities-dubai",
+  "key": "https://kidshq.ae/kids-soft-play-activities-dubai",
+  "where": "Kids' Soft Play Activities in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "44980062178a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW MUCH DOES BIRTHDAY PARTY CATERING COST IN DUBAI? — KIDS’ BUDGET CATERING ( –35 PER PERSON) 25 AED, KIDS’ MID-RANGE CATERING ( –75 PER PERSON) 50 AED, STANDARD ADULT AND FAMILY CATERING ( –150 PER PERSON) 80 AED · ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW MUCH DOES BIRTHDAY PARTY CATERING COST IN DUBAI?» — KIDS’ BUDGET CATERING ( –35 PER PERSON) 25 AED, KIDS’ MID-RANGE CATERING ( –75 PER PERSON) 50 AED, STANDARD ADULT AND FAMILY CATERING ( –150 PER PERSON) 80 AED · ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/birthday-party-catering-cost-dubai",
+  "key": "https://kidshq.ae/birthday-party-catering-cost-dubai",
+  "where": "How Much Does Birthday Party Catering Cost in Dubai?",
+  "when": "November 20",
+  "items": [
+   {
+    "label": "KIDS’ BUDGET CATERING ( –35 PER PERSON)",
+    "prices": [
+     25
+    ]
+   },
+   {
+    "label": "KIDS’ MID-RANGE CATERING ( –75 PER PERSON)",
+    "prices": [
+     50
+    ]
+   },
+   {
+    "label": "STANDARD ADULT AND FAMILY CATERING ( –150 PER PERSON)",
+    "prices": [
+     80
+    ]
+   },
+   {
+    "label": "PREMIUM AND THEMED BUFFETS ( –250 PER PERSON)",
+    "prices": [
+     150
+    ]
+   },
+   {
+    "label": "LUXURY AND YACHT PARTY CATERING ( –600+ PER PERSON)",
+    "prices": [
+     250
+    ]
+   },
+   {
+    "label": "Live Luqaimat and Regag Station: From per person",
+    "prices": [
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "id": "af30503d0c70",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: AFFORDABLE KIDS BIRTHDAY PARTY PACKAGES IN DUBAI: WHAT TO EXPECT — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «AFFORDABLE KIDS BIRTHDAY PARTY PACKAGES IN DUBAI: WHAT TO EXPECT» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/affordable-kids-birthday-party-packages-dubai",
+  "key": "https://kidshq.ae/affordable-kids-birthday-party-packages-dubai",
+  "where": "Affordable Kids Birthday Party Packages in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "3ce0ecc162fc",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TODDLER-FRIENDLY PLAY AREAS IN DUBAI: A PARENT’S GUIDE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TODDLER-FRIENDLY PLAY AREAS IN DUBAI: A PARENT’S GUIDE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/toddler-friendly-play-areas-dubai",
+  "key": "https://kidshq.ae/toddler-friendly-play-areas-dubai",
+  "where": "Toddler",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "6f57010a2934",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TOP 5 THEME-BASED WORKSHOPS TO HOST WITHIN KIDS’ ACTIVITY ROOMS — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TOP 5 THEME-BASED WORKSHOPS TO HOST WITHIN KIDS’ ACTIVITY ROOMS» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/top-theme-based-kids-workshops-dubai",
+  "key": "https://kidshq.ae/top-theme-based-kids-workshops-dubai",
+  "where": "Top 5 Theme",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "48151b36c520",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: AFTER-SCHOOL ACTIVITIES IN DUBAI: HOW TO KEEP KIDS ACTIVE AND ENGAGED — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «AFTER-SCHOOL ACTIVITIES IN DUBAI: HOW TO KEEP KIDS ACTIVE AND ENGAGED» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/after-school-activities-in-dubai-for-kids",
+  "key": "https://kidshq.ae/after-school-activities-in-dubai-for-kids",
+  "where": "After",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "18412e41c73f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW MUCH DOES AN INDOOR PLAY AREA COST IN DUBAI? A PARENT’S GUIDE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW MUCH DOES AN INDOOR PLAY AREA COST IN DUBAI? A PARENT’S GUIDE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/indoor-play-area-cost-dubai",
+  "key": "https://kidshq.ae/indoor-play-area-cost-dubai",
+  "where": "Indoor Play Area Cost in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "c91384d2962e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: ARE INDOOR PLAY AREAS GOOD FOR OLDER KIDS? ACTIVITIES BEYOND SOFT PLAY — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «ARE INDOOR PLAY AREAS GOOD FOR OLDER KIDS? ACTIVITIES BEYOND SOFT PLAY» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/indoor-activities-for-older-kids-dubai",
+  "key": "https://kidshq.ae/indoor-activities-for-older-kids-dubai",
+  "where": "Indoor Activities for Older Kids in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "2e5fd9a4fc77",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: WHERE TO TAKE KIDS FOR HALLOWEEN IN DUBAI: FAMILY-FRIENDLY SPOOKY EXPERIENCES — On and 24, Kids HQ turns into a not-so-scary Halloween playground. Little monsters can enjoy themed games, a magic show, arts and crafts, a spooky scavenger hun: October 23; On , this family brunch features a spooky magic show, witch performances, arts and crafts and pool access. It’s perfect for families who want a more grown-up ce: October 31",
+   "ru": "Kids HQ выложил новую страницу «WHERE TO TAKE KIDS FOR HALLOWEEN IN DUBAI: FAMILY-FRIENDLY SPOOKY EXPERIENCES» — On and 24, Kids HQ turns into a not-so-scary Halloween playground. Little monsters can enjoy themed games, a magic show, arts and crafts, a spooky scavenger hun: October 23; On , this family brunch features a spooky magic show, witch performances, arts and crafts and pool access. It’s perfect for families who want a more grown-up ce: October 31"
+  },
+  "url": "https://kidshq.ae/halloween-activities-for-kids-dubai-2026",
+  "key": "https://kidshq.ae/halloween-activities-for-kids-dubai-2026",
+  "where": "Halloween Activities for Kids in Dubai 2026",
+  "when": "October 23",
+  "items": []
+ },
+ {
+  "id": "0d469a63e7ac",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW TO ARRANGE A KIDS’ BIRTHDAY PARTY IN DUBAI? — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW TO ARRANGE A KIDS’ BIRTHDAY PARTY IN DUBAI?» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/how-to-arrange-kids-birthday-party-dubai",
+  "key": "https://kidshq.ae/how-to-arrange-kids-birthday-party-dubai",
+  "where": "How to Arrange a Kids Birthday Party in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "400e0ea04f0b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TOP INDOOR ACTIVITIES FOR KIDS IN DUBAI TO ESCAPE THE WINTER CHILL — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TOP INDOOR ACTIVITIES FOR KIDS IN DUBAI TO ESCAPE THE WINTER CHILL» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/top-indoor-activities-for-kids-in-dubai-to-escape-the-winter-chill",
+  "key": "https://kidshq.ae/top-indoor-activities-for-kids-in-dubai-to-escape-the-winter-chill",
+  "where": "Top Indoor Activities for Kids in Dubai to Escape the Winter Chill",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "fa5330f2f3cd",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: WHERE TO CELEBRATE THE NEW YEAR WITH KIDS IN DUBAI: INDOOR PLAYGROUNDS & FUN SPOTS — Ticket Price: , 1 Hour Pass 59 AED, Ticket Price: for 2 hours or for a 4-hour Full-Day Pass 89 AED, Ticket Price: for a paintball session; other activities vary 89 AED · ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «WHERE TO CELEBRATE THE NEW YEAR WITH KIDS IN DUBAI: INDOOR PLAYGROUNDS & FUN SPOTS» — Ticket Price: , 1 Hour Pass 59 AED, Ticket Price: for 2 hours or for a 4-hour Full-Day Pass 89 AED, Ticket Price: for a paintball session; other activities vary 89 AED · ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/where-to-celebrate-the-new-year-with-kids-in-dubai-indoor-playgrounds-fun-spots",
+  "key": "https://kidshq.ae/where-to-celebrate-the-new-year-with-kids-in-dubai-indoor-playgrounds-fun-spots",
+  "where": "Where to Celebrate the New Year with Kids in Dubai: Indoor Playgrounds & Fun Spots",
+  "when": "November 20",
+  "items": [
+   {
+    "label": "Ticket Price: , 1 Hour Pass",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Ticket Price: for 2 hours or for a 4-hour Full-Day Pass",
+    "prices": [
+     89,
+     100
+    ]
+   },
+   {
+    "label": "Ticket Price: for a paintball session; other activities vary",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Ticket Price: for adults, for kids",
+    "prices": [
+     98,
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "id": "706cfc734477",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: DUBAI’S COOLEST BIRTHDAY PARTIES: HYBRID INDOOR-OUTDOOR VENUES PARENTS LOVE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «DUBAI’S COOLEST BIRTHDAY PARTIES: HYBRID INDOOR-OUTDOOR VENUES PARENTS LOVE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/hybrid-indoor-outdoor-birthday-venues-dubai",
+  "key": "https://kidshq.ae/hybrid-indoor-outdoor-birthday-venues-dubai",
+  "where": "Kids Birthday Party Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "ac470de8e298",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: THINGS TO DO WITH TODDLERS IN DUBAI THAT DON’T INVOLVE SCREENS — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «THINGS TO DO WITH TODDLERS IN DUBAI THAT DON’T INVOLVE SCREENS» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/screen-free-things-to-do-with-toddlers-in-dubai",
+  "key": "https://kidshq.ae/screen-free-things-to-do-with-toddlers-in-dubai",
+  "where": "Screen",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "19d97b80440f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW MUCH PHYSICAL ACTIVITY DO KIDS NEED AFTER SCHOOL? — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW MUCH PHYSICAL ACTIVITY DO KIDS NEED AFTER SCHOOL?» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/how-much-physical-activity-kids-need-after-school",
+  "key": "https://kidshq.ae/how-much-physical-activity-kids-need-after-school",
+  "where": "How Much Physical Activity Do Kids Need After School?",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "ef61cfc67f79",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: SUMMER ACTIVITIES FOR KIDS IN DUBAI — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «SUMMER ACTIVITIES FOR KIDS IN DUBAI» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/summer-activities-for-kids-in-dubai",
+  "key": "https://kidshq.ae/summer-activities-for-kids-in-dubai",
+  "where": "Summer Activities for Kids in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "c878ad9bd958",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: WHAT ARE THE BEST INDOOR ACTIVITIES FOR KIDS IN DUBAI THIS SUMMER? — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «WHAT ARE THE BEST INDOOR ACTIVITIES FOR KIDS IN DUBAI THIS SUMMER?» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/best-indoor-activities-for-kids-in-dubai-2",
+  "key": "https://kidshq.ae/best-indoor-activities-for-kids-in-dubai-2",
+  "where": "Best Indoor Activities for Kids in Dubai This Summer",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "4606b6f5e144",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: THE BEST PLACE TO HOST A KID’S BIRTHDAY IN DUBAI: PARENTS’ GUIDE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «THE BEST PLACE TO HOST A KID’S BIRTHDAY IN DUBAI: PARENTS’ GUIDE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/best-kids-birthday-party-venue-dubai-guide",
+  "key": "https://kidshq.ae/best-kids-birthday-party-venue-dubai-guide",
+  "where": "The Best Place to Host a Kids’ Birthday in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "26e6f2217c99",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: THE BEST INDOOR ADVENTURE PARKS FOR KIDS IN DUBAI THAT GUARANTEE FAMILY FUN YEAR-ROUND — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «THE BEST INDOOR ADVENTURE PARKS FOR KIDS IN DUBAI THAT GUARANTEE FAMILY FUN YEAR-ROUND» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/best-indoor-adventure-park-kids-dubai",
+  "key": "https://kidshq.ae/best-indoor-adventure-park-kids-dubai",
+  "where": "Best Indoor Adventure Park in Dubai for Kids",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "75e5a6f422d6",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TRENDIEST 10 KIDS BIRTHDAY THEME PARTY IDEAS WHICH YOU MUST KNOW — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TRENDIEST 10 KIDS BIRTHDAY THEME PARTY IDEAS WHICH YOU MUST KNOW» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/top-kids-birthday-themes-dubai-2025",
+  "key": "https://kidshq.ae/top-kids-birthday-themes-dubai-2025",
+  "where": "Top 10 Kids Birthday Party Themes 2025 in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "aa1c1a344ac7",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: PARENTS’ GUIDE TO STRESS-FREE PARTY HOSTING AT AN INDOOR PLAY VENUE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «PARENTS’ GUIDE TO STRESS-FREE PARTY HOSTING AT AN INDOOR PLAY VENUE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/stress-free-indoor-play-venue-party-guide",
+  "key": "https://kidshq.ae/stress-free-indoor-play-venue-party-guide",
+  "where": "Parents' Guide to Stress",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "7c1325e5c5b2",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: PLANNING A STRESS-FREE KIDS EVENT: HOW TO HOST MEMORABLE PARTIES WITH EASE — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «PLANNING A STRESS-FREE KIDS EVENT: HOW TO HOST MEMORABLE PARTIES WITH EASE» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/planning-a-stress-free-kids-event-how-to-host-memorable-parties-with-ease",
+  "key": "https://kidshq.ae/planning-a-stress-free-kids-event-how-to-host-memorable-parties-with-ease",
+  "where": "Planning a Stress",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "3a6bbe6b305f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: THE ROLE OF PLAY IN EMOTIONAL DEVELOPMENT: INSIGHTS FOR PARENTS — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «THE ROLE OF PLAY IN EMOTIONAL DEVELOPMENT: INSIGHTS FOR PARENTS» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/the-role-of-play-in-emotional-development-insights-for-parents",
+  "key": "https://kidshq.ae/the-role-of-play-in-emotional-development-insights-for-parents",
+  "where": "The Role of Play in Emotional Development: Insights for parents",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "87f6e1e20d6b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: CREATIVE WAYS TO MAKE PLAYDATES MORE FUN: TIPS FOR PARENTS IN DUBAI — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «CREATIVE WAYS TO MAKE PLAYDATES MORE FUN: TIPS FOR PARENTS IN DUBAI» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/creative-ways-to-make-playdates-more-fun-tips-for-parents-in-dubai",
+  "key": "https://kidshq.ae/creative-ways-to-make-playdates-more-fun-tips-for-parents-in-dubai",
+  "where": "Creative Ways to Make Playdates More Fun: Tips for Parents in Dubai",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "9485026a7c9b",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: HOW TO ENCOURAGE SOCIAL SKILLS IN CHILDREN THROUGH PLAY — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «HOW TO ENCOURAGE SOCIAL SKILLS IN CHILDREN THROUGH PLAY» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/how-to-encourage-social-skills-in-children-through-play",
+  "key": "https://kidshq.ae/how-to-encourage-social-skills-in-children-through-play",
+  "where": "How to Encourage Social Skills in Children through Play",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "8260f919bd94",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TOP 10 KIDS ACTIVITIES IN DUBAI: FUN INDOOR PLAYGROUNDS AND ADVENTURE ZONES — Ticket Prices: – 110 40 AED, Ticket Prices: – 179 89 AED, Ticket Prices: – 100 89 AED · ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TOP 10 KIDS ACTIVITIES IN DUBAI: FUN INDOOR PLAYGROUNDS AND ADVENTURE ZONES» — Ticket Prices: – 110 40 AED, Ticket Prices: – 179 89 AED, Ticket Prices: – 100 89 AED · ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/top-10-kids-activities-in-dubai-fun-indoor-playgrounds-and-adventure-zones",
+  "key": "https://kidshq.ae/top-10-kids-activities-in-dubai-fun-indoor-playgrounds-and-adventure-zones",
+  "where": "Top 10 Kids Activities in Dubai: Fun Indoor Playgrounds and Adventure Zones",
+  "when": "November 20",
+  "items": [
+   {
+    "label": "Ticket Prices: – 110",
+    "prices": [
+     40
+    ]
+   },
+   {
+    "label": "Ticket Prices: – 179",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Ticket Prices: – 100",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Ticket Price",
+    "prices": [
+     80
+    ]
+   },
+   {
+    "label": "Ticket Prices: for adults, for kids (Ages 2-12)",
+    "prices": [
+     139,
+     124
+    ]
+   },
+   {
+    "label": "Ticket Prices: (Adult and Child)",
+    "prices": [
+     110
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0c6c73c260e0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: PLANNING A FAMILY TRIP? HERE ARE THE TOP INDOOR PLAY AREAS NEAR ABU DHABI — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «PLANNING A FAMILY TRIP? HERE ARE THE TOP INDOOR PLAY AREAS NEAR ABU DHABI» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/planning-a-family-trip-here-are-the-top-indoor-play-areas-near-abu-dhabi",
+  "key": "https://kidshq.ae/planning-a-family-trip-here-are-the-top-indoor-play-areas-near-abu-dhabi",
+  "where": "Planning a Family Trip? Here Are The Top Indoor Play Areas near Abu Dhabi",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "bd70d2cff727",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: UNFORGETTABLE FAMILY MEMORIES: DUBAI’S TOP KID-FRIENDLY ATTRACTIONS — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «UNFORGETTABLE FAMILY MEMORIES: DUBAI’S TOP KID-FRIENDLY ATTRACTIONS» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/unforgettable-family-memories-dubais-top-kid-friendly-attractions",
+  "key": "https://kidshq.ae/unforgettable-family-memories-dubais-top-kid-friendly-attractions",
+  "where": "Unforgettable Family Memories: Dubai's Top Kid",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "30b0eb8d9b5c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: A SAFE HAVEN FOR KIDS: THE DESIGN AND FEATURES OF OUR SOFT PLAY AREA — ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «A SAFE HAVEN FOR KIDS: THE DESIGN AND FEATURES OF OUR SOFT PLAY AREA» — ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/a-safe-haven-for-kids-the-design-and-features-of-our-soft-play-area",
+  "key": "https://kidshq.ae/a-safe-haven-for-kids-the-design-and-features-of-our-soft-play-area",
+  "where": "A Safe Haven for Kids: The Design and Features of Our Soft Play Area",
+  "when": "November 20",
+  "items": []
+ },
+ {
+  "id": "59893b0149a0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: KIDS HQ: DUBAI’S MUST-VISIT BEST KIDS’ HUB — General Pass: 2-hour visit with slime making at . 89 AED, Full-Day Pass: 4-hour visit at . 100 AED, Membership: 15 visits within 30 days, each a 2-hour visit, at . 299 AED · ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «KIDS HQ: DUBAI’S MUST-VISIT BEST KIDS’ HUB» — General Pass: 2-hour visit with slime making at . 89 AED, Full-Day Pass: 4-hour visit at . 100 AED, Membership: 15 visits within 30 days, each a 2-hour visit, at . 299 AED · ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/kids-hq-dubai-best-kids-hub",
+  "key": "https://kidshq.ae/kids-hq-dubai-best-kids-hub",
+  "where": "Dubai's Best Kids' Hub",
+  "when": "November 20",
+  "items": [
+   {
+    "label": "General Pass: 2-hour visit with slime making at .",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Full-Day Pass: 4-hour visit at .",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Membership: 15 visits within 30 days, each a 2-hour visit, at .",
+    "prices": [
+     299
+    ]
+   },
+   {
+    "label": "Drop-off Option: 5-hour visit with supervising caretaker at .",
+    "prices": [
+     105
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b38ed8fdfc53",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: BEST UAE NATIONAL DAY ACTIVITIES FOR KIDS IN DUBAI 2026 — Global Village is the biggest family celebration in Dubai this year. From , Global Village will come alive in the colours of the UAE, with iconic landmarks and : 27 November to 4 December; From , discover a programme inspired by Emirati culture and heritage, including the UAE Glory and Pride theatrical operetta alongside traditional Rawah, Harbiya: 1 to 3 December",
+   "ru": "Kids HQ выложил новую страницу «BEST UAE NATIONAL DAY ACTIVITIES FOR KIDS IN DUBAI 2026» — Global Village is the biggest family celebration in Dubai this year. From , Global Village will come alive in the colours of the UAE, with iconic landmarks and : 27 November to 4 December; From , discover a programme inspired by Emirati culture and heritage, including the UAE Glory and Pride theatrical operetta alongside traditional Rawah, Harbiya: 1 to 3 December"
+  },
+  "url": "https://kidshq.ae/uae-national-day-activities-kids-dubai-2026",
+  "key": "https://kidshq.ae/uae-national-day-activities-kids-dubai-2026",
+  "where": "UAE National Day Activities for Kids in Dubai 2026",
+  "when": "27 November to 4 December",
+  "items": []
+ },
+ {
+  "id": "9695e2a37366",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: TOP AFTER-SCHOOL ACTIVITIES FOR KIDS IN DUBAI — Ticket Prices: for 1-hour access 63 AED, Ticket Prices: for 2-hour access 89 AED, Ticket Prices: for 10 play sessions 100 AED · ARCHIVES: November 20; ARCHIVES: October 20",
+   "ru": "Kids HQ выложил новую страницу «TOP AFTER-SCHOOL ACTIVITIES FOR KIDS IN DUBAI» — Ticket Prices: for 1-hour access 63 AED, Ticket Prices: for 2-hour access 89 AED, Ticket Prices: for 10 play sessions 100 AED · ARCHIVES: November 20; ARCHIVES: October 20"
+  },
+  "url": "https://kidshq.ae/top-after-school-activities-for-kids-in-dubai",
+  "key": "https://kidshq.ae/top-after-school-activities-for-kids-in-dubai",
+  "where": "Top After",
+  "when": "November 20",
+  "items": [
+   {
+    "label": "Ticket Prices: for 1-hour access",
+    "prices": [
+     63
+    ]
+   },
+   {
+    "label": "Ticket Prices: for 2-hour access",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Ticket Prices: for 10 play sessions",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Ticket Prices: for a 1-hour session",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Ticket Prices: for 2 hours",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Ticket Prices: for a Day Pass",
+    "prices": [
+     155
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1ef14dc83424",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: My account — BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026",
+   "ru": "Kids HQ выложил новую страницу «My account» — BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026"
+  },
+  "url": "https://kidshq.ae/my-account",
+  "key": "https://kidshq.ae/my-account",
+  "where": "My account",
+  "when": "26 November 2026",
+  "items": []
+ },
+ {
+  "id": "273603312010",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: About us — BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026",
+   "ru": "Kids HQ выложил новую страницу «About us» — BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026"
+  },
+  "url": "https://kidshq.ae/about-us",
+  "key": "https://kidshq.ae/about-us",
+  "where": "About us",
+  "when": "26 November 2026",
+  "items": []
+ },
+ {
+  "id": "e45f8afca6ec",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: Best Kids Play Area for Kids In Al-Barsha, Dubai | Indoor Soft Play — WEEKDAYS 140 AED, WEEKENDS 160 AED, Duration: 2 hrs 89 AED · BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026",
+   "ru": "Kids HQ выложил новую страницу «Best Kids Play Area for Kids In Al-Barsha, Dubai | Indoor Soft Play» — WEEKDAYS 140 AED, WEEKENDS 160 AED, Duration: 2 hrs 89 AED · BEST SCHOOL FIELD TRIP ACTIVITIES IN: 26 November 2026; BEST WINTER CAMPS FOR KIDS IN: 21 November 2026"
+  },
+  "url": "https://www.kidshq.ae",
+  "key": "https://www.kidshq.ae",
+  "where": "Best Kids Play Area for Kids In Al",
+  "when": "26 November 2026",
+  "items": [
+   {
+    "label": "WEEKDAYS",
+    "prices": [
+     140
+    ]
+   },
+   {
+    "label": "WEEKENDS",
+    "prices": [
+     160
+    ]
+   },
+   {
+    "label": "Duration: 2 hrs",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Duration: 4 hrs",
+    "prices": [
+     100
+    ]
+   },
+   {
+    "label": "Duration: 5 hrs",
+    "prices": [
+     105
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39a9983f05d8",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Kids HQ may be opening somewhere new: DUBAI’S COOLEST BIRTHDAY PARTIES: HYBRID INDOOR-OUTDOOR VENUES PARENTS LOVE, THE BEST PLACE TO HOST A KID’S BIRTHDAY IN DUBAI: PARENTS’ GUIDE, PARENTS’ GUIDE TO STRESS-FREE PARTY HOSTING AT AN INDOOR PLAY VENUE, PLANNING A FAMILY TRIP? HERE ARE THE TOP INDOOR PLAY AREAS NEAR ABU DHABI",
+   "ru": "Kids HQ, похоже, открывает новое место: DUBAI’S COOLEST BIRTHDAY PARTIES: HYBRID INDOOR-OUTDOOR VENUES PARENTS LOVE, THE BEST PLACE TO HOST A KID’S BIRTHDAY IN DUBAI: PARENTS’ GUIDE, PARENTS’ GUIDE TO STRESS-FREE PARTY HOSTING AT AN INDOOR PLAY VENUE, PLANNING A FAMILY TRIP? HERE ARE THE TOP INDOOR PLAY AREAS NEAR ABU DHABI"
+  },
+  "url": "https://kidshq.ae/hybrid-indoor-outdoor-birthday-venues-dubai",
+  "key": "https://kidshq.ae/hybrid-indoor-outdoor-birthday-venues-dubai,https://kidshq.ae/best-kids-birthday-party-venue-dubai-guide,https://kidshq.ae/stress-free-indoor-play-venue-party-guide,https://kidshq.ae/planning-a-family-trip-here-are-the-top-indoor-play-areas-near-abu-dhabi"
+ },
+ {
+  "id": "fab42191b03d",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: RULES & GUIDELINES — Only children under the age of use the playframe, along with adults over the age of 18.: 11 may",
+   "ru": "360 Play выложил новую страницу «RULES & GUIDELINES» — Only children under the age of use the playframe, along with adults over the age of 18.: 11 may"
+  },
+  "url": "https://360-play.me/bahrain/rules-and-guidelines",
+  "key": "https://360-play.me/bahrain/rules-and-guidelines",
+  "where": "360 Play Bahrain Rules and Guidelines",
+  "when": "11 may",
+  "items": []
+ },
+ {
+  "id": "e79eb2969afb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Top Five Indoor Games — Top Five Indoor Games: 17 Mar 2022",
+   "ru": "360 Play выложил новую страницу «Top Five Indoor Games» — Top Five Indoor Games: 17 Mar 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/top-five-indoor-games",
+  "key": "https://360-play.me/bahrain/blog/top-five-indoor-games",
+  "where": "Blog",
+  "when": "17 Mar 2022",
+  "items": []
+ },
+ {
+  "id": "931bf61880e3",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: 360-play and Kidszone — 360-play and Kidszone: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «360-play and Kidszone» — 360-play and Kidszone: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/360-play-and-kidszone",
+  "key": "https://360-play.me/bahrain/blog/360-play-and-kidszone",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "378b757ab6b9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Trampoline — Trampoline: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Trampoline» — Trampoline: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/trampoline",
+  "key": "https://360-play.me/bahrain/blog/trampoline",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "267fc3c711a0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Dubai Gaming Industry Features — Dubai Gaming Industry Features: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Dubai Gaming Industry Features» — Dubai Gaming Industry Features: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/dubai-gaming-industry-features",
+  "key": "https://360-play.me/bahrain/blog/dubai-gaming-industry-features",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "769515288399",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Kids Zone is New Children Destination In Gulf — Kids Zone is New Children Destination In Gulf: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Kids Zone is New Children Destination In Gulf» — Kids Zone is New Children Destination In Gulf: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/kids-zone-is-new-children-destination-in-gulf",
+  "key": "https://360-play.me/bahrain/blog/kids-zone-is-new-children-destination-in-gulf",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "1a8efab5d252",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Can Indoor Play Help Children's Health? — Can Indoor Play Help Children's Health?: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Can Indoor Play Help Children's Health?» — Can Indoor Play Help Children's Health?: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/can-indoor-play-help-childrens-health",
+  "key": "https://360-play.me/bahrain/blog/can-indoor-play-help-childrens-health",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "29e63cce016c",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Play Is The Fastest Way For Kids To Learn Anything. — Play Is The Fastest Way For Kids To Learn Anything.: 24 Mar 2022",
+   "ru": "360 Play выложил новую страницу «Play Is The Fastest Way For Kids To Learn Anything.» — Play Is The Fastest Way For Kids To Learn Anything.: 24 Mar 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/play-is-the-fastest-way-for-kids-to-learn-anything",
+  "key": "https://360-play.me/bahrain/blog/play-is-the-fastest-way-for-kids-to-learn-anything",
+  "where": "Blog",
+  "when": "24 Mar 2022",
+  "items": []
+ },
+ {
+  "id": "b84b7d615188",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: 360 Play- The Best Gaming Installation Provider In Qatar — 360 Play- The Best Gaming Installation Provider In Qatar: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «360 Play- The Best Gaming Installation Provider In Qatar» — 360 Play- The Best Gaming Installation Provider In Qatar: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/360-play-the-best-gaming-installation-provider-in-qatar",
+  "key": "https://360-play.me/bahrain/blog/360-play-the-best-gaming-installation-provider-in-qatar",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "ed698965d478",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: 5-The Best Gaming Installation Provider In Qatar — 5-The Best Gaming Installation Provider In Qatar: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «5-The Best Gaming Installation Provider In Qatar» — 5-The Best Gaming Installation Provider In Qatar: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/5-the-best-gaming-installation-provider-in-qatar",
+  "key": "https://360-play.me/bahrain/blog/5-the-best-gaming-installation-provider-in-qatar",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "faa2e6c20817",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Top 5 Kidâ€™s Attraction in Abu Dhabi — Top 5 Kidâ€™s Attraction in Abu Dhabi: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Top 5 Kidâ€™s Attraction in Abu Dhabi» — Top 5 Kidâ€™s Attraction in Abu Dhabi: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/top-5-kids-attraction-in-abu-dhabi",
+  "key": "https://360-play.me/bahrain/blog/top-5-kids-attraction-in-abu-dhabi",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "79db2bc587b7",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: MotoGP Qatar: Dixon Ready For More, â€˜bike Is Incredible — MotoGP Qatar: Dixon Ready For More, â€˜bike Is Incredible: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «MotoGP Qatar: Dixon Ready For More, â€˜bike Is Incredible» — MotoGP Qatar: Dixon Ready For More, â€˜bike Is Incredible: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/motogp-qatar-dixon-ready-for-more-bike-is-incredible",
+  "key": "https://360-play.me/bahrain/blog/motogp-qatar-dixon-ready-for-more-bike-is-incredible",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "3b9883cbf34e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Let Your Child Learn With The Best Activities at 360-play — Let Your Child Learn With The Best Activities at 360-play: 01 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Let Your Child Learn With The Best Activities at 360-play» — Let Your Child Learn With The Best Activities at 360-play: 01 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/let-your-child-learn-with-the-best-activities-at-360-play",
+  "key": "https://360-play.me/bahrain/blog/let-your-child-learn-with-the-best-activities-at-360-play",
+  "where": "Blog",
+  "when": "01 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "2cce1e7049bf",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: A Place For Kids Where Learning Is Fun — A Place For Kids Where Learning Is Fun: 11 Apr 2022",
+   "ru": "360 Play выложил новую страницу «A Place For Kids Where Learning Is Fun» — A Place For Kids Where Learning Is Fun: 11 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/a-place-for-kids-where-learning-is-fun",
+  "key": "https://360-play.me/bahrain/blog/a-place-for-kids-where-learning-is-fun",
+  "where": "Place for Kids Where Learning is Fun",
+  "when": "11 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "975d6583a29a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Kidz 360-play A Mini City For Kids — Kidz 360-play A Mini City For Kids: 11 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Kidz 360-play A Mini City For Kids» — Kidz 360-play A Mini City For Kids: 11 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/kidz-360-play-a-mini-city-for-kids",
+  "key": "https://360-play.me/bahrain/blog/kidz-360-play-a-mini-city-for-kids",
+  "where": "Blog",
+  "when": "11 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "1147762d505a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Importance of Indoor Games and Activities for Kids — Importance of Indoor Games and Activities for Kids: 04 May 2022",
+   "ru": "360 Play выложил новую страницу «Importance of Indoor Games and Activities for Kids» — Importance of Indoor Games and Activities for Kids: 04 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/importance-of-indoor-games-and-activities-for-kids",
+  "key": "https://360-play.me/bahrain/blog/importance-of-indoor-games-and-activities-for-kids",
+  "where": "Blog",
+  "when": "04 May 2022",
+  "items": []
+ },
+ {
+  "id": "49ae935abe12",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Children Will Develop Their Bodies Through Play — Children Will Develop Their Bodies Through Play: 11 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Children Will Develop Their Bodies Through Play» — Children Will Develop Their Bodies Through Play: 11 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/children-will-develop-their-bodies-through-play",
+  "key": "https://360-play.me/bahrain/blog/children-will-develop-their-bodies-through-play",
+  "where": "Blog",
+  "when": "11 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "281dfca74878",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Why Indoor Playgrounds Keep Kids Happy & Healthy — Why Indoor Playgrounds Keep Kids Happy & Healthy: 19 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Why Indoor Playgrounds Keep Kids Happy & Healthy» — Why Indoor Playgrounds Keep Kids Happy & Healthy: 19 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/why-indoor-playgrounds-keep-kids-happy-healthy",
+  "key": "https://360-play.me/bahrain/blog/why-indoor-playgrounds-keep-kids-happy-healthy",
+  "where": "Blog",
+  "when": "19 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "849dab862510",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Why Add an Indoor Playground to Your Facility — Why Add an Indoor Playground to Your Facility: 04 May 2022",
+   "ru": "360 Play выложил новую страницу «Why Add an Indoor Playground to Your Facility» — Why Add an Indoor Playground to Your Facility: 04 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/why-add-an-indoor-playground-to-your-facility",
+  "key": "https://360-play.me/bahrain/blog/why-add-an-indoor-playground-to-your-facility",
+  "where": "Blog",
+  "when": "04 May 2022",
+  "items": []
+ },
+ {
+  "id": "d55c2bb779ff",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Health Benefits of Indoor Activities — Health Benefits of Indoor Activities: 26 Apr 2022",
+   "ru": "360 Play выложил новую страницу «Health Benefits of Indoor Activities» — Health Benefits of Indoor Activities: 26 Apr 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/health-benefits-of-indoor-activities",
+  "key": "https://360-play.me/bahrain/blog/health-benefits-of-indoor-activities",
+  "where": "Blog",
+  "when": "26 Apr 2022",
+  "items": []
+ },
+ {
+  "id": "9fdd967c1662",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Top 10 Places To Visit In Qatar (With Kids) — Top 10 Places To Visit In Qatar (With Kids): 17 May 2022",
+   "ru": "360 Play выложил новую страницу «Top 10 Places To Visit In Qatar (With Kids)» — Top 10 Places To Visit In Qatar (With Kids): 17 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/top-10-places-to-visit-in-qatar-with-kids",
+  "key": "https://360-play.me/bahrain/blog/top-10-places-to-visit-in-qatar-with-kids",
+  "where": "Blog",
+  "when": "17 May 2022",
+  "items": []
+ },
+ {
+  "id": "508e69d1c237",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Indoor Playgrounds: Why Kids And Parents Love Them — Indoor Playgrounds: Why Kids And Parents Love Them: 17 May 2022",
+   "ru": "360 Play выложил новую страницу «Indoor Playgrounds: Why Kids And Parents Love Them» — Indoor Playgrounds: Why Kids And Parents Love Them: 17 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/indoor-playgrounds-why-kids-and-parents-love-them",
+  "key": "https://360-play.me/bahrain/blog/indoor-playgrounds-why-kids-and-parents-love-them",
+  "where": "Blog",
+  "when": "17 May 2022",
+  "items": []
+ },
+ {
+  "id": "f0bc682ecad2",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Why do Children Love Indoor Playgrounds games and entertainment in Dubai — Why do Children Love Indoor Playgrounds games and entertainment in Dubai: 24 May 2022",
+   "ru": "360 Play выложил новую страницу «Why do Children Love Indoor Playgrounds games and entertainment in Dubai» — Why do Children Love Indoor Playgrounds games and entertainment in Dubai: 24 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/why-do-children-love-indoor-playgrounds-games-and-entertainment-in-dubai",
+  "key": "https://360-play.me/bahrain/blog/why-do-children-love-indoor-playgrounds-games-and-entertainment-in-dubai",
+  "where": "Blog",
+  "when": "24 May 2022",
+  "items": []
+ },
+ {
+  "id": "f02325d9c628",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Kids' activities in Qatar — Kids' activities in Qatar: 27 May 2022",
+   "ru": "360 Play выложил новую страницу «Kids' activities in Qatar» — Kids' activities in Qatar: 27 May 2022"
+  },
+  "url": "https://360-play.me/bahrain/blog/kids-activities-in-qatar",
+  "key": "https://360-play.me/bahrain/blog/kids-activities-in-qatar",
+  "where": "Blog",
+  "when": "27 May 2022",
+  "items": []
+ },
+ {
+  "id": "807e504350df",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Video Gamer Zone Services in Qatar: Take Your Children to 360 Play Stations — Video Gamer Zone Services in Qatar: Take Your Children to 360 Play Stations: 06 Mar 2023",
+   "ru": "360 Play выложил новую страницу «Video Gamer Zone Services in Qatar: Take Your Children to 360 Play Stations» — Video Gamer Zone Services in Qatar: Take Your Children to 360 Play Stations: 06 Mar 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/video-gamer-zone-services-in-qatar-take-your-children-to-360-play-stations",
+  "key": "https://360-play.me/bahrain/blog/video-gamer-zone-services-in-qatar-take-your-children-to-360-play-stations",
+  "where": "Video Gamer Zone Services in Qatar: Take Your Children to 360 Play Stations",
+  "when": "06 Mar 2023",
+  "items": []
+ },
+ {
+  "id": "ea4c31bef3cb",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Soar to New Heights: The Thrills of Park Trampolining For Kids in Dubai — Soar to New Heights: The Thrills of Park Trampolining For Kids in Dubai: 23 Mar 2023",
+   "ru": "360 Play выложил новую страницу «Soar to New Heights: The Thrills of Park Trampolining For Kids in Dubai» — Soar to New Heights: The Thrills of Park Trampolining For Kids in Dubai: 23 Mar 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/soar-to-new-heights-the-thrills-of-park-trampolining-for-kids-in-dubai",
+  "key": "https://360-play.me/bahrain/blog/soar-to-new-heights-the-thrills-of-park-trampolining-for-kids-in-dubai",
+  "where": "Park Trampolining For Kids in Dubai",
+  "when": "23 Mar 2023",
+  "items": []
+ },
+ {
+  "id": "8ad167a9c1c9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: How 360-play Works For Customers — How 360-play Works For Customers: 23 Mar 2023",
+   "ru": "360 Play выложил новую страницу «How 360-play Works For Customers» — How 360-play Works For Customers: 23 Mar 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/how-360-play-works-for-customers",
+  "key": "https://360-play.me/bahrain/blog/how-360-play-works-for-customers",
+  "where": "Games and entertainment center in Qatar for kids",
+  "when": "23 Mar 2023",
+  "items": []
+ },
+ {
+  "id": "d72fa581792f",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: From Classic to Cutting-Edge: The Best Video Gamer Zone in Dubai — From Classic to Cutting-Edge: The Best Video Gamer Zone in Dubai: 23 Mar 2023",
+   "ru": "360 Play выложил новую страницу «From Classic to Cutting-Edge: The Best Video Gamer Zone in Dubai» — From Classic to Cutting-Edge: The Best Video Gamer Zone in Dubai: 23 Mar 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/from-classic-to-cutting-edge-the-best-video-gamer-zone-in-dubai",
+  "key": "https://360-play.me/bahrain/blog/from-classic-to-cutting-edge-the-best-video-gamer-zone-in-dubai",
+  "where": "The Best Video Gamer Zone in Dubai",
+  "when": "23 Mar 2023",
+  "items": []
+ },
+ {
+  "id": "706cd976238a",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: The Birthday Package in 360 Play: Celebrate Your Children's Birthday Marvellously — The Birthday Package in 360 Play: Celebrate Your Children's Birthday Marvellously: 25 Mar 2023",
+   "ru": "360 Play выложил новую страницу «The Birthday Package in 360 Play: Celebrate Your Children's Birthday Marvellously» — The Birthday Package in 360 Play: Celebrate Your Children's Birthday Marvellously: 25 Mar 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/the-birthday-package-in-360-play-celebrate-your-childrens-birthday-marvellously",
+  "key": "https://360-play.me/bahrain/blog/the-birthday-package-in-360-play-celebrate-your-childrens-birthday-marvellously",
+  "where": "The Birthday Package in 360 Play",
+  "when": "25 Mar 2023",
+  "items": []
+ },
+ {
+  "id": "6776671c81e2",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: The Ultimate Escape: DUBAI's Best VR Gaming Center — The Ultimate Escape: DUBAI's Best VR Gaming Center: 02 May 2023",
+   "ru": "360 Play выложил новую страницу «The Ultimate Escape: DUBAI's Best VR Gaming Center» — The Ultimate Escape: DUBAI's Best VR Gaming Center: 02 May 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/the-ultimate-escape-dubais-best-vr-gaming-center",
+  "key": "https://360-play.me/bahrain/blog/the-ultimate-escape-dubais-best-vr-gaming-center",
+  "where": "The Ultimate Escape Dubai's Best VR Gaming Center",
+  "when": "02 May 2023",
+  "items": []
+ },
+ {
+  "id": "a90b179f6156",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Top 5 Video Games For Children According to Gamers — Top 5 Video Games For Children According to Gamers: 02 May 2023",
+   "ru": "360 Play выложил новую страницу «Top 5 Video Games For Children According to Gamers» — Top 5 Video Games For Children According to Gamers: 02 May 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/top-5-video-games-for-children-according-to-gamers",
+  "key": "https://360-play.me/bahrain/blog/top-5-video-games-for-children-according-to-gamers",
+  "where": "Top 5 Video Games For Children According to Games",
+  "when": "02 May 2023",
+  "items": []
+ },
+ {
+  "id": "f30e94ef6bc5",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "360 Play published a new page: Get Ready for the Next Generation of Children's Video Games: Exploring the Future of Interactive Entertainment for Kids by 2030 — BAHRAIN: 02 May 2023",
+   "ru": "360 Play выложил новую страницу «Get Ready for the Next Generation of Children's Video Games: Exploring the Future of Interactive Entertainment for Kids by 2030» — BAHRAIN: 02 May 2023"
+  },
+  "url": "https://360-play.me/bahrain/blog/get-ready-for-the-next-generation-of-childrens-video-games-exploring-the-future-of-interactive-entertainment-for-kids-by-2030",
+  "key": "https://360-play.me/bahrain/blog/get-ready-for-the-next-generation-of-childrens-video-games-exploring-the-future-of-interactive-entertainment-for-kids-by-2030",
+  "where": "Get Ready for the Next Generation of Children's Video Games",
+  "when": "02 May 2023",
+  "items": []
+ },
+ {
+  "id": "aa12f1991978",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "play360",
+  "name": "360 Play",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "360 Play may be opening somewhere new: ABOUT, SAFETY GUIDELINES, RULES & GUIDELINES, Thank you",
+   "ru": "360 Play, похоже, открывает новое место: ABOUT, SAFETY GUIDELINES, RULES & GUIDELINES, Thank you"
+  },
+  "url": "https://360-play.me/bahrain/about",
+  "key": "https://360-play.me/bahrain/about,https://360-play.me/bahrain/safety-guidelines,https://360-play.me/bahrain/rules-and-guidelines,https://360-play.me/bahrain/thank-you"
+ },
+ {
+  "id": "009fa6f8b4a9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Leo & Loona added a price: WEEKDAYS · MON–THU — per child — AED 250 (+2 more)",
+   "ru": "Leo & Loona: новая цена — WEEKDAYS · MON–THU — per child: 250 AED (ещё 2)"
+  },
+  "url": "https://leoloona.ae/packages-dubai",
+  "key": "https://leoloona.ae/packages-dubaiweekdays  monthu  per child,buy now  from for 10 children,weekends  frisun  per child",
+  "items": [
+   {
+    "label": "WEEKDAYS · MON–THU — per child",
+    "prices": [
+     250
+    ]
+   },
+   {
+    "label": "Buy now — From for 10 children",
+    "prices": [
+     2500
+    ]
+   },
+   {
+    "label": "WEEKENDS · FRI–SUN — per child",
+    "prices": [
+     345
+    ]
+   }
+  ],
+  "where": "Birthday Party Packages Dubai"
+ },
+ {
+  "id": "476d79b86bc1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Leo & Loona added a price: Buy now — From for 10 children — AED 1590",
+   "ru": "Leo & Loona: новая цена — Buy now — From for 10 children: 1590 AED"
+  },
+  "url": "https://leoloona.ae/packages-dalma",
+  "key": "https://leoloona.ae/packages-dalmabuy now  from for 10 children",
+  "items": [
+   {
+    "label": "Buy now — From for 10 children",
+    "prices": [
+     1590
+    ]
+   }
+  ],
+  "where": "Birthday Party Packages"
+ },
+ {
+  "id": "c61ed91decf1",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Leo & Loona published a new page: Abu Dhabi's biggest playground and family restaurant awaits you: Welcome to Leo&Loona Yas Mall — Mimi Sho: 17 August 2026; Gorkhali: 17 August 2026",
+   "ru": "Leo & Loona выложил новую страницу «Abu Dhabi's biggest playground and family restaurant awaits you: Welcome to Leo&Loona Yas Mall» — Mimi Sho: 17 August 2026; Gorkhali: 17 August 2026"
+  },
+  "url": "https://leoloona.ae/abudhabi",
+  "key": "https://leoloona.ae/abudhabi",
+  "where": "Yas Mall Play Area for Kids",
+  "when": "17 August 2026",
+  "items": []
+ },
+ {
+  "id": "3c4fb8a71459",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: KIDS' BIRTHDAY PACKAGES — Kid’s Meal From The Lodge Restaurant 2700 AED",
+   "ru": "Snow Abu Dhabi выложил новую страницу «KIDS' BIRTHDAY PACKAGES» — Kid’s Meal From The Lodge Restaurant 2700 AED"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties",
+  "where": "Birthday Party Packages in Abu Dhabi",
+  "items": [
+   {
+    "label": "Kid’s Meal From The Lodge Restaurant",
+    "prices": [
+     2700
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c9be8e79c393",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: SNOWTASTIC OFFERS",
+   "ru": "Snow Abu Dhabi выложил новую страницу «SNOWTASTIC OFFERS»"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+  "where": "Check Out Our Snowtastic Offers Online",
+  "items": []
+ },
+ {
+  "id": "af241af37f0e",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: FOOD AND DRINK — Meal At The Lodge 199 AED",
+   "ru": "Snow Abu Dhabi выложил новую страницу «FOOD AND DRINK» — Meal At The Lodge 199 AED"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/food-beverage",
+  "where": "Discover Our Restaurant, Cafe and Hot Chocolate Cart",
+  "items": [
+   {
+    "label": "Meal At The Lodge",
+    "prices": [
+     199
+    ]
+   }
+  ]
+ },
+ {
+  "id": "311e1a8932fe",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: SNOW ABU DHABI BLOG",
+   "ru": "Snow Abu Dhabi выложил новую страницу «SNOW ABU DHABI BLOG»"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/blog",
+  "where": "Snow Abu Dhabi Blog",
+  "items": []
+ },
+ {
+  "id": "3284ac915d62",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: SNOW PARK ANNUAL PASS — Back 795 AED · The Flight of the Snowy Owl has a height restriction of m and weight restriction of 30-120kg.: 1.2-2.0; Graupel’s Summit Escape and Ice & Floe’s Toboggan Race have a height restriction of m and weight restriction of 40-100kg.: 1.25-2.0",
+   "ru": "Snow Abu Dhabi выложил новую страницу «SNOW PARK ANNUAL PASS» — Back 795 AED · The Flight of the Snowy Owl has a height restriction of m and weight restriction of 30-120kg.: 1.2-2.0; Graupel’s Summit Escape and Ice & Floe’s Toboggan Race have a height restriction of m and weight restriction of 40-100kg.: 1.25-2.0"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
+  "where": "Buy Your Snow Park Annual Pass Online",
+  "when": "1.2-2.0",
+  "items": [
+   {
+    "label": "Back",
+    "prices": [
+     795
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d0a849720336",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: LET'S FIND YOUR BOOKING",
+   "ru": "Snow Abu Dhabi выложил новую страницу «LET'S FIND YOUR BOOKING»"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/find-your-booking",
+  "where": "Find your booking on Snow Abu Dhabi",
+  "items": []
+ },
+ {
+  "id": "6c64f50b7cf9",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: BEGIN YOUR ADVENTURE",
+   "ru": "Snow Abu Dhabi выложил новую страницу «BEGIN YOUR ADVENTURE»"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+  "where": "Buy Snow Park Tickets & Passes Online",
+  "items": []
+ },
+ {
+  "id": "0d1be88e9fe0",
+  "ts": "2026-12-13T19:18:35.159Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Snow Abu Dhabi published a new page: GET IN TOUCH",
+   "ru": "Snow Abu Dhabi выложил новую страницу «GET IN TOUCH»"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
+  "where": "Get in touch",
+  "items": []
+ },
+ {
+  "id": "9552bf333fed",
+  "ts": "2026-12-11T12:05:31.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Dubai Mall’s Boo Boo Laand Is Adding An Adventure Zone For Kids & Here’s All About It! - Curly Tales",
+   "ru": "Dubai Mall’s Boo Boo Laand Is Adding An Adventure Zone For Kids & Here’s All About It! - Curly Tales"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzgtSXhfZ1F3ZWZqR0VhdS1vbV9SQzJaTENxQTIxanprcXhJTWYyREROT2pCQUI1dHpDeERtZnZwTUNVRGtTQ01pNEFwNE42cjF4VWwzVnVBZGpoek9tdENGWXVzWW5fd05zelJoNmtDZkNtU00tODh0MFNNejBrTEQzakZXX1YyY1hyZEdzSjV3VndYZi0xS2M1azRFYzhDMjBWVF9hbFVhSUEyTTI0QjcwMmFSMHRlUG5LOUxxTVJRWE1S0gHKAUFVX3lxTE1RS2tXbzBua0tBQWZwcGNQQWF2VDZTdVVOVkRtWnVmYkxQSWxHc1NlZ0NsVkNyR2kwcXptX001S2VpUVZPM21VNFhzbVJtSmZuRTkwOTdCNDNkcFA4eFcwbU9sMndXNUp2TU4tWjcySWJOMDZZQkxFeHJYU1RLU1dPVHdySGswNGl4dHZzakdFWU0yd1NtVmt1cUhMOHBrU1gxbGNPUUh0TjFaOUJoaTE1TjBXUjRRR19PWEg5ekREZVBWWGtHdjhkekE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzgtSXhfZ1F3ZWZqR0VhdS1vbV9SQzJaTENxQTIxanprcXhJTWYyREROT2pCQUI1dHpDeERtZnZwTUNVRGtTQ01pNEFwNE42cjF4VWwzVnVBZGpoek9tdENGWXVzWW5fd05zelJoNmtDZkNtU00tODh0MFNNejBrTEQzakZXX1YyY1hyZEdzSjV3VndYZi0xS2M1azRFYzhDMjBWVF9hbFVhSUEyTTI0QjcwMmFSMHRlUG5LOUxxTVJRWE1S0gHKAUFVX3lxTE1RS2tXbzBua0tBQWZwcGNQQWF2VDZTdVVOVkRtWnVmYkxQSWxHc1NlZ0NsVkNyR2kwcXptX001S2VpUVZPM21VNFhzbVJtSmZuRTkwOTdCNDNkcFA4eFcwbU9sMndXNUp2TU4tWjcySWJOMDZZQkxFeHJYU1RLU1dPVHdySGswNGl4dHZzakdFWU0yd1NtVmt1cUhMOHBrU1gxbGNPUUh0TjFaOUJoaTE1TjBXUjRRR19PWEg5ekREZVBWWGtHdjhkekE?oc=5",
+  "source": "Curly Tales",
+  "lang": "en"
+ },
+ {
   "id": "e167b5d9b842",
   "ts": "2026-12-11T11:16:42.423Z",
   "competitor": "kidszone",
@@ -246,6 +4381,23 @@
   },
   "url": "https://gogovillage.ae/christmas-kids-party-dubai-2026",
   "key": "https://gogovillage.ae/christmas-kids-party-dubai-2026"
+ },
+ {
+  "id": "8aba18f882e7",
+  "ts": "2026-12-06T21:35:51.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Max Verstappen reveals final lap tears after dedicating Abu Dhabi GP victory to late uncle and family - Great Driffield Radio",
+   "ru": "Max Verstappen reveals final lap tears after dedicating Abu Dhabi GP victory to late uncle and family - Great Driffield Radio"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFFXS2FQSFUxTDczTTJzR3NnX3JMSXAwdXdpa0JLUmVzUmNHR1BrUnhJUFRNRS1aSmZybG53U1B6a01uX3oxUjRQS3hXeVhkQVdIOHNfVUp1Ujh3eW8yNWNFenJCMDlleV9xOF9OVkJxa1RqMVhDWS1wcjREaXFnM2o4YVBTSGU5OEJwYWY1dHBPVG5TZVJPMDVnRzhNaUlnWmMxczRxVW5odThsRTVTdS1SSzR0Nk1uQ1RqQU5vME00R2FRc085N2dNeVk4eW01eHdoR0hZN1hoQk0?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFFXS2FQSFUxTDczTTJzR3NnX3JMSXAwdXdpa0JLUmVzUmNHR1BrUnhJUFRNRS1aSmZybG53U1B6a01uX3oxUjRQS3hXeVhkQVdIOHNfVUp1Ujh3eW8yNWNFenJCMDlleV9xOF9OVkJxa1RqMVhDWS1wcjREaXFnM2o4YVBTSGU5OEJwYWY1dHBPVG5TZVJPMDVnRzhNaUlnWmMxczRxVW5odThsRTVTdS1SSzR0Nk1uQ1RqQU5vME00R2FRc085N2dNeVk4eW01eHdoR0hZN1hoQk0?oc=5",
+  "source": "Great Driffield Radio",
+  "lang": "en"
  },
  {
   "id": "e03f2ce2fa88",
@@ -1521,6 +5673,23 @@
   "lang": "en"
  },
  {
+  "id": "9f33be263eb6",
+  "ts": "2026-11-03T08:00:00.000Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Brunch & Cake and Boo Boo Laand are bringing a brand-new café concept to Riyadh - What's On Saudi Arabia",
+   "ru": "Brunch & Cake and Boo Boo Laand are bringing a brand-new café concept to Riyadh - What's On Saudi Arabia"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemFJVC1VTHVSMFhSM3d6TnNuRmxfX3FJVngwUktGeThrMGpodkVqWXhBdmNlcFoyNmpNX0JMUF9PUFhLY0dERFN5N2l2NnkzMDJpOFNCdFZMZjhLVkhfWmpSNWF0dnpuM3h6b2dJeW9KazM1UmNWSnJ6bWh2WkU2cDN2cWtBU19v?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemFJVC1VTHVSMFhSM3d6TnNuRmxfX3FJVngwUktGeThrMGpodkVqWXhBdmNlcFoyNmpNX0JMUF9PUFhLY0dERFN5N2l2NnkzMDJpOFNCdFZMZjhLVkhfWmpSNWF0dnpuM3h6b2dJeW9KazM1UmNWSnJ6bWh2WkU2cDN2cWtBU19v?oc=5",
+  "source": "What's On Saudi Arabia",
+  "lang": "en"
+ },
+ {
   "id": "37fdada297ef",
   "ts": "2026-11-02T08:00:00.000Z",
   "competitor": "_market",
@@ -2300,6 +6469,23 @@
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb29uMG1ZRWZPVEg3bm5MbXIwdmxIc3pvN0tCV0NucUdBTmlOU2pIMjFLXzJ1dm5STDl3dVFGMnBCQlhNU3RzQmo5TWdaMmRpQ2RIeV9qOC1lRm5jVko3U3BvakljZjF4SHZ3aDFNX0hHaFRTcnpXTmlmeUE3Q2hsZWs5TGZRYW44dXNnYXlWNWQxQ2ZSdHZJUHlhMVZ4ZWdudV9Ca0R3a2U0YXdXOF90UDc5YlpKcFhLU0xlQ1BlMHJDb1gtSExhdkNGcldfWV9OSnZ3V3Awdk8?oc=5",
   "key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb29uMG1ZRWZPVEg3bm5MbXIwdmxIc3pvN0tCV0NucUdBTmlOU2pIMjFLXzJ1dm5STDl3dVFGMnBCQlhNU3RzQmo5TWdaMmRpQ2RIeV9qOC1lRm5jVko3U3BvakljZjF4SHZ3aDFNX0hHaFRTcnpXTmlmeUE3Q2hsZWs5TGZRYW44dXNnYXlWNWQxQ2ZSdHZJUHlhMVZ4ZWdudV9Ca0R3a2U0YXdXOF90UDc5YlpKcFhLU0xlQ1BlMHJDb1gtSExhdkNGcldfWV9OSnZ3V3Awdk8?oc=5",
   "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
+  "id": "2109d262fda1",
+  "ts": "2026-07-15T07:00:00.000Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Zamania by Leo & Loona opens at Ibn Battuta Mall - TradeArabia",
+   "ru": "Zamania by Leo & Loona opens at Ibn Battuta Mall - TradeArabia"
+  },
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEVNS3VhT1g3aFQteEFyWGJZWXlFQ2pOWkdyM0h1cEZvdncxaDc5eFR1VmtlRGx5VFRvYTdnOVM5aXFlMEhhVV9CcHVhZDlhcUY2akZwSGtERUZsWk9WT0FZeTBHMUdUdjI1a01YWmxzNFN6c3pyZkZxVTVsdUlKYXc1OVVTYmM1UmU3V2VGQS1xMmdJ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMEVNS3VhT1g3aFQteEFyWGJZWXlFQ2pOWkdyM0h1cEZvdncxaDc5eFR1VmtlRGx5VFRvYTdnOVM5aXFlMEhhVV9CcHVhZDlhcUY2akZwSGtERUZsWk9WT0FZeTBHMUdUdjI1a01YWmxzNFN6c3pyZkZxVTVsdUlKYXc1OVVTYmM1UmU3V2VGQS1xMmdJ?oc=5",
+  "source": "TradeArabia",
   "lang": "en"
  },
  {
