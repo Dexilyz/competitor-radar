@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://www.kidoos-uae.com": {
    "ok": true,
@@ -23,33 +23,6 @@
     "“Nice play area for kids, suitable for different children ages starting from 8 months. My baby enjoyed playing there. Prices are good for unlimited playtime, but I think the unlimited timing is for specific age group. They have a small cafe inside. I will definitely visit it again!”",
     "\"A truly wonderful place, highly suitable for children from 8 months up to 12 years old. It offers a wide variety of games that cater to different age groups. The staff are highly respectful and cooperative with the children, showing continuous care and close attention to them throughout their time at the venue.\"",
     "\"It was excellent, honestly. The place was very clean, and I'm currently seeing them have dance programs for children and they give out sweets to kids. It was very enjoyable, I highly recommend it, and the entire staff was excellent in their dealings.\""
-   ]
-  },
-  "https://www.kidoos-uae.com/dmschooltrip": {
-   "ok": true,
-   "url": "https://www.kidoos-uae.com/dmschooltrip",
-   "title": "Affordable School Visits from AED 25 | Kidoos Indoor Playground — Kidoos Entertainment",
-   "h1": "",
-   "description": "Affordable, active, and unforgettable! Kidoos school trip packages start at AED 25 per student—perfect for group fun and learning.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Dalma Mall Branch School Trip Booking",
-    "Need Help?"
-   ]
-  },
-  "https://www.kidoos-uae.com/store": {
-   "ok": true,
-   "url": "https://www.kidoos-uae.com/store",
-   "title": "Store 2 — Kidoos Entertainment",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Store"
    ]
   },
   "https://www.kidoos-uae.com/cart": {
@@ -119,7 +92,7 @@
    "dates": {},
    "headings": [
     "One Place for Play, Learning & Discovery",
-    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
+    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
     "Visit Us"
    ]
   },
@@ -303,17 +276,6 @@
     "Frequently Asked Questions & T&Cs"
    ]
   },
-  "https://www.kidoos-uae.com/search": {
-   "ok": true,
-   "url": "https://www.kidoos-uae.com/search",
-   "title": "Kidoos Entertainment",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
   "https://www.kidoos-uae.com/summer-camp": {
    "ok": true,
    "url": "https://www.kidoos-uae.com/summer-camp",
@@ -366,40 +328,40 @@
    "prices": {},
    "offers": {},
    "dates": {
-    "creativity workshop 30 june to 4 july": {
-     "what": "Creativity Workshop",
+    "workshop 30 june to 4 july": {
+     "what": "Workshop",
      "when": "30 June to 4 July"
     },
     "and week 6   4 to 8 august": {
      "what": "and Week 6 ( )",
      "when": "4 to 8 August"
     },
-    "little scientist 7 to 11 july": {
-     "what": "Little Scientist",
+    "scientist 7 to 11 july": {
+     "what": "Scientist",
      "when": "7 to 11 July"
     },
     "and week 7   11 to 15 august": {
      "what": "and Week 7 ( )",
      "when": "11 to 15 August"
     },
-    "little chef 14 to 18 july": {
-     "what": "Little Chef",
+    "buy now 14 to 18 july": {
+     "what": "BUY NOW",
      "when": "14 to 18 July"
     },
     "and week 8   18 to 22 august": {
      "what": "and Week 8 ( )",
      "when": "18 to 22 August"
     },
-    "little gardener 21 june to 25 july": {
-     "what": "Little Gardener",
+    "gardener 21 june to 25 july": {
+     "what": "Gardener",
      "when": "21 June to 25 July"
     },
     "and week 9   25 to 29 august": {
      "what": "and Week 9 ( )",
      "when": "25 to 29 August"
     },
-    "lets move 28 july to 1 august": {
-     "what": "Let's Move",
+    "buy now 28 july to 1 august": {
+     "what": "BUY NOW",
      "when": "28 July to 1 August"
     }
    },
@@ -685,6 +647,20 @@
     "Need Help?"
    ]
   },
+  "https://www.kidoos-uae.com/dmschooltrip": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dmschooltrip",
+   "title": "Affordable School Visits from AED 25 | Kidoos Indoor Playground — Kidoos Entertainment",
+   "h1": "",
+   "description": "Affordable, active, and unforgettable! Kidoos school trip packages start at AED 25 per student—perfect for group fun and learning.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch School Trip Booking",
+    "Need Help?"
+   ]
+  },
   "https://www.kidoos-uae.com/vipbooking-1": {
    "ok": true,
    "url": "https://www.kidoos-uae.com/vipbooking-1",
@@ -753,6 +729,30 @@
     "Outdoor Party Packages (Weekdays)",
     "Need Help?"
    ]
+  },
+  "https://www.kidoos-uae.com/store": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/store",
+   "title": "Store 2 — Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Store"
+   ]
+  },
+  "https://www.kidoos-uae.com/search": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/search",
+   "title": "Kidoos Entertainment",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://www.kidoos-uae.com/outdoor-party-we": {
    "ok": true,

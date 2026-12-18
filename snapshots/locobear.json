@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://locobear.ae": {
    "ok": true,
@@ -60,116 +60,6 @@
   "https://locobear.ae/softplay": {
    "ok": true,
    "url": "https://locobear.ae/softplay",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/birthday-party": {
-   "ok": true,
-   "url": "https://locobear.ae/birthday-party",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/venue-privatization": {
-   "ok": true,
-   "url": "https://locobear.ae/venue-privatization",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/offers": {
-   "ok": true,
-   "url": "https://locobear.ae/offers",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/price": {
-   "ok": true,
-   "url": "https://locobear.ae/price",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/tourist-offers": {
-   "ok": true,
-   "url": "https://locobear.ae/tourist-offers",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/winter-camp-dubai": {
-   "ok": true,
-   "url": "https://locobear.ae/winter-camp-dubai",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/book-spot": {
-   "ok": true,
-   "url": "https://locobear.ae/book-spot",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/summer-camp": {
-   "ok": true,
-   "url": "https://locobear.ae/summer-camp",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/half-term-camp": {
-   "ok": true,
-   "url": "https://locobear.ae/half-term-camp",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://locobear.ae/campus-goes-loco-brochure": {
-   "ok": true,
-   "url": "https://locobear.ae/campus-goes-loco-brochure",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
@@ -255,6 +145,17 @@
    "dates": {},
    "headings": []
   },
+  "https://locobear.ae/birthday-party": {
+   "ok": true,
+   "url": "https://locobear.ae/birthday-party",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
   "https://locobear.ae/team-building": {
    "ok": true,
    "url": "https://locobear.ae/team-building",
@@ -269,6 +170,61 @@
   "https://locobear.ae/school-trips": {
    "ok": true,
    "url": "https://locobear.ae/school-trips",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/venue-privatization",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/offers": {
+   "ok": true,
+   "url": "https://locobear.ae/offers",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/price": {
+   "ok": true,
+   "url": "https://locobear.ae/price",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/tourist-offers": {
+   "ok": true,
+   "url": "https://locobear.ae/tourist-offers",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/winter-camp-dubai": {
+   "ok": true,
+   "url": "https://locobear.ae/winter-camp-dubai",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
@@ -332,6 +288,17 @@
    "dates": {},
    "headings": []
   },
+  "https://locobear.ae/book-spot": {
+   "ok": true,
+   "url": "https://locobear.ae/book-spot",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
   "https://locobear.ae/faqs": {
    "ok": true,
    "url": "https://locobear.ae/faqs",
@@ -366,16 +333,59 @@
    "headings": []
   },
   "https://locobear.ae/termsandconditions": {
-   "ok": false,
+   "ok": true,
    "url": "https://locobear.ae/termsandconditions",
-   "status": 0,
-   "error": "fetch failed"
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://locobear.ae/privacy-policy": {
-   "ok": false,
+   "ok": true,
    "url": "https://locobear.ae/privacy-policy",
-   "status": 0,
-   "error": "fetch failed"
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/summer-camp": {
+   "ok": true,
+   "url": "https://locobear.ae/summer-camp",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/half-term-camp": {
+   "ok": true,
+   "url": "https://locobear.ae/half-term-camp",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/campus-goes-loco-brochure": {
+   "ok": true,
+   "url": "https://locobear.ae/campus-goes-loco-brochure",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://locobear.ae/author/sujit": {
    "ok": false,

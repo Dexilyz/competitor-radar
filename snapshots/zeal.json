@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://zealcentre.ae": {
    "ok": true,
@@ -19,21 +19,6 @@
     "GAMES",
     "EAT & DRINK",
     "ATTRACTIONS"
-   ]
-  },
-  "https://www.zealcentre.ae/fizz-restaurant/food": {
-   "ok": true,
-   "url": "https://www.zealcentre.ae/fizz-restaurant/food",
-   "title": "Food",
-   "h1": "FOOD & BEVERAGES",
-   "description": "Zeal Entertainment Centre",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "WELCOME TO FIZZ RESTAURANT & CAFE",
-    "FOOD & BEVERAGES",
-    "MENU"
    ]
   },
   "https://zealcentre.ae/about-zeal": {
@@ -133,12 +118,6 @@
     "SHISHA LOUNGE",
     "MENU"
    ]
-  },
-  "https://zealcentre.ae/fizz-restaurant/beverages": {
-   "ok": false,
-   "url": "https://zealcentre.ae/fizz-restaurant/beverages",
-   "status": 410,
-   "error": null
   },
   "https://zealcentre.ae/events-promos": {
    "ok": true,
@@ -262,12 +241,6 @@
     "EVENTS & PROMOTIONS",
     "Stay tuned for New Events & Promotions"
    ]
-  },
-  "https://www.zealcentre.ae/fizz-restaurant/beverages": {
-   "ok": false,
-   "url": "https://www.zealcentre.ae/fizz-restaurant/beverages",
-   "status": 410,
-   "error": null
   },
   "https://www.zealcentre.ae/contact-us": {
    "ok": true,
@@ -618,6 +591,21 @@
     "SUPER KEEPER"
    ]
   },
+  "https://www.zealcentre.ae/fizz-restaurant/food": {
+   "ok": true,
+   "url": "https://www.zealcentre.ae/fizz-restaurant/food",
+   "title": "Food",
+   "h1": "FOOD & BEVERAGES",
+   "description": "Zeal Entertainment Centre",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "WELCOME TO FIZZ RESTAURANT & CAFE",
+    "FOOD & BEVERAGES",
+    "MENU"
+   ]
+  },
   "https://www.zealcentre.ae/events-promos/snow-bowling-offer": {
    "ok": true,
    "url": "https://www.zealcentre.ae/events-promos/snow-bowling-offer",
@@ -692,6 +680,12 @@
    "headings": [
     "Winter Chillax Offer"
    ]
+  },
+  "https://zealcentre.ae/fizz-restaurant/beverages": {
+   "ok": false,
+   "url": "https://zealcentre.ae/fizz-restaurant/beverages",
+   "status": 410,
+   "error": null
   },
   "https://www.zealcentre.ae/events/birthday-parties": {
    "ok": true,

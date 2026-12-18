@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -18,6 +18,588 @@
     "Ways to Play",
     "Open Mode",
     "THE GAMES AWAIT"
+   ]
+  },
+  "https://playactivate.com/location/eglinton-town-centre": {
+   "ok": false,
+   "url": "https://playactivate.com/location/eglinton-town-centre",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/regina": {
+   "ok": true,
+   "url": "https://playactivate.com/location/regina",
+   "title": "Activate Regina | Active Games in Saskatchewan",
+   "h1": "",
+   "description": "Activate Regina, SK has 12 interactive game rooms, including Portals and Grid. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pickering": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pickering",
+   "title": "Activate Pickering | Active Games in Ontario",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Pickering, ON. 11 active game rooms for friends, families, school groups and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/mississauga": {
+   "ok": false,
+   "url": "https://playactivate.com/location/mississauga",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/london-ontario": {
+   "ok": false,
+   "url": "https://playactivate.com/location/london-ontario",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/langley": {
+   "ok": false,
+   "url": "https://playactivate.com/location/langley",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/halifax": {
+   "ok": true,
+   "url": "https://playactivate.com/location/halifax",
+   "title": "Activate Halifax | Active Games in Nova Scotia",
+   "h1": "Play Today at Halifax",
+   "description": "Play, compete and sweat a little at Activate Halifax, NS. 10 active game rooms for friends, families, school groups and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Play Today at Halifax",
+    "Ways to Play",
+    "Open Mode",
+    "Ready to play today?",
+    "Level-up your next event",
+    "Halifax",
+    "Sign up for emails from Activate",
+    "Play with perks",
+    "Game Rooms at Halifax",
+    "Where do you rank?",
+    "People love us",
+    "FAQ's"
+   ]
+  },
+  "https://playactivate.com/location/edmonton-west": {
+   "ok": true,
+   "url": "https://playactivate.com/location/edmonton-west",
+   "title": "Activate Edmonton West | Active Games in Edmonton, AB",
+   "h1": "",
+   "description": "10 interactive game rooms at Activate Edmonton West in Edmonton, AB. Take on Hide, Control and the rest, then see where you land on the leaderboard.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/edmonton-south": {
+   "ok": true,
+   "url": "https://playactivate.com/location/edmonton-south",
+   "title": "Activate Edmonton South | Active Games in Edmonton, AB",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Edmonton South in Edmonton, AB. 10 active game rooms for friends, families, school groups and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/coquitlam": {
+   "ok": false,
+   "url": "https://playactivate.com/location/coquitlam",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/cambridge": {
+   "ok": false,
+   "url": "https://playactivate.com/location/cambridge",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/calgary-south-west": {
+   "ok": false,
+   "url": "https://playactivate.com/location/calgary-south-west",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/calgary-north": {
+   "ok": true,
+   "url": "https://playactivate.com/location/calgary-north",
+   "title": "Activate Calgary North | Active Games in Calgary, AB",
+   "h1": "location.hero.bullet",
+   "description": "Play, compete and sweat a little at Activate Calgary North in Calgary, AB. 11 active game rooms for friends, families, school groups and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "location.hero.bullet",
+    "Ways to Play",
+    "Open Mode",
+    "Ready to play today?",
+    "Level-up your next event",
+    "Calgary (North)",
+    "Sign up for emails from Activate",
+    "Play with perks",
+    "location.gameRoomsHeadline",
+    "Where do you rank?",
+    "People love us",
+    "FAQ's"
+   ]
+  },
+  "https://playactivate.com/location/burlington": {
+   "ok": true,
+   "url": "https://playactivate.com/location/burlington",
+   "title": "Activate Burlington | Active Games in Ontario",
+   "h1": "",
+   "description": "Activate Burlington, ON has 13 interactive game rooms, including Press and Grid. Easy to play, hard to beat. Book your session online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/birmingham": {
+   "ok": true,
+   "url": "https://playactivate.com/location/birmingham",
+   "title": "Activate Birmingham | Active Games in Alabama",
+   "h1": "",
+   "description": "Play, compete and sweat a little at Activate Birmingham, AL. Game rooms like Strike and Hoops, for friends, families and work teams.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/room/hoops": {
+   "ok": false,
+   "url": "https://playactivate.com/room/hoops",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/trench": {
+   "ok": false,
+   "url": "https://playactivate.com/room/trench",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/strike": {
+   "ok": false,
+   "url": "https://playactivate.com/room/strike",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/scan": {
+   "ok": false,
+   "url": "https://playactivate.com/room/scan",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/push": {
+   "ok": true,
+   "url": "https://playactivate.com/room/push",
+   "title": "Push Game Room | Activate Games",
+   "h1": "PUSH",
+   "description": "Some buttons are made to be pushed. This room has over 400 of them with games all about speed, memorization, and more.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PUSH",
+    "Push",
+    "Keys to Success",
+    "Strategy",
+    "Hand-Eye Coordination",
+    "Communication",
+    "Games offered in Push",
+    "Love Push? Try these rooms",
+    "Press",
+    "Strike",
+    "Pipes",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/room/press": {
+   "ok": true,
+   "url": "https://playactivate.com/room/press",
+   "title": "Press Game Room | Activate Games",
+   "h1": "PRESS",
+   "description": "Press the big glowing button. Just make sure it’s the right one, in the right order, at the right moment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PRESS",
+    "Press",
+    "Keys to Success",
+    "Strategy",
+    "Hand-Eye Coordination",
+    "Communication",
+    "Games offered in Press",
+    "Love Press? Try these rooms",
+    "Strike",
+    "Hoops",
+    "Scan",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/room/portals": {
+   "ok": true,
+   "url": "https://playactivate.com/room/portals",
+   "title": "Portals Game Room | Activate Games",
+   "h1": "PORTALS",
+   "description": "In one portal and out the other. It would be a lot simpler if they weren’t so far apart, but where’s the fun in that?",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PORTALS",
+    "Portals",
+    "Keys to Success",
+    "Agility",
+    "Hand-Eye Coordination",
+    "Communication",
+    "Games offered in Portals",
+    "Love Portals? Try these rooms",
+    "Pipes",
+    "Strike",
+    "Hoops",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/room/pipes": {
+   "ok": true,
+   "url": "https://playactivate.com/room/pipes",
+   "title": "Pipes Game Room | Activate Games",
+   "h1": "PIPES",
+   "description": "In, out, over, and back. This room is designed to tie your brain in knots. That’s what makes it fun.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "PIPES",
+    "Pipes",
+    "Keys to Success",
+    "Agility",
+    "Hand-Eye Coordination",
+    "Communication",
+    "Games offered in Pipes",
+    "Love Pipes? Try these rooms",
+    "Strike",
+    "Hoops",
+    "Press",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/room/mega-laser": {
+   "ok": false,
+   "url": "https://playactivate.com/room/mega-laser",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/room/mega-grid": {
+   "ok": false,
+   "url": "https://playactivate.com/room/mega-grid",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/laser": {
+   "ok": false,
+   "url": "https://playactivate.com/room/laser",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/hide": {
+   "ok": false,
+   "url": "https://playactivate.com/room/hide",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/grip": {
+   "ok": false,
+   "url": "https://playactivate.com/room/grip",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/control": {
+   "ok": false,
+   "url": "https://playactivate.com/room/control",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/room/climb": {
+   "ok": true,
+   "url": "https://playactivate.com/room/climb",
+   "title": "Climb Game Room | Activate Games",
+   "h1": "CLIMB",
+   "description": "Rock climbing with landmines. Getting from point A to point B has never been more challenging.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "CLIMB",
+    "Climb",
+    "Keys to Success",
+    "Speed",
+    "Precision",
+    "Multitasking",
+    "Games offered in Climb",
+    "Love Climb? Try these rooms",
+    "Grip",
+    "Press",
+    "Control",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/room/arena": {
+   "ok": true,
+   "url": "https://playactivate.com/room/arena",
+   "title": "Arena Game Room | Activate Games",
+   "h1": "ARENA",
+   "description": "So many targets. So little time. In this room, your job is to throw dodgeballs with the speed and accuracy of a pro.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "ARENA",
+    "Arena",
+    "Keys to Success",
+    "Speed",
+    "Hand-eye Coordination",
+    "Precision",
+    "Games offered in Arena",
+    "Love Arena? Try these rooms",
+    "Strike",
+    "Hoops",
+    "Press",
+    "LEVEL UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/play-has-arrived-in-germany-activate-opens-first-germany-location-in-berlin-in-partnership-with-vrex-entertainment-sounds-fun-entertainment": {
+   "ok": true,
+   "url": "https://playactivate.com/media/play-has-arrived-in-germany-activate-opens-first-germany-location-in-berlin-in-partnership-with-vrex-entertainment-sounds-fun-entertainment",
+   "title": "PLAY HAS ARRIVED IN GERMANY - ACTIVATE OPENS FIRST GERMANY LOCATION IN BERLIN IN PARTNERSHIP WITH VREX ENTERTAINMENT & SOUNDS FUN ENTERTAINMENT",
+   "h1": "PLAY HAS ARRIVED IN GERMANY - ACTIVATE OPENS FIRST GERMANY LOCATION IN BERLIN IN PARTNERSHIP WITH VREX ENTERTAINMENT & SOUNDS FUN ENTERTAINM",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "back to media august 17 2026": {
+     "what": "BACK TO MEDIA",
+     "when": "AUGUST 17, 2026"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "PLAY HAS ARRIVED IN GERMANY - ACTIVATE OPENS FIRST GERMANY LOCATION IN BERLIN IN PARTNERSHIP WITH VREX ENTERTAINMENT & SOUNDS FUN ENTERTAINMENT",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-named-one-of-north-americas-fastest-growing-technology-companies-on-deloittes-2026-technology-fast-500-tm-list": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-named-one-of-north-americas-fastest-growing-technology-companies-on-deloittes-2026-technology-fast-500-tm-list",
+   "title": "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+   "h1": "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+   "description": "Read full press release here.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate named one of north americas fastestgrowing technology companies on deloittes 2026": {
+     "what": "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+     "when": "November 18, 2026"
+    },
+    "more posts august 20 2026": {
+     "what": "More Posts",
+     "when": "August 20, 2026"
+    },
+    "read more august 17 2026": {
+     "what": "Read More",
+     "when": "August 17, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "Read More",
+     "when": "October 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "Read More",
+     "when": "September 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "Read More",
+     "when": "September 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "Read More",
+     "when": "August 20, 2026"
+    }
+   },
+   "headings": [
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "More Posts",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "PLAY HAS ARRIVED IN GERMANY - ACTIVATE OPENS FIRST GERMANY LOCATION IN BERLIN IN PARTNERSHIP WITH VREX ENTERTAINMENT & SOUNDS FUN ENTERTAINMENT",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year"
+   ]
+  },
+  "https://playactivate.com/media/activate-ranks-no-26-on-deloittes-technology-fast-50-tm-list-with-958-revenue-growth": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-ranks-no-26-on-deloittes-technology-fast-50-tm-list-with-958-revenue-growth",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-games-winnipeg-now-open-at-3338-portage-ave": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-games-winnipeg-now-open-at-3338-portage-ave",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/majid-al-futtaim-entertainment-introduces-activate-the-world-s-first-active-gaming-experience-to-the-middle-east": {
+   "ok": false,
+   "url": "https://playactivate.com/media/majid-al-futtaim-entertainment-introduces-activate-the-world-s-first-active-gaming-experience-to-the-middle-east",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/now-open-activate-games-gatlinburg": {
+   "ok": false,
+   "url": "https://playactivate.com/media/now-open-activate-games-gatlinburg",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-games-now-offers-gaming-experience-at-the-domain": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-now-offers-gaming-experience-at-the-domain",
+   "title": "Activate Games now offers gaming experience at The Domain",
+   "h1": "Activate Games now offers gaming experience at The Domain",
+   "description": "For more details on what to know, click here. Read the full story on Community Impact →",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate games now offers gaming experience at the domain december 31 2024": {
+     "what": "Activate Games now offers gaming experience at The Domain",
+     "when": "DECEMBER 31, 2024"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games now offers gaming experience at The Domain",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/best-places-to-play-games-in-austin-on-your-next-trip-to-the-gaming-capital": {
+   "ok": true,
+   "url": "https://playactivate.com/media/best-places-to-play-games-in-austin-on-your-next-trip-to-the-gaming-capital",
+   "title": "Best places to play games in Austin on your next trip to the gaming capital",
+   "h1": "Best places to play games in Austin on your next trip to the gaming capital",
+   "description": "This viral TikTok game opened its first Austin location at the Domain in late December. Activate Games offers over a dozen interactive rooms featuring…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "best places to play games in austin on your next trip to the gaming capital december 29 20": {
+     "what": "Best places to play games in Austin on your next trip to the gaming capital",
+     "when": "DECEMBER 29, 2024"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Best places to play games in Austin on your next trip to the gaming capital",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
    ]
   },
   "https://playactivate.com/location/raleigh": {
@@ -52,24 +634,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/pointe-orlando": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pointe-orlando",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodbridge": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodbridge",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/new-jersey-cherry-hill": {
-   "ok": false,
-   "url": "https://playactivate.com/location/new-jersey-cherry-hill",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/union-square": {
    "ok": true,
@@ -116,18 +680,6 @@
     "Player Leaderboard",
     "Frequently Asked Questions"
    ]
-  },
-  "https://playactivate.com/location/las-vegas-town-square": {
-   "ok": false,
-   "url": "https://playactivate.com/location/las-vegas-town-square",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/kansas-city": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/fishers": {
    "ok": true,
@@ -187,24 +739,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/americandream": {
-   "ok": false,
-   "url": "https://playactivate.com/location/americandream",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/dublin": {
-   "ok": false,
-   "url": "https://playactivate.com/location/dublin",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/detroit": {
-   "ok": false,
-   "url": "https://playactivate.com/location/detroit",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/university-park": {
    "ok": true,
@@ -278,12 +812,6 @@
     "Frequently Asked Questions"
    ]
   },
-  "https://playactivate.com/location/culver-city": {
-   "ok": false,
-   "url": "https://playactivate.com/location/culver-city",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/columbus": {
    "ok": true,
    "url": "https://playactivate.com/location/columbus",
@@ -342,24 +870,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/river-north": {
-   "ok": false,
-   "url": "https://playactivate.com/location/river-north",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/oakbrook": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oakbrook",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/naperville": {
-   "ok": false,
-   "url": "https://playactivate.com/location/naperville",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/charlotte": {
    "ok": true,
@@ -469,30 +979,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/domain": {
-   "ok": false,
-   "url": "https://playactivate.com/location/domain",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/aurora": {
-   "ok": false,
-   "url": "https://playactivate.com/location/aurora",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/buckhead": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buckhead",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/alpharetta": {
-   "ok": false,
-   "url": "https://playactivate.com/location/alpharetta",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/winnipeg-west": {
    "ok": true,
@@ -850,7 +1336,7 @@
   }
  },
  "social": {
-  "youtube": "https://www.youtube.com/s/player/b6fad11a/www-widgetapi.vflset/www-widgetapi.js",
+  "youtube": "https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js",
   "instagram": "https://instagram.com/activategames",
   "tiktok": "https://tiktok.com/@activategames",
   "facebook": "https://facebook.com/activategames"
@@ -864,6 +1350,7 @@
   "https://playactivate.com/community-donation",
   "https://playactivate.com/contact",
   "https://playactivate.com/corporate-events",
+  "https://playactivate.com/domain",
   "https://playactivate.com/e-commerce-website-disclosures",
   "https://playactivate.com/fall-free-90-minute-admission-terms-and-conditions",
   "https://playactivate.com/faq",
@@ -1695,12 +2182,12 @@
  "home": "https://playactivate.com/",
  "images": [
   {
-   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1920,c_limit/v1785506926/2026_02_11-12_Activate_LOBBY_4920_WebsiteNew_size_1_ieon4y.jpg",
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1280,c_limit/v1785506926/2026_02_11-12_Activate_LOBBY_4920_WebsiteNew_size_1_ieon4y.jpg",
    "alt": "Guests at the Activate front desk beneath the lobby's branded screen.",
    "w": 1280
   },
   {
-   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1920,c_limit/v1785506926/2026_02_11-12_Activate_CONTROL_4133_WebsiteNew_size_1_av1ajw.jpg",
+   "src": "https://res.cloudinary.com/playactivate-v2/image/upload/f_auto,q_auto,w_1280,c_limit/v1785506926/2026_02_11-12_Activate_CONTROL_4133_WebsiteNew_size_1_av1ajw.jpg",
    "alt": "Players cheer with arms raised in front of the Control room's glowing green screen.",
    "w": 1280
   },
@@ -1759,6 +2246,9 @@
  "logo": "",
  "icon": "https://playactivate.com/favicon.ico",
  "sitemap": {
+  "https://playactivate.com/tournament-of-champions": "2026-12-16",
+  "https://playactivate.com/privacy-policy": "2026-12-15",
+  "https://playactivate.com/terms-conditions": "2026-12-15",
   "https://playactivate.com/agl/terms": "2026-12-10",
   "https://playactivate.com/fall-free-90-minute-admission-terms-and-conditions": "2026-12-10",
   "https://playactivate.com/community-donation": "2026-12-10",
@@ -1769,11 +2259,9 @@
   "https://playactivate.com/team-mode": "2026-11-25",
   "https://playactivate.com/open-mode": "2026-11-25",
   "https://playactivate.com/quebec-terms-and-conditions": "2026-11-25",
-  "https://playactivate.com/terms-conditions": "2026-11-25",
   "https://playactivate.com/scores": "2026-11-25",
   "https://playactivate.com/school-groups": "2026-11-25",
   "https://playactivate.com/privacy-policy-quebec": "2026-11-25",
-  "https://playactivate.com/privacy-policy": "2026-11-25",
   "https://playactivate.com/media": "2026-11-25",
   "https://playactivate.com/groups-parties": "2026-11-25",
   "https://playactivate.com/gift-cards": "2026-11-25",
@@ -1784,7 +2272,6 @@
   "https://playactivate.com/franchising": "2026-11-25",
   "https://playactivate.com/contact": "2026-11-25",
   "https://playactivate.com/careers": "2026-11-25",
-  "https://playactivate.com/tournament-of-champions": "2026-11-25",
   "https://playactivate.com/terms_and_conditions/Player-of-the-game": "2026-11-25",
   "https://playactivate.com/about": "2026-11-25",
   "https://playactivate.com/patents": "2026-11-24",
@@ -1802,9 +2289,11 @@
   "https://playactivate.com/leagues/season-info": "",
   "https://playactivate.com/leagues/leaderboard": "",
   "https://playactivate.com/leagues/schedule": "",
+  "https://playactivate.com/location/miami": "2026-12-17",
+  "https://playactivate.com/location/boston-burlington": "2026-12-14",
+  "https://playactivate.com/location/union-square": "2026-12-14",
   "https://playactivate.com/location/milwaukee": "2026-12-11",
   "https://playactivate.com/location/jacksonville": "2026-12-11",
-  "https://playactivate.com/location/miami": "2026-12-11",
   "https://playactivate.com/location/houston-baybrook": "2026-12-11",
   "https://playactivate.com/location/ontario-ontario-mills": "2026-12-09",
   "https://playactivate.com/location/roosevelt-field": "2026-12-08",
@@ -1830,7 +2319,6 @@
   "https://playactivate.com/location/pointe-orlando": "2026-12-08",
   "https://playactivate.com/location/woodbridge": "2026-12-08",
   "https://playactivate.com/location/new-jersey-cherry-hill": "2026-12-08",
-  "https://playactivate.com/location/union-square": "2026-12-08",
   "https://playactivate.com/location/louisville": "2026-12-08",
   "https://playactivate.com/location/lexington": "2026-12-08",
   "https://playactivate.com/location/las-vegas-town-square": "2026-12-08",
@@ -1853,7 +2341,6 @@
   "https://playactivate.com/location/naperville": "2026-12-08",
   "https://playactivate.com/location/charlotte": "2026-12-08",
   "https://playactivate.com/location/boston-south-bay": "2026-12-08",
-  "https://playactivate.com/location/boston-burlington": "2026-12-08",
   "https://playactivate.com/location/mallofamerica": "2026-12-08",
   "https://playactivate.com/location/baltimorewhitemarsh": "2026-12-08",
   "https://playactivate.com/location/domain": "2026-12-08",
@@ -2116,6 +2603,19 @@
   "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location": "2026-09-29",
   "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year": "2026-09-25",
   "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend": "2026-09-07",
+  "https://playactivate.com/location/miami/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/miami/birthday-parties": "2026-10-29",
+  "https://playactivate.com/location/miami/school-groups": "2026-10-21",
+  "https://playactivate.com/location/miami/corporate-events": "2026-10-21",
+  "https://playactivate.com/location/boston-burlington/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/boston-burlington/birthday-parties": "2026-10-03",
+  "https://playactivate.com/location/boston-burlington/school-groups": "2026-10-21",
+  "https://playactivate.com/location/boston-burlington/corporate-events": "2026-10-03",
+  "https://playactivate.com/location/union-square/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/union-square/birthday-parties": "2026-09-08",
+  "https://playactivate.com/location/union-square/school-groups": "2026-10-21",
+  "https://playactivate.com/location/union-square/corporate-events": "2026-10-21",
+  "https://playactivate.com/location/union-square/sfe-holidays": "2026-10-03",
   "https://playactivate.com/location/milwaukee/groups-parties": "2026-10-21",
   "https://playactivate.com/location/milwaukee/birthday-parties": "2026-10-02",
   "https://playactivate.com/location/milwaukee/school-groups": "2026-10-21",
@@ -2124,10 +2624,6 @@
   "https://playactivate.com/location/jacksonville/birthday-parties": "2026-10-21",
   "https://playactivate.com/location/jacksonville/school-groups": "2026-10-21",
   "https://playactivate.com/location/jacksonville/corporate-events": "2026-10-21",
-  "https://playactivate.com/location/miami/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/miami/birthday-parties": "2026-10-29",
-  "https://playactivate.com/location/miami/school-groups": "2026-10-21",
-  "https://playactivate.com/location/miami/corporate-events": "2026-10-21",
   "https://playactivate.com/location/houston-baybrook/groups-parties": "2026-11-16",
   "https://playactivate.com/location/houston-baybrook/birthday-parties": "2026-11-16",
   "https://playactivate.com/location/houston-baybrook/school-groups": "2026-11-16",
@@ -2219,11 +2715,6 @@
   "https://playactivate.com/location/new-jersey-cherry-hill/corporate-events": "2026-10-21",
   "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass": "2026-09-11",
   "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays": "2026-10-03",
-  "https://playactivate.com/location/union-square/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/union-square/birthday-parties": "2026-09-08",
-  "https://playactivate.com/location/union-square/school-groups": "2026-10-21",
-  "https://playactivate.com/location/union-square/corporate-events": "2026-10-21",
-  "https://playactivate.com/location/union-square/sfe-holidays": "2026-10-03",
   "https://playactivate.com/location/louisville/groups-parties": "2026-10-21",
   "https://playactivate.com/location/louisville/birthday-parties": "2026-09-08",
   "https://playactivate.com/location/louisville/school-groups": "2026-10-21",
@@ -2351,10 +2842,6 @@
   "https://playactivate.com/location/boston-south-bay/corporate-events": "2026-10-21",
   "https://playactivate.com/location/boston-south-bay/sfe-fallplaypass": "2026-09-11",
   "https://playactivate.com/location/boston-south-bay/sfe-holidays": "2026-10-03",
-  "https://playactivate.com/location/boston-burlington/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/boston-burlington/birthday-parties": "2026-10-03",
-  "https://playactivate.com/location/boston-burlington/school-groups": "2026-10-21",
-  "https://playactivate.com/location/boston-burlington/corporate-events": "2026-10-03",
   "https://playactivate.com/location/mallofamerica/groups-parties": "2026-10-21",
   "https://playactivate.com/location/mallofamerica/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/mallofamerica/school-groups": "2026-10-21",
@@ -2460,6 +2947,9 @@
   "https://playactivate.com/location/birmingham/corporate-events": "2026-10-21",
   "https://playactivate.com/location/birmingham/sfe-fallplaypass": "2026-09-11",
   "https://playactivate.com/location/birmingham/sfe-holidays": "2026-10-03",
+  "https://playactivate.com/fr-ca/tournoi-des-champions": "2026-12-16",
+  "https://playactivate.com/fr-ca/politique-de-confidentialite": "2026-12-15",
+  "https://playactivate.com/fr-ca/conditions-generales": "2026-12-15",
   "https://playactivate.com/fr-ca/fall-free-90-minute-admission-terms-and-conditions": "2026-12-10",
   "https://playactivate.com/fr-ca/don-communautaire": "2026-12-10",
   "https://playactivate.com/fr-ca/sfe-holidays": "2026-12-01",
@@ -2469,11 +2959,9 @@
   "https://playactivate.com/fr-ca/mode-team": "2026-11-25",
   "https://playactivate.com/fr-ca/mode-open": "2026-11-25",
   "https://playactivate.com/fr-ca/quebec-conditions-generales": "2026-11-25",
-  "https://playactivate.com/fr-ca/conditions-generales": "2026-11-25",
   "https://playactivate.com/fr-ca/resultats": "2026-11-25",
   "https://playactivate.com/fr-ca/groupes-scolaires": "2026-11-25",
   "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec": "2026-11-25",
-  "https://playactivate.com/fr-ca/politique-de-confidentialite": "2026-11-25",
   "https://playactivate.com/fr-ca/groupes-fetes": "2026-11-25",
   "https://playactivate.com/fr-ca/cartes-cadeaux": "2026-11-25",
   "https://playactivate.com/fr-ca/salles": "2026-11-25",
@@ -2483,7 +2971,6 @@
   "https://playactivate.com/fr-ca/franchisage": "2026-11-25",
   "https://playactivate.com/fr-ca/contact": "2026-11-25",
   "https://playactivate.com/fr-ca/carrieres": "2026-11-25",
-  "https://playactivate.com/fr-ca/tournoi-des-champions": "2026-11-25",
   "https://playactivate.com/fr-ca/terms_and_conditions/Player-of-the-game": "2026-11-25",
   "https://playactivate.com/fr-ca/a-propos": "2026-11-25",
   "https://playactivate.com/fr-ca/brevets": "2026-11-24",
@@ -2496,9 +2983,11 @@
   "https://playactivate.com/fr-ca/ligues/information-saison": "",
   "https://playactivate.com/fr-ca/ligues/classement": "",
   "https://playactivate.com/fr-ca/ligues/calendrier": "",
+  "https://playactivate.com/fr-ca/emplacement/miami": "2026-12-17",
+  "https://playactivate.com/fr-ca/emplacement/boston-burlington": "2026-12-14",
+  "https://playactivate.com/fr-ca/emplacement/union-square": "2026-12-14",
   "https://playactivate.com/fr-ca/emplacement/milwaukee": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/jacksonville": "2026-12-11",
-  "https://playactivate.com/fr-ca/emplacement/miami": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/houston-baybrook": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/ontario-ontario-mills": "2026-12-09",
   "https://playactivate.com/fr-ca/emplacement/roosevelt-field": "2026-12-08",
@@ -2524,7 +3013,6 @@
   "https://playactivate.com/fr-ca/emplacement/pointe-orlando": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/woodbridge": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/new-jersey-cherry-hill": "2026-12-08",
-  "https://playactivate.com/fr-ca/emplacement/union-square": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/louisville": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/lexington": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/las-vegas-town-square": "2026-12-08",
@@ -2547,7 +3035,6 @@
   "https://playactivate.com/fr-ca/emplacement/naperville": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/charlotte": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/boston-south-bay": "2026-12-08",
-  "https://playactivate.com/fr-ca/emplacement/boston-burlington": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/mallofamerica": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/baltimorewhitemarsh": "2026-12-08",
   "https://playactivate.com/fr-ca/emplacement/domain": "2026-12-08",
@@ -2699,7 +3186,46 @@
   "https://playactivate.com/location/alpharetta",
   "https://playactivate.com/location/winnipeg-west",
   "https://playactivate.com/location/winnipeg-east",
-  "https://playactivate.com/location/toronto-stockyards"
+  "https://playactivate.com/location/toronto-stockyards",
+  "https://playactivate.com/location/eglinton-town-centre",
+  "https://playactivate.com/location/regina",
+  "https://playactivate.com/location/pickering",
+  "https://playactivate.com/location/mississauga",
+  "https://playactivate.com/location/london-ontario",
+  "https://playactivate.com/location/langley",
+  "https://playactivate.com/location/halifax",
+  "https://playactivate.com/location/edmonton-west",
+  "https://playactivate.com/location/edmonton-south",
+  "https://playactivate.com/location/coquitlam",
+  "https://playactivate.com/location/cambridge",
+  "https://playactivate.com/location/calgary-south-west",
+  "https://playactivate.com/location/calgary-north",
+  "https://playactivate.com/location/burlington",
+  "https://playactivate.com/location/birmingham",
+  "https://playactivate.com/room/hoops",
+  "https://playactivate.com/room/trench",
+  "https://playactivate.com/room/strike",
+  "https://playactivate.com/room/scan",
+  "https://playactivate.com/room/push",
+  "https://playactivate.com/room/press",
+  "https://playactivate.com/room/portals",
+  "https://playactivate.com/room/pipes",
+  "https://playactivate.com/room/mega-laser",
+  "https://playactivate.com/room/mega-grid",
+  "https://playactivate.com/room/laser",
+  "https://playactivate.com/room/hide",
+  "https://playactivate.com/room/grip",
+  "https://playactivate.com/room/control",
+  "https://playactivate.com/room/climb",
+  "https://playactivate.com/room/arena",
+  "https://playactivate.com/media/play-has-arrived-in-germany-activate-opens-first-germany-location-in-berlin-in-partnership-with-vrex-entertainment-sounds-fun-entertainment",
+  "https://playactivate.com/media/activate-named-one-of-north-americas-fastest-growing-technology-companies-on-deloittes-2026-technology-fast-500-tm-list",
+  "https://playactivate.com/media/activate-ranks-no-26-on-deloittes-technology-fast-50-tm-list-with-958-revenue-growth",
+  "https://playactivate.com/media/activate-games-winnipeg-now-open-at-3338-portage-ave",
+  "https://playactivate.com/media/majid-al-futtaim-entertainment-introduces-activate-the-world-s-first-active-gaming-experience-to-the-middle-east",
+  "https://playactivate.com/media/now-open-activate-games-gatlinburg",
+  "https://playactivate.com/media/activate-games-now-offers-gaming-experience-at-the-domain",
+  "https://playactivate.com/media/best-places-to-play-games-in-austin-on-your-next-trip-to-the-gaming-capital"
  ],
  "seen": {
   "prices": [],
@@ -2709,7 +3235,19 @@
    "how do i apply a promo code"
   ],
   "dates": [
-   "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25"
+   "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25",
+   "back to media august 17 2026",
+   "more posts september 24 2026",
+   "read more august 20 2026",
+   "read more november 18 2026",
+   "read more october 28 2026",
+   "read more september 28 2026",
+   "read more september 24 2026",
+   "activate named one of north americas fastestgrowing technology companies on deloittes 2026",
+   "more posts august 20 2026",
+   "read more august 17 2026",
+   "activate games now offers gaming experience at the domain december 31 2024",
+   "best places to play games in austin on your next trip to the gaming capital december 29 20"
   ]
  }
 }

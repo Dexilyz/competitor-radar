@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae",
-   "title": "Fun City | Indoor Play Area in UAE | Dubai | Abu Dhabi",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
    "h1": "",
-   "description": "Discover Fun City UAE, a fun-filled indoor play area for kids featuring exciting rides, games, soft play and family entertainment. Find your nearest location and plan your visit today!",
+   "description": "Funcity",
    "prices": {
     "more joy in every tap 26 plays for ": {
      "label": "More joy in every tap: 26 plays for .",
@@ -36,9 +36,7 @@
     "Play Membership - Renewal",
     "175.00",
     "288.00",
-    "Creating Everlasting Smiles since 1999!",
     "Our Attractions",
-    "Let’s make your birthday party Funtastic!",
     "Great Savings At Funcity",
     "Play Membership",
     "Double Deal",
@@ -913,39 +911,9 @@
    "w": 612
   },
   {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto",
-   "alt": "",
-   "w": 1200
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_mob-banner_winter-special_dd_nov-2026_en_8ATmrOnc8.jpg?tr=w-600,fo-auto",
-   "alt": "mobile image",
-   "w": 600
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_new-web-banner_shukran_sept-2026_en_29kZhCHaP.jpg?tr=w-1200,fo-auto",
-   "alt": "",
-   "w": 1200
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_new-mob-banner_shukran_sept-2026_en_q3EzMUD25.jpg?tr=w-600,fo-auto",
-   "alt": "mobile image",
-   "w": 600
-  },
-  {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/fc_attraction_page_desktop_1700x870_jHOYKxQW-Z.jpg",
-   "alt": "",
-   "w": 1700
-  },
-  {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/play_area_2_web_9_21L-Ht6.jpg",
-   "alt": "",
+   "alt": "Play Area",
    "w": 1700
-  },
-  {
-   "src": "https://funcityarabia.com/images/bg-curve.png",
-   "alt": "",
-   "w": 1440
   },
   {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
@@ -966,6 +934,36 @@
    "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
    "alt": "Video Games",
    "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_balls___walls_MthX5X5xe.jpg",
+   "alt": "Balls & Walls",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/dd_winter_inpage_en_0k8olFsKMI.jpg",
+   "alt": "Double Deal",
+   "w": 568
+  },
+  {
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/fc_promotion_page_desktop_1700x870_tLl3AFXZo.jpg",
+   "alt": "",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/v2/production/media/attractions_kiddie_ride_VsHtzYljs.jpg",
+   "alt": "",
+   "w": 1700
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/v2/production/media/attractions_play_area_yIINI1rjw.jpg",
+   "alt": "",
+   "w": 1700
+  },
+  {
+   "src": "https://funcityarabia.com/images/home/app-img.png",
+   "alt": "App preview",
+   "w": 503
   }
  ],
  "ogImage": "",

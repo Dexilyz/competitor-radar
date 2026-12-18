@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
    "ok": true,
@@ -10,9 +10,9 @@
    "prices": {},
    "offers": {},
    "dates": {
-    "on his way  lands 14 dec": {
-     "what": "ON HIS WAY · LANDS",
-     "when": "14 DEC"
+    "meet santa tickets are officially on sale from  1425 dec": {
+     "what": "Meet Santa tickets are officially on sale from !",
+     "when": "14-25 Dec"
     },
     "meet santa from grab limitedtime passes now 14 to 25 december": {
      "what": "Meet Santa from Grab limited-time Passes now!",
@@ -28,6 +28,47 @@
     "EXPERIENCE THE ULTIMATE BIRTHDAY BASH",
     "REFUEL WHILE HAVING FUN",
     "FOOD THAT WARMS YOU FROM THE HEART"
+   ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas",
+   "title": "Visit Our Winter Wonderland - 12th to 25th December | Snow Abu Dhabi",
+   "h1": "BEGIN YOUR ADVENTURE",
+   "description": "Beat the heat this festive season and visit Snow Abu Dhabi's Winter Wonderland. Choose and book your pass online through the website today.",
+   "prices": {
+    "meet santa": {
+     "label": "MEET SANTA",
+     "prices": [
+      99
+     ]
+    },
+    "meet santa  snow park": {
+     "label": "MEET SANTA & SNOW PARK",
+     "prices": [
+      199
+     ]
+    },
+    "meet santa  snow premium": {
+     "label": "MEET SANTA & SNOW PREMIUM",
+     "prices": [
+      249
+     ]
+    }
+   },
+   "offers": {
+    "unlimited snow park rides and attractions": "Unlimited Snow Park rides and attractions"
+   },
+   "dates": {
+    "meet santa from 14 to 25 december": {
+     "what": "Meet Santa from",
+     "when": "14 to 25 December."
+    }
+   },
+   "headings": [
+    "BEGIN YOUR ADVENTURE",
+    "WINTER WONDERLAND",
+    "Meet Santa from 14 to 25 December."
    ]
   },
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/birthday-parties": {
@@ -419,6 +460,7 @@
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/health-safety",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/interest-free-payments",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/offers",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared",
@@ -489,14 +531,18 @@
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/family-and-friends",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/come-prepared",
-  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide"
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/plan-your-visit/your-guide",
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas"
  ],
  "seen": {
   "prices": [
    "kids meal from the lodge restaurant",
    "view details ",
    "meal at the lodge",
-   "back"
+   "back",
+   "meet santa",
+   "meet santa  snow park",
+   "meet santa  snow premium"
   ],
   "offers": [
    "special offers and discounts",
@@ -517,7 +563,9 @@
    "on his way  lands 14 dec",
    "meet santa from grab limitedtime passes now 14 to 25 december",
    "the flight of the snowy owl has a height restriction of m and weight restriction of 30120k",
-   "graupels summit escape and ice  floes toboggan race have a height restriction of m and wei"
+   "graupels summit escape and ice  floes toboggan race have a height restriction of m and wei",
+   "meet santa tickets are officially on sale from  1425 dec",
+   "meet santa from 14 to 25 december"
   ]
  }
 }

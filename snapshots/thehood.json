@@ -1,74 +1,445 @@
 {
- "checkedAt": "2026-12-13T19:18:35.159Z",
+ "checkedAt": "2026-12-18T02:19:00.733Z",
  "pages": {
   "https://thehood.ae": {
    "ok": true,
    "url": "https://thehood.ae",
-   "title": "The Hood by Mamahood | Parenting Community, Event & Coworking Space",
-   "h1": "A Place to Thrive, Play, and Connect",
-   "description": "The Hood by Mamahood is Dubai's boutique coworking & event space for baby showers, kids' birthday parties, workshops and family gatherings, with a children's play room and parenting community. Book your visit today.",
-   "prices": {
-    "work comfortably let you child play all day ": {
-     "label": "Work comfortably. Let you child play. All day, .",
-     "prices": [
-      75
-     ]
-    },
-    "day pass ": {
-     "label": "Day Pass —",
-     "prices": [
-      75
-     ]
-    },
-    "need a helping hand optional  hour": {
-     "label": "Need a helping hand? Optional — hour",
-     "prices": [
-      75
-     ]
-    },
-    "810  price": {
-     "label": "8-10 — Price",
-     "prices": [
-      75
-     ]
-    },
-    "click to pay  book day pass": {
-     "label": "Click to Pay — Book Day Pass",
-     "prices": [
-      75
-     ]
-    }
-   },
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
    "offers": {},
    "dates": {},
-   "headings": [
-    "A Place to Thrive, Play, and Connect",
-    "One Price. Everything Included",
-    "Work, Relax, and let your Child play",
-    "AED 75 / day",
-    "Need a helping hand? Optional",
-    "AED 75 / hour",
-    "About US",
-    "Find Your Balance at The Hood: Work, Relax, and Connect",
-    "The Hood Environment",
-    "Use the Time for You:",
-    "Community space",
-    "Flexible Childcare",
-    "Children’s Play Room",
-    "High-Speed Wi-Fi",
-    "Meeting Rooms with Presentation-Ready TV",
-    "Private Phone Booth",
-    "Lactation Room",
-    "Workstations",
-    "Specialty Coffee",
-    "Free Parking",
-    "Community Events",
-    "Hear From Our Guests",
-    "Hear From Our Community",
-    "Our Brand Partners",
-    "Visit Our Location",
-    "The Hood by Mamahood"
-   ]
+   "headings": []
+  },
+  "https://thehood.ae/blog/interactive-play-vs-screen-time-young-children": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/interactive-play-vs-screen-time-young-children",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/meeting-rooms-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/meeting-rooms-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/arts-and-crafts-activities-for-kids": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/arts-and-crafts-activities-for-kids",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/sensory-play-area-for-toddlers-kids": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/sensory-play-area-for-toddlers-kids",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/choose-the-perfect-event-space-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/choose-the-perfect-event-space-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/soft-play-area-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/soft-play-area-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/modern-play-area-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/modern-play-area-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/indoor-vs-outdoor-play-areas": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/indoor-vs-outdoor-play-areas",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/play-areas-are-important-for-child-development": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/play-areas-are-important-for-child-development",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/why-the-hood-is-a-top-choice-for-families-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/why-the-hood-is-a-top-choice-for-families-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/antenatal-classes-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/antenatal-classes-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/third-trimester-checklist-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/third-trimester-checklist-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/tummy-time-tips": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/tummy-time-tips",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/family-friendly-event-venue-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/family-friendly-event-venue-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/kids-birthday-party-venue-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/kids-birthday-party-venue-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/postnatal-support-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/postnatal-support-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/pregnancy-yoga-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/pregnancy-yoga-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/private-gathering-spaces-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/private-gathering-spaces-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/winter-camp-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/winter-camp-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/team-building-venue-in-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/team-building-venue-in-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/year-end-office-party-venue-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/year-end-office-party-venue-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/christmas-party-venue-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/christmas-party-venue-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/pop-up-space-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/pop-up-space-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/blog/potty-training-tips-dubai": {
+   "ok": true,
+   "url": "https://thehood.ae/blog/potty-training-tips-dubai",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mommy-time-workshop-with-mirna": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mommy-time-workshop-with-mirna",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mommy-and-me-yoga-session": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mommy-and-me-yoga-session",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mompreneurs-morning-at-the-hood": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mompreneurs-morning-at-the-hood",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/nourishing-protecting-your-baby": {
+   "ok": true,
+   "url": "https://thehood.ae/event/nourishing-protecting-your-baby",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/prenatal-feeding-workshop-3hrs": {
+   "ok": true,
+   "url": "https://thehood.ae/event/prenatal-feeding-workshop-3hrs",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/prenatal-painting-workshop": {
+   "ok": true,
+   "url": "https://thehood.ae/event/prenatal-painting-workshop",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mommy-me-yoga-session": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mommy-me-yoga-session",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/morning-with-regular-mumz": {
+   "ok": true,
+   "url": "https://thehood.ae/event/morning-with-regular-mumz",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/money-wise-kids-workshop": {
+   "ok": true,
+   "url": "https://thehood.ae/event/money-wise-kids-workshop",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/unleash-the-power-of-essential-oils": {
+   "ok": true,
+   "url": "https://thehood.ae/event/unleash-the-power-of-essential-oils",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/zen-touch-baby-massage-workshop": {
+   "ok": true,
+   "url": "https://thehood.ae/event/zen-touch-baby-massage-workshop",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/baby-nap-and-breastfeeding-essentials": {
+   "ok": true,
+   "url": "https://thehood.ae/event/baby-nap-and-breastfeeding-essentials",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/birth-beyond": {
+   "ok": true,
+   "url": "https://thehood.ae/event/birth-beyond",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/entrepreneurs-connect": {
+   "ok": true,
+   "url": "https://thehood.ae/event/entrepreneurs-connect",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/%d0%b6%d0%b8%d0%b2%d0%b0%d1%8f-%d0%b2%d1%81%d1%82%d1%80%d0%b5%d1%87%d0%b0-%d1%81-%d0%ba%d1%81%d0%b5%d0%bd%d0%b8%d0%b5%d0%b9-%d1%88%d0%b0%d1%80%d0%b4%d1%82": {
+   "ok": true,
+   "url": "https://thehood.ae/event/%d0%b6%d0%b8%d0%b2%d0%b0%d1%8f-%d0%b2%d1%81%d1%82%d1%80%d0%b5%d1%87%d0%b0-%d1%81-%d0%ba%d1%81%d0%b5%d0%bd%d0%b8%d0%b5%d0%b9-%d1%88%d0%b0%d1%80%d0%b4%d1%82",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://thehood.ae/blog/holistic-development-of-a-child": {
    "ok": true,
@@ -1130,9 +1501,7 @@
    ]
   }
  },
- "social": {
-  "instagram": "https://www.instagram.com/thehood_mh"
- },
+ "social": {},
  "allPaths": [
   "https://thehood.ae",
   "https://thehood.ae/blog",
@@ -1466,68 +1835,7 @@
  ],
  "owner": "",
  "home": "https://thehood.ae/",
- "images": [
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-about-us.webp",
-   "alt": "",
-   "w": 960
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-home-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-1-683x1024.webp",
-   "alt": "rest area",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-4-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-3-689x1024.webp",
-   "alt": "meeting room",
-   "w": 689
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-11-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-9-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-2-700x1024.webp",
-   "alt": "Play area",
-   "w": 700
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-5-683x1024.webp",
-   "alt": "children play area",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-6-683x1024.webp",
-   "alt": "event place",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/10/Woman-reading-book-Hood-coffee-cup.webp",
-   "alt": "",
-   "w": 600
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/10/3-women-talking-books-in-background.webp",
-   "alt": "",
-   "w": 600
-  }
- ],
+ "images": [],
  "ogImage": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
  "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
  "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
@@ -1950,7 +2258,46 @@
   "https://thehood.ae/blog/how-can-play-help-to-empower-children",
   "https://thehood.ae/blog/tips-for-encouraging-creativity-in-children",
   "https://thehood.ae/blog/workshop-rental-space",
-  "https://thehood.ae/blog/benefits-of-imaginative-play"
+  "https://thehood.ae/blog/benefits-of-imaginative-play",
+  "https://thehood.ae/blog/interactive-play-vs-screen-time-young-children",
+  "https://thehood.ae/blog/meeting-rooms-in-dubai",
+  "https://thehood.ae/blog/arts-and-crafts-activities-for-kids",
+  "https://thehood.ae/blog/sensory-play-area-for-toddlers-kids",
+  "https://thehood.ae/blog/choose-the-perfect-event-space-in-dubai",
+  "https://thehood.ae/blog/soft-play-area-in-dubai",
+  "https://thehood.ae/blog/modern-play-area-in-dubai",
+  "https://thehood.ae/blog/indoor-vs-outdoor-play-areas",
+  "https://thehood.ae/blog/play-areas-are-important-for-child-development",
+  "https://thehood.ae/blog/why-the-hood-is-a-top-choice-for-families-in-dubai",
+  "https://thehood.ae/blog/antenatal-classes-dubai",
+  "https://thehood.ae/blog/third-trimester-checklist-dubai",
+  "https://thehood.ae/blog/tummy-time-tips",
+  "https://thehood.ae/blog/family-friendly-event-venue-dubai",
+  "https://thehood.ae/blog/kids-birthday-party-venue-dubai",
+  "https://thehood.ae/blog/postnatal-support-dubai",
+  "https://thehood.ae/blog/pregnancy-yoga-dubai",
+  "https://thehood.ae/blog/private-gathering-spaces-dubai",
+  "https://thehood.ae/blog/winter-camp-in-dubai",
+  "https://thehood.ae/blog/team-building-venue-in-dubai",
+  "https://thehood.ae/blog/year-end-office-party-venue-dubai",
+  "https://thehood.ae/blog/christmas-party-venue-dubai",
+  "https://thehood.ae/blog/pop-up-space-dubai",
+  "https://thehood.ae/blog/potty-training-tips-dubai",
+  "https://thehood.ae/event/mommy-time-workshop-with-mirna",
+  "https://thehood.ae/event/mommy-and-me-yoga-session",
+  "https://thehood.ae/event/mompreneurs-morning-at-the-hood",
+  "https://thehood.ae/event/nourishing-protecting-your-baby",
+  "https://thehood.ae/event/prenatal-feeding-workshop-3hrs",
+  "https://thehood.ae/event/prenatal-painting-workshop",
+  "https://thehood.ae/event/mommy-me-yoga-session",
+  "https://thehood.ae/event/morning-with-regular-mumz",
+  "https://thehood.ae/event/money-wise-kids-workshop",
+  "https://thehood.ae/event/unleash-the-power-of-essential-oils",
+  "https://thehood.ae/event/zen-touch-baby-massage-workshop",
+  "https://thehood.ae/event/baby-nap-and-breastfeeding-essentials",
+  "https://thehood.ae/event/birth-beyond",
+  "https://thehood.ae/event/entrepreneurs-connect",
+  "https://thehood.ae/event/%d0%b6%d0%b8%d0%b2%d0%b0%d1%8f-%d0%b2%d1%81%d1%82%d1%80%d0%b5%d1%87%d0%b0-%d1%81-%d0%ba%d1%81%d0%b5%d0%bd%d0%b8%d0%b5%d0%b9-%d1%88%d0%b0%d1%80%d0%b4%d1%82"
  ],
  "seen": {
   "prices": [
