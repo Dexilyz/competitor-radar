@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T07:42:53.982Z",
+ "checkedAt": "2026-12-19T09:42:52.777Z",
  "pages": {
   "https://locobear.ae": {
    "ok": true,
@@ -60,47 +60,13 @@
   "https://locobear.ae/softplay": {
    "ok": true,
    "url": "https://locobear.ae/softplay",
-   "title": "Soft Play Area in Dubai | Kids Play Area Al Quoz | Loco Bear",
-   "h1": "SOFT PLAY AREA In Dubai",
-   "description": "Soft play in Al Quoz, Dubai for toddlers and kids up to 160 cm. Padded slides, ball pits and climbing frames with trained supervisors. From AED 75. Book online.",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
    "prices": {},
    "offers": {},
    "dates": {},
-   "headings": [
-    "SOFT PLAY AREA In Dubai",
-    "WHAT IS SOFT PLAY AT LOCO BEAR DUBAI?",
-    "INSIDE OUR INDOOR PLAYGROUND",
-    "Climbing Frames",
-    "Multi-Lane Slides",
-    "Ball Pits",
-    "Crawl Tunnels",
-    "SOFT PLAY PRICING",
-    "HEIGHT: UNDER 108 CM",
-    "HEIGHT: ABOVE 108 CM",
-    "Best Offers",
-    "Safe, Clean & Ready to Play",
-    "SAFETY & HYGIENE",
-    "Before You Visit",
-    "WHY PARENTS CHOOSE LOCO BEAR",
-    "Loved by Dubai Parents",
-    "Parents Can Relax",
-    "9 Activities, One Roof",
-    "Other activities at Loco Bear",
-    "WALL CLIMBING",
-    "ARCADE GAMES",
-    "SLIME UNIVERSE",
-    "LASER TAG",
-    "VR EXPERIENCE",
-    "BOWLING",
-    "DARTS",
-    "TRAMPOLINE",
-    "What Guests Say",
-    "Soft Play Gallery",
-    "Ready to Dive In?",
-    "GROUP EXPERIENCES",
-    "SOFT PLAY AREA FAQS",
-    "Feeling FOMO?"
-   ]
+   "headings": []
   },
   "https://locobear.ae/laser-tag": {
    "ok": true,
@@ -127,6 +93,48 @@
   "https://locobear.ae/bowling-in-dubai": {
    "ok": true,
    "url": "https://locobear.ae/bowling-in-dubai",
+   "title": "Bowling alley in Dubai - Al Quoz Lanes & Prices | Loco Bear",
+   "h1": "Bowling Alley in Dubai",
+   "description": "Enjoy bowling at Loco Bear in Al Quoz, Dubai. Hit our neon-lit lanes, play arcade games and enjoy great food - perfect for friends, families and group outings. Check bowling prices and book your lane.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Bowling Alley in Dubai",
+    "WHAT IS BOWLING AT LOCO BEAR?",
+    "WAYS TO BOWL AT LOCO BEAR",
+    "Standard Bowling",
+    "Group Bowling",
+    "Hyper Bowling",
+    "Bumper Bowling",
+    "BOWLING PRICING",
+    "BOWLING",
+    "BOWLING (GROUP)",
+    "HYPER BOWLING",
+    "Best Offers",
+    "WHY BOWL AT LOCO BEAR",
+    "Food & Drinks to Your Lane",
+    "Bowling Plus 8 More Activities",
+    "Other Activities",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "ARCADE GAMES",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Bowling gallery",
+    "Ready to Bowl?",
+    "GROUP EXPERIENCES",
+    "BOWLING FAQS",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/slime-universe": {
+   "ok": true,
+   "url": "https://locobear.ae/slime-universe",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
@@ -135,9 +143,31 @@
    "dates": {},
    "headings": []
   },
-  "https://locobear.ae/slime-universe": {
+  "https://locobear.ae/bowling-in-dubai/birthday-party": {
    "ok": true,
-   "url": "https://locobear.ae/slime-universe",
+   "url": "https://locobear.ae/bowling-in-dubai/birthday-party",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/bowling-in-dubai/team-building": {
+   "ok": true,
+   "url": "https://locobear.ae/bowling-in-dubai/team-building",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://locobear.ae/bowling-in-dubai/school-trips": {
+   "ok": true,
+   "url": "https://locobear.ae/bowling-in-dubai/school-trips",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
@@ -494,6 +524,28 @@
     "What Guests Say",
     "BLOGS, NEWS, & ARTICLES",
     "FAQ",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/bowling-in-dubai/venue-privatization": {
+   "ok": true,
+   "url": "https://locobear.ae/bowling-in-dubai/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
     "Feeling FOMO?"
    ]
   },
@@ -1498,28 +1550,6 @@
     "School field trip FAQs",
     "Feeling FOMO?"
    ]
-  },
-  "https://locobear.ae/bowling-in-dubai/venue-privatization": {
-   "ok": true,
-   "url": "https://locobear.ae/bowling-in-dubai/venue-privatization",
-   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
-   "h1": "Private event venue in Dubai",
-   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Private event venue in Dubai",
-    "Book Your Private Event Today",
-    "Exclusive private event venue for your most special occasions",
-    "Private event gallery",
-    "TESTIMONIALS",
-    "Perfect spots for private events",
-    "Best place for gatherings",
-    "Ready to book your private event in Dubai? MAKE IT LOCO!",
-    "Private event FAQs",
-    "Feeling FOMO?"
-   ]
   }
  },
  "social": {
@@ -1543,6 +1573,9 @@
   "https://locobear.ae/birthday-party",
   "https://locobear.ae/book-spot",
   "https://locobear.ae/bowling-in-dubai",
+  "https://locobear.ae/bowling-in-dubai/birthday-party",
+  "https://locobear.ae/bowling-in-dubai/school-trips",
+  "https://locobear.ae/bowling-in-dubai/team-building",
   "https://locobear.ae/bowling-in-dubai/venue-privatization",
   "https://locobear.ae/campus-goes-loco-brochure",
   "https://locobear.ae/contact-us",
@@ -1753,7 +1786,10 @@
   "https://locobear.ae/arcade-games/birthday-party",
   "https://locobear.ae/arcade-games/team-building",
   "https://locobear.ae/arcade-games/school-trips",
-  "https://locobear.ae/bowling-in-dubai/venue-privatization"
+  "https://locobear.ae/bowling-in-dubai/venue-privatization",
+  "https://locobear.ae/bowling-in-dubai/birthday-party",
+  "https://locobear.ae/bowling-in-dubai/team-building",
+  "https://locobear.ae/bowling-in-dubai/school-trips"
  ],
  "seen": {
   "prices": [

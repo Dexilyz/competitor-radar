@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T07:42:53.982Z",
+ "checkedAt": "2026-12-19T09:42:52.777Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -389,17 +389,6 @@
    "dates": {},
    "headings": []
   },
-  "https://dubai.kidzania.com/files/3347": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/3347",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
   "https://dubai.kidzania.com/en-ae/pages/activities": {
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae/pages/activities",
@@ -509,6 +498,17 @@
     "Follow us on Social Media"
    ]
   },
+  "https://dubai.kidzania.com/files/3347": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/3347",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
   "https://dubai.kidzania.com/en-ae/pages/birthday-parties": {
    "ok": true,
    "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
@@ -556,6 +556,28 @@
     "Zank-U for contacting us!",
     "Follow us on Social Media"
    ]
+  },
+  "https://dubai.kidzania.com/files/8032": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8032",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/files/4482": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/4482",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania": {
    "ok": true,
@@ -610,42 +632,9 @@
     "Follow us on Social Media"
    ]
   },
-  "https://dubai.kidzania.com/files/8032": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/8032",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://dubai.kidzania.com/files/4482": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/4482",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
   "https://dubai.kidzania.com/files/8025": {
    "ok": true,
    "url": "https://dubai.kidzania.com/files/8025",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://dubai.kidzania.com/files/7952": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/7952",
    "title": "",
    "h1": "",
    "description": "",
@@ -783,6 +772,17 @@
     "The currency of KidZania",
     "Follow us on Social Media"
    ]
+  },
+  "https://dubai.kidzania.com/files/7952": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/7952",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/eventsandpromotions": {
    "ok": true,
@@ -1168,6 +1168,22 @@
     "Follow us on Social Media"
    ]
   },
+  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
+   "title": "",
+   "h1": "تابع المسيرة، ما من شيء لتراه هنا!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "تابع المسيرة، ما من شيء لتراه هنا!",
+    "تابعونا"
+   ]
+  },
   "https://dubai.kidzania.com/ar-ae/pages/cookie-policy": {
    "ok": true,
    "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
@@ -1230,22 +1246,6 @@
     "Book Now",
     "Cookie Details",
     "Follow us on Social Media"
-   ]
-  },
-  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
-   "title": "",
-   "h1": "تابع المسيرة، ما من شيء لتراه هنا!",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "أسعار التذاكر",
-    "أوقات العمل",
-    "تابع المسيرة، ما من شيء لتراه هنا!",
-    "تابعونا"
    ]
   },
   "https://dubai.kidzania.com/ar-ae/pages/cookie-details": {

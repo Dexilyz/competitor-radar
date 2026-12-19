@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T07:42:53.982Z",
+ "checkedAt": "2026-12-19T09:42:52.777Z",
  "pages": {
   "https://woo-hoo.ae": {
    "ok": true,
@@ -380,19 +380,6 @@
     "22. Governing law and courts"
    ]
   },
-  "https://woo-hoo.ae/en/privacy-policy": {
-   "ok": true,
-   "url": "https://woo-hoo.ae/en/privacy-policy",
-   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
-   "h1": "Privacy Policy",
-   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Privacy Policy"
-   ]
-  },
   "https://woo-hoo.ae/en/galleries/miners-trove_gallery": {
    "ok": true,
    "url": "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
@@ -405,6 +392,19 @@
    "headings": [
     "404",
     "This page could not be found."
+   ]
+  },
+  "https://woo-hoo.ae/en/privacy-policy": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/en/privacy-policy",
+   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
+   "h1": "Privacy Policy",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
    ]
   }
  },
@@ -462,18 +462,8 @@
    "w": 1200
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_01_sisdrd_1kgchb_-TZDqiffS.webp&w=1920&q=75",
-   "alt": "Splash Lab",
-   "w": 736
-  },
-  {
    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fexp_clever_qzyu8q_18fabk_0SW133LGU.webp&w=1920&q=75",
    "alt": "Clever Climber",
-   "w": 1200
-  },
-  {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fa-maze_twszxi_xyhgt_tT8KLs-5G.webp&w=1920&q=75",
-   "alt": "A-Maze",
    "w": 1200
   },
   {
@@ -482,14 +472,14 @@
    "w": 1200
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_07_lzvydz_etgw0_-X6A7lncd.webp&w=1920&q=75",
-   "alt": "Creator Space",
-   "w": 736
+   "src": "https://woo-hoo.ae/images/iaapa-2026.png",
+   "alt": "woo-hoo",
+   "w": 2190
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_09_hcmaox_z23rrb0_oGnQU1FGT.webp&w=1920&q=75",
-   "alt": "Up & Away",
-   "w": 736
+   "src": "https://whatsapp.iex.ae/dist/media/dp-woohoo.png",
+   "alt": "woo-hoo! team",
+   "w": 1080
   }
  ],
  "ogImage": "https://ik.imagekit.io/iex/woohoo/media/play_and_learn_pq2ndy_zedlob_35pesOoMF.webp?tr=w-1200,h-630,q-80",
