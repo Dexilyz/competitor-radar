@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T00:02:05.589Z",
+ "checkedAt": "2026-12-19T07:42:53.982Z",
  "pages": {
   "https://locobear.ae": {
    "ok": true,
@@ -60,13 +60,47 @@
   "https://locobear.ae/softplay": {
    "ok": true,
    "url": "https://locobear.ae/softplay",
-   "title": "One moment, please...",
-   "h1": "",
-   "description": "",
+   "title": "Soft Play Area in Dubai | Kids Play Area Al Quoz | Loco Bear",
+   "h1": "SOFT PLAY AREA In Dubai",
+   "description": "Soft play in Al Quoz, Dubai for toddlers and kids up to 160 cm. Padded slides, ball pits and climbing frames with trained supervisors. From AED 75. Book online.",
    "prices": {},
    "offers": {},
    "dates": {},
-   "headings": []
+   "headings": [
+    "SOFT PLAY AREA In Dubai",
+    "WHAT IS SOFT PLAY AT LOCO BEAR DUBAI?",
+    "INSIDE OUR INDOOR PLAYGROUND",
+    "Climbing Frames",
+    "Multi-Lane Slides",
+    "Ball Pits",
+    "Crawl Tunnels",
+    "SOFT PLAY PRICING",
+    "HEIGHT: UNDER 108 CM",
+    "HEIGHT: ABOVE 108 CM",
+    "Best Offers",
+    "Safe, Clean & Ready to Play",
+    "SAFETY & HYGIENE",
+    "Before You Visit",
+    "WHY PARENTS CHOOSE LOCO BEAR",
+    "Loved by Dubai Parents",
+    "Parents Can Relax",
+    "9 Activities, One Roof",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "ARCADE GAMES",
+    "SLIME UNIVERSE",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "DARTS",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Soft Play Gallery",
+    "Ready to Dive In?",
+    "GROUP EXPERIENCES",
+    "SOFT PLAY AREA FAQS",
+    "Feeling FOMO?"
+   ]
   },
   "https://locobear.ae/laser-tag": {
    "ok": true,
@@ -387,15 +421,51 @@
    "dates": {},
    "headings": []
   },
+  "https://locobear.ae/darts": {
+   "ok": true,
+   "url": "https://locobear.ae/darts",
+   "title": "Play Darts in Dubai | Interactive Darts Game at Loco Bear",
+   "h1": "DARTS IN Dubai",
+   "description": "Play darts in Dubai at Loco Bear, Al Quoz 2. Interactive electronic dartboards, 2 to 5 players per board, starting from AED 99. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "DARTS IN Dubai",
+    "WHAT IS INTERACTIVE DARTS AT LOCO BEAR?",
+    "DARTS PRICING",
+    "DARTS",
+    "Best Offers",
+    "WHY PLAY DARTS AT LOCO BEAR?",
+    "ONE BOARD, UP TO 5 PLAYERS",
+    "SCORING DONE FOR YOU",
+    "PART OF A BIGGER HUB",
+    "Other activities at Loco Bear",
+    "WALL CLIMBING",
+    "SOFT PLAY",
+    "SLIME LAB",
+    "LASER TAG",
+    "VR EXPERIENCE",
+    "BOWLING",
+    "ARCADE GAMES",
+    "TRAMPOLINE",
+    "What Guests Say",
+    "Darts gallery",
+    "READY TO AIM FOR THE BULLSEYE?",
+    "GROUP EXPERIENCES",
+    "DARTS FAQS",
+    "Feeling FOMO?"
+   ]
+  },
   "https://locobear.ae/author/sujit": {
    "ok": false,
    "url": "https://locobear.ae/author/sujit",
    "status": 0,
    "error": "fetch failed"
   },
-  "https://locobear.ae/author/anil": {
+  "https://locobear.ae/author/sarang": {
    "ok": true,
-   "url": "https://locobear.ae/author/anil",
+   "url": "https://locobear.ae/author/sarang",
    "title": "Indoor Entertainment & Adventure Park in Dubai | Loco Bear Dubai",
    "h1": "GO LOCO WINTER CAMP",
    "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
@@ -427,9 +497,31 @@
     "Feeling FOMO?"
    ]
   },
-  "https://locobear.ae/author/sarang": {
+  "https://locobear.ae/softplay/venue-privatization": {
    "ok": true,
-   "url": "https://locobear.ae/author/sarang",
+   "url": "https://locobear.ae/softplay/venue-privatization",
+   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
+   "h1": "Private event venue in Dubai",
+   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Private event venue in Dubai",
+    "Book Your Private Event Today",
+    "Exclusive private event venue for your most special occasions",
+    "Private event gallery",
+    "TESTIMONIALS",
+    "Perfect spots for private events",
+    "Best place for gatherings",
+    "Ready to book your private event in Dubai? MAKE IT LOCO!",
+    "Private event FAQs",
+    "Feeling FOMO?"
+   ]
+  },
+  "https://locobear.ae/author/anil": {
+   "ok": true,
+   "url": "https://locobear.ae/author/anil",
    "title": "Indoor Entertainment & Adventure Park in Dubai | Loco Bear Dubai",
    "h1": "GO LOCO WINTER CAMP",
    "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
@@ -602,42 +694,6 @@
     "Ready to Bowl?",
     "GROUP EXPERIENCES",
     "BOWLING FAQS",
-    "Feeling FOMO?"
-   ]
-  },
-  "https://locobear.ae/darts": {
-   "ok": true,
-   "url": "https://locobear.ae/darts",
-   "title": "Play Darts in Dubai | Interactive Darts Game at Loco Bear",
-   "h1": "DARTS IN Dubai",
-   "description": "Play darts in Dubai at Loco Bear, Al Quoz 2. Interactive electronic dartboards, 2 to 5 players per board, starting from AED 99. Book online.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "DARTS IN Dubai",
-    "WHAT IS INTERACTIVE DARTS AT LOCO BEAR?",
-    "DARTS PRICING",
-    "DARTS",
-    "Best Offers",
-    "WHY PLAY DARTS AT LOCO BEAR?",
-    "ONE BOARD, UP TO 5 PLAYERS",
-    "SCORING DONE FOR YOU",
-    "PART OF A BIGGER HUB",
-    "Other activities at Loco Bear",
-    "WALL CLIMBING",
-    "SOFT PLAY",
-    "SLIME LAB",
-    "LASER TAG",
-    "VR EXPERIENCE",
-    "BOWLING",
-    "ARCADE GAMES",
-    "TRAMPOLINE",
-    "What Guests Say",
-    "Darts gallery",
-    "READY TO AIM FOR THE BULLSEYE?",
-    "GROUP EXPERIENCES",
-    "DARTS FAQS",
     "Feeling FOMO?"
    ]
   },
@@ -1116,28 +1172,6 @@
     "What Guests Say",
     "Ready to book your school field trip in Dubai?",
     "School field trip FAQs",
-    "Feeling FOMO?"
-   ]
-  },
-  "https://locobear.ae/softplay/venue-privatization": {
-   "ok": true,
-   "url": "https://locobear.ae/softplay/venue-privatization",
-   "title": "Private Events & Private Party Venue in Dubai | Loco Bear Dubai",
-   "h1": "Private event venue in Dubai",
-   "description": "Host unforgettable celebrations at Loco Bear - a private party venue & event venue in Dubai for birthdays, corporate events, school groups, and private parties. Enquire today.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Private event venue in Dubai",
-    "Book Your Private Event Today",
-    "Exclusive private event venue for your most special occasions",
-    "Private event gallery",
-    "TESTIMONIALS",
-    "Perfect spots for private events",
-    "Best place for gatherings",
-    "Ready to book your private event in Dubai? MAKE IT LOCO!",
-    "Private event FAQs",
     "Feeling FOMO?"
    ]
   },

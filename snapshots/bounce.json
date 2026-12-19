@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T00:02:05.589Z",
+ "checkedAt": "2026-12-19T07:42:53.982Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -33,23 +33,6 @@
     "Catch Us on Our Feed",
     "WHAT THE BOUNCE FANS HAVE TO SAY",
     "READY TO JUMP IN?"
-   ]
-  },
-  "https://bounce.ae/season-of-the-socks": {
-   "ok": true,
-   "url": "https://bounce.ae/season-of-the-socks",
-   "title": "Season of the Socks | Every Pair Wins |BOUNCE",
-   "h1": "موسم الجوارب: كل زوج يربح",
-   "description": "Book a 2-Hour Pass, pick a pouch fromthe giant stocking and win. Find theGolden Sock for a 1-year GA pass for you+ your plus 1.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "موسم الجوارب: كل زوج يربح",
-    "كيف تشارك",
-    "كل زوج من الجوارب يربح",
-    "معلومات تهمك",
-    "جوربنا ممتلئ. كل زوج يربح."
    ]
   },
   "https://bounce.ae/locations": {
@@ -140,7 +123,7 @@
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
     "MINIBOUNCE TICKET PRICE",
@@ -151,15 +134,12 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events",
    "title": "Epic Parties, Big Fun & Nonstop Play for All | Bounce",
-   "h1": "PARTIES AND EVENTS WITH MORE VIBES",
+   "h1": "",
    "description": "Unleash the ultimate party vibes at BOUNCE! Nonstop jumping, laughter, and games in a high-energy space made for epic birthdays and unforgettable memories.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "PARTIES AND EVENTS WITH MORE VIBES",
-    "UNFORGETTABLE BIRTHDAY PARTIES",
-    "TEAM BUILDINGS THAT BRING IT",
     "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
@@ -168,23 +148,21 @@
     "LET'S PLAN YOUR NEXT EVENT!"
    ]
   },
-  "https://bounce.ae/minibounce/minibuddies": {
+  "https://bounce.ae/season-of-the-socks": {
    "ok": true,
-   "url": "https://bounce.ae/minibounce/minibuddies",
-   "title": "Fun Fest at miniBOUNCE UAE | Friday Kids Activities",
-   "h1": "MINIBUDDIES",
-   "description": "Enjoy exciting Friday kids activities in Dubai and Abu Dhabi at miniBOUNCE Fun Fest! Discover indoor play, group games, bubble shows and prizes. Book now!",
+   "url": "https://bounce.ae/season-of-the-socks",
+   "title": "Season of the Socks | Every Pair Wins |BOUNCE",
+   "h1": "موسم الجوارب: كل زوج يربح",
+   "description": "Book a 2-Hour Pass, pick a pouch fromthe giant stocking and win. Find theGolden Sock for a 1-year GA pass for you+ your plus 1.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "MINIBUDDIES",
-    "HOW THE DAY GOES",
-    "SPIN",
-    "BOUNCE",
-    "TAKE HOME",
-    "MORE TO DO",
-    "BIG FUN AND BIG SKILLS, IN THE SAME SESSION."
+    "موسم الجوارب: كل زوج يربح",
+    "كيف تشارك",
+    "وجدت ميدالية؟ استلم جائزتك فوراً.",
+    "معلومات تهمك",
+    "جوربنا ممتلئ. كل زوج يربح."
    ]
   },
   "https://bounce.ae/book-now": {
@@ -244,34 +222,16 @@
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
+    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
+    "CAKE AND FREESTYLE VIBES",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
-   ]
-  },
-  "https://bounce.ae/ar/minibounce/minibuddies": {
-   "ok": true,
-   "url": "https://bounce.ae/ar/minibounce/minibuddies",
-   "title": "Fun Fest at miniBOUNCE UAE | Friday Kids Activities",
-   "h1": "MINIBUDDIES",
-   "description": "Enjoy exciting Friday kids activities in Dubai and Abu Dhabi at miniBOUNCE Fun Fest! Discover indoor play, group games, bubble shows and prizes. Book now!",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "MINIBUDDIES",
-    "شلون بتكون المغامرة",
-    "لف العجلة",
-    "انطلقوا بالمرح",
-    "خذوه معاكم البيت",
-    "المزيد من المرح"
    ]
   },
   "https://bounce.ae/kids-activities": {
@@ -286,8 +246,13 @@
    "headings": [
     "KIDS ACTIVITIES FOR LITTLE ADVENTURERS",
     "PARENT-APPROVED, KID-LOVED",
-    "READYFORMORE?LET'SGETJUMPING.",
+    "PLAY WITH A PURPOSE",
+    "SAFE, SUPERVISED, AND SERIOUSLY FUN",
+    "AWESOME HOSTS TO HELP YOU ALONG THE WAY",
+    "READY FOR MORE? LET'S GET JUMPING.",
+    "CHOOSE YOUR ADVENTURE",
     "SMILES AND FUN VIBES",
+    "ALL THE FUN IN ONE PLACE",
     "BIRTHDAY PARTIES",
     "HOLIDAY CAMP",
     "FREESTYLE ACADEMY",
@@ -350,30 +315,6 @@
     "GIFT OF FLIGHT"
    ]
   },
-  "https://bounce.ae/Book-Now": {
-   "ok": true,
-   "url": "https://bounce.ae/Book-Now",
-   "title": "Book Your Bounce Session at Any UAE Location | Bounce",
-   "h1": "GET THE GRIP SOCKS READY! LET'S BOOK.",
-   "description": "Book your BOUNCE adventure today! Choose from exciting UAE locations for gravity-defying fun, perfect for birthdays, school breaks, or just pure adrenaline.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "GET THE GRIP SOCKS READY! LET'S BOOK.",
-    "AL QUOZ, DUBAI",
-    "FESTIVAL CITY MALL, DUBAI",
-    "ALJADA, SHARJAH",
-    "KHALIFA CITY, ABU DHABI",
-    "MARINA MALL, ABU DHABI",
-    "ARABIAN CENTER, DUBAI",
-    "MOTOR CITY, DUBAI",
-    "SPRINGS SOUK, DUBAI",
-    "DALMA MALL, ABU DHABI",
-    "REEM MALL, ABU DHABI",
-    "HAVE A QUESTION? | GET IN TOUCH!"
-   ]
-  },
   "https://bounce.ae/parties-events/parties": {
    "ok": true,
    "url": "https://bounce.ae/parties-events/parties",
@@ -401,9 +342,7 @@
    "dates": {},
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
-    "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
-    "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
@@ -412,12 +351,34 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
+    "CAKE AND FREESTYLE VIBES",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
-    "TERMS & CONDITIONS",
-    "HAVE MORE QUESTIONS?"
+    "TERMS & CONDITIONS"
+   ]
+  },
+  "https://bounce.ae/Book-Now": {
+   "ok": true,
+   "url": "https://bounce.ae/Book-Now",
+   "title": "Book Your Bounce Session at Any UAE Location | Bounce",
+   "h1": "GET THE GRIP SOCKS READY! LET'S BOOK.",
+   "description": "Book your BOUNCE adventure today! Choose from exciting UAE locations for gravity-defying fun, perfect for birthdays, school breaks, or just pure adrenaline.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GET THE GRIP SOCKS READY! LET'S BOOK.",
+    "AL QUOZ, DUBAI",
+    "FESTIVAL CITY MALL, DUBAI",
+    "ALJADA, SHARJAH",
+    "KHALIFA CITY, ABU DHABI",
+    "MARINA MALL, ABU DHABI",
+    "ARABIAN CENTER, DUBAI",
+    "MOTOR CITY, DUBAI",
+    "SPRINGS SOUK, DUBAI",
+    "DALMA MALL, ABU DHABI",
+    "REEM MALL, ABU DHABI",
+    "HAVE A QUESTION? | GET IN TOUCH!"
    ]
   },
   "https://bounce.ae/parties-events/ladies-night": {
@@ -436,6 +397,7 @@
    },
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
+    "GIRL TAKE OVER",
     "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
@@ -496,7 +458,6 @@
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
     "LET'S MAKE IT HAPPEN!",
-    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -512,6 +473,7 @@
    "dates": {},
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
+    "TRICK NIGHT UNFILTERED",
     "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
@@ -548,8 +510,8 @@
      "what": "WINTER CAMP DATES",
      "when": "14th December – 1st January 2027"
     },
-    "shorter breaks same big energy a few days of nonstop fun that fit perfectly around the uae": {
-     "what": "Shorter breaks, same big energy. A few days of non-stop fun that fit perfectly around the UAE half-term calendar.",
+    "autumn  spring halfterms 12 october  16 october 2026": {
+     "what": "AUTUMN & SPRING HALF-TERMS",
      "when": "12 October - 16 October 2026"
     },
     "midterm camp 12 october  16 october 2026": {
@@ -572,24 +534,12 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
     "STAY SOCIAL",
     "PROGRESS & DEVELOP",
     "COMPETITIVE FUN",
     "WHAT'S INCLUDED",
     "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
-    "FESTIVAL CITY MALL, DUBAI",
-    "AL QUOZ, DUBAI",
-    "MINIBOUNCE SPRINGS SOUK, DUBAI",
-    "KHALIFA CITY, ABU DHABI",
-    "MINIBOUNCE MOTOR CITY, DUBAI",
-    "MINIBOUNCE ARABIAN CENTER, DUBAI",
-    "MARINA MALL, ABU DHABI",
-    "MINIBOUNCE DALMA MALL, ABU DHABI",
-    "MINIBOUNCE REEM MALL, ABU DHABI",
-    "ALJADA, SHARJAH",
-    "EPIC CAMP HIGHLIGHTS",
     "SCHOOL'S OUT. CAMP'S IN.",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
@@ -691,52 +641,6 @@
     "YOU MAY ALSO LIKE"
    ]
   },
-  "https://bounce.ae/blog/category/birthdays": {
-   "ok": true,
-   "url": "https://bounce.ae/blog/category/birthdays",
-   "title": "Birthdays Archives - Bounce",
-   "h1": "NO RESULTS",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "NO RESULTS",
-    "WE'RE SORRY, BUT YOUR QUERY DID NOT MATCH"
-   ]
-  },
-  "https://bounce.ae/blog/category/bounce": {
-   "ok": true,
-   "url": "https://bounce.ae/blog/category/bounce",
-   "title": "Bounce Archives - Bounce",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "book now may 16 2025": {
-     "what": "Book Now",
-     "when": "May 16, 2025"
-    },
-    "aljada sharjah may 16 2025": {
-     "what": "ALJADA, SHARJAH",
-     "when": "May 16, 2025"
-    },
-    "marina mall abu dhabi may 16 2025": {
-     "what": "MARINA MALL, ABU DHABI",
-     "when": "May 16, 2025"
-    },
-    "al quoz dubai may 16 2025": {
-     "what": "AL QUOZ, DUBAI",
-     "when": "May 16, 2025"
-    },
-    "festival city mall dubai may 16 2025": {
-     "what": "FESTIVAL CITY MALL, DUBAI",
-     "when": "May 16, 2025"
-    }
-   },
-   "headings": []
-  },
   "https://bounce.ae/blog/screen-time-vs-active-play": {
    "ok": true,
    "url": "https://bounce.ae/blog/screen-time-vs-active-play",
@@ -787,17 +691,6 @@
     "POST NAVIGATION",
     "YOU MAY ALSO LIKE"
    ]
-  },
-  "https://bounce.ae/ar/blog/category/bounce-ar": {
-   "ok": true,
-   "url": "https://bounce.ae/ar/blog/category/bounce-ar",
-   "title": "بونس Archives - Bounce",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
   },
   "https://bounce.ae/blog/bounce-holiday-camp-vs-staying-home-what-your-kids-actually-want": {
    "ok": true,
@@ -973,7 +866,7 @@
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
     "MINIBOUNCE TICKET PRICE",
@@ -998,9 +891,6 @@
     "HASSLE-FREE BOOKING",
     "BIRTHDAY PARTIES",
     "FREESTYLE ACADEMY",
-    "VENUE HIRE",
-    "CAFE",
-    "HAVE MORE QUESTIONS?",
     "GET BOUNCING AND LOREM || IPSUM DOLORS SIT AMET"
    ]
   },
@@ -1023,8 +913,10 @@
     "من الدخول إلى السكر العالي",
     "احجز حفلتك الأسطورية",
     "الشروط والأحكام",
+    "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
+    "عندك أسئلة أكثر؟",
     "الباقة الرائعة",
     "١٦٥ درهم لكل طفل",
     "باقة المرح",
@@ -1048,20 +940,6 @@
     "جاهز للمزيد؟ يلا نطير بالقفز!"
    ]
   },
-  "https://bounce.ae/program-activities/cafe": {
-   "ok": true,
-   "url": "https://bounce.ae/program-activities/cafe",
-   "title": "Page not found - Bounce",
-   "h1": "404",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "404",
-    "OOPS..."
-   ]
-  },
   "https://bounce.ae/minibounce/abu-dhabi": {
    "ok": true,
    "url": "https://bounce.ae/minibounce/abu-dhabi",
@@ -1073,14 +951,8 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
-    "BUILT FOR LITTLE LEGENDS",
-    "MORE SAFETY, ALWAYS",
-    "BUILDING MORE CONFIDENCE",
-    "MORE TIME OUT FOR MUM",
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
-    "PARENTS, SIT BACK AND CHILL",
-    "ALL THE FUN IN ONE PLACE",
     "MINIBOUNCE PARTIES",
     "MINIBOUNCE HOLIDAY CAMP",
     "FREESTYLE ACADEMY",
@@ -1118,6 +990,232 @@
    "dates": {},
    "headings": [
     "HAVE A QUESTION? ||GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/location/dalma-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/location/dalma-mall-abu-dhabi",
+   "title": "Find & Book Your Nearest BOUNCE Venues | Bounce",
+   "h1": "FIND YOUR NEAREST SOCIAL",
+   "description": "Find your nearest BOUNCE or miniBOUNCE location across UAE. Book sessions online and get ready for nonstop flipping, flying, and family-friendly action.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "FIND YOUR NEAREST SOCIAL",
+    "FESTIVAL CITY MALL, DUBAI",
+    "AL QUOZ, DUBAI",
+    "MINIBOUNCE SPRINGS SOUK, DUBAI",
+    "KHALIFA CITY, ABU DHABI",
+    "MINIBOUNCE MOTOR CITY, DUBAI",
+    "MINIBOUNCE ARABIAN CENTER, DUBAI",
+    "MARINA MALL, ABU DHABI",
+    "MINIBOUNCE DALMA MALL, ABU DHABI",
+    "MINIBOUNCE REEM MALL, ABU DHABI",
+    "ALJADA, SHARJAH",
+    "GET READY FOR MORE | BOUNCE ACTION!"
+   ]
+  },
+  "https://bounce.ae/location/reem-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://bounce.ae/location/reem-mall-abu-dhabi",
+   "title": "Find & Book Your Nearest BOUNCE Venues | Bounce",
+   "h1": "FIND YOUR NEAREST SOCIAL",
+   "description": "Find your nearest BOUNCE or miniBOUNCE location across UAE. Book sessions online and get ready for nonstop flipping, flying, and family-friendly action.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "FIND YOUR NEAREST SOCIAL",
+    "FESTIVAL CITY MALL, DUBAI",
+    "AL QUOZ, DUBAI",
+    "MINIBOUNCE SPRINGS SOUK, DUBAI",
+    "KHALIFA CITY, ABU DHABI",
+    "MINIBOUNCE MOTOR CITY, DUBAI",
+    "MINIBOUNCE ARABIAN CENTER, DUBAI",
+    "MARINA MALL, ABU DHABI",
+    "MINIBOUNCE DALMA MALL, ABU DHABI",
+    "MINIBOUNCE REEM MALL, ABU DHABI",
+    "ALJADA, SHARJAH",
+    "GET READY FOR MORE | BOUNCE ACTION!"
+   ]
+  },
+  "https://bounce.ae/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/cafe",
+   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
+   "h1": "REFUEL AT THE BOUNCE CAFE",
+   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "REFUEL AT THE BOUNCE CAFE",
+    "OUR TASTY TREATS",
+    "COFFEE",
+    "PIZZA",
+    "TORNADO TWIST",
+    "ICE CREAM",
+    "SLUSHIES",
+    "CHICKEN TENDERS",
+    "SALADS",
+    "MOZZARELLA STICKS",
+    "MATCHA",
+    "FRESH FROM THE CAFE",
+    "PLANNING AN EVENT OR PARTY?",
+    "LET'S GET JUMPING!"
+   ]
+  },
+  "https://bounce.ae/ar/gift-of-flight": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/gift-of-flight",
+   "title": "هدية الطيران | Bounce UAE",
+   "h1": "وقتك في القفز يجـيكم بهدايا هالشهر!",
+   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "وقتك في القفز يجـيكم بهدايا هالشهر!",
+    "لمسة إضافية… إذا تبغى متعة أكثر",
+    "GIFT OF FLIGHT",
+    "جاهز تطير؟"
+   ]
+  },
+  "https://bounce.ae/book-now/motor-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now/motor-city-dubai",
+   "title": "Trampoline Booking - Motor City, Dubai - Bounce",
+   "h1": "Motor City, Dubai",
+   "description": "Visit BOUNCE at Motor City Dubai. Dive into epic indoor fun with freestyle arenas, slam dunk courts, and high-flying action, freestyle zones for all ages",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Motor City, Dubai",
+    "HAVE A QUESTION? || GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/book-now/festival-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now/festival-city-dubai",
+   "title": "Trampoline Booking - Festival City Info, Dubai | Bounce",
+   "h1": "Festival City Mall, Dubai",
+   "description": "Step into BOUNCE X at Dubai Festival City! With epic zones, lights, sound, and energy it’s a revolutionary freestyle playground you’ve never seen before.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Festival City Mall, Dubai",
+    "HAVE A QUESTION? || GET IN TOUCH!"
+   ]
+  },
+  "https://bounce.ae/minibounce/minibuddies": {
+   "ok": true,
+   "url": "https://bounce.ae/minibounce/minibuddies",
+   "title": "Fun Fest at miniBOUNCE UAE | Friday Kids Activities",
+   "h1": "MINIBUDDIES",
+   "description": "Enjoy exciting Friday kids activities in Dubai and Abu Dhabi at miniBOUNCE Fun Fest! Discover indoor play, group games, bubble shows and prizes. Book now!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "MINIBUDDIES",
+    "HOW THE DAY GOES",
+    "SPIN",
+    "BOUNCE",
+    "TAKE HOME",
+    "MORE TO DO",
+    "BIG FUN AND BIG SKILLS, IN THE SAME SESSION."
+   ]
+  },
+  "https://bounce.ae/ar/minibounce/minibuddies": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/minibounce/minibuddies",
+   "title": "Fun Fest at miniBOUNCE UAE | Friday Kids Activities",
+   "h1": "MINIBUDDIES",
+   "description": "Enjoy exciting Friday kids activities in Dubai and Abu Dhabi at miniBOUNCE Fun Fest! Discover indoor play, group games, bubble shows and prizes. Book now!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "MINIBUDDIES",
+    "شلون بتكون المغامرة",
+    "لف العجلة",
+    "انطلقوا بالمرح",
+    "خذوه معاكم البيت",
+    "المزيد من المرح"
+   ]
+  },
+  "https://bounce.ae/blog/category/birthdays": {
+   "ok": true,
+   "url": "https://bounce.ae/blog/category/birthdays",
+   "title": "Birthdays Archives - Bounce",
+   "h1": "NO RESULTS",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "NO RESULTS",
+    "WE'RE SORRY, BUT YOUR QUERY DID NOT MATCH"
+   ]
+  },
+  "https://bounce.ae/blog/category/bounce": {
+   "ok": true,
+   "url": "https://bounce.ae/blog/category/bounce",
+   "title": "Bounce Archives - Bounce",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "book now may 16 2025": {
+     "what": "Book Now",
+     "when": "May 16, 2025"
+    },
+    "aljada sharjah may 16 2025": {
+     "what": "ALJADA, SHARJAH",
+     "when": "May 16, 2025"
+    },
+    "marina mall abu dhabi may 16 2025": {
+     "what": "MARINA MALL, ABU DHABI",
+     "when": "May 16, 2025"
+    },
+    "al quoz dubai may 16 2025": {
+     "what": "AL QUOZ, DUBAI",
+     "when": "May 16, 2025"
+    },
+    "festival city mall dubai may 16 2025": {
+     "what": "FESTIVAL CITY MALL, DUBAI",
+     "when": "May 16, 2025"
+    }
+   },
+   "headings": []
+  },
+  "https://bounce.ae/ar/blog/category/bounce-ar": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/blog/category/bounce-ar",
+   "title": "بونس Archives - Bounce",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://bounce.ae/program-activities/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/program-activities/cafe",
+   "title": "Page not found - Bounce",
+   "h1": "404",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "OOPS..."
    ]
   },
   "https://bounce.ae/ar/season-of-the-socks": {
@@ -2359,70 +2457,6 @@
     "جاهز للمزيد في باونس أبوظبي؟"
    ]
   },
-  "https://bounce.ae/cafe": {
-   "ok": true,
-   "url": "https://bounce.ae/cafe",
-   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
-   "h1": "REFUEL AT THE BOUNCE CAFE",
-   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "REFUEL AT THE BOUNCE CAFE",
-    "OUR TASTY TREATS",
-    "COFFEE",
-    "PIZZA",
-    "TORNADO TWIST",
-    "FRESH FROM THE CAFE",
-    "PLANNING AN EVENT OR PARTY?",
-    "LET'S GET JUMPING!"
-   ]
-  },
-  "https://bounce.ae/ar/gift-of-flight": {
-   "ok": true,
-   "url": "https://bounce.ae/ar/gift-of-flight",
-   "title": "هدية الطيران | Bounce UAE",
-   "h1": "وقتك في القفز يجـيكم بهدايا هالشهر!",
-   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "وقتك في القفز يجـيكم بهدايا هالشهر!",
-    "لمسة إضافية… إذا تبغى متعة أكثر",
-    "GIFT OF FLIGHT",
-    "جاهز تطير؟"
-   ]
-  },
-  "https://bounce.ae/book-now/motor-city-dubai": {
-   "ok": true,
-   "url": "https://bounce.ae/book-now/motor-city-dubai",
-   "title": "Trampoline Booking - Motor City, Dubai - Bounce",
-   "h1": "Motor City, Dubai",
-   "description": "Visit BOUNCE at Motor City Dubai. Dive into epic indoor fun with freestyle arenas, slam dunk courts, and high-flying action, freestyle zones for all ages",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Motor City, Dubai",
-    "HAVE A QUESTION? || GET IN TOUCH!"
-   ]
-  },
-  "https://bounce.ae/book-now/festival-city-dubai": {
-   "ok": true,
-   "url": "https://bounce.ae/book-now/festival-city-dubai",
-   "title": "Trampoline Booking - Festival City Info, Dubai | Bounce",
-   "h1": "Festival City Mall, Dubai",
-   "description": "Step into BOUNCE X at Dubai Festival City! With epic zones, lights, sound, and energy it’s a revolutionary freestyle playground you’ve never seen before.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Festival City Mall, Dubai",
-    "HAVE A QUESTION? || GET IN TOUCH!"
-   ]
-  },
   "https://bounce.ae/book-now/alquoz-dubai": {
    "ok": true,
    "url": "https://bounce.ae/book-now/alquoz-dubai",
@@ -3179,7 +3213,9 @@
   "https://bounce.ae/blog/category/birthdays",
   "https://bounce.ae/blog/category/bounce",
   "https://bounce.ae/ar/blog/category/bounce-ar",
-  "https://bounce.ae/program-activities/cafe"
+  "https://bounce.ae/program-activities/cafe",
+  "https://bounce.ae/location/dalma-mall-abu-dhabi",
+  "https://bounce.ae/location/reem-mall-abu-dhabi"
  ],
  "seen": {
   "prices": [
@@ -3229,7 +3265,8 @@
    "marina mall abu dhabi may 16 2025",
    "al quoz dubai may 16 2025",
    "festival city mall dubai may 16 2025",
-   "updated december 9 2026"
+   "updated december 9 2026",
+   "autumn  spring halfterms 12 october  16 october 2026"
   ]
  }
 }

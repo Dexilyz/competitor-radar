@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T00:02:05.589Z",
+ "checkedAt": "2026-12-19T07:42:53.982Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -296,6 +296,33 @@
     "تابعونا"
    ]
   },
+  "https://dubai.kidzania.com/ar-ae/privacy": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/privacy",
+   "title": "سياسة الخصوصية - الشروط والأحكام | كيدزانيا دبي",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "احجز الآن",
+    "",
+    "1. مقدّمة:",
+    "2. ما هي مصادر بياناتك الشخصية؟",
+    "3. ما هي المعلومات التي نجمعها عنك وكيف نستخدم معلوماتك الشخصية؟",
+    "4. كيفية الانسحاب؟",
+    "5. مع من يمكن أن نتشارك هذه المعلومات؟",
+    "6. ما هي المدّة التي نحتفظ خلالها بمعلومات عنك؟",
+    "7. ما مدى أمان معلوماتك؟",
+    "8. ما هي حقوقك؟",
+    "9. تحديثات على السياسة",
+    "10. كيف تتواصل معنا؟",
+    "تابعونا"
+   ]
+  },
   "https://dubai.kidzania.com/ar-ae/faq": {
    "ok": true,
    "url": "https://dubai.kidzania.com/ar-ae/faq",
@@ -361,33 +388,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://dubai.kidzania.com/ar-ae/privacy": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/ar-ae/privacy",
-   "title": "سياسة الخصوصية - الشروط والأحكام | كيدزانيا دبي",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "أسعار التذاكر",
-    "أوقات العمل",
-    "احجز الآن",
-    "",
-    "1. مقدّمة:",
-    "2. ما هي مصادر بياناتك الشخصية؟",
-    "3. ما هي المعلومات التي نجمعها عنك وكيف نستخدم معلوماتك الشخصية؟",
-    "4. كيفية الانسحاب؟",
-    "5. مع من يمكن أن نتشارك هذه المعلومات؟",
-    "6. ما هي المدّة التي نحتفظ خلالها بمعلومات عنك؟",
-    "7. ما مدى أمان معلوماتك؟",
-    "8. ما هي حقوقك؟",
-    "9. تحديثات على السياسة",
-    "10. كيف تتواصل معنا؟",
-    "تابعونا"
-   ]
   },
   "https://dubai.kidzania.com/files/3347": {
    "ok": true,
@@ -632,9 +632,9 @@
    "dates": {},
    "headings": []
   },
-  "https://dubai.kidzania.com/files/7952": {
+  "https://dubai.kidzania.com/files/8025": {
    "ok": true,
-   "url": "https://dubai.kidzania.com/files/7952",
+   "url": "https://dubai.kidzania.com/files/8025",
    "title": "",
    "h1": "",
    "description": "",
@@ -643,9 +643,9 @@
    "dates": {},
    "headings": []
   },
-  "https://dubai.kidzania.com/files/8025": {
+  "https://dubai.kidzania.com/files/7952": {
    "ok": true,
-   "url": "https://dubai.kidzania.com/files/8025",
+   "url": "https://dubai.kidzania.com/files/7952",
    "title": "",
    "h1": "",
    "description": "",
@@ -1152,6 +1152,22 @@
     "تابعونا"
    ]
   },
+  "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204",
+   "title": "",
+   "h1": "Move on, nothing to see here!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Ticket Prices",
+    "Opening Times",
+    "Move on, nothing to see here!",
+    "Follow us on Social Media"
+   ]
+  },
   "https://dubai.kidzania.com/ar-ae/pages/cookie-policy": {
    "ok": true,
    "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
@@ -1213,22 +1229,6 @@
     "Opening Times",
     "Book Now",
     "Cookie Details",
-    "Follow us on Social Media"
-   ]
-  },
-  "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/en-ae/franchise/hosted-files/3204",
-   "title": "",
-   "h1": "Move on, nothing to see here!",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Ticket Prices",
-    "Opening Times",
-    "Move on, nothing to see here!",
     "Follow us on Social Media"
    ]
   },

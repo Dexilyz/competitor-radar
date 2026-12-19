@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T00:02:05.589Z",
+ "checkedAt": "2026-12-19T07:42:53.982Z",
  "pages": {
   "https://www.booboolaand.com": {
    "ok": true,
@@ -215,13 +215,13 @@
     "child ticket 315years": {
      "label": "Child Ticket (3-15years)",
      "prices": [
-      249
+      199
      ]
     },
     "toddler ticket 12years": {
      "label": "Toddler Ticket (1-2years)",
      "prices": [
-      189
+      139
      ]
     },
     "additional adult  each": {
@@ -458,6 +458,744 @@
     "A Magical Place for Stories and Play"
    ]
   },
+  "https://www.booboolaand.com/gallery": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/gallery",
+   "title": "Contact Us: Learn More About Our Playland",
+   "h1": "We are always just a call away!",
+   "description": "Contact Boo Boo Laand to learn more about our play spaces, book a visit, or ask any questions.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "We are always just a call away!",
+    "Gallery",
+    "Humbleboo’s Wonders",
+    "Tumbleboo’s Paradise",
+    "Boo Boo Town"
+   ]
+  },
+  "https://www.booboolaand.com/privacy-policy": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/privacy-policy",
+   "title": "Privacy-Policy - BooBoo Laand",
+   "h1": "Book Your Adventure Today!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Book Your Adventure Today!"
+   ]
+  },
+  "https://www.booboolaand.com/media": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/media",
+   "title": "Media - BooBoo Laand",
+   "h1": "Press & Media for Boo Boo Laand",
+   "description": "",
+   "prices": {},
+   "offers": {
+    "13 fun things to do this weekend from unlimited breakfasts to unmissable festivals": "\"13 Fun Things To Do This Weekend From Unlimited Breakfasts To Unmissable Festivals\""
+   },
+   "dates": {
+    "27 best things to do in dubai this weekend 14  16 february 2025": {
+     "what": "27 Best Things To Do In Dubai This Weekend",
+     "when": "14 – 16 February 2025"
+    },
+    "12 epic things to do in dubai this weekend oct 18 to 20": {
+     "what": "12 Epic Things To Do In Dubai This Weekend",
+     "when": "Oct 18 To 20"
+    }
+   },
+   "headings": [
+    "Press & Media for Boo Boo Laand",
+    "No Content Here",
+    "Our Media"
+   ]
+  },
+  "https://www.booboolaand.com/buy-tickets": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/buy-tickets",
+   "title": "Buy Tickets - BooBoo Laand",
+   "h1": "Book Your Adventure Today!",
+   "description": "",
+   "prices": {
+    "child ticket 115years": {
+     "label": "Child Ticket (1-15years)",
+     "prices": [
+      350
+     ]
+    },
+    "additional adult": {
+     "label": "Additional Adult",
+     "prices": [
+      70
+     ]
+    },
+    "child ticket 315years": {
+     "label": "Child Ticket (3-15years)",
+     "prices": [
+      249
+     ]
+    },
+    "toddler ticket 12years": {
+     "label": "Toddler Ticket (1-2years)",
+     "prices": [
+      189
+     ]
+    },
+    "additional adult  each": {
+     "label": "Additional Adult — each",
+     "prices": [
+      60
+     ]
+    },
+    "1 child  2 hours": {
+     "label": "1 Child – 2 Hours",
+     "prices": [
+      510
+     ]
+    },
+    "2 children  2 hours": {
+     "label": "2 Children – 2 Hours",
+     "prices": [
+      820
+     ]
+    },
+    "3 children  2 hours": {
+     "label": "3 Children – 2 Hours",
+     "prices": [
+      1130
+     ]
+    },
+    "5 visits  valid for 90 days": {
+     "label": "5 Visits – Valid for 90 Days",
+     "prices": [
+      700,
+      1
+     ]
+    },
+    "10 visits  valid for 180 days": {
+     "label": "10 Visits – Valid for 180 Days",
+     "prices": [
+      1.3,
+      1.7
+     ]
+    },
+    "20 visits  valid for 365 days": {
+     "label": "20 Visits – Valid for 365 Days",
+     "prices": [
+      2.3,
+      2.8
+     ]
+    },
+    "adult  each": {
+     "label": "Adult — each",
+     "prices": [
+      70
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "christmas party 23rd december": {
+     "what": "Christmas Party",
+     "when": "23rd December"
+    },
+    "new years party 30th december": {
+     "what": "New Year's Party",
+     "when": "30th December"
+    }
+   },
+   "headings": [
+    "Book Your Adventure Today!",
+    "Book Your Tickets Today!",
+    "Christmas Party",
+    "New Year's Party",
+    "Boo Boo Slime Co. Experience",
+    "2-Hour Pass",
+    "All Day Pass",
+    "Drop Off Service",
+    "Multi Visit Pass",
+    "Infant (Below 1 year)",
+    "People of Determination",
+    "Extra Magic Hour",
+    "Digital Gift Card"
+   ]
+  },
+  "https://booboolaand.com/buy-now": {
+   "ok": true,
+   "url": "https://booboolaand.com/buy-now",
+   "title": "Page not found - BooBoo Laand",
+   "h1": "The page can’t be found.",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The page can’t be found."
+   ]
+  },
+  "https://www.booboolaand.com/Celebrations": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/Celebrations",
+   "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
+   "h1": "",
+   "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthdays at Boo Boo Laand",
+    "Your Perfect Party Starts Here",
+    "Celebrate with Favorite Characters",
+    "Live Shows to make memories",
+    "Party Packages Options",
+    "Whimsical Celebration",
+    "Legendary Celebration",
+    "Build Your Own Celebration",
+    "The Lil’ Royal’s Celebration",
+    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
+    "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
+    "Frequently asked questions"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land",
+   "title": "Create Magical Moments at Boo Boo Land - BooBoo Laand",
+   "h1": "Create Magical Moments at Boo Boo Land",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Create Magical Moments at Boo Boo Land",
+    "Enter an excitement-filled world where kids will get to:",
+    "A Parent’s Haven",
+    "Good for All Ages",
+    "Celebrate in Style",
+    "Conclusion",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/buy-now": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/buy-now",
+   "title": "Page not found - BooBoo Laand",
+   "h1": "The page can’t be found.",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The page can’t be found."
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
+   "title": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party - BooBoo Laand",
+   "h1": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+    "Why Host an Indoor Birthday Party?",
+    "Why Host Your Child’s Birthday Party at BooBooLand",
+    "How to Host a Successful Indoor Birthday Party",
+    "Conclusion",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
+   "title": "Fun Kids Activities in Dubai – Best Family-Friendly Things to Do",
+   "h1": "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
+   "description": "Explore exciting kids activities in Dubai, from thrilling theme parks to interactive experiences for all ages.",
+   "prices": {
+    "age 4  price": {
+     "label": "Age: 4+ — Price",
+     "prices": [
+      65
+     ]
+    },
+    "age 4  price ": {
+     "label": "Age: 4+. — Price: .",
+     "prices": [
+      65
+     ]
+    },
+    " price per session": {
+     "label": "???? Price: per session",
+     "prices": [
+      65
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    " ramadan themed arts  crafts march 1st": {
+     "what": "???? Ramadan Themed Arts & Crafts:",
+     "when": "March 1st"
+    },
+    " ramadan lantern making workshop march 8th": {
+     "what": "???? Ramadan Lantern Making Workshop.",
+     "when": "March 8th"
+    },
+    "ramadan calligraphy workshop march 15th": {
+     "what": "Ramadan Calligraphy Workshop.",
+     "when": "March 15th"
+    }
+   },
+   "headings": [
+    "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
+    "???? Ramadan Themed Arts & Crafts:",
+    "???? Ramadan Lantern Making Workshop.",
+    "Ramadan Calligraphy Workshop.",
+    "???? Why Boo Boo Laand Is the Perfect Spot for Family Fun.",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
+   "title": "Willa the Whale – A Bedtime Story for Curious Kids | Boobooland",
+   "h1": "The Whale Who Wished for Wings – Bedtime Story",
+   "description": "Meet Willa, a gentle whale who lives in a dreamy underwater world. A perfect bedtime story to spark curiosity and calm young minds.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The Whale Who Wished for Wings – Bedtime Story",
+    "The Whale Who Wished for Wings",
+    "The Story",
+    "Let Your Child’s Imagination Soar at Booboolaand",
+    "Where every child’s dream gets to play.",
+    "Leave a Reply"
+   ]
+  },
+  "https://booboolaand.com/celebrations": {
+   "ok": true,
+   "url": "https://booboolaand.com/celebrations",
+   "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
+   "h1": "",
+   "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthdays at Boo Boo Laand",
+    "Your Perfect Party Starts Here",
+    "Celebrate with Favorite Characters",
+    "Party Packages Options",
+    "Whimsical Celebration",
+    "Legendary Celebration",
+    "Build Your Own Celebration",
+    "The Lil’ Royal’s Celebration",
+    "Frequently asked questions"
+   ]
+  },
+  "https://booboolaand.com/workshops": {
+   "ok": true,
+   "url": "https://booboolaand.com/workshops",
+   "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
+   "h1": "Welcome to our magical world of laughter and play!",
+   "description": "Boo Boo Laand is designed with families in mind, offering a safe and secure environment for children to play and explore.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Welcome to our magical world of laughter and play!",
+    "Luxury Indoor Play Area for kids in Dubai",
+    "Welcome to Boo Boo Laand – Dubai’s Magical Play Haven!",
+    "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
+    "Discover Boo Boo Laand",
+    "Plan Your Visit Today!"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
+   "title": "The Day the Crayons Quit | A Fun Story About Creativity for Kids",
+   "h1": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+   "description": "Charming story of 'The Day the Crayons Quit.' A fun read for kids that inspires imaginative play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "A Story About Seeing in Full Color",
+    "The Crayons’ Complaints",
+    "Leo’s Creative Solution",
+    "Ready to Write Your Own Adventure?",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners",
+   "title": "Short Bedtime Stories for Kindergarteners – The Button",
+   "h1": "Short Bedtime Stories for Kindergarteners",
+   "description": "A heart-touching short bedtime story for kindergarteners about a tiny button that learns how important small roles can be.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Short Bedtime Stories for Kindergarteners",
+    "The Button That Held the Shirt Together",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids",
+   "title": "Rainy Day Activities for Kids | Easy Indoor Fun on a Budget",
+   "h1": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+   "description": "Stuck inside with bored little ones? Discover easy, budget-friendly indoor activities to keep kids busy, creative, and off screens — no fancy supplies needed.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Why Do Kids Get So Bored on a Rainy Day Indoors?",
+    "Because They Need Variety — and That’s Completely Normal",
+    "What Are the Best Creative Indoor Activities for Kids?",
+    "No-Mess Light Painting",
+    "Magazine Misfits",
+    "Shadow Puppets",
+    "Can You Do Simple Science Experiments at Home with Kids?",
+    "Yes — and They Absolutely Love It",
+    "Skittle Rainbow Experiment",
+    "Grow a Rainbow",
+    "How Do You Keep Kids Active Indoors Without Going Outside?",
+    "Try Doorway Limbo or Balloon Tennis",
+    "What Are the Best Free Kids Activities for a Stay-at-Home Day?",
+    "A Cardboard Box Goes Further Than Any Toy",
+    "How Do You Make an Indoor Day Feel Special?",
+    "Add a Little Treat to Round It Off",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter",
+   "title": "Why the First Five Years Matter More Than You Think - BooBoo Laand",
+   "h1": "Why the First Five Years Matter More Than You Think",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Why the First Five Years Matter More Than You Think",
+    "What Happens Inside a Child’s Brain During the Early Years?",
+    "The Brain Grows at Lightning Speed",
+    "What Makes This Growth So Special?",
+    "What Triggers This Amazing Brain Development?",
+    "Experience + Interaction = Brain Power",
+    "Is There a Right Time to Introduce Kids to Play-Based Learning?",
+    "So, What Happens If a Child Doesn’t Get Enough Play?",
+    "How Does Play Affect the Brain Long-Term?",
+    "Use It or Lose It: The Pruning Process",
+    "What About Speed of Learning?",
+    "Can Booboolaand Really Help With This?",
+    "Yes!",
+    "Is Every Child the Same?",
+    "What Can Parents Do to Support Brain Growth?",
+    "Plan Your Visit Today!",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter",
+   "title": "How to Raise a Confident Daughter | Parenting Tips",
+   "h1": "How to Raise a Confident Daughter",
+   "description": "Simple ways on how to raise a confident daughter through everyday parenting tips, play, and positive encouragement - Experts Advice",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Raise a Confident Daughter",
+    "My daughter often avoids social situations. Should I push her or let her decide?",
+    "Here are some small steps to help her along the way:",
+    "How can I help my daughter build a healthy body image?",
+    "Here are some practical tips:",
+    "I sometimes lose my temper with my daughter. How do I fix it?",
+    "Where can families in Dubai find a place that encourages confidence, creativity, and fun?",
+    "Plan Your Visit Today!",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
+   "title": "Rainy Day Activities for Kids (5) Archives - BooBoo Laand",
+   "h1": "Tag: Rainy Day Activities for Kids (5)",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Tag: Rainy Day Activities for Kids (5)",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work"
+   ]
+  },
+  "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids",
+   "title": "Rainy Day Activities for Kids | Easy Indoor Fun on a Budget",
+   "h1": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+   "description": "Stuck inside with bored little ones? Discover easy, budget-friendly indoor activities to keep kids busy, creative, and off screens — no fancy supplies needed.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Why Do Kids Get So Bored on a Rainy Day Indoors?",
+    "Because They Need Variety — and That’s Completely Normal",
+    "What Are the Best Creative Indoor Activities for Kids?",
+    "No-Mess Light Painting",
+    "Magazine Misfits",
+    "Shadow Puppets",
+    "Can You Do Simple Science Experiments at Home with Kids?",
+    "Yes — and They Absolutely Love It",
+    "Skittle Rainbow Experiment",
+    "Grow a Rainbow",
+    "How Do You Keep Kids Active Indoors Without Going Outside?",
+    "Try Doorway Limbo or Balloon Tennis",
+    "What Are the Best Free Kids Activities for a Stay-at-Home Day?",
+    "A Cardboard Box Goes Further Than Any Toy",
+    "How Do You Make an Indoor Day Feel Special?",
+    "Add a Little Treat to Round It Off",
+    "اترك تعليقاً"
+   ]
+  },
+  "https://www.booboolaand.com/tag/parenting-tips": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/parenting-tips",
+   "title": "Parenting Tips Archives - BooBoo Laand",
+   "h1": "Tag: Parenting Tips",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Tag: Parenting Tips",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter"
+   ]
+  },
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-raise-a-confident-daughter": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/parenting-tips/how-to-raise-a-confident-daughter",
+   "title": "How to Raise a Confident Daughter | Parenting Tips",
+   "h1": "How to Raise a Confident Daughter",
+   "description": "Simple ways on how to raise a confident daughter through everyday parenting tips, play, and positive encouragement - Experts Advice",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Raise a Confident Daughter",
+    "My daughter often avoids social situations. Should I push her or let her decide?",
+    "Here are some small steps to help her along the way:",
+    "How can I help my daughter build a healthy body image?",
+    "Here are some practical tips:",
+    "I sometimes lose my temper with my daughter. How do I fix it?",
+    "Where can families in Dubai find a place that encourages confidence, creativity, and fun?",
+    "خطّط لزيارتك اليوم!",
+    "اترك تعليقاً"
+   ]
+  },
+  "https://www.booboolaand.com/ar/tag/rainy-day-activities-for-kids-5": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/tag/rainy-day-activities-for-kids-5",
+   "title": "Rainy Day Activities for Kids (5) Archives - BooBoo Laand",
+   "h1": "الوسم: Rainy Day Activities for Kids (5)",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الوسم: Rainy Day Activities for Kids (5)",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work"
+   ]
+  },
+  "https://www.booboolaand.com/ar/tag/parenting-tips": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/tag/parenting-tips",
+   "title": "Parenting Tips Archives - BooBoo Laand",
+   "h1": "الوسم: Parenting Tips",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "الوسم: Parenting Tips",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
+   "title": "How Do I Get My Daughter To Talk To Me?",
+   "h1": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+   "description": "Feeling disconnected from your child? Discover expert tips on communication, empathy, and creating family bonds. Perfect for parents of toddlers, teens & adults.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "Shift Your Role from Director to Observer",
+    "Lecture Less, Listen More",
+    "Model the Language You Want to Hear",
+    "Tip 2: Build Bridges Through Shared Experiences",
+    "Create Your Own “Connection Ritual”",
+    "Show Genuine Interest in Their World",
+    "Tip 3: Navigate Inevitable Conflicts with Grace",
+    "Empathize First, Solve Later",
+    "Know When to Hit the “Pause” Button",
+    "Ready to Reconnect? Your Adventure Awaits.",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you",
+   "title": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+   "h1": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+   "description": "Learn gentle, constructive ways to respond when your child says he hates you. How empathy, and connection can turn difficult moments into emotional intelligence?",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "Understanding “I Hate You” from Your Child",
+    "After the Moment Has Passed",
+    "Quick Summary Table",
+    "How We Supports Families",
+    "Why WE Stands Out for Kids Content & Family Fun",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-teach-kindness-and-empathy": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/parenting-tips/how-to-teach-kindness-and-empathy",
+   "title": "How to Teach Kindness and Empathy? | Boo Boo Laand Dubai",
+   "h1": "How to Teach Kindness and Empathy",
+   "description": "Practical ways to teach kindness and empathy in children through games, role-play, and everyday moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Teach Kindness and Empathy",
+    "Why Teach Kindness and Empathy?",
+    "How (and What) to Teach Empathy and Kindness",
+    "Role Modeling & Everyday Moments",
+    "Perspective-Taking and Imaginative Play",
+    "Activities & Exercises Kids Will Enjoy",
+    "Create Empathy-Friendly Spaces & Culture",
+    "Tips & Reminders (From My Experience)",
+    "اترك تعليقاً"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy",
+   "title": "How to Teach Kindness and Empathy? | Boo Boo Laand Dubai",
+   "h1": "How to Teach Kindness and Empathy",
+   "description": "Practical ways to teach kindness and empathy in children through games, role-play, and everyday moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Teach Kindness and Empathy",
+    "Why Teach Kindness and Empathy?",
+    "How (and What) to Teach Empathy and Kindness",
+    "Role Modeling & Everyday Moments",
+    "Perspective-Taking and Imaginative Play",
+    "Activities & Exercises Kids Will Enjoy",
+    "Create Empathy-Friendly Spaces & Culture",
+    "Tips & Reminders (From My Experience)",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children",
+   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "1. Benefits of Indoor Play for Children",
+    "Encourages Creativity and Imagination",
+    "Provides Opportunities for Active Play",
+    "Offers a Convenient Option During Hot Weather",
+    "Encourages Social Interaction",
+    "2. Benefits of Outdoor Play for Children",
+    "Supports Physical Development",
+    "Helps Children Explore Nature",
+    "Improves Mood and Reduces Stress",
+    "Builds Confidence and Independence",
+    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
+    "4. Which Type of Play Is Better for Different Age Groups?",
+    "Babies and Infants",
+    "Toddlers (1–3 Years)",
+    "Preschoolers (3–5 Years)",
+    "School-Age Children",
+    "5. How Can Parents Balance Indoor and Outdoor Play?",
+    "6. What Should Parents Consider When Choosing a Play Area?",
+    "7. Indoor Play Options for Families in Dubai",
+    "Frequently Asked Questions",
+    "Is indoor play as beneficial as outdoor play?",
+    "How much time should children spend playing indoors and outdoors?",
+    "Is outdoor play important for toddlers?",
+    "What are some fun indoor activities for children in Dubai?",
+    "Final Thoughts",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party",
+   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
+   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "1. Understand the Needs of Different Age Groups",
+    "Toddlers (2–3 Years)",
+    "Preschoolers (4–5 Years)",
+    "Younger School-Age Children (6–8 Years)",
+    "Older Primary-School Children (9–10 Years)",
+    "2. Choose Activities That Different Ages Can Enjoy",
+    "3. Select a Birthday Party Theme Everyone Can Enjoy",
+    "4. Plan a Simple and Flexible Party Schedule",
+    "5. Keep Food and Refreshments Simple",
+    "6. Choose a Birthday Place That Matches Your Guest List",
+    "7. Compare Kids’ Birthday Party Packages Before Booking",
+    "Whimsical Celebration",
+    "Legendary Celebration",
+    "Build Your Own Celebration",
+    "The Lil’ Royal’s Celebration",
+    "8. Prepare a Few Things in Advance",
+    "9. Remember That Children Don’t Need a Perfect Party",
+    "Make Your Child’s Birthday a Celebration to Remember",
+    "Leave a Reply"
+   ]
+  },
   "https://www.booboolaand.com/blogs/page/2": {
    "ok": true,
    "url": "https://www.booboolaand.com/blogs/page/2",
@@ -636,23 +1374,6 @@
     "Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids",
     "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
     "Create Magical Moments at Boo Boo Land"
-   ]
-  },
-  "https://www.booboolaand.com/gallery": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/gallery",
-   "title": "Contact Us: Learn More About Our Playland",
-   "h1": "We are always just a call away!",
-   "description": "Contact Boo Boo Laand to learn more about our play spaces, book a visit, or ask any questions.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "We are always just a call away!",
-    "Gallery",
-    "Humbleboo’s Wonders",
-    "Tumbleboo’s Paradise",
-    "Boo Boo Town"
    ]
   },
   "https://www.booboolaand.com/ar/blogs/page/2": {
@@ -1357,19 +2078,6 @@
     "What is Boo Boo Laand?",
     "Key Features & Highlights:",
     "اترك تعليقاً"
-   ]
-  },
-  "https://www.booboolaand.com/privacy-policy": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/privacy-policy",
-   "title": "Privacy-Policy - BooBoo Laand",
-   "h1": "Book Your Adventure Today!",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Book Your Adventure Today!"
    ]
   },
   "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai": {
@@ -2960,30 +3668,6 @@
     "احجز مغامرتك اليوم!"
    ]
   },
-  "https://www.booboolaand.com/Celebrations": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/Celebrations",
-   "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
-   "h1": "",
-   "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Birthdays at Boo Boo Laand",
-    "Your Perfect Party Starts Here",
-    "Celebrate with Favorite Characters",
-    "Live Shows to make memories",
-    "Party Packages Options",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
-    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
-    "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
-    "Frequently asked questions"
-   ]
-  },
   "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day": {
    "ok": true,
    "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day",
@@ -3494,32 +4178,6 @@
     "Plan Your Visit Today!"
    ]
   },
-  "https://www.booboolaand.com/media": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/media",
-   "title": "Media - BooBoo Laand",
-   "h1": "Press & Media for Boo Boo Laand",
-   "description": "",
-   "prices": {},
-   "offers": {
-    "13 fun things to do this weekend from unlimited breakfasts to unmissable festivals": "\"13 Fun Things To Do This Weekend From Unlimited Breakfasts To Unmissable Festivals\""
-   },
-   "dates": {
-    "27 best things to do in dubai this weekend 14  16 february 2025": {
-     "what": "27 Best Things To Do In Dubai This Weekend",
-     "when": "14 – 16 February 2025"
-    },
-    "12 epic things to do in dubai this weekend oct 18 to 20": {
-     "what": "12 Epic Things To Do In Dubai This Weekend",
-     "when": "Oct 18 To 20"
-    }
-   },
-   "headings": [
-    "Press & Media for Boo Boo Laand",
-    "No Content Here",
-    "Our Media"
-   ]
-  },
   "https://www.booboolaand.com/home-copy": {
    "ok": true,
    "url": "https://www.booboolaand.com/home-copy",
@@ -3657,514 +4315,6 @@
     "People of Determination",
     "Extra Magic Hour",
     "Digital Gift Card"
-   ]
-  },
-  "https://www.booboolaand.com/buy-tickets": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/buy-tickets",
-   "title": "Buy Tickets - BooBoo Laand",
-   "h1": "Book Your Adventure Today!",
-   "description": "",
-   "prices": {
-    "child ticket 315years": {
-     "label": "Child Ticket (3-15years)",
-     "prices": [
-      249
-     ]
-    },
-    "toddler ticket 12years": {
-     "label": "Toddler Ticket (1-2years)",
-     "prices": [
-      189
-     ]
-    },
-    "additional adult  each": {
-     "label": "Additional Adult — each",
-     "prices": [
-      60
-     ]
-    },
-    "1 child  2 hours": {
-     "label": "1 Child – 2 Hours",
-     "prices": [
-      510
-     ]
-    },
-    "2 children  2 hours": {
-     "label": "2 Children – 2 Hours",
-     "prices": [
-      820
-     ]
-    },
-    "3 children  2 hours": {
-     "label": "3 Children – 2 Hours",
-     "prices": [
-      1130
-     ]
-    },
-    "5 visits  valid for 90 days": {
-     "label": "5 Visits – Valid for 90 Days",
-     "prices": [
-      700,
-      1
-     ]
-    },
-    "10 visits  valid for 180 days": {
-     "label": "10 Visits – Valid for 180 Days",
-     "prices": [
-      1.3,
-      1.7
-     ]
-    },
-    "20 visits  valid for 365 days": {
-     "label": "20 Visits – Valid for 365 Days",
-     "prices": [
-      2.3,
-      2.8
-     ]
-    },
-    "adult  each": {
-     "label": "Adult — each",
-     "prices": [
-      70
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Book Your Adventure Today!",
-    "Book Your Tickets Today!",
-    "Boo Boo Slime Co. Experience",
-    "2-Hour Pass",
-    "All Day Pass",
-    "Drop Off Service",
-    "Multi Visit Pass",
-    "Infant (Below 1 year)",
-    "People of Determination",
-    "Extra Magic Hour",
-    "Digital Gift Card"
-   ]
-  },
-  "https://booboolaand.com/buy-now": {
-   "ok": true,
-   "url": "https://booboolaand.com/buy-now",
-   "title": "Page not found - BooBoo Laand",
-   "h1": "The page can’t be found.",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The page can’t be found."
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land",
-   "title": "Create Magical Moments at Boo Boo Land - BooBoo Laand",
-   "h1": "Create Magical Moments at Boo Boo Land",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Create Magical Moments at Boo Boo Land",
-    "Enter an excitement-filled world where kids will get to:",
-    "A Parent’s Haven",
-    "Good for All Ages",
-    "Celebrate in Style",
-    "Conclusion",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
-   "title": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party - BooBoo Laand",
-   "h1": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
-    "Why Host an Indoor Birthday Party?",
-    "Why Host Your Child’s Birthday Party at BooBooLand",
-    "How to Host a Successful Indoor Birthday Party",
-    "Conclusion",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/buy-now": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/buy-now",
-   "title": "Page not found - BooBoo Laand",
-   "h1": "The page can’t be found.",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The page can’t be found."
-   ]
-  },
-  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
-   "title": "Fun Kids Activities in Dubai – Best Family-Friendly Things to Do",
-   "h1": "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
-   "description": "Explore exciting kids activities in Dubai, from thrilling theme parks to interactive experiences for all ages.",
-   "prices": {
-    "age 4  price": {
-     "label": "Age: 4+ — Price",
-     "prices": [
-      65
-     ]
-    },
-    "age 4  price ": {
-     "label": "Age: 4+. — Price: .",
-     "prices": [
-      65
-     ]
-    },
-    " price per session": {
-     "label": "???? Price: per session",
-     "prices": [
-      65
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {
-    " ramadan themed arts  crafts march 1st": {
-     "what": "???? Ramadan Themed Arts & Crafts:",
-     "when": "March 1st"
-    },
-    " ramadan lantern making workshop march 8th": {
-     "what": "???? Ramadan Lantern Making Workshop.",
-     "when": "March 8th"
-    },
-    "ramadan calligraphy workshop march 15th": {
-     "what": "Ramadan Calligraphy Workshop.",
-     "when": "March 15th"
-    }
-   },
-   "headings": [
-    "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
-    "???? Ramadan Themed Arts & Crafts:",
-    "???? Ramadan Lantern Making Workshop.",
-    "Ramadan Calligraphy Workshop.",
-    "???? Why Boo Boo Laand Is the Perfect Spot for Family Fun.",
-    "Leave a Reply"
-   ]
-  },
-  "https://booboolaand.com/celebrations": {
-   "ok": true,
-   "url": "https://booboolaand.com/celebrations",
-   "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
-   "h1": "",
-   "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Birthdays at Boo Boo Laand",
-    "Your Perfect Party Starts Here",
-    "Celebrate with Favorite Characters",
-    "Live Shows to make memories",
-    "Party Packages Options",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
-    "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
-    "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
-    "Frequently asked questions"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
-   "title": "Willa the Whale – A Bedtime Story for Curious Kids | Boobooland",
-   "h1": "The Whale Who Wished for Wings – Bedtime Story",
-   "description": "Meet Willa, a gentle whale who lives in a dreamy underwater world. A perfect bedtime story to spark curiosity and calm young minds.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The Whale Who Wished for Wings – Bedtime Story",
-    "The Whale Who Wished for Wings",
-    "The Story",
-    "Let Your Child’s Imagination Soar at Booboolaand",
-    "Where every child’s dream gets to play.",
-    "Leave a Reply"
-   ]
-  },
-  "https://booboolaand.com/workshops": {
-   "ok": true,
-   "url": "https://booboolaand.com/workshops",
-   "title": "Best Indoor Play Area in Dubai | Boo Boo Laand",
-   "h1": "Welcome to our magical world of laughter and play!",
-   "description": "Boo Boo Laand is designed with families in mind, offering a safe and secure environment for children to play and explore.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Welcome to our magical world of laughter and play!",
-    "Luxury Indoor Play Area for kids in Dubai",
-    "Welcome to Boo Boo Laand – Dubai’s Magical Play Haven!",
-    "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
-    "Discover Boo Boo Laand",
-    "Plan Your Visit Today!"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
-   "title": "The Day the Crayons Quit | A Fun Story About Creativity for Kids",
-   "h1": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-   "description": "Charming story of 'The Day the Crayons Quit.' A fun read for kids that inspires imaginative play.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-    "A Story About Seeing in Full Color",
-    "The Crayons’ Complaints",
-    "Leo’s Creative Solution",
-    "Ready to Write Your Own Adventure?",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners",
-   "title": "Short Bedtime Stories for Kindergarteners – The Button",
-   "h1": "Short Bedtime Stories for Kindergarteners",
-   "description": "A heart-touching short bedtime story for kindergarteners about a tiny button that learns how important small roles can be.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Short Bedtime Stories for Kindergarteners",
-    "The Button That Held the Shirt Together",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids",
-   "title": "Rainy Day Activities for Kids | Easy Indoor Fun on a Budget",
-   "h1": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-   "description": "Stuck inside with bored little ones? Discover easy, budget-friendly indoor activities to keep kids busy, creative, and off screens — no fancy supplies needed.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-    "Why Do Kids Get So Bored on a Rainy Day Indoors?",
-    "Because They Need Variety — and That’s Completely Normal",
-    "What Are the Best Creative Indoor Activities for Kids?",
-    "No-Mess Light Painting",
-    "Magazine Misfits",
-    "Shadow Puppets",
-    "Can You Do Simple Science Experiments at Home with Kids?",
-    "Yes — and They Absolutely Love It",
-    "Skittle Rainbow Experiment",
-    "Grow a Rainbow",
-    "How Do You Keep Kids Active Indoors Without Going Outside?",
-    "Try Doorway Limbo or Balloon Tennis",
-    "What Are the Best Free Kids Activities for a Stay-at-Home Day?",
-    "A Cardboard Box Goes Further Than Any Toy",
-    "How Do You Make an Indoor Day Feel Special?",
-    "Add a Little Treat to Round It Off",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter",
-   "title": "Why the First Five Years Matter More Than You Think - BooBoo Laand",
-   "h1": "Why the First Five Years Matter More Than You Think",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Why the First Five Years Matter More Than You Think",
-    "What Happens Inside a Child’s Brain During the Early Years?",
-    "The Brain Grows at Lightning Speed",
-    "What Makes This Growth So Special?",
-    "What Triggers This Amazing Brain Development?",
-    "Experience + Interaction = Brain Power",
-    "Is There a Right Time to Introduce Kids to Play-Based Learning?",
-    "So, What Happens If a Child Doesn’t Get Enough Play?",
-    "How Does Play Affect the Brain Long-Term?",
-    "Use It or Lose It: The Pruning Process",
-    "What About Speed of Learning?",
-    "Can Booboolaand Really Help With This?",
-    "Yes!",
-    "Is Every Child the Same?",
-    "What Can Parents Do to Support Brain Growth?",
-    "Plan Your Visit Today!",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter",
-   "title": "How to Raise a Confident Daughter | Parenting Tips",
-   "h1": "How to Raise a Confident Daughter",
-   "description": "Simple ways on how to raise a confident daughter through everyday parenting tips, play, and positive encouragement - Experts Advice",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Raise a Confident Daughter",
-    "My daughter often avoids social situations. Should I push her or let her decide?",
-    "Here are some small steps to help her along the way:",
-    "How can I help my daughter build a healthy body image?",
-    "Here are some practical tips:",
-    "I sometimes lose my temper with my daughter. How do I fix it?",
-    "Where can families in Dubai find a place that encourages confidence, creativity, and fun?",
-    "Plan Your Visit Today!",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
-   "title": "How Do I Get My Daughter To Talk To Me?",
-   "h1": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-   "description": "Feeling disconnected from your child? Discover expert tips on communication, empathy, and creating family bonds. Perfect for parents of toddlers, teens & adults.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-    "Shift Your Role from Director to Observer",
-    "Lecture Less, Listen More",
-    "Model the Language You Want to Hear",
-    "Tip 2: Build Bridges Through Shared Experiences",
-    "Create Your Own “Connection Ritual”",
-    "Show Genuine Interest in Their World",
-    "Tip 3: Navigate Inevitable Conflicts with Grace",
-    "Empathize First, Solve Later",
-    "Know When to Hit the “Pause” Button",
-    "Ready to Reconnect? Your Adventure Awaits.",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you",
-   "title": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-   "h1": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-   "description": "Learn gentle, constructive ways to respond when your child says he hates you. How empathy, and connection can turn difficult moments into emotional intelligence?",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-    "Understanding “I Hate You” from Your Child",
-    "After the Moment Has Passed",
-    "Quick Summary Table",
-    "How We Supports Families",
-    "Why WE Stands Out for Kids Content & Family Fun",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy",
-   "title": "How to Teach Kindness and Empathy? | Boo Boo Laand Dubai",
-   "h1": "How to Teach Kindness and Empathy",
-   "description": "Practical ways to teach kindness and empathy in children through games, role-play, and everyday moments.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Teach Kindness and Empathy",
-    "Why Teach Kindness and Empathy?",
-    "How (and What) to Teach Empathy and Kindness",
-    "Role Modeling & Everyday Moments",
-    "Perspective-Taking and Imaginative Play",
-    "Activities & Exercises Kids Will Enjoy",
-    "Create Empathy-Friendly Spaces & Culture",
-    "Tips & Reminders (From My Experience)",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children",
-   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Indoor vs Outdoor Play: Which Is Better for Children?",
-    "1. Benefits of Indoor Play for Children",
-    "Encourages Creativity and Imagination",
-    "Provides Opportunities for Active Play",
-    "Offers a Convenient Option During Hot Weather",
-    "Encourages Social Interaction",
-    "2. Benefits of Outdoor Play for Children",
-    "Supports Physical Development",
-    "Helps Children Explore Nature",
-    "Improves Mood and Reduces Stress",
-    "Builds Confidence and Independence",
-    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
-    "4. Which Type of Play Is Better for Different Age Groups?",
-    "Babies and Infants",
-    "Toddlers (1–3 Years)",
-    "Preschoolers (3–5 Years)",
-    "School-Age Children",
-    "5. How Can Parents Balance Indoor and Outdoor Play?",
-    "6. What Should Parents Consider When Choosing a Play Area?",
-    "7. Indoor Play Options for Families in Dubai",
-    "Frequently Asked Questions",
-    "Is indoor play as beneficial as outdoor play?",
-    "How much time should children spend playing indoors and outdoors?",
-    "Is outdoor play important for toddlers?",
-    "What are some fun indoor activities for children in Dubai?",
-    "Final Thoughts",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party",
-   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
-   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-    "1. Understand the Needs of Different Age Groups",
-    "Toddlers (2–3 Years)",
-    "Preschoolers (4–5 Years)",
-    "Younger School-Age Children (6–8 Years)",
-    "Older Primary-School Children (9–10 Years)",
-    "2. Choose Activities That Different Ages Can Enjoy",
-    "3. Select a Birthday Party Theme Everyone Can Enjoy",
-    "4. Plan a Simple and Flexible Party Schedule",
-    "5. Keep Food and Refreshments Simple",
-    "6. Choose a Birthday Place That Matches Your Guest List",
-    "7. Compare Kids’ Birthday Party Packages Before Booking",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
-    "8. Prepare a Few Things in Advance",
-    "9. Remember That Children Don’t Need a Perfect Party",
-    "Make Your Child’s Birthday a Celebration to Remember",
-    "Leave a Reply"
    ]
   },
   "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall": {
@@ -4432,6 +4582,7 @@
   "https://www.booboolaand.com/ar/bedtime-stories/short-bedtime-stories-for-kindergarteners",
   "https://www.booboolaand.com/ar/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
   "https://www.booboolaand.com/ar/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
+  "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
   "https://www.booboolaand.com/ar/blogs",
   "https://www.booboolaand.com/ar/blogs/page/2",
   "https://www.booboolaand.com/ar/blogs/page/3",
@@ -4482,6 +4633,10 @@
   "https://www.booboolaand.com/ar/our-story",
   "https://www.booboolaand.com/ar/parent-guide",
   "https://www.booboolaand.com/ar/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-raise-a-confident-daughter",
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-teach-kindness-and-empathy",
+  "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
+  "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids",
   "https://www.booboolaand.com/ar/parenting-tips/what-to-do-when-your-son-says-he-hates-you",
   "https://www.booboolaand.com/ar/parenting-tips/why-the-first-five-years-matter",
   "https://www.booboolaand.com/ar/privacy-policy",
@@ -4492,6 +4647,8 @@
   "https://www.booboolaand.com/ar/tag/dubai-indoor-playground",
   "https://www.booboolaand.com/ar/tag/dubai-indoor-playground/page/2",
   "https://www.booboolaand.com/ar/tag/fable",
+  "https://www.booboolaand.com/ar/tag/parenting-tips",
+  "https://www.booboolaand.com/ar/tag/rainy-day-activities-for-kids-5",
   "https://www.booboolaand.com/ar/the-empty-pot-bedtime-story-for-kids",
   "https://www.booboolaand.com/ar/tickets",
   "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
@@ -4571,6 +4728,8 @@
   "https://www.booboolaand.com/tag/dubai-indoor-playground",
   "https://www.booboolaand.com/tag/dubai-indoor-playground/page/2",
   "https://www.booboolaand.com/tag/fable",
+  "https://www.booboolaand.com/tag/parenting-tips",
+  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
   "https://www.booboolaand.com/the-empty-pot-bedtime-story-for-kids",
   "https://www.booboolaand.com/tickets",
   "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
@@ -4827,7 +4986,14 @@
   "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand",
   "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/how-indoor-play-in-dubai-can-reduce-screen-addiction-in-children",
   "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/the-importance-of-indoor-play-for-toddlers-in-dubai-engaging-activities-to-spark-creativity",
-  "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids"
+  "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids",
+  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
+  "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids",
+  "https://www.booboolaand.com/tag/parenting-tips",
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-raise-a-confident-daughter",
+  "https://www.booboolaand.com/ar/tag/rainy-day-activities-for-kids-5",
+  "https://www.booboolaand.com/ar/tag/parenting-tips",
+  "https://www.booboolaand.com/ar/parenting-tips/how-to-teach-kindness-and-empathy"
  ],
  "seen": {
   "prices": [
