@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T02:19:00.733Z",
+ "checkedAt": "2026-12-19T00:02:05.589Z",
  "pages": {
   "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
    "ok": true,
@@ -439,13 +439,7 @@
    ]
   }
  },
- "social": {
-  "facebook": "https://facebook.com/@snowauh",
-  "instagram": "https://instagram.com/snowauh",
-  "youtube": "https://youtube.com/@snowauh",
-  "tiktok": "https://www.tiktok.com/@snow_auh",
-  "x": "https://twitter.com/snow_auh"
- },
+ "social": {},
  "allPaths": [
   "https://www.skidxb.com/en-ae/snow-abu-dhabi",
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass",
@@ -473,38 +467,7 @@
  ],
  "owner": "",
  "home": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
- "images": [
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/vector-(2)936c227c-087a-4122-aebe-f65a7deedabd.png?sfvrsn=1ce25d11_1",
-   "alt": "",
-   "w": 512
-  },
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/facebook460b131a-b24e-4e0a-b0fc-70518377697c.png?sfvrsn=4d8612f5_1",
-   "alt": "snow-ab-dhabi-facebook",
-   "w": 512
-  },
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/instagram82868aab-ffde-47f2-be22-8ba6534ed4d7.png?sfvrsn=e0cf8e45_1",
-   "alt": "snow-abu-dhabi-instagram",
-   "w": 512
-  },
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/youtube863a7dc9-4dc9-4fff-a9c5-6fe9d34ff49d.png?sfvrsn=2f8b1b5c_1",
-   "alt": "",
-   "w": 512
-  },
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/tiktok.png?sfvrsn=b51c9df5_1",
-   "alt": "",
-   "w": 512
-  },
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/snapchat.png?sfvrsn=b428919d_3",
-   "alt": "snow-abu-dhabi-snapchat",
-   "w": 512
-  }
- ],
+ "images": [],
  "ogImage": "",
  "logo": "",
  "icon": "https://www.skidxb.com/apple-touch-icon.png",

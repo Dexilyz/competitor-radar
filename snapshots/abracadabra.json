@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T02:19:00.733Z",
+ "checkedAt": "2026-12-19T00:02:05.589Z",
  "pages": {
   "https://www.abracadabra.ae": {
    "ok": true,
@@ -379,6 +379,36 @@
     "Explore Abra Bites"
    ]
   },
+  "https://www.abracadabra.ae/online-ordering": {
+   "ok": true,
+   "url": "https://www.abracadabra.ae/online-ordering",
+   "title": "Online Orders | Abracadabra - Indoor Playground Dubai",
+   "h1": "Online Ordering",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Online Ordering",
+    "Dinner Menu",
+    "SALADS & HEALTHY",
+    "APPETIZERS",
+    "SHARING PLATES",
+    "BURGERS",
+    "PASTA",
+    "PIZZA",
+    "KIDDIE CORNER",
+    "SWEETH TOOTH",
+    "ICEE SLUSH",
+    "SOFT DRINKS",
+    "WATER",
+    "FRESH JUICES",
+    "COFFEE & TEA",
+    "FRAPPES",
+    "MILKSHAKES",
+    "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)"
+   ]
+  },
   "https://www.abracadabra.ae/menu-1": {
    "ok": true,
    "url": "https://www.abracadabra.ae/menu-1",
@@ -408,36 +438,6 @@
     "MILKSHAKES",
     "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)",
     "Explore Abracadabra"
-   ]
-  },
-  "https://www.abracadabra.ae/online-ordering": {
-   "ok": true,
-   "url": "https://www.abracadabra.ae/online-ordering",
-   "title": "Online Orders | Abracadabra - Indoor Playground Dubai",
-   "h1": "Online Ordering",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Online Ordering",
-    "Dinner Menu",
-    "SALADS & HEALTHY",
-    "APPETIZERS",
-    "SHARING PLATES",
-    "BURGERS",
-    "PASTA",
-    "PIZZA",
-    "KIDDIE CORNER",
-    "SWEETH TOOTH",
-    "ICEE SLUSH",
-    "SOFT DRINKS",
-    "WATER",
-    "FRESH JUICES",
-    "COFFEE & TEA",
-    "FRAPPES",
-    "MILKSHAKES",
-    "SCHOOL & PARTY MEALS (NOT ON THE PRINT MENU)"
    ]
   },
   "https://www.abracadabra.ae/post/why-play-based-learning-works": {
@@ -651,25 +651,25 @@
   "https://www.abracadabra.ae/post/why-play-based-learning-works": "2025-04-17",
   "https://www.abracadabra.ae/post/what-to-expect-on-your-child-first-day": "2025-04-17",
   "https://www.abracadabra.ae/post/support-child-development": "2025-04-17",
-  "https://www.abracadabra.ae/blog": "2026-12-17",
+  "https://www.abracadabra.ae/blog": "2026-12-18",
   "https://www.abracadabra.ae/blog/categories/development": "2026-12-05",
   "https://www.abracadabra.ae/blog/categories/daycare": "2026-12-05",
   "https://www.abracadabra.ae/blog/categories/parent-guide": "2026-12-05",
   "https://www.abracadabra.ae/menu?menu=dinner-menu": "2026-05-26",
   "https://www.abracadabra.ae/pricing-plans/list": "2026-06-02",
-  "https://www.abracadabra.ae/menu": "2026-12-17",
-  "https://www.abracadabra.ae/terms-and-policies": "2026-12-17",
-  "https://www.abracadabra.ae/create": "2026-12-17",
-  "https://www.abracadabra.ae/abra-and-dabra": "2026-12-17",
-  "https://www.abracadabra.ae/play": "2026-12-17",
-  "https://www.abracadabra.ae/abra-bites": "2026-12-17",
-  "https://www.abracadabra.ae/faq": "2026-12-17",
-  "https://www.abracadabra.ae/menu-1": "2026-12-17",
-  "https://www.abracadabra.ae/online-ordering": "2026-12-17",
-  "https://www.abracadabra.ae": "2026-12-17",
-  "https://www.abracadabra.ae/party": "2026-12-17",
-  "https://www.abracadabra.ae/immerse": "2026-12-17",
-  "https://www.abracadabra.ae/tickets": "2026-12-17"
+  "https://www.abracadabra.ae/party": "2026-12-18",
+  "https://www.abracadabra.ae/tickets": "2026-12-18",
+  "https://www.abracadabra.ae": "2026-12-18",
+  "https://www.abracadabra.ae/terms-and-policies": "2026-12-18",
+  "https://www.abracadabra.ae/immerse": "2026-12-18",
+  "https://www.abracadabra.ae/play": "2026-12-18",
+  "https://www.abracadabra.ae/abra-and-dabra": "2026-12-18",
+  "https://www.abracadabra.ae/abra-bites": "2026-12-18",
+  "https://www.abracadabra.ae/faq": "2026-12-18",
+  "https://www.abracadabra.ae/online-ordering": "2026-12-18",
+  "https://www.abracadabra.ae/menu-1": "2026-12-18",
+  "https://www.abracadabra.ae/create": "2026-12-18",
+  "https://www.abracadabra.ae/menu": "2026-12-18"
  },
  "knownUrls": [
   "https://www.abracadabra.ae/abra-and-dabra",
