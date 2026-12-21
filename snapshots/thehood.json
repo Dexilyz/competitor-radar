@@ -1,73 +1,463 @@
 {
- "checkedAt": "2026-12-21T16:15:28.824Z",
+ "checkedAt": "2026-12-21T21:37:03.819Z",
  "pages": {
   "https://thehood.ae": {
    "ok": true,
    "url": "https://thehood.ae",
-   "title": "The Hood by Mamahood | Parenting Community, Event & Coworking Space",
-   "h1": "A Place to Thrive, Play, and Connect",
-   "description": "The Hood by Mamahood is Dubai's boutique coworking & event space for baby showers, kids' birthday parties, workshops and family gatherings, with a children's play room and parenting community. Book your visit today.",
-   "prices": {
-    "work comfortably let you child play all day ": {
-     "label": "Work comfortably. Let you child play. All day, .",
-     "prices": [
-      75
-     ]
-    },
-    "day pass ": {
-     "label": "Day Pass —",
-     "prices": [
-      75
-     ]
-    },
-    "need a helping hand optional  hour": {
-     "label": "Need a helping hand? Optional — hour",
-     "prices": [
-      75
-     ]
-    },
-    "810  price": {
-     "label": "8-10 — Price",
-     "prices": [
-      75
-     ]
-    },
-    "click to pay  book day pass": {
-     "label": "Click to Pay — Book Day Pass",
-     "prices": [
-      75
-     ]
-    }
-   },
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
    "offers": {},
    "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/pop-up-nurseries-launch-at-the-hood-by-mamahood-2": {
+   "ok": true,
+   "url": "https://thehood.ae/event/pop-up-nurseries-launch-at-the-hood-by-mamahood-2",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/tiny-hands-big-dreams-under-the-sea-adventure": {
+   "ok": true,
+   "url": "https://thehood.ae/event/tiny-hands-big-dreams-under-the-sea-adventure",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/play-speech-and-language-and-age-appropriate-toys-in-children-under-3-years-old": {
+   "ok": true,
+   "url": "https://thehood.ae/event/play-speech-and-language-and-age-appropriate-toys-in-children-under-3-years-old",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/trying-for-baby-number-two-understanding-your-body-and-hormones": {
+   "ok": true,
+   "url": "https://thehood.ae/event/trying-for-baby-number-two-understanding-your-body-and-hormones",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mamahood-app-x-mubadala-health": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mamahood-app-x-mubadala-health",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/pre-postnatal-strength-from-pregnancy-to-postpartum": {
+   "ok": true,
+   "url": "https://thehood.ae/event/pre-postnatal-strength-from-pregnancy-to-postpartum",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/understanding-your-childs-development-milestones-red-flags-meningitis-awareness": {
+   "ok": true,
+   "url": "https://thehood.ae/event/understanding-your-childs-development-milestones-red-flags-meningitis-awareness",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/from-breastfeeding-to-baby-teeth-what-every-parent-needs-to-know-in-the-first-1000-days": {
+   "ok": true,
+   "url": "https://thehood.ae/event/from-breastfeeding-to-baby-teeth-what-every-parent-needs-to-know-in-the-first-1000-days",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/weaning-from-breastfeeding-how-you-know-its-time-and-how-to-do-it": {
+   "ok": true,
+   "url": "https://thehood.ae/event/weaning-from-breastfeeding-how-you-know-its-time-and-how-to-do-it",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/tiny-tummies-big-questions-everyday-nutrition-concerns": {
+   "ok": true,
+   "url": "https://thehood.ae/event/tiny-tummies-big-questions-everyday-nutrition-concerns",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mamahood-app-x-mubadala-health-coming-soon": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mamahood-app-x-mubadala-health-coming-soon",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/sensory-music-a-july-play-series": {
+   "ok": true,
+   "url": "https://thehood.ae/event/sensory-music-a-july-play-series",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/sleep-through-the-stages-major-sleep-changes-practical-management-sleep-training": {
+   "ok": true,
+   "url": "https://thehood.ae/event/sleep-through-the-stages-major-sleep-changes-practical-management-sleep-training",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/from-day-one-newborn-care-essentials-3": {
+   "ok": true,
+   "url": "https://thehood.ae/event/from-day-one-newborn-care-essentials-3",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/nurturing-through-breastfeeding-from-pregnancy-to-postpartum": {
+   "ok": true,
+   "url": "https://thehood.ae/event/nurturing-through-breastfeeding-from-pregnancy-to-postpartum",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/the-child-comes-first-the-program-comes-next": {
+   "ok": true,
+   "url": "https://thehood.ae/event/the-child-comes-first-the-program-comes-next",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/mommy-me-music-classes%f0%9f%8e%b5%f0%9f%92%9c": {
+   "ok": true,
+   "url": "https://thehood.ae/event/mommy-me-music-classes%f0%9f%8e%b5%f0%9f%92%9c",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/introducing-solids-a-guide-to-starting-your-babys-food-journey": {
+   "ok": true,
+   "url": "https://thehood.ae/event/introducing-solids-a-guide-to-starting-your-babys-food-journey",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/movement-as-a-foundation-for-learning-2": {
+   "ok": true,
+   "url": "https://thehood.ae/event/movement-as-a-foundation-for-learning-2",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/your-pregnancy-journey-through-the-trimesters-from-pregnancy-to-the-first-30-days-with-your-baby": {
+   "ok": true,
+   "url": "https://thehood.ae/event/your-pregnancy-journey-through-the-trimesters-from-pregnancy-to-the-first-30-days-with-your-baby",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/the-first-few-weeks-with-your-new-baby-building-confidence-in-newborn-care": {
+   "ok": true,
+   "url": "https://thehood.ae/event/the-first-few-weeks-with-your-new-baby-building-confidence-in-newborn-care",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/exclusive-anker-eufy-brand-launch-x-mamahood-mumma-zone": {
+   "ok": true,
+   "url": "https://thehood.ae/event/exclusive-anker-eufy-brand-launch-x-mamahood-mumma-zone",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/core-restore-pelvic-floor-postpartum-recovery": {
+   "ok": true,
+   "url": "https://thehood.ae/event/core-restore-pelvic-floor-postpartum-recovery",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/back-to-basics-emergency-first-aid-for-infants-children-at-home": {
+   "ok": true,
+   "url": "https://thehood.ae/event/back-to-basics-emergency-first-aid-for-infants-children-at-home",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/zumbini-with-sam-music-movement-sensory-play-for-ages-0-6": {
+   "ok": true,
+   "url": "https://thehood.ae/event/zumbini-with-sam-music-movement-sensory-play-for-ages-0-6",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/speech-language-is-my-child-on-track": {
+   "ok": true,
+   "url": "https://thehood.ae/event/speech-language-is-my-child-on-track",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/family-health-when-to-worry-when-to-wait": {
+   "ok": true,
+   "url": "https://thehood.ae/event/family-health-when-to-worry-when-to-wait",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/little-hands-studio-brown-bear-sensory-play-session-%f0%9f%90%bb%f0%9f%8d%82": {
+   "ok": true,
+   "url": "https://thehood.ae/event/little-hands-studio-brown-bear-sensory-play-session-%f0%9f%90%bb%f0%9f%8d%82",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/every-thursday-caterpillar-explorers-%f0%9f%90%9b%e2%9c%a8": {
+   "ok": true,
+   "url": "https://thehood.ae/event/every-thursday-caterpillar-explorers-%f0%9f%90%9b%e2%9c%a8",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/back-to-work-and-breastfeeding-a-guide-to-pumping-with-confidence": {
+   "ok": true,
+   "url": "https://thehood.ae/event/back-to-work-and-breastfeeding-a-guide-to-pumping-with-confidence",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/why-does-my-baby-keep-waking-up-understanding-sleep-before-trying-to-fix-it": {
+   "ok": true,
+   "url": "https://thehood.ae/event/why-does-my-baby-keep-waking-up-understanding-sleep-before-trying-to-fix-it",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/beyond-the-baby-registry-things-to-consider-before-and-after-the-baby-arrives": {
+   "ok": true,
+   "url": "https://thehood.ae/event/beyond-the-baby-registry-things-to-consider-before-and-after-the-baby-arrives",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/little-hands-studio-under-the-sea-sensory-play-session": {
+   "ok": true,
+   "url": "https://thehood.ae/event/little-hands-studio-under-the-sea-sensory-play-session",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/bump-to-baby-your-pregnancy-journey-and-your-babys-first-six-weeks": {
+   "ok": true,
+   "url": "https://thehood.ae/event/bump-to-baby-your-pregnancy-journey-and-your-babys-first-six-weeks",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/little-hands-studio-sensory-play-term-play-explore-grow": {
+   "ok": true,
+   "url": "https://thehood.ae/event/little-hands-studio-sensory-play-term-play-explore-grow",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/zumbini-with-sam-november-music-movement-sessions-for-little-ones-%f0%9f%8e%b6": {
+   "ok": true,
+   "url": "https://thehood.ae/event/zumbini-with-sam-november-music-movement-sessions-for-little-ones-%f0%9f%8e%b6",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/winter-woodland-play-afternoon-with-evergreen-early-learning-centre-%f0%9f%8c%b2%e2%9d%84%ef%b8%8f": {
+   "ok": true,
+   "url": "https://thehood.ae/event/winter-woodland-play-afternoon-with-evergreen-early-learning-centre-%f0%9f%8c%b2%e2%9d%84%ef%b8%8f",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf": {
+   "ok": true,
+   "url": "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/evergreens-holiday-fair-%f0%9f%8e%84": {
+   "ok": true,
+   "url": "https://thehood.ae/event/evergreens-holiday-fair-%f0%9f%8e%84",
+   "title": "Evergreen’s Holiday Fair 🎄 - The Hood BY MAMAHOOD",
+   "h1": "Evergreen’s Holiday Fair 🎄",
+   "description": "Parenting workshops, kids' activities & wellness events at The Hood by Mamahood, Dubai. Boutique family space in Umm Al Sheif. Book your spot today.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "evergreens holiday fair  december 20": {
+     "what": "Evergreen’s Holiday Fair 🎄",
+     "when": "December 20"
+    },
+    " date sunday 20 december 2026": {
+     "what": "📅 Date: Sunday",
+     "when": "20 December 2026"
+    },
+    "details december 20": {
+     "what": "DETAILS",
+     "when": "December 20"
+    }
+   },
    "headings": [
-    "A Place to Thrive, Play, and Connect",
-    "One Price. Everything Included",
-    "Work, Relax, and let your Child play",
-    "AED 75 / day",
-    "Need a helping hand? Optional",
-    "AED 75 / hour",
-    "About US",
-    "Find Your Balance at The Hood: Work, Relax, and Connect",
-    "The Hood Environment",
-    "Use the Time for You:",
-    "Community space",
-    "Flexible Childcare",
-    "Children’s Play Room",
-    "High-Speed Wi-Fi",
-    "Meeting Rooms with Presentation-Ready TV",
-    "Private Phone Booth",
-    "Lactation Room",
-    "Workstations",
-    "Specialty Coffee",
-    "Free Parking",
-    "Community Events",
-    "Hear From Our Guests",
-    "Hear From Our Community",
-    "Our Brand Partners",
-    "Visit Our Location",
-    "The Hood by Mamahood"
+    "Evergreen’s Holiday Fair 🎄",
+    "DETAILS",
+    "ORGANIZER",
+    "VENUE",
+    "Frequently Asked Questions (FAQ)"
    ]
   },
   "https://thehood.ae/event/the-art-of-wifery-supporting-you-during-breastfeeding": {
@@ -3275,9 +3665,7 @@
    ]
   }
  },
- "social": {
-  "instagram": "https://www.instagram.com/thehood_mh"
- },
+ "social": {},
  "allPaths": [
   "https://thehood.ae",
   "https://thehood.ae/blog",
@@ -3579,6 +3967,7 @@
   "https://thehood.ae/event/tree-of-strength-a-workshop-using-creative-expression-for-self-reflection",
   "https://thehood.ae/event/trust-your-body-birth-calmly-an-introduction-to-hypnobirthing",
   "https://thehood.ae/event/trying-for-baby-number-two-understanding-your-body-and-hormones",
+  "https://thehood.ae/event/understanding-birth-options-vaginal-birth-c-sections-and-vbac",
   "https://thehood.ae/event/understanding-pcos-health-fertility",
   "https://thehood.ae/event/understanding-tantrums-guiding-little-ones-through-big-feelings",
   "https://thehood.ae/event/understanding-the-so-called-terrible-twos-whats-really-going-on",
@@ -3610,72 +3999,12 @@
   "https://thehood.ae/events",
   "https://thehood.ae/events-management",
   "https://thehood.ae/mamahood-app",
-  "https://thehood.ae/play-area"
+  "https://thehood.ae/play-area",
+  "webcal://thehood.ae/event/evergreens-holiday-fair-%f0%9f%8e%84"
  ],
  "owner": "",
  "home": "https://thehood.ae/",
- "images": [
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-about-us.webp",
-   "alt": "",
-   "w": 960
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-home-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-1-683x1024.webp",
-   "alt": "rest area",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-4-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-3-689x1024.webp",
-   "alt": "meeting room",
-   "w": 689
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-11-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-9-768x1024.webp",
-   "alt": "",
-   "w": 768
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-2-700x1024.webp",
-   "alt": "Play area",
-   "w": 700
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-5-683x1024.webp",
-   "alt": "children play area",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-6-683x1024.webp",
-   "alt": "event place",
-   "w": 683
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/10/Woman-reading-book-Hood-coffee-cup.webp",
-   "alt": "",
-   "w": 600
-  },
-  {
-   "src": "https://thehood.ae/wp-content/uploads/2026/10/3-women-talking-books-in-background.webp",
-   "alt": "",
-   "w": 600
-  }
- ],
+ "images": [],
  "ogImage": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
  "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
  "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
@@ -4293,7 +4622,46 @@
   "https://thehood.ae/event/from-day-one-newborn-care-essentials-2",
   "https://thehood.ae/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
   "https://thehood.ae/event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
-  "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents"
+  "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents",
+  "https://thehood.ae/event/pop-up-nurseries-launch-at-the-hood-by-mamahood-2",
+  "https://thehood.ae/event/tiny-hands-big-dreams-under-the-sea-adventure",
+  "https://thehood.ae/event/play-speech-and-language-and-age-appropriate-toys-in-children-under-3-years-old",
+  "https://thehood.ae/event/trying-for-baby-number-two-understanding-your-body-and-hormones",
+  "https://thehood.ae/event/mamahood-app-x-mubadala-health",
+  "https://thehood.ae/event/pre-postnatal-strength-from-pregnancy-to-postpartum",
+  "https://thehood.ae/event/understanding-your-childs-development-milestones-red-flags-meningitis-awareness",
+  "https://thehood.ae/event/from-breastfeeding-to-baby-teeth-what-every-parent-needs-to-know-in-the-first-1000-days",
+  "https://thehood.ae/event/weaning-from-breastfeeding-how-you-know-its-time-and-how-to-do-it",
+  "https://thehood.ae/event/tiny-tummies-big-questions-everyday-nutrition-concerns",
+  "https://thehood.ae/event/mamahood-app-x-mubadala-health-coming-soon",
+  "https://thehood.ae/event/sensory-music-a-july-play-series",
+  "https://thehood.ae/event/sleep-through-the-stages-major-sleep-changes-practical-management-sleep-training",
+  "https://thehood.ae/event/from-day-one-newborn-care-essentials-3",
+  "https://thehood.ae/event/nurturing-through-breastfeeding-from-pregnancy-to-postpartum",
+  "https://thehood.ae/event/the-child-comes-first-the-program-comes-next",
+  "https://thehood.ae/event/mommy-me-music-classes%f0%9f%8e%b5%f0%9f%92%9c",
+  "https://thehood.ae/event/introducing-solids-a-guide-to-starting-your-babys-food-journey",
+  "https://thehood.ae/event/movement-as-a-foundation-for-learning-2",
+  "https://thehood.ae/event/your-pregnancy-journey-through-the-trimesters-from-pregnancy-to-the-first-30-days-with-your-baby",
+  "https://thehood.ae/event/the-first-few-weeks-with-your-new-baby-building-confidence-in-newborn-care",
+  "https://thehood.ae/event/exclusive-anker-eufy-brand-launch-x-mamahood-mumma-zone",
+  "https://thehood.ae/event/core-restore-pelvic-floor-postpartum-recovery",
+  "https://thehood.ae/event/back-to-basics-emergency-first-aid-for-infants-children-at-home",
+  "https://thehood.ae/event/zumbini-with-sam-music-movement-sensory-play-for-ages-0-6",
+  "https://thehood.ae/event/speech-language-is-my-child-on-track",
+  "https://thehood.ae/event/family-health-when-to-worry-when-to-wait",
+  "https://thehood.ae/event/little-hands-studio-brown-bear-sensory-play-session-%f0%9f%90%bb%f0%9f%8d%82",
+  "https://thehood.ae/event/every-thursday-caterpillar-explorers-%f0%9f%90%9b%e2%9c%a8",
+  "https://thehood.ae/event/back-to-work-and-breastfeeding-a-guide-to-pumping-with-confidence",
+  "https://thehood.ae/event/why-does-my-baby-keep-waking-up-understanding-sleep-before-trying-to-fix-it",
+  "https://thehood.ae/event/beyond-the-baby-registry-things-to-consider-before-and-after-the-baby-arrives",
+  "https://thehood.ae/event/little-hands-studio-under-the-sea-sensory-play-session",
+  "https://thehood.ae/event/bump-to-baby-your-pregnancy-journey-and-your-babys-first-six-weeks",
+  "https://thehood.ae/event/little-hands-studio-sensory-play-term-play-explore-grow",
+  "https://thehood.ae/event/zumbini-with-sam-november-music-movement-sessions-for-little-ones-%f0%9f%8e%b6",
+  "https://thehood.ae/event/winter-woodland-play-afternoon-with-evergreen-early-learning-centre-%f0%9f%8c%b2%e2%9d%84%ef%b8%8f",
+  "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf",
+  "https://thehood.ae/event/evergreens-holiday-fair-%f0%9f%8e%84"
  ],
  "seen": {
   "prices": [
@@ -4316,7 +4684,10 @@
    "special offers"
   ],
   "dates": [
-   "best rental space for workshops in dubai  discover the hood march 27 2025"
+   "best rental space for workshops in dubai  discover the hood march 27 2025",
+   "evergreens holiday fair  december 20",
+   " date sunday 20 december 2026",
+   "details december 20"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T16:15:28.824Z",
+ "checkedAt": "2026-12-21T21:37:03.819Z",
  "pages": {
   "https://www.booboolaand.com": {
    "ok": true,
@@ -14,87 +14,670 @@
     "Welcome to our magical world of laughter and play!",
     "Luxury Indoor Play Area for kids in Dubai",
     "Welcome to Boo Boo Laand – Dubai’s Magical Play Haven!",
-    "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
+    "Where Imagination Comes Alive",
     "Discover Boo Boo Laand",
+    "Explore Our Zones",
+    "Adventure Zone",
+    "Brasserie",
+    "Humbleboo’s Wonders",
+    "Boo Boo Town",
+    "Tumbleboo’s Paradise",
+    "Whimsical Welcome",
+    "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
+    "Birthday Parties",
+    "School Trips",
+    "Boo Boo's Festive Fantasy",
+    "Play, Laugh, and Dine",
+    "Our Locations",
+    "Dubai",
+    "Abu Dhabi",
+    "Riyadh",
+    "Mumbai",
+    "Delhi",
+    "Frequently asked questions",
     "Plan Your Visit Today!"
    ]
   },
-  "https://www.booboolaand.com/explore-our-zones": {
+  "https://www.booboolaand.com/bedtime-stories": {
    "ok": true,
-   "url": "https://www.booboolaand.com/explore-our-zones",
-   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-   "h1": "Explore Boo Boo Laand!",
-   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "url": "https://www.booboolaand.com/bedtime-stories",
+   "title": "Bedtime Stories - BooBoo Laand",
+   "h1": "Bedtime Stories",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
    "prices": {},
    "offers": {},
-   "dates": {},
-   "headings": [
-    "Explore Boo Boo Laand!",
-    "Explore Our Zones",
-    "Our Attractions",
-    "Whimsical Welcome",
-    "Brasserie",
-    "Humbleboo’s Wonders",
-    "Tumbleboo’s Paradise",
-    "Boo Boo Town"
-   ]
-  },
-  "https://www.booboolaand.com/tickets": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/tickets",
-   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-   "h1": "Explore Boo Boo Laand!",
-   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
-   "prices": {
-    "2 hours": {
-     "label": "2 HOURS",
-     "prices": [
-      210
-     ]
+   "dates": {
+    "bedtime stories january 7 2026": {
+     "what": "BEDTIME STORIES",
+     "when": "JANUARY 7, 2026"
     },
-    "all day": {
-     "label": "ALL DAY",
-     "prices": [
-      320
-     ]
+    "bedtime stories november 13 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "NOVEMBER 13, 2025"
     },
-    "1 hour": {
-     "label": "1 HOUR",
-     "prices": [
-      90
-     ]
-    },
-    "one adult ticket is free with every child and toddler ticket additional adult": {
-     "label": "One Adult Ticket is FREE with every Child and Toddler ticket! Additional Adult",
-     "prices": [
-      70
-     ]
+    "bedtime stories august 7 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "AUGUST 7, 2025"
     }
    },
-   "offers": {},
-   "dates": {},
    "headings": [
-    "Explore Boo Boo Laand!",
-    "Ticket Prices",
-    "2-HOUR PASS",
-    "ALL DAY PASS",
-    "EXTRA MAGIC"
+    "Bedtime Stories",
+    "Short Bedtime Stories for Kindergarteners",
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "The Whale Who Wished for Wings – Bedtime Story"
+   ]
+  },
+  "https://www.booboolaand.com/birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/birthday-party",
+   "title": "Birthday Party - BooBoo Laand",
+   "h1": "Birthday Party",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "birthday party december 9 2026": {
+     "what": "BIRTHDAY PARTY",
+     "when": "DECEMBER 9, 2026"
+    },
+    "birthday party november 26 2026": {
+     "what": "BIRTHDAY PARTY",
+     "when": "NOVEMBER 26, 2026"
+    }
+   },
+   "headings": [
+    "Birthday Party",
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions",
+   "title": "Dubai Attractions - BooBoo Laand",
+   "h1": "Dubai Attractions",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "dubai attractions december 14 2026": {
+     "what": "DUBAI ATTRACTIONS",
+     "when": "DECEMBER 14, 2026"
+    },
+    "dubai attractions december 7 2026": {
+     "what": "DUBAI ATTRACTIONS",
+     "when": "DECEMBER 7, 2026"
+    },
+    "soft play ground dubai november 24 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "soft play ground dubai february 26 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "soft play ground dubai december 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "DECEMBER 9, 2025"
+    },
+    "soft play ground dubai july 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 31, 2025"
+    },
+    "soft play ground dubai july 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 25, 2025"
+    },
+    "soft play ground dubai july 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 4, 2025"
+    },
+    "soft play ground dubai june 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 25, 2025"
+    },
+    "soft play ground dubai june 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 19, 2025"
+    },
+    "soft play ground dubai june 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 4, 2025"
+    },
+    "soft play ground dubai may 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 31, 2025"
+    },
+    "soft play ground dubai may 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 19, 2025"
+    },
+    "soft play ground dubai april 28 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 28, 2025"
+    },
+    "soft play ground dubai april 17 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 17, 2025"
+    },
+    "soft play ground dubai april 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 9, 2025"
+    },
+    "soft play ground dubai april 3 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 3, 2025"
+    },
+    "soft play ground dubai march 27 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 27, 2025"
+    },
+    "soft play ground dubai march 14 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 14, 2025"
+    },
+    "soft play ground dubai march 5 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 5, 2025"
+    },
+    "soft play ground dubai february 26 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2025"
+    },
+    "soft play ground dubai february 20 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 20, 2025"
+    },
+    "soft play ground dubai february 12 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 12, 2025"
+    },
+    "soft play ground dubai february 5 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 5, 2025"
+    },
+    "soft play ground dubai january 30 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JANUARY 30, 2025"
+    },
+    "soft play ground dubai january 23 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JANUARY 23, 2025"
+    },
+    "soft play ground dubai january 16 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JANUARY 16, 2025"
+    },
+    "soft play ground dubai january 8 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 8, 2025"
+    },
+    "soft play ground dubai january 2 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 2, 2025"
+    },
+    "dubai attractions december 13 2024": {
+     "what": "Dubai Attractions",
+     "when": "December 13, 2024"
+    }
+   },
+   "headings": [
+    "Dubai Attractions",
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "Where Is the Best Play Area for Kids in Dubai?",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids",
+    "The Hidden Superpower of Play",
+    "Nurturing Hobbies Through Play",
+    "The Magic of Early Brain Growth",
+    "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+    "The Hidden Dangers of YouTube Kids Content",
+    "How Indoor Play Areas Promote Fitness and Well-Being in Kids",
+    "Who Knew? Indoor Playgrounds Are Great for Adults Too",
+    "Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+    "8 Benefits of Rock Climbing for Kids",
+    "Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore",
+    "Themed Play Areas: Enhancing Fun and Imagination.",
+    "How to Choose the Best Indoor Infant Playground for Your Kids",
+    "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+    "The Neuroscience of Play: How Kids Learn Without Realizing It",
+    "How Dubai Indoor Parks Use Psychology to Help Children Stay Engaged",
+    "From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life",
+    "Top qualities to seek in a safe and entertaining Kids Playground",
+    "9 Fun Things To Do In Dubai With Family",
+    "Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents",
+    "Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand",
+    "How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+    "The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity",
+    "Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids",
+    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+    "Create Magical Moments at Boo Boo Land"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips",
+   "title": "Parenting Tips - BooBoo Laand",
+   "h1": "Parenting Tips",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "parenting tips november 24 2026": {
+     "what": "PARENTING TIPS",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "parenting tips june 22 2026": {
+     "what": "PARENTING TIPS",
+     "when": "JUNE 22, 2026"
+    },
+    "parenting tips october 15 2025": {
+     "what": "PARENTING TIPS",
+     "when": "OCTOBER 15, 2025"
+    },
+    "parenting tips september 26 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 26, 2025"
+    },
+    "parenting tips september 11 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 11, 2025"
+    },
+    "parenting tips september 4 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 4, 2025"
+    },
+    "parenting tips june 12 2025": {
+     "what": "PARENTING TIPS",
+     "when": "JUNE 12, 2025"
+    }
+   },
+   "headings": [
+    "Parenting Tips",
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter",
+    "Why the First Five Years Matter More Than You Think"
+   ]
+  },
+  "https://www.booboolaand.com/uncategorized": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/uncategorized",
+   "title": "Uncategorized - BooBoo Laand",
+   "h1": "Uncategorized",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "uncategorized december 4 2026": {
+     "what": "Uncategorized",
+     "when": "DECEMBER 4, 2026"
+    },
+    "best kids activities inside dubai mall for a family day out in december march 18 2025": {
+     "what": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+     "when": "MARCH 18, 2025"
+    }
+   },
+   "headings": [
+    "Uncategorized",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "Experience the Magic of Ramadan Workshops at Boo Boo Laand."
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai",
+   "title": "Soft Play Ground Dubai - BooBoo Laand",
+   "h1": "Soft Play Ground Dubai",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "soft play ground dubai november 24 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "soft play ground dubai february 26 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "soft play ground dubai december 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "DECEMBER 9, 2025"
+    },
+    "soft play ground dubai july 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 31, 2025"
+    },
+    "soft play ground dubai july 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 25, 2025"
+    },
+    "soft play ground dubai july 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 4, 2025"
+    },
+    "soft play ground dubai june 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 25, 2025"
+    },
+    "soft play ground dubai june 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 19, 2025"
+    },
+    "soft play ground dubai june 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 4, 2025"
+    },
+    "soft play ground dubai may 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 31, 2025"
+    },
+    "soft play ground dubai may 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 19, 2025"
+    },
+    "soft play ground dubai april 28 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 28, 2025"
+    },
+    "soft play ground dubai april 17 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 17, 2025"
+    },
+    "soft play ground dubai april 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 9, 2025"
+    },
+    "soft play ground dubai april 3 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 3, 2025"
+    },
+    "soft play ground dubai march 27 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 27, 2025"
+    },
+    "soft play ground dubai march 14 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 14, 2025"
+    },
+    "soft play ground dubai march 5 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 5, 2025"
+    },
+    "soft play ground dubai february 26 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 26, 2025"
+    },
+    "soft play ground dubai february 20 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 20, 2025"
+    },
+    "soft play ground dubai february 12 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 12, 2025"
+    },
+    "soft play ground dubai february 5 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 5, 2025"
+    },
+    "soft play ground dubai january 30 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 30, 2025"
+    },
+    "soft play ground dubai january 23 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 23, 2025"
+    },
+    "soft play ground dubai january 16 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 16, 2025"
+    },
+    "soft play ground dubai january 8 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 8, 2025"
+    },
+    "soft play ground dubai january 2 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 2, 2025"
+    }
+   },
+   "headings": [
+    "Soft Play Ground Dubai",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids",
+    "The Hidden Superpower of Play",
+    "Nurturing Hobbies Through Play",
+    "The Magic of Early Brain Growth",
+    "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+    "The Hidden Dangers of YouTube Kids Content",
+    "How Indoor Play Areas Promote Fitness and Well-Being in Kids",
+    "Who Knew? Indoor Playgrounds Are Great for Adults Too",
+    "Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+    "8 Benefits of Rock Climbing for Kids",
+    "Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore",
+    "Themed Play Areas: Enhancing Fun and Imagination.",
+    "How to Choose the Best Indoor Infant Playground for Your Kids",
+    "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+    "The Neuroscience of Play: How Kids Learn Without Realizing It",
+    "How Dubai Indoor Parks Use Psychology to Help Children Stay Engaged",
+    "From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life",
+    "Top qualities to seek in a safe and entertaining Kids Playground",
+    "9 Fun Things To Do In Dubai With Family",
+    "Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents",
+    "Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand",
+    "How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+    "The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity",
+    "Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids"
+   ]
+  },
+  "https://www.booboolaand.com/tag/best-play-areas-in-dubai-mall": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/best-play-areas-in-dubai-mall",
+   "title": "Best Play Areas In Dubai Mall - BooBoo Laand",
+   "h1": "Best Play Areas In Dubai Mall",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "best play areas in dubai mall december 4 2026": {
+     "what": "Best Play Areas In Dubai Mall",
+     "when": "DECEMBER 4, 2026"
+    },
+    "soft play ground dubai february 26 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "soft play ground dubai december 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "DECEMBER 9, 2025"
+    },
+    "bedtime stories november 13 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "NOVEMBER 13, 2025"
+    },
+    "parenting tips october 15 2025": {
+     "what": "PARENTING TIPS",
+     "when": "OCTOBER 15, 2025"
+    },
+    "parenting tips september 26 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 26, 2025"
+    },
+    "soft play ground dubai july 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 31, 2025"
+    },
+    "soft play ground dubai july 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 25, 2025"
+    },
+    "soft play ground dubai july 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 4, 2025"
+    },
+    "soft play ground dubai june 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 25, 2025"
+    },
+    "soft play ground dubai june 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 19, 2025"
+    },
+    "soft play ground dubai june 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 4, 2025"
+    },
+    "soft play ground dubai may 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 31, 2025"
+    },
+    "soft play ground dubai may 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 19, 2025"
+    },
+    "soft play ground dubai april 28 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 28, 2025"
+    },
+    "soft play ground dubai april 17 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 17, 2025"
+    },
+    "soft play ground dubai april 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 9, 2025"
+    },
+    "soft play ground dubai april 3 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 3, 2025"
+    },
+    "soft play ground dubai march 27 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 27, 2025"
+    },
+    "soft play ground dubai march 14 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 14, 2025"
+    },
+    "soft play ground dubai march 5 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MARCH 5, 2025"
+    },
+    "soft play ground dubai february 26 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2025"
+    },
+    "soft play ground dubai february 20 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 20, 2025"
+    },
+    "soft play ground dubai february 12 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 12, 2025"
+    },
+    "soft play ground dubai february 5 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 5, 2025"
+    },
+    "soft play ground dubai january 30 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JANUARY 30, 2025"
+    },
+    "soft play ground dubai january 23 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JANUARY 23, 2025"
+    },
+    "soft play ground dubai january 16 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 16, 2025"
+    },
+    "soft play ground dubai january 8 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 8, 2025"
+    },
+    "soft play ground dubai january 2 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 2, 2025"
+    },
+    "dubai attractions december 13 2024": {
+     "what": "Dubai Attractions",
+     "when": "December 13, 2024"
+    }
+   },
+   "headings": [
+    "Best Play Areas In Dubai Mall",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids",
+    "The Hidden Superpower of Play",
+    "Nurturing Hobbies Through Play",
+    "The Magic of Early Brain Growth",
+    "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+    "The Hidden Dangers of YouTube Kids Content",
+    "How Indoor Play Areas Promote Fitness and Well-Being in Kids",
+    "Who Knew? Indoor Playgrounds Are Great for Adults Too",
+    "Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+    "8 Benefits of Rock Climbing for Kids",
+    "Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore",
+    "Themed Play Areas: Enhancing Fun and Imagination.",
+    "How to Choose the Best Indoor Infant Playground for Your Kids",
+    "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+    "The Neuroscience of Play: How Kids Learn Without Realizing It",
+    "How Dubai Indoor Parks Use Psychology to Help Children Stay Engaged",
+    "From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life",
+    "Top qualities to seek in a safe and entertaining Kids Playground",
+    "9 Fun Things To Do In Dubai With Family",
+    "Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents",
+    "Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand",
+    "How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+    "The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity",
+    "Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids",
+    "Create Magical Moments at Boo Boo Land"
    ]
   },
   "https://www.booboolaand.com/celebrations": {
    "ok": true,
    "url": "https://www.booboolaand.com/celebrations",
    "title": "Dubai's Best Kids Birthday Party Packages | Boo Boo Laand",
-   "h1": "",
+   "h1": "Kids Birthday Party Packages in Dubai at Boo Boo Laand",
    "description": "Let Boo Boo Laand take the stress out of planning your child's birthday party. Our party packages include everything you need for a successful celebration, from decorations to entertainment.",
    "prices": {},
-   "offers": {},
+   "offers": {
+    "free entry for all adults": "Free entry for all adults.",
+    "free entry for 1 adult per child": "Free entry for 1 adult per child."
+   },
    "dates": {},
    "headings": [
-    "Birthdays at Boo Boo Laand",
-    "Your Perfect Party Starts Here",
-    "Celebrate with Favorite Characters",
+    "Kids Birthday Party Packages in Dubai at Boo Boo Laand",
+    "The art of celebration",
+    "Celebrate with Your Favourite Characters",
+    "Mermaid Princess",
+    "Ice Queen",
+    "Island Princess",
+    "Wonder Woman",
+    "Arabian Princess",
+    "Royal Ball Princess",
     "Live Shows to make memories",
+    "Boo Boo Laand Magic Show",
+    "The Wonderlab Show",
+    "Electric Wonders Live",
+    "The Crazy Kitchen Show",
+    "The Ice Cream Wonderland",
     "Party Packages Options",
     "Whimsical Celebration",
     "Legendary Celebration",
@@ -102,77 +685,66 @@
     "The Lil’ Royal’s Celebration",
     "Where Kids’ Birthday Parties Become Magical at Boo Boo Laand",
     "At Boo Boo Laand, we believe every celebration should be as unique and magical as the child!",
-    "Frequently asked questions"
+    "Frequently asked questions",
+    "Let’s make their birthday wish come true",
+    "Inquire now!",
+    "Whimsical",
+    "Legendary",
+    "Build Your Own",
+    "The Lil’ Royal’s"
    ]
   },
   "https://www.booboolaand.com/multi-visit-pass": {
    "ok": true,
    "url": "https://www.booboolaand.com/multi-visit-pass",
    "title": "Multi Visit Pass - BooBoo Laand",
-   "h1": "",
-   "description": "",
+   "h1": "Multi Visit Pass for Kids and Toddlers at Boo Boo Laand, Dubai Mall",
+   "description": "Save up to 33% with a Boo Boo Laand Multi Visit Pass. Choose 5, 10 or 20 two-hour visits for your child or toddler, with a free adult on every visit.",
    "prices": {
     "valid for 90 days": {
-     "label": "Valid for 90 Days",
+     "label": "VALID FOR 90 DAYS",
      "prices": [
       750
      ]
     },
-    "700  save": {
-     "label": "700 — Save",
+    "valid for 90 days  save": {
+     "label": "VALID FOR 90 DAYS — Save",
      "prices": [
       50
      ]
     },
     "valid for 180 days": {
-     "label": "Valid for 180 Days",
+     "label": "VALID FOR 180 DAYS",
      "prices": [
       1500
      ]
     },
-    "1300  save": {
-     "label": "1,300 — Save",
+    "valid for 180 days  save": {
+     "label": "VALID FOR 180 DAYS — Save",
      "prices": [
       200
      ]
     },
     "valid for 365 days": {
-     "label": "Valid for 365 Days",
+     "label": "VALID FOR 365 DAYS",
      "prices": [
       3000
      ]
     },
-    "2300  save": {
-     "label": "2,300 — Save",
+    "valid for 365 days  save": {
+     "label": "VALID FOR 365 DAYS — Save",
      "prices": [
       700
-     ]
-    },
-    "1000  save": {
-     "label": "1,000 — Save",
-     "prices": [
-      50
-     ]
-    },
-    "1700  save": {
-     "label": "1,700 — Save",
-     "prices": [
-      400
-     ]
-    },
-    "2800  save 0": {
-     "label": "2,800 — Save 0",
-     "prices": [
-      1.4
      ]
     }
    },
    "offers": {
-    "get your multivisit pass today and treat your little ones to unlimited adventures at dubai": "Get your Multi-Visit Pass today and treat your little ones to unlimited adventures at Dubai's most enchanting play haven."
+    "get your multivisit pass today and treat your little ones to unlimited adventures at dubai": "Get your Multi-Visit Pass today and treat your little ones to unlimited adventures at Dubai’s most enchanting play haven."
    },
    "dates": {},
    "headings": [
-    "Because One Visit Is Never Enough !",
+    "Multi Visit Pass for Kids and Toddlers at Boo Boo Laand, Dubai Mall",
+    "Because One Visit Is Never Enough",
     "Simple Steps to More Fun",
     "Choose Your Pass",
     "Purchase Online",
@@ -191,6 +763,1320 @@
     "4. Exclusions",
     "5. Additional Terms",
     "Ready for More Magic?"
+   ]
+  },
+  "https://www.booboolaand.com/buy-tickets": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/buy-tickets",
+   "title": "Buy Tickets - BooBoo Laand",
+   "h1": "Book Your Adventure Today!",
+   "description": "Book tickets for Boo Boo Laand at The Dubai Mall: 2-hour and all-day passes, multi-visit passes, drop-off service, gift cards and more.",
+   "prices": {
+    "child ticket 115years": {
+     "label": "Child Ticket (1-15years)",
+     "prices": [
+      350
+     ]
+    },
+    "additional adult": {
+     "label": "Additional Adult",
+     "prices": [
+      70
+     ]
+    },
+    "child ticket 315years": {
+     "label": "Child Ticket (3-15years)",
+     "prices": [
+      249
+     ]
+    },
+    "toddler ticket 12years": {
+     "label": "Toddler Ticket (1-2years)",
+     "prices": [
+      189
+     ]
+    },
+    "additional adult  each": {
+     "label": "Additional Adult — each",
+     "prices": [
+      60
+     ]
+    },
+    "1 child  2 hours": {
+     "label": "1 Child – 2 Hours",
+     "prices": [
+      510
+     ]
+    },
+    "2 children  2 hours": {
+     "label": "2 Children – 2 Hours",
+     "prices": [
+      820
+     ]
+    },
+    "3 children  2 hours": {
+     "label": "3 Children – 2 Hours",
+     "prices": [
+      1130
+     ]
+    },
+    "5 visits  valid for 90 days": {
+     "label": "5 Visits – Valid for 90 Days",
+     "prices": [
+      700,
+      1
+     ]
+    },
+    "toddler  child 0": {
+     "label": "Toddler | Child 0",
+     "prices": [
+      700,
+      1
+     ]
+    },
+    "10 visits  valid for 180 days": {
+     "label": "10 Visits – Valid for 180 Days",
+     "prices": [
+      1.3,
+      1.7
+     ]
+    },
+    "toddler 0  child 0": {
+     "label": "Toddler 0 | Child 0",
+     "prices": [
+      1.3,
+      1.7
+     ]
+    },
+    "20 visits  valid for 365 days": {
+     "label": "20 Visits – Valid for 365 Days",
+     "prices": [
+      2.3,
+      2.8
+     ]
+    },
+    "adult  each": {
+     "label": "Adult — each",
+     "prices": [
+      70
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "christmas party 23rd december": {
+     "what": "Christmas Party",
+     "when": "23rd December"
+    },
+    "new years party 30th december": {
+     "what": "New Year's Party",
+     "when": "30th December"
+    }
+   },
+   "headings": [
+    "Book Your Adventure Today!",
+    "Book Your Tickets Today!",
+    "Christmas Party",
+    "New Year's Party",
+    "Boo Boo Slime Co. Experience",
+    "2-Hour Pass",
+    "All Day Pass",
+    "Drop Off Service",
+    "Multi Visit Pass",
+    "Infant (Below 1 year)",
+    "People of Determination",
+    "Extra Magic Hour",
+    "Digital Gift Card"
+   ]
+  },
+  "https://www.booboolaand.com/explore-our-zones": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/explore-our-zones",
+   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+   "h1": "Explore Boo Boo Laand!",
+   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore Boo Boo Laand!",
+    "Explore Our Zones",
+    "Whimsical Welcome",
+    "Humbleboo’s Wonders",
+    "Tumbleboo’s Paradise",
+    "Boo Boo Town",
+    "Which world will you explore first?"
+   ]
+  },
+  "https://www.booboolaand.com/gallery": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/gallery",
+   "title": "Gallery | Boo Boo Laand Dubai",
+   "h1": "Big joy, captured",
+   "description": "See the play zones, character encounters and magical moments waiting for families at Boo Boo Laand in The Dubai Mall.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Big joy, captured",
+    "Every corner has a story",
+    "Come make your own memories"
+   ]
+  },
+  "https://www.booboolaand.com/tickets": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tickets",
+   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+   "h1": "Explore Boo Boo Laand!",
+   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "prices": {
+    "child3  15 years": {
+     "label": "Child3 – 15 years",
+     "prices": [
+      210
+     ]
+    },
+    "toddler1  2 years": {
+     "label": "Toddler1 – 2 years",
+     "prices": [
+      150
+     ]
+    },
+    "additional adult": {
+     "label": "Additional Adult",
+     "prices": [
+      70
+     ]
+    }
+   },
+   "offers": {
+    "unlimited play with reentry privileges all day": "Unlimited play with re-entry privileges all day"
+   },
+   "dates": {},
+   "headings": [
+    "Explore Boo Boo Laand!",
+    "Ticket Prices",
+    "More play, your way",
+    "2-Hour Pass",
+    "All Day Pass",
+    "Extra Magic Hour"
+   ]
+  },
+  "https://www.booboolaand.com/media": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/media",
+   "title": "Media - BooBoo Laand",
+   "h1": "Press & Media for Boo Boo Laand",
+   "description": "Press coverage of Boo Boo Laand, Dubai Mall's indoor play area, from Time Out Dubai, What's On, Khaleej Times, Business Standard, The National and more.",
+   "prices": {},
+   "offers": {
+    "13 fun things to do this weekend from unlimited breakfasts to unmissable festivals": "\"13 fun things to do this weekend from unlimited breakfasts to unmissable festivals\""
+   },
+   "dates": {
+    "27 best things to do in dubai this weekend 14  16 february 2025": {
+     "what": "27 best things to do in Dubai this weekend",
+     "when": "14 – 16 February 2025"
+    },
+    "12 epic things to do in dubai this weekend oct 18 to 20": {
+     "what": "12 epic things to do in Dubai this weekend",
+     "when": "Oct 18 to 20"
+    }
+   },
+   "headings": [
+    "Press & Media for Boo Boo Laand",
+    "Our Media"
+   ]
+  },
+  "https://www.booboolaand.com/privacy-policy": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/privacy-policy",
+   "title": "Terms, Privacy & Refund Policy | Boo Boo Laand",
+   "h1": "Book Your Adventure Today!",
+   "description": "Read the Boo Boo Laand terms and conditions, privacy policy and refund & cancellation policy for visits to our indoor play area at The Dubai Mall.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Book Your Adventure Today!",
+    "Terms & Policies"
+   ]
+  },
+  "https://www.booboolaand.com/blogs": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/blogs",
+   "title": "Blogs - BooBoo Laand",
+   "h1": "Press & Media for Boo Boo Laand",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "dubai attractions december 14 2026": {
+     "what": "DUBAI ATTRACTIONS",
+     "when": "DECEMBER 14, 2026"
+    },
+    "birthday party december 9 2026": {
+     "what": "BIRTHDAY PARTY",
+     "when": "DECEMBER 9, 2026"
+    },
+    "dubai attractions december 7 2026": {
+     "what": "DUBAI ATTRACTIONS",
+     "when": "DECEMBER 7, 2026"
+    },
+    "where is the best play area for kids in dubai december 4 2026": {
+     "what": "Where Is the Best Play Area for Kids in Dubai?",
+     "when": "DECEMBER 4, 2026"
+    },
+    "birthday party november 26 2026": {
+     "what": "BIRTHDAY PARTY",
+     "when": "NOVEMBER 26, 2026"
+    },
+    "soft play ground dubai november 24 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "parenting tips november 24 2026": {
+     "what": "PARENTING TIPS",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "parenting tips june 22 2026": {
+     "what": "PARENTING TIPS",
+     "when": "JUNE 22, 2026"
+    },
+    "soft play ground dubai february 26 2026": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "bedtime stories january 7 2026": {
+     "what": "BEDTIME STORIES",
+     "when": "JANUARY 7, 2026"
+    },
+    "soft play ground dubai december 9 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "DECEMBER 9, 2025"
+    },
+    "bedtime stories november 13 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "NOVEMBER 13, 2025"
+    },
+    "parenting tips october 15 2025": {
+     "what": "PARENTING TIPS",
+     "when": "OCTOBER 15, 2025"
+    },
+    "parenting tips september 26 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 26, 2025"
+    },
+    "parenting tips september 11 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 11, 2025"
+    },
+    "parenting tips september 4 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 4, 2025"
+    },
+    "bedtime stories august 7 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "AUGUST 7, 2025"
+    },
+    "soft play ground dubai july 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 31, 2025"
+    },
+    "soft play ground dubai july 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 25, 2025"
+    },
+    "soft play ground dubai july 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JULY 4, 2025"
+    },
+    "soft play ground dubai june 25 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 25, 2025"
+    },
+    "soft play ground dubai june 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 19, 2025"
+    },
+    "parenting tips june 12 2025": {
+     "what": "PARENTING TIPS",
+     "when": "JUNE 12, 2025"
+    },
+    "soft play ground dubai june 4 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "JUNE 4, 2025"
+    },
+    "soft play ground dubai may 31 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 31, 2025"
+    },
+    "soft play ground dubai may 19 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "MAY 19, 2025"
+    },
+    "soft play ground dubai april 28 2025": {
+     "what": "SOFT PLAY GROUND DUBAI",
+     "when": "APRIL 28, 2025"
+    },
+    "soft play ground dubai april 17 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "April 17, 2025"
+    },
+    "soft play ground dubai april 9 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "April 9, 2025"
+    },
+    "soft play ground dubai april 3 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "April 3, 2025"
+    },
+    "soft play ground dubai march 27 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "March 27, 2025"
+    },
+    "themed play areas enhancing fun and imagination march 18 2025": {
+     "what": "Themed Play Areas: Enhancing Fun and Imagination.",
+     "when": "March 18, 2025"
+    },
+    "soft play ground dubai march 14 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "March 14, 2025"
+    },
+    "soft play ground dubai march 5 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "March 5, 2025"
+    },
+    "soft play ground dubai february 26 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 26, 2025"
+    },
+    "soft play ground dubai february 20 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 20, 2025"
+    },
+    "soft play ground dubai february 12 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 12, 2025"
+    },
+    "soft play ground dubai february 5 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "February 5, 2025"
+    },
+    "soft play ground dubai january 30 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 30, 2025"
+    },
+    "soft play ground dubai january 23 2025": {
+     "what": "Soft Play Ground Dubai",
+     "when": "January 23, 2025"
+    }
+   },
+   "headings": [
+    "Press & Media for Boo Boo Laand",
+    "Boo Boo Laand Blog",
+    "Recent Blogs",
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "Where Is the Best Play Area for Kids in Dubai?",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Short Bedtime Stories for Kindergarteners",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter",
+    "The Whale Who Wished for Wings – Bedtime Story",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids",
+    "The Hidden Superpower of Play",
+    "Nurturing Hobbies Through Play",
+    "The Magic of Early Brain Growth",
+    "Why the First Five Years Matter More Than You Think",
+    "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+    "The Hidden Dangers of YouTube Kids Content",
+    "How Indoor Play Areas Promote Fitness and Well-Being in Kids",
+    "Who Knew? Indoor Playgrounds Are Great for Adults Too",
+    "Celebrate Easter Sunday 2025 with an Eggstraordinary Day at Booboolaand Dubai!",
+    "8 Benefits of Rock Climbing for Kids",
+    "Let’s Celebrate! Boo Boo Laand, the Kids Birthday Party Place Kids Adore",
+    "Themed Play Areas: Enhancing Fun and Imagination.",
+    "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
+    "How to Choose the Best Indoor Infant Playground for Your Kids",
+    "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+    "The Neuroscience of Play: How Kids Learn Without Realizing It",
+    "How Dubai Indoor Parks Use Psychology to Help Children Stay Engaged",
+    "From Blueprints to Laughter: How an Indoor KidsPlayground Comes to Life",
+    "Top qualities to seek in a safe and entertaining Kids Playground",
+    "9 Fun Things To Do In Dubai With Family",
+    "Dubai Birthday Party Packages : How to Plan a Stress-Free Celebration for Busy Parents",
+    "Benefits and Fun at the Best Trampoline Park in Dubai: Boo Boo Laand",
+    "How Indoor Play in Dubai Can Reduce Screen Addiction in Children",
+    "The Importance of Indoor Play for Toddlers in Dubai: Engaging Activities to Spark Creativity",
+    "Spot the Magic of Dubai at Boo Boo Laand: A Widely Acclaimed Playground for Kids",
+    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+    "Create Magical Moments at Boo Boo Land"
+   ]
+  },
+  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
+   "title": "Rainy Day Activities For Kids (5) - BooBoo Laand",
+   "h1": "Rainy Day Activities For Kids (5)",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "parenting tips june 22 2026": {
+     "what": "PARENTING TIPS",
+     "when": "JUNE 22, 2026"
+    }
+   },
+   "headings": [
+    "Rainy Day Activities For Kids (5)",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work"
+   ]
+  },
+  "https://www.booboolaand.com/tag/bedtime-stories": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/bedtime-stories",
+   "title": "Bedtime Stories - BooBoo Laand",
+   "h1": "Bedtime Stories",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "bedtime stories january 7 2026": {
+     "what": "BEDTIME STORIES",
+     "when": "JANUARY 7, 2026"
+    },
+    "bedtime stories august 7 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "AUGUST 7, 2025"
+    }
+   },
+   "headings": [
+    "Bedtime Stories",
+    "Short Bedtime Stories for Kindergarteners",
+    "The Whale Who Wished for Wings – Bedtime Story"
+   ]
+  },
+  "https://www.booboolaand.com/tag/parenting-tips": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/parenting-tips",
+   "title": "Parenting Tips - BooBoo Laand",
+   "h1": "Parenting Tips",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "parenting tips september 11 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 11, 2025"
+    },
+    "parenting tips september 4 2025": {
+     "what": "PARENTING TIPS",
+     "when": "SEPTEMBER 4, 2025"
+    }
+   },
+   "headings": [
+    "Parenting Tips",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter"
+   ]
+  },
+  "https://www.booboolaand.com/tag/fable": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/tag/fable",
+   "title": "Fable - BooBoo Laand",
+   "h1": "Fable",
+   "description": "Parenting tips, bedtime stories and family guides from Boo Boo Laand, the indoor play area at The Dubai Mall. Read our latest blogs.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "bedtime stories august 7 2025": {
+     "what": "BEDTIME STORIES",
+     "when": "AUGUST 7, 2025"
+    }
+   },
+   "headings": [
+    "Fable",
+    "The Whale Who Wished for Wings – Bedtime Story"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
+   "title": "How Much Does a Soft Play Area Cost in Dubai?",
+   "h1": "How Much Does a Soft Play Area Cost in Dubai?",
+   "description": "Discover how much a soft play area costs in Dubai. Compare indoor play area prices, kids' tickets, toddler rates and admission options.",
+   "prices": {},
+   "offers": {
+    "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t": "The standard guide lists a two-hour pass at AED 210 for children and AED 150 for toddlers. The all-day pass costs AED 320 for children and AED 210 for toddlers. Infants below one year receive free entry."
+   },
+   "dates": {
+    "more from the blog december 9 2026": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 9, 2026"
+    },
+    "celebrate with favourite characters creative kids birthday party ideas in dubai december 7": {
+     "what": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+     "when": "DECEMBER 7, 2026"
+    },
+    "where is the best play area for kids in dubai december 4 2026": {
+     "what": "Where Is the Best Play Area for Kids in Dubai?",
+     "when": "DECEMBER 4, 2026"
+    }
+   },
+   "headings": [
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "What Factors Affect the Indoor Play Area Cost?",
+    "1. Age of the Child",
+    "2. Duration of Play",
+    "3. Attractions and Facilities",
+    "4. Adult Admission",
+    "5. Weekday and Weekend Prices",
+    "5. Weekday and Weekend Pricing",
+    "How Much Do Toddlers and Children Pay for Indoor Play Areas in Dubai?",
+    "Is a Two-Hour Pass or an All-Day Pass Better?",
+    "What Should Parents Check Before Booking a Soft Play Area?",
+    "Where Can You Find a Soft Play Area in Dubai Mall?",
+    "What Is the Cost of Visiting Boo Boo Laand at Dubai Mall?",
+    "How to Choose the Best Soft Play Area Dubai for Your Child?",
+    "Frequently Asked Questions",
+    "Final Thoughts",
+    "More from the Blog",
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "Where Is the Best Play Area for Kids in Dubai?",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December"
+   ]
+  },
+  "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai",
+   "title": "Character-Themed Birthday Party Ideas for Kids in Dubai",
+   "h1": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+   "description": "Discover magical princess, mermaid and superhero birthday party themes inspired by Elsa, Moana, and other favourite characters in Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog december 7 2026": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 7, 2026"
+    },
+    "where is the best play area for kids in dubai december 4 2026": {
+     "what": "Where Is the Best Play Area for Kids in Dubai?",
+     "when": "DECEMBER 4, 2026"
+    },
+    "best kids activities inside dubai mall for a family day out in december november 26 2026": {
+     "what": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+     "when": "NOVEMBER 26, 2026"
+    }
+   },
+   "headings": [
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "1. Elsa Birthday Party: Bring the Magic of Frozen",
+    "2. Jasmine Birthday Party: An Arabian Fairytale Celebration",
+    "3. Belle Birthday Party: A Tale as Old as Time",
+    "4. Moana Birthday Party: An Island Adventure",
+    "5. Wonder Woman Birthday Party: A Superhero Celebration",
+    "6. Cinderella Birthday Party: A Royal Celebration",
+    "7. Little Mermaid Birthday Party: An Underwater Adventure",
+    "Tips for Planning a Character-Themed Birthday Party in Dubai",
+    "Why Choose Boo Boo Laand for Your Child’s Birthday Celebration in Dubai?",
+    "Frequently Asked Questions",
+    "More from the Blog",
+    "Where Is the Best Play Area for Kids in Dubai?",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai",
+   "title": "Where Is the Best Play Area for Kids in Dubai?",
+   "h1": "Where Is the Best Play Area for Kids in Dubai?",
+   "description": "Looking for the best play area for kids in Dubai? Explore indoor playgrounds, soft-play centres, family attractions and outdoor play areas.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog december 4 2026": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 4, 2026"
+    },
+    "best kids activities inside dubai mall for a family day out in december november 26 2026": {
+     "what": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+     "when": "NOVEMBER 26, 2026"
+    },
+    "how to plan a lowstress kids birthday party for different age groups november 24 2026": {
+     "what": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+     "when": "NOVEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Where Is the Best Play Area for Kids in Dubai?",
+    "What Makes a Good Indoor Play Area for Kids in Dubai?",
+    "Why Indoor Play Areas Are Popular in Dubai",
+    "Indoor Activities for Kids in Dubai: What to Look For",
+    "Play Areas in Dubai at a Glance",
+    "Why Boo Boo Laand Is Worth a Visit",
+    "Where to Go with Kids in Dubai for Free?",
+    "1. Kite Beach – Jumeirah",
+    "2. Safa Park – Al Wasl",
+    "3. Al Barsha Pond Park – Al Barsha",
+    "Cafes in Dubai With a Kids’ Play Area",
+    "Cafe Confetti – Jumeirah Lake Towers",
+    "NESTT – Al Quoz",
+    "Ribambelle – Bluewaters Island",
+    "Frequently Asked Questions",
+    "Final Thoughts",
+    "More from the Blog",
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays"
+   ]
+  },
+  "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall",
+   "title": "Best Kids Activities Inside Dubai Mall for a Family Day Out",
+   "h1": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+   "description": "Discover the best kids activities inside Dubai Mall, from indoor play areas to family attractions, dining and festive experiences.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog november 26 2026": {
+     "what": "More from the Blog",
+     "when": "NOVEMBER 26, 2026"
+    },
+    "how to plan a lowstress kids birthday party for different age groups november 24 2026": {
+     "what": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "10 fun indoor christmas games for kids to enjoy during the holidays november 24 2026": {
+     "what": "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+     "when": "NOVEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
+    "Why Visit Dubai Mall with Kids in December?",
+    "1. Let Kids Explore an Indoor Play Area",
+    "2. Explore the Exciting Attractions at Dubai Mall",
+    "3. Take a Family Shopping Break",
+    "4. Enjoy a Family Meal at Dubai Mall",
+    "5. Enjoy the Festive Atmosphere and Family-Friendly Experiences",
+    "6. Make Time for a Relaxed Family Walk",
+    "How to Plan the Perfect Family Day at Dubai Mall",
+    "Tips for Visiting Dubai Mall with Kids in December",
+    "Make Boo Boo Laand Part of Your December Family Day Out",
+    "Frequently Asked Questions",
+    "Final Thoughts",
+    "More from the Blog",
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+    "Indoor vs Outdoor Play: Which Is Better for Children?"
+   ]
+  },
+  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party",
+   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
+   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog november 24 2026": {
+     "what": "More from the Blog",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "10 fun indoor christmas games for kids to enjoy during the holidays november 24 2026": {
+     "what": "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+     "when": "NOVEMBER 24, 2026"
+    },
+    "indoor vs outdoor play which is better for children june 22 2026": {
+     "what": "Indoor vs Outdoor Play: Which Is Better for Children?",
+     "when": "JUNE 22, 2026"
+    }
+   },
+   "headings": [
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "1. Understand the Needs of Different Age Groups",
+    "Toddlers (2–3 Years)",
+    "Preschoolers (4–5 Years)",
+    "Younger School-Age Children (6–8 Years)",
+    "Older Primary-School Children (9–10 Years)",
+    "2. Choose Activities That Different Ages Can Enjoy",
+    "3. Select a Birthday Party Theme Everyone Can Enjoy",
+    "4. Plan a Simple and Flexible Party Schedule",
+    "5. Keep Food and Refreshments Simple",
+    "6. Choose a Birthday Place That Matches Your Guest List",
+    "7. Compare Kids’ Birthday Party Packages Before Booking",
+    "Whimsical Celebration",
+    "Legendary Celebration",
+    "Build Your Own Celebration",
+    "The Lil’ Royal’s Celebration",
+    "8. Prepare a Few Things in Advance",
+    "9. Remember That Children Don’t Need a Perfect Party",
+    "Make Your Child’s Birthday a Celebration to Remember",
+    "More from the Blog",
+    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children",
+   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog june 22 2026": {
+     "what": "More from the Blog",
+     "when": "JUNE 22, 2026"
+    },
+    "rainy day activities for kids 12 fun indoor ideas that actually work february 26 2026": {
+     "what": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "ramadan events in dubai a magical family experience at boo boo laand january 7 2026": {
+     "what": "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+     "when": "JANUARY 7, 2026"
+    }
+   },
+   "headings": [
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "1. Benefits of Indoor Play for Children",
+    "Encourages Creativity and Imagination",
+    "Provides Opportunities for Active Play",
+    "Offers a Convenient Option During Hot Weather",
+    "Encourages Social Interaction",
+    "2. Benefits of Outdoor Play for Children",
+    "Supports Physical Development",
+    "Helps Children Explore Nature",
+    "Improves Mood and Reduces Stress",
+    "Builds Confidence and Independence",
+    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
+    "4. Which Type of Play Is Better for Different Age Groups?",
+    "Babies and Infants",
+    "Toddlers (1–3 Years)",
+    "Preschoolers (3–5 Years)",
+    "School-Age Children",
+    "5. How Can Parents Balance Indoor and Outdoor Play?",
+    "6. What Should Parents Consider When Choosing a Play Area?",
+    "7. Indoor Play Options for Families in Dubai",
+    "Frequently Asked Questions",
+    "Is indoor play as beneficial as outdoor play?",
+    "How much time should children spend playing indoors and outdoors?",
+    "Is outdoor play important for toddlers?",
+    "What are some fun indoor activities for children in Dubai?",
+    "Final Thoughts",
+    "More from the Blog",
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Short Bedtime Stories for Kindergarteners"
+   ]
+  },
+  "https://www.booboolaand.com/explore": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/explore",
+   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+   "h1": "Explore Boo Boo Laand!",
+   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore Boo Boo Laand!",
+    "Explore Our Zones",
+    "Whimsical Welcome",
+    "Humbleboo’s Wonders",
+    "Tumbleboo’s Paradise",
+    "Boo Boo Town",
+    "Which world will you explore first?"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids",
+   "title": "Rainy Day Activities for Kids | Easy Indoor Fun on a Budget",
+   "h1": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+   "description": "Stuck inside with bored little ones? Discover easy, budget-friendly indoor activities to keep kids busy, creative, and off screens — no fancy supplies needed.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog february 26 2026": {
+     "what": "More from the Blog",
+     "when": "FEBRUARY 26, 2026"
+    },
+    "ramadan events in dubai a magical family experience at boo boo laand january 7 2026": {
+     "what": "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+     "when": "JANUARY 7, 2026"
+    },
+    "short bedtime stories for kindergarteners december 9 2025": {
+     "what": "Short Bedtime Stories for Kindergarteners",
+     "when": "DECEMBER 9, 2025"
+    }
+   },
+   "headings": [
+    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
+    "Why Do Kids Get So Bored on a Rainy Day Indoors?",
+    "Because They Need Variety — and That’s Completely Normal",
+    "What Are the Best Creative Indoor Activities for Kids?",
+    "No-Mess Light Painting",
+    "Magazine Misfits",
+    "Shadow Puppets",
+    "Can You Do Simple Science Experiments at Home with Kids?",
+    "Yes — and They Absolutely Love It",
+    "Skittle Rainbow Experiment",
+    "Grow a Rainbow",
+    "How Do You Keep Kids Active Indoors Without Going Outside?",
+    "Try Doorway Limbo or Balloon Tennis",
+    "What Are the Best Free Kids Activities for a Stay-at-Home Day?",
+    "A Cardboard Box Goes Further Than Any Toy",
+    "How Do You Make an Indoor Day Feel Special?",
+    "Add a Little Treat to Round It Off",
+    "More from the Blog",
+    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
+    "Short Bedtime Stories for Kindergarteners",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners",
+   "title": "Short Bedtime Stories for Kindergarteners – The Button",
+   "h1": "Short Bedtime Stories for Kindergarteners",
+   "description": "A heart-touching short bedtime story for kindergarteners about a tiny button that learns how important small roles can be.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog december 9 2025": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 9, 2025"
+    },
+    "fun with maths  5 rare and cool ideas kids will love november 13 2025": {
+     "what": "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+     "when": "NOVEMBER 13, 2025"
+    },
+    "the day the crayons quit a story about seeing in full color  bed time stories october 15 2": {
+     "what": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+     "when": "OCTOBER 15, 2025"
+    }
+   },
+   "headings": [
+    "Short Bedtime Stories for Kindergarteners",
+    "The Button That Held the Shirt Together",
+    "More from the Blog",
+    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
+   "title": "The Day the Crayons Quit | A Fun Story About Creativity for Kids",
+   "h1": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+   "description": "Charming story of 'The Day the Crayons Quit.' A fun read for kids that inspires imaginative play.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog october 15 2025": {
+     "what": "More from the Blog",
+     "when": "OCTOBER 15, 2025"
+    },
+    "feeling disconnected how do i get my daughter to talk to me september 26 2025": {
+     "what": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+     "when": "SEPTEMBER 26, 2025"
+    },
+    "what to do when your son says he hates you  a parents guide september 11 2025": {
+     "what": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+     "when": "SEPTEMBER 11, 2025"
+    }
+   },
+   "headings": [
+    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
+    "A Story About Seeing in Full Color",
+    "The Crayons’ Complaints",
+    "Leo’s Creative Solution",
+    "Ready to Write Your Own Adventure?",
+    "More from the Blog",
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "How to Teach Kindness and Empathy"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
+   "title": "How Do I Get My Daughter To Talk To Me?",
+   "h1": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+   "description": "Feeling disconnected from your child? Discover expert tips on communication, empathy, and creating family bonds. Perfect for parents of toddlers, teens & adults.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog september 26 2025": {
+     "what": "More from the Blog",
+     "when": "SEPTEMBER 26, 2025"
+    },
+    "what to do when your son says he hates you  a parents guide september 11 2025": {
+     "what": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+     "when": "SEPTEMBER 11, 2025"
+    },
+    "how to teach kindness and empathy september 4 2025": {
+     "what": "How to Teach Kindness and Empathy",
+     "when": "SEPTEMBER 4, 2025"
+    }
+   },
+   "headings": [
+    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
+    "Shift Your Role from Director to Observer",
+    "Lecture Less, Listen More",
+    "Model the Language You Want to Hear",
+    "Tip 2: Build Bridges Through Shared Experiences",
+    "Create Your Own “Connection Ritual”",
+    "Show Genuine Interest in Their World",
+    "Tip 3: Navigate Inevitable Conflicts with Grace",
+    "Empathize First, Solve Later",
+    "Know When to Hit the “Pause” Button",
+    "Ready to Reconnect? Your Adventure Awaits.",
+    "More from the Blog",
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you",
+   "title": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+   "h1": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+   "description": "Learn gentle, constructive ways to respond when your child says he hates you. How empathy, and connection can turn difficult moments into emotional intelligence?",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog september 11 2025": {
+     "what": "More from the Blog",
+     "when": "SEPTEMBER 11, 2025"
+    },
+    "how to teach kindness and empathy september 4 2025": {
+     "what": "How to Teach Kindness and Empathy",
+     "when": "SEPTEMBER 4, 2025"
+    },
+    "how to raise a confident daughter august 7 2025": {
+     "what": "How to Raise a Confident Daughter",
+     "when": "AUGUST 7, 2025"
+    }
+   },
+   "headings": [
+    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
+    "Understanding “I Hate You” from Your Child",
+    "After the Moment Has Passed",
+    "Quick Summary Table",
+    "How We Supports Families",
+    "Why WE Stands Out for Kids Content & Family Fun",
+    "More from the Blog",
+    "How to Teach Kindness and Empathy",
+    "How to Raise a Confident Daughter",
+    "The Whale Who Wished for Wings – Bedtime Story"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy",
+   "title": "How to Teach Kindness and Empathy? | Boo Boo Laand Dubai",
+   "h1": "How to Teach Kindness and Empathy",
+   "description": "Practical ways to teach kindness and empathy in children through games, role-play, and everyday moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog september 4 2025": {
+     "what": "More from the Blog",
+     "when": "SEPTEMBER 4, 2025"
+    },
+    "how to raise a confident daughter august 7 2025": {
+     "what": "How to Raise a Confident Daughter",
+     "when": "AUGUST 7, 2025"
+    },
+    "the whale who wished for wings  bedtime story july 31 2025": {
+     "what": "The Whale Who Wished for Wings – Bedtime Story",
+     "when": "JULY 31, 2025"
+    }
+   },
+   "headings": [
+    "How to Teach Kindness and Empathy",
+    "Why Teach Kindness and Empathy?",
+    "How (and What) to Teach Empathy and Kindness",
+    "Role Modeling & Everyday Moments",
+    "Perspective-Taking and Imaginative Play",
+    "Activities & Exercises Kids Will Enjoy",
+    "Create Empathy-Friendly Spaces & Culture",
+    "Tips & Reminders (From My Experience)",
+    "More from the Blog",
+    "How to Raise a Confident Daughter",
+    "The Whale Who Wished for Wings – Bedtime Story",
+    "Montessori Room Design Ideas"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter",
+   "title": "How to Raise a Confident Daughter | Parenting Tips",
+   "h1": "How to Raise a Confident Daughter",
+   "description": "Simple ways on how to raise a confident daughter through everyday parenting tips, play, and positive encouragement - Experts Advice",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog august 7 2025": {
+     "what": "More from the Blog",
+     "when": "AUGUST 7, 2025"
+    },
+    "the whale who wished for wings  bedtime story july 31 2025": {
+     "what": "The Whale Who Wished for Wings – Bedtime Story",
+     "when": "JULY 31, 2025"
+    },
+    "montessori room design ideas july 25 2025": {
+     "what": "Montessori Room Design Ideas",
+     "when": "JULY 25, 2025"
+    }
+   },
+   "headings": [
+    "How to Raise a Confident Daughter",
+    "My daughter often avoids social situations. Should I push her or let her decide?",
+    "Here are some small steps to help her along the way:",
+    "How can I help my daughter build a healthy body image?",
+    "Here are some practical tips:",
+    "I sometimes lose my temper with my daughter. How do I fix it?",
+    "Where can families in Dubai find a place that encourages confidence, creativity, and fun?",
+    "Plan Your Visit Today!",
+    "More from the Blog",
+    "The Whale Who Wished for Wings – Bedtime Story",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids"
+   ]
+  },
+  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
+   "title": "Willa the Whale – A Bedtime Story for Curious Kids | Boobooland",
+   "h1": "The Whale Who Wished for Wings – Bedtime Story",
+   "description": "Meet Willa, a gentle whale who lives in a dreamy underwater world. A perfect bedtime story to spark curiosity and calm young minds.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog july 31 2025": {
+     "what": "More from the Blog",
+     "when": "JULY 31, 2025"
+    },
+    "montessori room design ideas july 25 2025": {
+     "what": "Montessori Room Design Ideas",
+     "when": "JULY 25, 2025"
+    },
+    "why sensory play is a gamechanger for kids july 4 2025": {
+     "what": "Why Sensory Play Is a Game-Changer for Kids",
+     "when": "JULY 4, 2025"
+    }
+   },
+   "headings": [
+    "The Whale Who Wished for Wings – Bedtime Story",
+    "The Whale Who Wished for Wings",
+    "The Story",
+    "Let Your Child’s Imagination Soar at Booboolaand",
+    "Where every child’s dream gets to play.",
+    "More from the Blog",
+    "Montessori Room Design Ideas",
+    "Why Sensory Play Is a Game-Changer for Kids",
+    "The Hidden Superpower of Play"
+   ]
+  },
+  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter",
+   "title": "Why the First Five Years Matter More Than You Think - BooBoo Laand",
+   "h1": "Why the First Five Years Matter More Than You Think",
+   "description": "Let’s explore how magical play experiences boost brain power in early childhood! What Happens Inside a Child’s Brain During the Early Years? The Brain Grows at Lightning Speed Did you know that by age three, your child’s brain is already 80% the size of an adult’s? And by five, it’s almost 90%! That means most […]",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog june 4 2025": {
+     "what": "More from the Blog",
+     "when": "JUNE 4, 2025"
+    },
+    "is cocomelon really good for kids heres what i learned as a parent and educator in dubai m": {
+     "what": "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+     "when": "MAY 31, 2025"
+    },
+    "the hidden dangers of youtube kids content may 19 2025": {
+     "what": "The Hidden Dangers of YouTube Kids Content",
+     "when": "MAY 19, 2025"
+    }
+   },
+   "headings": [
+    "Why the First Five Years Matter More Than You Think",
+    "What Happens Inside a Child’s Brain During the Early Years?",
+    "The Brain Grows at Lightning Speed",
+    "What Makes This Growth So Special?",
+    "What Triggers This Amazing Brain Development?",
+    "Experience + Interaction = Brain Power",
+    "Is There a Right Time to Introduce Kids to Play-Based Learning?",
+    "So, What Happens If a Child Doesn’t Get Enough Play?",
+    "How Does Play Affect the Brain Long-Term?",
+    "Use It or Lose It: The Pruning Process",
+    "What About Speed of Learning?",
+    "Can Booboolaand Really Help With This?",
+    "Yes!",
+    "Is Every Child the Same?",
+    "What Can Parents Do to Support Brain Growth?",
+    "Plan Your Visit Today!",
+    "More from the Blog",
+    "Is Cocomelon Really Good for Kids? Here’s What I Learned as a Parent and Educator in Dubai",
+    "The Hidden Dangers of YouTube Kids Content",
+    "How Indoor Play Areas Promote Fitness and Well-Being in Kids"
+   ]
+  },
+  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
+   "title": "Fun Kids Activities in Dubai – Best Family-Friendly Things to Do",
+   "h1": "Experience the Magic of Ramadan Workshops at Boo Boo Laand",
+   "description": "Explore exciting kids activities in Dubai, from thrilling theme parks to interactive experiences for all ages.",
+   "prices": {
+    "age 4  price": {
+     "label": "Age: 4+ — Price",
+     "prices": [
+      65
+     ]
+    },
+    "age 4  price ": {
+     "label": "Age: 4+. — Price: .",
+     "prices": [
+      65
+     ]
+    },
+    " price per session": {
+     "label": "???? Price: per session",
+     "prices": [
+      65
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    " ramadan themed arts  crafts march 1st": {
+     "what": "???? Ramadan Themed Arts & Crafts:",
+     "when": "March 1st"
+    },
+    " ramadan lantern making workshop march 8th": {
+     "what": "???? Ramadan Lantern Making Workshop.",
+     "when": "March 8th"
+    },
+    " ramadan calligraphy workshop march 15th": {
+     "what": "✒️ Ramadan Calligraphy Workshop.",
+     "when": "March 15th"
+    },
+    "more from the blog march 14 2025": {
+     "what": "More from the Blog",
+     "when": "MARCH 14, 2025"
+    },
+    "how to choose the best indoor infant playground for your kids march 5 2025": {
+     "what": "How to Choose the Best Indoor Infant Playground for Your Kids",
+     "when": "MARCH 5, 2025"
+    },
+    "kids theme party for birthday unique ideas for your childs special day february 26 2025": {
+     "what": "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+     "when": "FEBRUARY 26, 2025"
+    }
+   },
+   "headings": [
+    "Experience the Magic of Ramadan Workshops at Boo Boo Laand",
+    "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
+    "???? Ramadan Themed Arts & Crafts:",
+    "???? Ramadan Lantern Making Workshop.",
+    "✒️ Ramadan Calligraphy Workshop.",
+    "???? Why Boo Boo Laand Is the Perfect Spot for Family Fun.",
+    "More from the Blog",
+    "How to Choose the Best Indoor Infant Playground for Your Kids",
+    "Kids Theme Party For Birthday: Unique Ideas for Your Child’s Special Day",
+    "The Neuroscience of Play: How Kids Learn Without Realizing It"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
+   "title": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party - BooBoo Laand",
+   "h1": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+   "description": "A little one’s birthday party plans can be just as much fun as challenging. For parents to keep their mini birthday boy/girl plus themselves warm in Dubai, since it can get pretty darn hot sometimes, an indoor kid’s birthday party is indeed the perfect step forward. Why Host an Indoor Birthday Party? Indoor birthday parties […]",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog december 13 2024": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 13, 2024"
+    },
+    "create magical moments at boo boo land december 14 2026": {
+     "what": "Create Magical Moments at Boo Boo Land",
+     "when": "DECEMBER 14, 2026"
+    },
+    "how much does a soft play area cost in dubai december 9 2026": {
+     "what": "How Much Does a Soft Play Area Cost in Dubai?",
+     "when": "DECEMBER 9, 2026"
+    }
+   },
+   "headings": [
+    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+    "Why Host an Indoor Birthday Party?",
+    "Why Host Your Child’s Birthday Party at BooBooLand",
+    "How to Host a Successful Indoor Birthday Party",
+    "Conclusion",
+    "More from the Blog",
+    "Create Magical Moments at Boo Boo Land",
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land",
+   "title": "Create Magical Moments at Boo Boo Land - BooBoo Laand",
+   "h1": "Create Magical Moments at Boo Boo Land",
+   "description": "Dubai is renowned for its family-friendly attractions, and indoor soft playgrounds are a top choice for parents seeking safe, fun, and engaging spaces for their children. These vibrant indoor play areas offer a perfect environment for kids to explore, learn, and socialize, especially in a city where outdoor play can be limited by the heat. […]",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "more from the blog december 14 2026": {
+     "what": "More from the Blog",
+     "when": "DECEMBER 14, 2026"
+    },
+    "how much does a soft play area cost in dubai december 9 2026": {
+     "what": "How Much Does a Soft Play Area Cost in Dubai?",
+     "when": "DECEMBER 9, 2026"
+    },
+    "celebrate with favourite characters creative kids birthday party ideas in dubai december 7": {
+     "what": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+     "when": "DECEMBER 7, 2026"
+    }
+   },
+   "headings": [
+    "Create Magical Moments at Boo Boo Land",
+    "Enter an excitement-filled world where kids will get to:",
+    "A Parent’s Haven",
+    "Good for All Ages",
+    "Celebrate in Style",
+    "Conclusion",
+    "More from the Blog",
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "Where Is the Best Play Area for Kids in Dubai?"
    ]
   },
   "https://booboolaand.com/buy-tickets": {
@@ -347,101 +2233,6 @@
     "Frequently asked questions"
    ]
   },
-  "https://www.booboolaand.com/blogs": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/blogs",
-   "title": "Blogs - BooBoo Laand",
-   "h1": "Press & Media for Boo Boo Laand",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "how much does a soft play area cost in dubai december 14 2026": {
-     "what": "How Much Does a Soft Play Area Cost in Dubai?",
-     "when": "December 14, 2026"
-    },
-    "celebrate with favourite characters creative kids birthday party ideas in dubai december 9": {
-     "what": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
-     "when": "December 9, 2026"
-    },
-    "where is the best play area for kids in dubai december 7 2026": {
-     "what": "Where Is the Best Play Area for Kids in Dubai?",
-     "when": "December 7, 2026"
-    },
-    "best kids activities inside dubai mall for a family day out in december december 4 2026": {
-     "what": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
-     "when": "December 4, 2026"
-    },
-    "how to plan a lowstress kids birthday party for different age groups november 26 2026": {
-     "what": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-     "when": "November 26, 2026"
-    },
-    "10 fun indoor christmas games for kids to enjoy during the holidays november 21 2026": {
-     "what": "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
-     "when": "November 21, 2026"
-    },
-    "indoor vs outdoor play which is better for children november 16 2026": {
-     "what": "Indoor vs Outdoor Play: Which Is Better for Children?",
-     "when": "November 16, 2026"
-    },
-    "rainy day activities for kids 12 fun indoor ideas that actually work june 22 2026": {
-     "what": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-     "when": "June 22, 2026"
-    },
-    "ramadan events in dubai a magical family experience at boo boo laand february 26 2026": {
-     "what": "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
-     "when": "February 26, 2026"
-    },
-    "short bedtime stories for kindergarteners january 7 2026": {
-     "what": "Short Bedtime Stories for Kindergarteners",
-     "when": "January 7, 2026"
-    },
-    "fun with maths  5 rare and cool ideas kids will love december 9 2025": {
-     "what": "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
-     "when": "December 9, 2025"
-    },
-    "the day the crayons quit a story about seeing in full color  bed time stories november 13 ": {
-     "what": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-     "when": "November 13, 2025"
-    },
-    "feeling disconnected how do i get my daughter to talk to me october 15 2025": {
-     "what": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-     "when": "October 15, 2025"
-    },
-    "what to do when your son says he hates you  a parents guide september 26 2025": {
-     "what": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-     "when": "September 26, 2025"
-    },
-    "how to teach kindness and empathy september 11 2025": {
-     "what": "How to Teach Kindness and Empathy",
-     "when": "September 11, 2025"
-    },
-    "how to raise a confident daughter september 4 2025": {
-     "what": "How to Raise a Confident Daughter",
-     "when": "September 4, 2025"
-    }
-   },
-   "headings": [
-    "Press & Media for Boo Boo Laand",
-    "Recent Blogs",
-    "How Much Does a Soft Play Area Cost in Dubai?",
-    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
-    "Where Is the Best Play Area for Kids in Dubai?",
-    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
-    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-    "10 Fun Indoor Christmas Games for Kids to Enjoy During the Holidays",
-    "Indoor vs Outdoor Play: Which Is Better for Children?",
-    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-    "Ramadan Events in Dubai: A Magical Family Experience at Boo Boo Laand",
-    "Short Bedtime Stories for Kindergarteners",
-    "Fun With Maths – 5 Rare and Cool Ideas Kids Will Love",
-    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-    "How to Teach Kindness and Empathy",
-    "How to Raise a Confident Daughter"
-   ]
-  },
   "https://www.booboolaand.com/the-empty-pot-bedtime-story-for-kids": {
    "ok": true,
    "url": "https://www.booboolaand.com/the-empty-pot-bedtime-story-for-kids",
@@ -456,172 +2247,6 @@
     "The Tale of Ping and His Empty Pot",
     "The Emperor’s Secret and the Lesson of Honesty",
     "A Magical Place for Stories and Play"
-   ]
-  },
-  "https://www.booboolaand.com/gallery": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/gallery",
-   "title": "Contact Us: Learn More About Our Playland",
-   "h1": "We are always just a call away!",
-   "description": "Contact Boo Boo Laand to learn more about our play spaces, book a visit, or ask any questions.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "We are always just a call away!",
-    "Gallery",
-    "Humbleboo’s Wonders",
-    "Tumbleboo’s Paradise",
-    "Boo Boo Town"
-   ]
-  },
-  "https://www.booboolaand.com/privacy-policy": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/privacy-policy",
-   "title": "Privacy-Policy - BooBoo Laand",
-   "h1": "Book Your Adventure Today!",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Book Your Adventure Today!"
-   ]
-  },
-  "https://www.booboolaand.com/media": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/media",
-   "title": "Media - BooBoo Laand",
-   "h1": "Press & Media for Boo Boo Laand",
-   "description": "",
-   "prices": {},
-   "offers": {
-    "13 fun things to do this weekend from unlimited breakfasts to unmissable festivals": "\"13 Fun Things To Do This Weekend From Unlimited Breakfasts To Unmissable Festivals\""
-   },
-   "dates": {
-    "27 best things to do in dubai this weekend 14  16 february 2025": {
-     "what": "27 Best Things To Do In Dubai This Weekend",
-     "when": "14 – 16 February 2025"
-    },
-    "12 epic things to do in dubai this weekend oct 18 to 20": {
-     "what": "12 Epic Things To Do In Dubai This Weekend",
-     "when": "Oct 18 To 20"
-    }
-   },
-   "headings": [
-    "Press & Media for Boo Boo Laand",
-    "No Content Here",
-    "Our Media"
-   ]
-  },
-  "https://www.booboolaand.com/buy-tickets": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/buy-tickets",
-   "title": "Buy Tickets - BooBoo Laand",
-   "h1": "Book Your Adventure Today!",
-   "description": "",
-   "prices": {
-    "additional adult": {
-     "label": "Additional Adult",
-     "prices": [
-      70
-     ]
-    },
-    "child ticket 115years": {
-     "label": "Child Ticket (1-15years)",
-     "prices": [
-      250
-     ]
-    },
-    "child ticket 315years": {
-     "label": "Child Ticket (3-15years)",
-     "prices": [
-      249
-     ]
-    },
-    "toddler ticket 12years": {
-     "label": "Toddler Ticket (1-2years)",
-     "prices": [
-      189
-     ]
-    },
-    "additional adult  each": {
-     "label": "Additional Adult — each",
-     "prices": [
-      60
-     ]
-    },
-    "1 child  2 hours": {
-     "label": "1 Child – 2 Hours",
-     "prices": [
-      510
-     ]
-    },
-    "2 children  2 hours": {
-     "label": "2 Children – 2 Hours",
-     "prices": [
-      820
-     ]
-    },
-    "3 children  2 hours": {
-     "label": "3 Children – 2 Hours",
-     "prices": [
-      1130
-     ]
-    },
-    "5 visits  valid for 90 days": {
-     "label": "5 Visits – Valid for 90 Days",
-     "prices": [
-      700,
-      1
-     ]
-    },
-    "10 visits  valid for 180 days": {
-     "label": "10 Visits – Valid for 180 Days",
-     "prices": [
-      1.3,
-      1.7
-     ]
-    },
-    "20 visits  valid for 365 days": {
-     "label": "20 Visits – Valid for 365 Days",
-     "prices": [
-      2.3,
-      2.8
-     ]
-    },
-    "adult  each": {
-     "label": "Adult — each",
-     "prices": [
-      70
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {
-    "christmas party 23rd december": {
-     "what": "Christmas Party",
-     "when": "23rd December"
-    },
-    "new years party 30th december": {
-     "what": "New Year's Party",
-     "when": "30th December"
-    }
-   },
-   "headings": [
-    "Book Your Adventure Today!",
-    "Book Your Tickets Today!",
-    "Christmas Party",
-    "New Year's Party",
-    "Boo Boo Slime Co. Experience",
-    "2-Hour Pass",
-    "All Day Pass",
-    "Drop Off Service",
-    "Multi Visit Pass",
-    "Infant (Below 1 year)",
-    "People of Determination",
-    "Extra Magic Hour",
-    "Digital Gift Card"
    ]
   },
   "https://booboolaand.com/buy-now": {
@@ -674,111 +2299,6 @@
     "The page can’t be found."
    ]
   },
-  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land",
-   "title": "Create Magical Moments at Boo Boo Land - BooBoo Laand",
-   "h1": "Create Magical Moments at Boo Boo Land",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Create Magical Moments at Boo Boo Land",
-    "Enter an excitement-filled world where kids will get to:",
-    "A Parent’s Haven",
-    "Good for All Ages",
-    "Celebrate in Style",
-    "Conclusion",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
-   "title": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party - BooBoo Laand",
-   "h1": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
-    "Why Host an Indoor Birthday Party?",
-    "Why Host Your Child’s Birthday Party at BooBooLand",
-    "How to Host a Successful Indoor Birthday Party",
-    "Conclusion",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
-   "title": "Fun Kids Activities in Dubai – Best Family-Friendly Things to Do",
-   "h1": "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
-   "description": "Explore exciting kids activities in Dubai, from thrilling theme parks to interactive experiences for all ages.",
-   "prices": {
-    "age 4  price": {
-     "label": "Age: 4+ — Price",
-     "prices": [
-      65
-     ]
-    },
-    "age 4  price ": {
-     "label": "Age: 4+. — Price: .",
-     "prices": [
-      65
-     ]
-    },
-    " price per session": {
-     "label": "???? Price: per session",
-     "prices": [
-      65
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {
-    " ramadan themed arts  crafts march 1st": {
-     "what": "???? Ramadan Themed Arts & Crafts:",
-     "when": "March 1st"
-    },
-    " ramadan lantern making workshop march 8th": {
-     "what": "???? Ramadan Lantern Making Workshop.",
-     "when": "March 8th"
-    },
-    "ramadan calligraphy workshop march 15th": {
-     "what": "Ramadan Calligraphy Workshop.",
-     "when": "March 15th"
-    }
-   },
-   "headings": [
-    "Experience the Magic of Ramadan Workshops at Boo Boo Laand.",
-    "???? Ramadan Themed Arts & Crafts:",
-    "???? Ramadan Lantern Making Workshop.",
-    "Ramadan Calligraphy Workshop.",
-    "???? Why Boo Boo Laand Is the Perfect Spot for Family Fun.",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
-   "title": "Willa the Whale – A Bedtime Story for Curious Kids | Boobooland",
-   "h1": "The Whale Who Wished for Wings – Bedtime Story",
-   "description": "Meet Willa, a gentle whale who lives in a dreamy underwater world. A perfect bedtime story to spark curiosity and calm young minds.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The Whale Who Wished for Wings – Bedtime Story",
-    "The Whale Who Wished for Wings",
-    "The Story",
-    "Let Your Child’s Imagination Soar at Booboolaand",
-    "Where every child’s dream gets to play.",
-    "Leave a Reply"
-   ]
-  },
   "https://booboolaand.com/celebrations": {
    "ok": true,
    "url": "https://booboolaand.com/celebrations",
@@ -819,430 +2339,6 @@
     "Arrange an unforgettable birthday party for your children at Boo Boo Laand",
     "Discover Boo Boo Laand",
     "Plan Your Visit Today!"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
-   "title": "The Day the Crayons Quit | A Fun Story About Creativity for Kids",
-   "h1": "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-   "description": "Charming story of 'The Day the Crayons Quit.' A fun read for kids that inspires imaginative play.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "The Day the Crayons Quit: A Story About Seeing in Full Color | Bed Time Stories",
-    "A Story About Seeing in Full Color",
-    "The Crayons’ Complaints",
-    "Leo’s Creative Solution",
-    "Ready to Write Your Own Adventure?",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners",
-   "title": "Short Bedtime Stories for Kindergarteners – The Button",
-   "h1": "Short Bedtime Stories for Kindergarteners",
-   "description": "A heart-touching short bedtime story for kindergarteners about a tiny button that learns how important small roles can be.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Short Bedtime Stories for Kindergarteners",
-    "The Button That Held the Shirt Together",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids",
-   "title": "Rainy Day Activities for Kids | Easy Indoor Fun on a Budget",
-   "h1": "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-   "description": "Stuck inside with bored little ones? Discover easy, budget-friendly indoor activities to keep kids busy, creative, and off screens — no fancy supplies needed.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work",
-    "Why Do Kids Get So Bored on a Rainy Day Indoors?",
-    "Because They Need Variety — and That’s Completely Normal",
-    "What Are the Best Creative Indoor Activities for Kids?",
-    "No-Mess Light Painting",
-    "Magazine Misfits",
-    "Shadow Puppets",
-    "Can You Do Simple Science Experiments at Home with Kids?",
-    "Yes — and They Absolutely Love It",
-    "Skittle Rainbow Experiment",
-    "Grow a Rainbow",
-    "How Do You Keep Kids Active Indoors Without Going Outside?",
-    "Try Doorway Limbo or Balloon Tennis",
-    "What Are the Best Free Kids Activities for a Stay-at-Home Day?",
-    "A Cardboard Box Goes Further Than Any Toy",
-    "How Do You Make an Indoor Day Feel Special?",
-    "Add a Little Treat to Round It Off",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter",
-   "title": "Why the First Five Years Matter More Than You Think - BooBoo Laand",
-   "h1": "Why the First Five Years Matter More Than You Think",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Why the First Five Years Matter More Than You Think",
-    "What Happens Inside a Child’s Brain During the Early Years?",
-    "The Brain Grows at Lightning Speed",
-    "What Makes This Growth So Special?",
-    "What Triggers This Amazing Brain Development?",
-    "Experience + Interaction = Brain Power",
-    "Is There a Right Time to Introduce Kids to Play-Based Learning?",
-    "So, What Happens If a Child Doesn’t Get Enough Play?",
-    "How Does Play Affect the Brain Long-Term?",
-    "Use It or Lose It: The Pruning Process",
-    "What About Speed of Learning?",
-    "Can Booboolaand Really Help With This?",
-    "Yes!",
-    "Is Every Child the Same?",
-    "What Can Parents Do to Support Brain Growth?",
-    "Plan Your Visit Today!",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter",
-   "title": "How to Raise a Confident Daughter | Parenting Tips",
-   "h1": "How to Raise a Confident Daughter",
-   "description": "Simple ways on how to raise a confident daughter through everyday parenting tips, play, and positive encouragement - Experts Advice",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Raise a Confident Daughter",
-    "My daughter often avoids social situations. Should I push her or let her decide?",
-    "Here are some small steps to help her along the way:",
-    "How can I help my daughter build a healthy body image?",
-    "Here are some practical tips:",
-    "I sometimes lose my temper with my daughter. How do I fix it?",
-    "Where can families in Dubai find a place that encourages confidence, creativity, and fun?",
-    "Plan Your Visit Today!",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
-   "title": "How Do I Get My Daughter To Talk To Me?",
-   "h1": "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-   "description": "Feeling disconnected from your child? Discover expert tips on communication, empathy, and creating family bonds. Perfect for parents of toddlers, teens & adults.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Feeling Disconnected? How Do I Get My Daughter To Talk To Me?",
-    "Shift Your Role from Director to Observer",
-    "Lecture Less, Listen More",
-    "Model the Language You Want to Hear",
-    "Tip 2: Build Bridges Through Shared Experiences",
-    "Create Your Own “Connection Ritual”",
-    "Show Genuine Interest in Their World",
-    "Tip 3: Navigate Inevitable Conflicts with Grace",
-    "Empathize First, Solve Later",
-    "Know When to Hit the “Pause” Button",
-    "Ready to Reconnect? Your Adventure Awaits.",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you",
-   "title": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-   "h1": "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-   "description": "Learn gentle, constructive ways to respond when your child says he hates you. How empathy, and connection can turn difficult moments into emotional intelligence?",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "What to Do When Your Son Says He Hates You – A Parent’s Guide",
-    "Understanding “I Hate You” from Your Child",
-    "After the Moment Has Passed",
-    "Quick Summary Table",
-    "How We Supports Families",
-    "Why WE Stands Out for Kids Content & Family Fun",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy",
-   "title": "How to Teach Kindness and Empathy? | Boo Boo Laand Dubai",
-   "h1": "How to Teach Kindness and Empathy",
-   "description": "Practical ways to teach kindness and empathy in children through games, role-play, and everyday moments.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Teach Kindness and Empathy",
-    "Why Teach Kindness and Empathy?",
-    "How (and What) to Teach Empathy and Kindness",
-    "Role Modeling & Everyday Moments",
-    "Perspective-Taking and Imaginative Play",
-    "Activities & Exercises Kids Will Enjoy",
-    "Create Empathy-Friendly Spaces & Culture",
-    "Tips & Reminders (From My Experience)",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children",
-   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Indoor vs Outdoor Play: Which Is Better for Children?",
-    "1. Benefits of Indoor Play for Children",
-    "Encourages Creativity and Imagination",
-    "Provides Opportunities for Active Play",
-    "Offers a Convenient Option During Hot Weather",
-    "Encourages Social Interaction",
-    "2. Benefits of Outdoor Play for Children",
-    "Supports Physical Development",
-    "Helps Children Explore Nature",
-    "Improves Mood and Reduces Stress",
-    "Builds Confidence and Independence",
-    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
-    "4. Which Type of Play Is Better for Different Age Groups?",
-    "Babies and Infants",
-    "Toddlers (1–3 Years)",
-    "Preschoolers (3–5 Years)",
-    "School-Age Children",
-    "5. How Can Parents Balance Indoor and Outdoor Play?",
-    "6. What Should Parents Consider When Choosing a Play Area?",
-    "7. Indoor Play Options for Families in Dubai",
-    "Frequently Asked Questions",
-    "Is indoor play as beneficial as outdoor play?",
-    "How much time should children spend playing indoors and outdoors?",
-    "Is outdoor play important for toddlers?",
-    "What are some fun indoor activities for children in Dubai?",
-    "Final Thoughts",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party",
-   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
-   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-    "1. Understand the Needs of Different Age Groups",
-    "Toddlers (2–3 Years)",
-    "Preschoolers (4–5 Years)",
-    "Younger School-Age Children (6–8 Years)",
-    "Older Primary-School Children (9–10 Years)",
-    "2. Choose Activities That Different Ages Can Enjoy",
-    "3. Select a Birthday Party Theme Everyone Can Enjoy",
-    "4. Plan a Simple and Flexible Party Schedule",
-    "5. Keep Food and Refreshments Simple",
-    "6. Choose a Birthday Place That Matches Your Guest List",
-    "7. Compare Kids’ Birthday Party Packages Before Booking",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
-    "8. Prepare a Few Things in Advance",
-    "9. Remember That Children Don’t Need a Perfect Party",
-    "Make Your Child’s Birthday a Celebration to Remember",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall",
-   "title": "Best Kids Activities Inside Dubai Mall for a Family Day Out",
-   "h1": "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
-   "description": "Discover the best kids activities inside Dubai Mall, from indoor play areas to family attractions, dining and festive experiences.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Best Kids Activities Inside Dubai Mall for a Family Day Out in December",
-    "Why Visit Dubai Mall with Kids in December?",
-    "1. Let Kids Explore an Indoor Play Area",
-    "2. Explore the Exciting Attractions at Dubai Mall",
-    "3. Take a Family Shopping Break",
-    "4. Enjoy a Family Meal at Dubai Mall",
-    "5. Enjoy the Festive Atmosphere and Family-Friendly Experiences",
-    "6. Make Time for a Relaxed Family Walk",
-    "How to Plan the Perfect Family Day at Dubai Mall",
-    "Tips for Visiting Dubai Mall with Kids in December",
-    "Make Boo Boo Laand Part of Your December Family Day Out",
-    "Frequently Asked Questions",
-    "Final Thoughts",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai",
-   "title": "Where Is the Best Play Area for Kids in Dubai?",
-   "h1": "Where Is the Best Play Area for Kids in Dubai?",
-   "description": "Looking for the best play area for kids in Dubai? Explore indoor playgrounds, soft-play centres, family attractions and outdoor play areas.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Where Is the Best Play Area for Kids in Dubai?",
-    "What Makes a Good Indoor Play Area for Kids in Dubai?",
-    "Why Indoor Play Areas Are Popular in Dubai",
-    "Indoor Activities for Kids in Dubai: What to Look For",
-    "Play Areas in Dubai at a Glance",
-    "Why Boo Boo Laand Is Worth a Visit",
-    "Where to Go with Kids in Dubai for Free?",
-    "1. Kite Beach – Jumeirah",
-    "2. Safa Park – Al Wasl",
-    "3. Al Barsha Pond Park – Al Barsha",
-    "Cafes in Dubai With a Kids’ Play Area",
-    "Cafe Confetti – Jumeirah Lake Towers",
-    "NESTT – Al Quoz",
-    "Ribambelle – Bluewaters Island",
-    "Frequently Asked Questions",
-    "Final Thoughts",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai",
-   "title": "Character-Themed Birthday Party Ideas for Kids in Dubai",
-   "h1": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
-   "description": "Discover magical princess, mermaid and superhero birthday party themes inspired by Elsa, Moana, and other favourite characters in Dubai.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
-    "1. Elsa Birthday Party: Bring the Magic of Frozen",
-    "2. Jasmine Birthday Party: An Arabian Fairytale Celebration",
-    "3. Belle Birthday Party: A Tale as Old as Time",
-    "4. Moana Birthday Party: An Island Adventure",
-    "5. Wonder Woman Birthday Party: A Superhero Celebration",
-    "6. Cinderella Birthday Party: A Royal Celebration",
-    "7. Little Mermaid Birthday Party: An Underwater Adventure",
-    "Tips for Planning a Character-Themed Birthday Party in Dubai",
-    "Why Choose Boo Boo Laand for Your Child’s Birthday Celebration in Dubai?",
-    "Frequently Asked Questions",
-    "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/explore": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/explore",
-   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-   "h1": "Explore Boo Boo Laand!",
-   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Explore Boo Boo Laand!",
-    "Explore Our Zones",
-    "Our Attractions",
-    "Whimsical Welcome",
-    "Brasserie",
-    "Humbleboo’s Wonders",
-    "Tumbleboo’s Paradise",
-    "Boo Boo Town"
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
-   "title": "How Much Does a Soft Play Area Cost in Dubai?",
-   "h1": "How Much Does a Soft Play Area Cost in Dubai?",
-   "description": "Discover how much a soft play area costs in Dubai. Compare indoor play area prices, kids' tickets, toddler rates and admission options.",
-   "prices": {
-    "small indoor play centres 70": {
-     "label": "Small indoor play centres –70",
-     "prices": [
-      40
-     ]
-    },
-    "standard soft play venues 100": {
-     "label": "Standard soft play venues –100",
-     "prices": [
-      70
-     ]
-    },
-    "larger indoor playgrounds 150": {
-     "label": "Larger indoor playgrounds –150+",
-     "prices": [
-      100
-     ]
-    },
-    "attractionbased play destinations ": {
-     "label": "Attraction-based play destinations +",
-     "prices": [
-      150
-     ]
-    },
-    "2hour pass free": {
-     "label": "2-Hour Pass Free",
-     "prices": [
-      210,
-      150
-     ]
-    },
-    "allday pass free": {
-     "label": "All-Day Pass Free",
-     "prices": [
-      320,
-      210
-     ]
-    },
-    "extra magic hour free": {
-     "label": "Extra Magic Hour Free",
-     "prices": [
-      90,
-      50
-     ]
-    }
-   },
-   "offers": {
-    "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t": "The standard guide lists a two-hour pass at AED 210 for children and AED 150 for toddlers. The all-day pass costs AED 320 for children and AED 210 for toddlers. Infants below one year receive free entry."
-   },
-   "dates": {},
-   "headings": [
-    "How Much Does a Soft Play Area Cost in Dubai?",
-    "What Factors Affect the Indoor Play Area Cost?",
-    "1. Age of the Child",
-    "2. Duration of Play",
-    "3. Attractions and Facilities",
-    "4. Adult Admission",
-    "5. Weekday and Weekend Prices",
-    "5. Weekday and Weekend Pricing",
-    "How Much Do Toddlers and Children Pay for Indoor Play Areas in Dubai?",
-    "Is a Two-Hour Pass or an All-Day Pass Better?",
-    "What Should Parents Check Before Booking a Soft Play Area?",
-    "Where Can You Find a Soft Play Area in Dubai Mall?",
-    "What Is the Cost of Visiting Boo Boo Laand at Dubai Mall?",
-    "How to Choose the Best Soft Play Area Dubai for Your Child?",
-    "Frequently Asked Questions",
-    "Final Thoughts",
-    "Leave a Reply"
    ]
   },
   "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai": {
@@ -1386,20 +2482,6 @@
     "اترك تعليقاً"
    ]
   },
-  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
-   "title": "Rainy Day Activities for Kids (5) Archives - BooBoo Laand",
-   "h1": "Tag: Rainy Day Activities for Kids (5)",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Tag: Rainy Day Activities for Kids (5)",
-    "Rainy Day Activities for Kids: 12 Fun Indoor Ideas That Actually Work"
-   ]
-  },
   "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids": {
    "ok": true,
    "url": "https://www.booboolaand.com/ar/parenting-tips/rainy-day-activities-for-kids",
@@ -1428,21 +2510,6 @@
     "How Do You Make an Indoor Day Feel Special?",
     "Add a Little Treat to Round It Off",
     "اترك تعليقاً"
-   ]
-  },
-  "https://www.booboolaand.com/tag/parenting-tips": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/tag/parenting-tips",
-   "title": "Parenting Tips Archives - BooBoo Laand",
-   "h1": "Tag: Parenting Tips",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Tag: Parenting Tips",
-    "How to Teach Kindness and Empathy",
-    "How to Raise a Confident Daughter"
    ]
   },
   "https://www.booboolaand.com/ar/parenting-tips/how-to-raise-a-confident-daughter": {
@@ -2086,35 +3153,6 @@
    "headings": [
     "Who Knew? Indoor Playgrounds Are Great for Adults Too",
     "اترك تعليقاً"
-   ]
-  },
-  "https://www.booboolaand.com/tag/fable": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/tag/fable",
-   "title": "fable Archives - BooBoo Laand",
-   "h1": "Tag: fable",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Tag: fable",
-    "The Whale Who Wished for Wings – Bedtime Story"
-   ]
-  },
-  "https://www.booboolaand.com/tag/bedtime-stories": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/tag/bedtime-stories",
-   "title": "bedtime stories Archives - BooBoo Laand",
-   "h1": "Tag: bedtime stories",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Tag: bedtime stories",
-    "Short Bedtime Stories for Kindergarteners",
-    "The Whale Who Wished for Wings – Bedtime Story"
    ]
   },
   "https://www.booboolaand.com/ar/bedtime-stories/short-bedtime-stories-for-kindergarteners": {
@@ -4651,8 +5689,8 @@
   }
  },
  "social": {
-  "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
   "instagram": "https://www.instagram.com/booboolaand",
+  "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
   "tiktok": "https://www.tiktok.com/@booboolaand",
   "youtube": "https://www.youtube.com/@BooBooLaandDubai"
  },
@@ -4754,9 +5792,11 @@
   "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
   "https://www.booboolaand.com/ar/uncategorized/kids-activities-inside-dubai-mall",
   "https://www.booboolaand.com/ar/workshops",
+  "https://www.booboolaand.com/bedtime-stories",
   "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners",
   "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories",
   "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story",
+  "https://www.booboolaand.com/birthday-party",
   "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai",
   "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party",
   "https://www.booboolaand.com/blogs",
@@ -4770,10 +5810,12 @@
   "https://www.booboolaand.com/celebrations",
   "https://www.booboolaand.com/contact-us",
   "https://www.booboolaand.com/drop-off-services",
+  "https://www.booboolaand.com/dubai-attractions",
   "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai",
   "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
   "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land",
   "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai",
   "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/9-fun-things-to-do-in-dubai-with-family",
   "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand",
   "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-of-rock-climbing-for-kids",
@@ -4813,6 +5855,7 @@
   "https://www.booboolaand.com/our-story",
   "https://www.booboolaand.com/parent-guide",
   "https://www.booboolaand.com/parent-guide-copy",
+  "https://www.booboolaand.com/parenting-tips",
   "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me",
   "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter",
   "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy",
@@ -4825,6 +5868,7 @@
   "https://www.booboolaand.com/school-trips",
   "https://www.booboolaand.com/summer-camp",
   "https://www.booboolaand.com/tag/bedtime-stories",
+  "https://www.booboolaand.com/tag/best-play-areas-in-dubai-mall",
   "https://www.booboolaand.com/tag/dubai-indoor-playground",
   "https://www.booboolaand.com/tag/dubai-indoor-playground/page/2",
   "https://www.booboolaand.com/tag/fable",
@@ -4832,92 +5876,154 @@
   "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5",
   "https://www.booboolaand.com/the-empty-pot-bedtime-story-for-kids",
   "https://www.booboolaand.com/tickets",
+  "https://www.booboolaand.com/uncategorized",
   "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
   "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall",
-  "https://www.booboolaand.com/whats-on"
+  "https://www.booboolaand.com/whats-on",
+  "https://www.booboolaand.com/workshops"
  ],
  "owner": "",
  "home": "https://www.booboolaand.com/",
  "images": [
   {
-   "src": "https://www.booboolaand.com/wp-content/uploads/2024/07/shape-bg-2-1357x1536.png",
-   "alt": "",
+   "src": "https://www.booboolaand.com/_next/image/?url=%2Fassets%2Fkids-play-area.jpeg&w=640&q=75&dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+   "alt": "Welcome to Boo Boo Laand",
+   "w": 640
+  },
+  {
+   "src": "https://www.booboolaand.com/_next/image/?url=%2Fassets%2FDIA07559-scaled.jpg&w=1920&q=75&dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+   "alt": "Luxury Indoor Play Area",
    "w": 1280
   },
   {
-   "src": "https://www.booboolaand.com/wp-content/uploads/2025/12/Boo-Boo-Laand-Xmas-Website-Popup-1.webp",
-   "alt": "",
+   "src": "https://www.booboolaand.com/_next/image/?url=%2Fassets%2Fboo-boo-town%2Fboo-boo-town-ball-pit.webp&w=640&q=75&dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+   "alt": "Kids Play Area",
+   "w": 640
+  },
+  {
+   "src": "https://www.booboolaand.com/_next/image/?url=%2Fassets%2FDIA08933-scaled.webp&w=1920&q=75&dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+   "alt": "Boo Boo Laand Cafe",
+   "w": 1280
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/Dubai.webp",
+   "alt": "Dubai",
+   "w": 1236
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/Abu%20Dhabi.webp",
+   "alt": "Abu Dhabi",
+   "w": 1918
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/Riyadh.webp",
+   "alt": "Riyadh",
+   "w": 3344
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/mumbai.webp",
+   "alt": "Mumbai",
+   "w": 8190
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/Delhi.webp",
+   "alt": "Delhi",
+   "w": 1024
+  },
+  {
+   "src": "https://www.booboolaand.com/_next/image/?url=%2Fassets%2FDIA07856-scaled-7.webp&w=1920&q=75&dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+   "alt": "Plan Your Visit",
+   "w": 1280
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/popup/Boo-Boo-Laand-Xmas-Website-Popup-1.webp",
+   "alt": "Boo Boo Laand Christmas Party – 23rd December, 3:00-6:00 PM",
    "w": 831
+  },
+  {
+   "src": "https://www.booboolaand.com/assets/floating/phone.webp",
+   "alt": "Call us",
+   "w": 1024
   }
  ],
  "ogImage": "https://www.booboolaand.com/wp-content/uploads/2026/01/kids-play-area.jpeg",
- "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
- "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png",
+ "logo": "https://www.booboolaand.com/assets/logo.webp?dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
+ "icon": "https://www.booboolaand.com/apple-icon.png?apple-icon.2squmoqputaz9.png?dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
  "sitemap": {
-  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land/": "2024-12-13T10:34:15+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids/": "2025-01-02T05:34:54+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-importance-of-indoor-play-for-toddlers-in-dubai-engaging-activities-to-spark-creativity/": "2025-01-02T05:47:31+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-in-dubai-can-reduce-screen-addiction-in-children/": "2025-01-09T07:11:57+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand/": "2025-01-22T10:13:20+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/dubai-birthday-party-packages-how-to-plan-a-stress-free-celebration-for-busy-parents/": "2025-01-23T11:33:42+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/9-fun-things-to-do-in-dubai-with-family/": "2025-01-30T13:36:03+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/from-blueprints-to-laughter-how-an-indoor-kidsplayground-comes-to-life/": "2025-02-12T12:01:31+00:00",
-  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party/": "2025-03-05T10:23:34+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day/": "2025-03-05T13:02:06+00:00",
-  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand/": "2025-03-21T12:36:27+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/lets-celebrate-boo-boo-laand-the-kids-birthday-party-place-kids-adore/": "2025-04-03T13:48:44+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/celebrate-easter-sunday-2025-with-an-eggstraordinary-day-at-booboolaand-dubai/": "2025-04-17T11:46:44+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/who-knew-indoor-playgrounds-are-great-for-adults-too/": "2025-04-28T06:27:00+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-areas-promote-fitness-and-well-being-in-kids/": "2025-05-20T06:41:25+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-dangers-of-youtube-kids-content/": "2025-05-31T10:08:04+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/is-cocomelon-really-good-for-kids-heres-what-i-learned-as-a-parent-and-educator-in-dubai/": "2025-06-04T07:10:40+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/why-sensory-play-is-a-game-changer-for-kids/": "2025-07-25T05:11:06+00:00",
-  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story/": "2025-08-07T09:08:29+00:00",
-  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories/": "2025-11-13T09:09:42+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/fun-with-maths-5-rare-and-cool-ideas-kids-will-love/": "2025-12-09T09:10:15+00:00",
-  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners/": "2026-01-07T11:25:59+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/ramadan-events-in-dubai-a-magical-family-experience-at-boo-boo-laand/": "2026-02-26T12:21:39+00:00",
-  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids/": "2026-06-22T09:12:48+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/qualities-in-a-safe-kids-playground/": "2026-07-15T04:56:37+00:00",
-  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter/": "2026-07-15T05:19:38+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/nurturing-hobbies-through-play-how-booboolaand-sparks-future-careers/": "2026-07-15T05:44:34+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-superpower-of-play/": "2026-07-15T05:47:27+00:00",
-  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter/": "2026-07-15T05:54:55+00:00",
-  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me/": "2026-07-15T06:03:45+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-parks-use-psychology/": "2026-07-15T06:05:14+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-neuroscience-of-play/": "2026-07-15T06:05:48+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-of-rock-climbing-for-kids/": "2026-07-15T06:07:26+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/montessori-room-design-ideas/": "2026-07-15T06:09:05+00:00",
-  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you/": "2026-07-15T06:10:07+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-to-choose-the-best-indoor-infant-playground-for-your-kids/": "2026-07-16T04:18:29+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/themed-play-areas/": "2026-07-16T04:21:50+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/early-brain-growth/": "2026-07-16T04:28:33+00:00",
-  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy/": "2026-07-16T04:38:35+00:00",
-  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children/": "2026-11-16T13:45:12+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/indoor-christmas-games-for-kids/": "2026-11-21T06:36:33+00:00",
-  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party/": "2026-11-26T05:03:08+00:00",
-  "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall/": "2026-12-04T12:41:49+00:00",
-  "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai/": "2026-12-07T11:01:28+00:00",
-  "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai/": "2026-12-09T11:39:20+00:00",
-  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai/": "2026-12-14T11:25:58+00:00",
-  "https://www.booboolaand.com/": "2026-12-14T08:55:52+00:00",
-  "https://www.booboolaand.com/blogs/": "2025-01-09T12:53:43+00:00",
-  "https://www.booboolaand.com/the-empty-pot-bedtime-story-for-kids/": "2025-08-19T07:31:29+00:00",
-  "https://www.booboolaand.com/gallery/": "2025-10-18T11:23:46+00:00",
-  "https://www.booboolaand.com/privacy-policy/": "2026-02-04T06:54:08+00:00",
-  "https://www.booboolaand.com/our-story/": "2026-05-14T09:42:44+00:00",
-  "https://www.booboolaand.com/brasserie/": "2026-05-15T05:24:09+00:00",
-  "https://www.booboolaand.com/media/": "2026-05-15T06:19:18+00:00",
-  "https://www.booboolaand.com/tickets/": "2026-06-03T04:00:54+00:00",
-  "https://www.booboolaand.com/faq/": "2026-07-17T09:30:52+00:00",
-  "https://www.booboolaand.com/contact-us/": "2026-08-31T07:48:01+00:00",
-  "https://www.booboolaand.com/multi-visit-pass/": "2026-09-08T04:47:18+00:00",
-  "https://www.booboolaand.com/celebrations/": "2026-10-13T11:52:03+00:00",
-  "https://www.booboolaand.com/drop-off-services/": "2026-10-27T06:44:58+00:00",
-  "https://www.booboolaand.com/school-trips/": "2026-10-27T06:46:19+00:00",
-  "https://www.booboolaand.com/buy-tickets/": "2026-12-14T07:36:24+00:00",
-  "https://www.booboolaand.com/explore-our-zones/": "2026-12-14T08:57:32+00:00",
-  "https://www.booboolaand.com/parent-guide/": "2026-12-15T08:49:06+00:00"
+  "https://www.booboolaand.com/": "",
+  "https://www.booboolaand.com/blogs/": "",
+  "https://www.booboolaand.com/gallery/": "",
+  "https://www.booboolaand.com/privacy-policy/": "",
+  "https://www.booboolaand.com/our-story/": "",
+  "https://www.booboolaand.com/brasserie/": "",
+  "https://www.booboolaand.com/media/": "",
+  "https://www.booboolaand.com/explore-our-zones/": "",
+  "https://www.booboolaand.com/tickets/": "",
+  "https://www.booboolaand.com/drop-off-services/": "",
+  "https://www.booboolaand.com/faq/": "",
+  "https://www.booboolaand.com/school-trips/": "",
+  "https://www.booboolaand.com/contact-us/": "",
+  "https://www.booboolaand.com/multi-visit-pass/": "",
+  "https://www.booboolaand.com/celebrations/": "",
+  "https://www.booboolaand.com/buy-tickets/": "",
+  "https://www.booboolaand.com/parent-guide/": "",
+  "https://www.booboolaand.com/bedtime-stories/": "",
+  "https://www.booboolaand.com/birthday-party/": "",
+  "https://www.booboolaand.com/dubai-attractions/": "",
+  "https://www.booboolaand.com/parenting-tips/": "",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/": "",
+  "https://www.booboolaand.com/uncategorized/": "",
+  "https://www.booboolaand.com/tag/best-play-areas-in-dubai-mall/": "",
+  "https://www.booboolaand.com/tag/rainy-day-activities-for-kids-5/": "",
+  "https://www.booboolaand.com/tag/bedtime-stories/": "",
+  "https://www.booboolaand.com/tag/parenting-tips/": "",
+  "https://www.booboolaand.com/tag/fable/": "",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai/": "2026-12-14",
+  "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai/": "2026-12-09",
+  "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai/": "2026-12-07",
+  "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall/": "2026-12-04",
+  "https://www.booboolaand.com/birthday-party/low-stress-kids-birthday-party/": "2026-11-26",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/indoor-christmas-games-for-kids/": "2026-11-24",
+  "https://www.booboolaand.com/parenting-tips/indoor-vs-outdoor-play-for-children/": "2026-11-24",
+  "https://www.booboolaand.com/parenting-tips/rainy-day-activities-for-kids/": "2026-06-22",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/ramadan-events-in-dubai-a-magical-family-experience-at-boo-boo-laand/": "2026-02-26",
+  "https://www.booboolaand.com/bedtime-stories/short-bedtime-stories-for-kindergarteners/": "2026-01-07",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/fun-with-maths-5-rare-and-cool-ideas-kids-will-love/": "2025-12-09",
+  "https://www.booboolaand.com/bedtime-stories/the-day-the-crayons-quit-a-story-about-seeing-in-full-color-bed-time-stories/": "2025-11-13",
+  "https://www.booboolaand.com/parenting-tips/how-do-i-get-my-daughter-to-talk-to-me/": "2025-10-15",
+  "https://www.booboolaand.com/parenting-tips/what-to-do-when-your-son-says-he-hates-you/": "2025-09-26",
+  "https://www.booboolaand.com/parenting-tips/how-to-teach-kindness-and-empathy/": "2025-09-11",
+  "https://www.booboolaand.com/parenting-tips/how-to-raise-a-confident-daughter/": "2025-09-04",
+  "https://www.booboolaand.com/bedtime-stories/the-whale-who-wished-for-wings-bedtime-story/": "2025-08-07",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/montessori-room-design-ideas/": "2025-07-31",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/why-sensory-play-is-a-game-changer-for-kids/": "2025-07-25",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-superpower-of-play/": "2025-07-04",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/nurturing-hobbies-through-play-how-booboolaand-sparks-future-careers/": "2025-06-25",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/early-brain-growth/": "2025-06-19",
+  "https://www.booboolaand.com/parenting-tips/why-the-first-five-years-matter/": "2025-06-12",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/is-cocomelon-really-good-for-kids-heres-what-i-learned-as-a-parent-and-educator-in-dubai/": "2025-06-04",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-dangers-of-youtube-kids-content/": "2025-05-31",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-areas-promote-fitness-and-well-being-in-kids/": "2025-05-19",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/who-knew-indoor-playgrounds-are-great-for-adults-too/": "2025-04-28",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/celebrate-easter-sunday-2025-with-an-eggstraordinary-day-at-booboolaand-dubai/": "2025-04-17",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-of-rock-climbing-for-kids/": "2025-04-09",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/lets-celebrate-boo-boo-laand-the-kids-birthday-party-place-kids-adore/": "2025-04-03",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/themed-play-areas/": "2025-03-27",
+  "https://www.booboolaand.com/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand/": "2025-03-18",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-to-choose-the-best-indoor-infant-playground-for-your-kids/": "2025-03-14",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/kids-theme-party-for-birthday-unique-ideas-for-your-childs-special-day/": "2025-03-05",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-neuroscience-of-play/": "2025-02-26",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-parks-use-psychology/": "2025-02-20",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/from-blueprints-to-laughter-how-an-indoor-kidsplayground-comes-to-life/": "2025-02-12",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/qualities-in-a-safe-kids-playground/": "2025-02-05",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/9-fun-things-to-do-in-dubai-with-family/": "2025-01-30",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/dubai-birthday-party-packages-how-to-plan-a-stress-free-celebration-for-busy-parents/": "2025-01-23",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/benefits-and-fun-at-the-best-trampoline-park-in-dubai-boo-boo-laand/": "2025-01-16",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/how-indoor-play-in-dubai-can-reduce-screen-addiction-in-children/": "2025-01-08",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-importance-of-indoor-play-for-toddlers-in-dubai-engaging-activities-to-spark-creativity/": "2025-01-02",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids/": "2025-01-02",
+  "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party/": "2024-12-13",
+  "https://www.booboolaand.com/dubai-attractions/create-magical-moments-at-boo-boo-land/": "2024-12-13"
  },
  "knownUrls": [
   "https://booboolaand.com",
@@ -5097,7 +6203,14 @@
   "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
   "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
   "https://www.booboolaand.com/ar/dubai-attractions/best-play-area-for-kids-in-dubai",
-  "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai"
+  "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai",
+  "https://www.booboolaand.com/bedtime-stories",
+  "https://www.booboolaand.com/birthday-party",
+  "https://www.booboolaand.com/dubai-attractions",
+  "https://www.booboolaand.com/parenting-tips",
+  "https://www.booboolaand.com/uncategorized",
+  "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai",
+  "https://www.booboolaand.com/tag/best-play-areas-in-dubai-mall"
  ],
  "seen": {
   "prices": [
@@ -5144,14 +6257,24 @@
    "allday pass free",
    "extra magic hour free",
    "child ticket 115years",
-   "additional adult"
+   "additional adult",
+   "valid for 90 days  save",
+   "valid for 180 days  save",
+   "valid for 365 days  save",
+   "toddler  child 0",
+   "toddler 0  child 0",
+   "child3  15 years",
+   "toddler1  2 years"
   ],
   "offers": [
    "get your multivisit pass today and treat your little ones to unlimited adventures at dubai",
    "unlimited wonder pass",
    "13 fun things to do this weekend from unlimited breakfasts to unmissable festivals",
    "لا يمكن شراء ترقية خدمة ترك الأطفال drop off مع تذاكر بطاقة العجائب غير المحدودة unlimited",
-   "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t"
+   "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t",
+   "free entry for all adults",
+   "free entry for 1 adult per child",
+   "unlimited play with reentry privileges all day"
   ],
   "dates": [
    "celebrate with favourite characters creative kids birthday party ideas in dubai december 9",
@@ -5231,7 +6354,96 @@
    "the importance of indoor play for toddlers in dubai engaging activities to spark creativit",
    "spot the magic of dubai at boo boo laand a widely acclaimed playground for kids january 2 ",
    "booboolaand the perfect place for a kids indoor birthday party december 13 2024",
-   "create magical moments at boo boo land december 13 2024"
+   "create magical moments at boo boo land december 13 2024",
+   "bedtime stories january 7 2026",
+   "bedtime stories november 13 2025",
+   "bedtime stories august 7 2025",
+   "birthday party december 9 2026",
+   "birthday party november 26 2026",
+   "dubai attractions december 14 2026",
+   "dubai attractions december 7 2026",
+   "soft play ground dubai november 24 2026",
+   "soft play ground dubai february 26 2026",
+   "soft play ground dubai december 9 2025",
+   "soft play ground dubai july 31 2025",
+   "soft play ground dubai july 25 2025",
+   "soft play ground dubai july 4 2025",
+   "soft play ground dubai june 25 2025",
+   "soft play ground dubai june 19 2025",
+   "soft play ground dubai june 4 2025",
+   "soft play ground dubai may 31 2025",
+   "soft play ground dubai may 19 2025",
+   "soft play ground dubai april 28 2025",
+   "soft play ground dubai april 17 2025",
+   "soft play ground dubai april 9 2025",
+   "soft play ground dubai april 3 2025",
+   "soft play ground dubai march 27 2025",
+   "soft play ground dubai march 14 2025",
+   "soft play ground dubai march 5 2025",
+   "soft play ground dubai february 26 2025",
+   "soft play ground dubai february 20 2025",
+   "soft play ground dubai february 12 2025",
+   "soft play ground dubai february 5 2025",
+   "soft play ground dubai january 30 2025",
+   "soft play ground dubai january 23 2025",
+   "soft play ground dubai january 16 2025",
+   "soft play ground dubai january 8 2025",
+   "soft play ground dubai january 2 2025",
+   "dubai attractions december 13 2024",
+   "parenting tips november 24 2026",
+   "parenting tips june 22 2026",
+   "parenting tips october 15 2025",
+   "parenting tips september 26 2025",
+   "parenting tips september 11 2025",
+   "parenting tips september 4 2025",
+   "parenting tips june 12 2025",
+   "uncategorized december 4 2026",
+   "best kids activities inside dubai mall for a family day out in december march 18 2025",
+   "best play areas in dubai mall december 4 2026",
+   "where is the best play area for kids in dubai december 4 2026",
+   "themed play areas enhancing fun and imagination march 18 2025",
+   "more from the blog december 9 2026",
+   "celebrate with favourite characters creative kids birthday party ideas in dubai december 7",
+   "more from the blog december 7 2026",
+   "best kids activities inside dubai mall for a family day out in december november 26 2026",
+   "more from the blog december 4 2026",
+   "how to plan a lowstress kids birthday party for different age groups november 24 2026",
+   "more from the blog november 26 2026",
+   "10 fun indoor christmas games for kids to enjoy during the holidays november 24 2026",
+   "more from the blog november 24 2026",
+   "indoor vs outdoor play which is better for children june 22 2026",
+   "more from the blog june 22 2026",
+   "rainy day activities for kids 12 fun indoor ideas that actually work february 26 2026",
+   "ramadan events in dubai a magical family experience at boo boo laand january 7 2026",
+   "more from the blog february 26 2026",
+   "short bedtime stories for kindergarteners december 9 2025",
+   "more from the blog december 9 2025",
+   "fun with maths  5 rare and cool ideas kids will love november 13 2025",
+   "the day the crayons quit a story about seeing in full color  bed time stories october 15 2",
+   "more from the blog october 15 2025",
+   "feeling disconnected how do i get my daughter to talk to me september 26 2025",
+   "what to do when your son says he hates you  a parents guide september 11 2025",
+   "more from the blog september 26 2025",
+   "how to teach kindness and empathy september 4 2025",
+   "more from the blog september 11 2025",
+   "how to raise a confident daughter august 7 2025",
+   "more from the blog september 4 2025",
+   "the whale who wished for wings  bedtime story july 31 2025",
+   "more from the blog august 7 2025",
+   "montessori room design ideas july 25 2025",
+   "more from the blog july 31 2025",
+   "why sensory play is a gamechanger for kids july 4 2025",
+   "more from the blog june 4 2025",
+   "is cocomelon really good for kids heres what i learned as a parent and educator in dubai m",
+   "the hidden dangers of youtube kids content may 19 2025",
+   " ramadan calligraphy workshop march 15th",
+   "more from the blog march 14 2025",
+   "how to choose the best indoor infant playground for your kids march 5 2025",
+   "kids theme party for birthday unique ideas for your childs special day february 26 2025",
+   "more from the blog december 13 2024",
+   "create magical moments at boo boo land december 14 2026",
+   "how much does a soft play area cost in dubai december 9 2026",
+   "more from the blog december 14 2026"
   ]
  }
 }

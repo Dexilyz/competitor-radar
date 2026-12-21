@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T16:15:28.824Z",
+ "checkedAt": "2026-12-21T21:37:03.819Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -141,9 +141,10 @@
    "dates": {},
    "headings": [
     "PARTIES AND EVENTS WITH MORE VIBES",
-    "UNFORGETTABLE BIRTHDAY PARTIES",
     "EPIC PARTIES MADE MINI",
     "TEAM BUILDINGS THAT BRING IT",
+    "LADIES NIGHT VIBES",
+    "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
     "NO BORING BITS",
@@ -219,15 +220,19 @@
    "dates": {},
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
+    "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
     "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
+    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "CAKE AND FREESTYLE VIBES",
+    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
     "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
@@ -316,6 +321,30 @@
     "GIFT OF FLIGHT"
    ]
   },
+  "https://bounce.ae/Book-Now": {
+   "ok": true,
+   "url": "https://bounce.ae/Book-Now",
+   "title": "Book Your Bounce Session at Any UAE Location | Bounce",
+   "h1": "GET THE GRIP SOCKS READY! LET'S BOOK.",
+   "description": "Book your BOUNCE adventure today! Choose from exciting UAE locations for gravity-defying fun, perfect for birthdays, school breaks, or just pure adrenaline.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GET THE GRIP SOCKS READY! LET'S BOOK.",
+    "AL QUOZ, DUBAI",
+    "FESTIVAL CITY MALL, DUBAI",
+    "ALJADA, SHARJAH",
+    "KHALIFA CITY, ABU DHABI",
+    "MARINA MALL, ABU DHABI",
+    "ARABIAN CENTER, DUBAI",
+    "MOTOR CITY, DUBAI",
+    "SPRINGS SOUK, DUBAI",
+    "DALMA MALL, ABU DHABI",
+    "REEM MALL, ABU DHABI",
+    "HAVE A QUESTION? | GET IN TOUCH!"
+   ]
+  },
   "https://bounce.ae/parties-events/parties": {
    "ok": true,
    "url": "https://bounce.ae/parties-events/parties",
@@ -349,6 +378,7 @@
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
+    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
@@ -359,30 +389,6 @@
     "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
-   ]
-  },
-  "https://bounce.ae/Book-Now": {
-   "ok": true,
-   "url": "https://bounce.ae/Book-Now",
-   "title": "Book Your Bounce Session at Any UAE Location | Bounce",
-   "h1": "GET THE GRIP SOCKS READY! LET'S BOOK.",
-   "description": "Book your BOUNCE adventure today! Choose from exciting UAE locations for gravity-defying fun, perfect for birthdays, school breaks, or just pure adrenaline.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "GET THE GRIP SOCKS READY! LET'S BOOK.",
-    "AL QUOZ, DUBAI",
-    "FESTIVAL CITY MALL, DUBAI",
-    "ALJADA, SHARJAH",
-    "KHALIFA CITY, ABU DHABI",
-    "MARINA MALL, ABU DHABI",
-    "ARABIAN CENTER, DUBAI",
-    "MOTOR CITY, DUBAI",
-    "SPRINGS SOUK, DUBAI",
-    "DALMA MALL, ABU DHABI",
-    "REEM MALL, ABU DHABI",
-    "HAVE A QUESTION? | GET IN TOUCH!"
    ]
   },
   "https://bounce.ae/parties-events/ladies-night": {
@@ -401,7 +407,6 @@
    },
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
-    "GIRL TAKE OVER",
     "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
@@ -428,6 +433,7 @@
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
     "14TH - 29TH NOVEMBER",
+    "MEET THE WORLD-CLASS GYMNASTS",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -461,7 +467,6 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
-    "LET'S MAKE IT HAPPEN!",
     "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
@@ -479,6 +484,7 @@
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
     "TRICK NIGHT UNFILTERED",
+    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -514,8 +520,8 @@
      "what": "WINTER CAMP DATES",
      "when": "14th December – 1st January 2027"
     },
-    "autumn  spring halfterms 12 october  16 october 2026": {
-     "what": "AUTUMN & SPRING HALF-TERMS",
+    "shorter breaks same big energy a few days of nonstop fun that fit perfectly around the uae": {
+     "what": "Shorter breaks, same big energy. A few days of non-stop fun that fit perfectly around the UAE half-term calendar.",
      "when": "12 October - 16 October 2026"
     },
     "midterm camp 12 october  16 october 2026": {
@@ -538,6 +544,10 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
+    "WHY OUR CAMPS ARE LEGENDARY",
+    "STAY SOCIAL",
+    "PROGRESS & DEVELOP",
+    "COMPETITIVE FUN",
     "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
     "FESTIVAL CITY MALL, DUBAI",
@@ -873,13 +883,13 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
+    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
-    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -901,6 +911,9 @@
     "HASSLE-FREE BOOKING",
     "BIRTHDAY PARTIES",
     "FREESTYLE ACADEMY",
+    "VENUE HIRE",
+    "CAFE",
+    "HAVE MORE QUESTIONS?",
     "GET BOUNCING AND LOREM || IPSUM DOLORS SIT AMET"
    ]
   },
@@ -915,13 +928,13 @@
    "dates": {},
    "headings": [
     "أفضل حفلة عيد ميلاد للأطفال في الإمارات",
-    "من الدخول إلى السكر العالي",
-    "احجز حفلتك الأسطورية",
-    "الشروط والأحكام",
+    "مزايا أكثر للاحتفال في باونس",
+    "خبراء تنظيم الحفلات",
+    "باقات شاملة",
+    "مضيفون من الخيال",
     "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
-    "عندك أسئلة أكثر؟",
     "الباقة الرائعة",
     "١٦٥ درهم لكل طفل",
     "باقة المرح",
@@ -956,6 +969,11 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
+    "BUILT FOR LITTLE LEGENDS",
+    "MORE SAFETY, ALWAYS",
+    "BUILDING MORE CONFIDENCE",
+    "MORE TIME OUT FOR MUM",
+    "LITTLE FEET ALL OVER ABU DHABI",
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
     "PARENTS, SIT BACK AND CHILL",
@@ -963,6 +981,7 @@
     "MINIBOUNCE PARTIES",
     "MINIBOUNCE HOLIDAY CAMP",
     "FREESTYLE ACADEMY",
+    "LITTLE KIDS, MASSIVE SMILES",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
@@ -998,6 +1017,22 @@
     "HAVE A QUESTION? ||GET IN TOUCH!"
    ]
   },
+  "https://bounce.ae/ar/gift-of-flight": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/gift-of-flight",
+   "title": "هدية الطيران | Bounce UAE",
+   "h1": "وقتك في القفز يجـيكم بهدايا هالشهر!",
+   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "وقتك في القفز يجـيكم بهدايا هالشهر!",
+    "لمسة إضافية… إذا تبغى متعة أكثر",
+    "GIFT OF FLIGHT",
+    "جاهز تطير؟"
+   ]
+  },
   "https://bounce.ae/cafe": {
    "ok": true,
    "url": "https://bounce.ae/cafe",
@@ -1022,22 +1057,6 @@
     "FRESH FROM THE CAFE",
     "PLANNING AN EVENT OR PARTY?",
     "LET'S GET JUMPING!"
-   ]
-  },
-  "https://bounce.ae/ar/gift-of-flight": {
-   "ok": true,
-   "url": "https://bounce.ae/ar/gift-of-flight",
-   "title": "هدية الطيران | Bounce UAE",
-   "h1": "وقتك في القفز يجـيكم بهدايا هالشهر!",
-   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "وقتك في القفز يجـيكم بهدايا هالشهر!",
-    "لمسة إضافية… إذا تبغى متعة أكثر",
-    "GIFT OF FLIGHT",
-    "جاهز تطير؟"
    ]
   },
   "https://bounce.ae/book-now/motor-city-dubai": {
@@ -2890,16 +2909,6 @@
   {
    "src": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_2HOURSICEE.jpg",
    "alt": "Woman jumping in bounce trampoline holding ICEE slushy",
-   "w": 1000
-  },
-  {
-   "src": "https://bounce.ae/wp-content/uploads/2025/07/NATIONAL-DAY_OFFER-PAGE_BANNER.jpg",
-   "alt": "",
-   "w": 1000
-  },
-  {
-   "src": "https://bounce.ae/wp-content/uploads/2025/07/OFFER-BANNER_EID-HOLIDAY-SPECIAL.jpg",
-   "alt": "girl holding ICEE at bounce",
    "w": 1000
   },
   {
