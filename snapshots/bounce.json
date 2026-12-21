@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -126,6 +126,7 @@
     "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
+    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -139,7 +140,14 @@
    "offers": {},
    "dates": {},
    "headings": [
-    "PARTIES AND EVENTS WITH MORE VIBES"
+    "PARTIES AND EVENTS WITH MORE VIBES",
+    "UNFORGETTABLE BIRTHDAY PARTIES",
+    "EPIC PARTIES MADE MINI",
+    "TEAM BUILDINGS THAT BRING IT",
+    "BRING ON THE ENERGY",
+    "WE HOST IT ALL",
+    "NO BORING BITS",
+    "LET'S PLAN YOUR NEXT EVENT!"
    ]
   },
   "https://bounce.ae/season-of-the-socks": {
@@ -153,6 +161,9 @@
    "dates": {},
    "headings": [
     "موسم الجوارب: كل زوج يربح",
+    "كيف تشارك",
+    "كل زوج من الجوارب يربح",
+    "وجدت ميدالية؟ استلم جائزتك فوراً.",
     "معلومات تهمك",
     "جوربنا ممتلئ. كل زوج يربح."
    ]
@@ -193,6 +204,12 @@
      "prices": [
       115
      ]
+    },
+    "minimum spend of 0 per booking": {
+     "label": "Minimum spend of 0 per booking.",
+     "prices": [
+      1.15
+     ]
     }
    },
    "offers": {
@@ -202,7 +219,6 @@
    "dates": {},
    "headings": [
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
-    "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
     "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
@@ -212,11 +228,11 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
     "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
-    "TERMS & CONDITIONS"
+    "TERMS & CONDITIONS",
+    "HAVE MORE QUESTIONS?"
    ]
   },
   "https://bounce.ae/kids-activities": {
@@ -333,12 +349,14 @@
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
-    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
+    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -383,9 +401,12 @@
    },
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
+    "GIRL TAKE OVER",
+    "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
     "BRING YOUR BESTIES",
+    "READY TO RULE LADIES NIGHT AT BOUNCE?",
     "DON'T MISS OUT!",
     "WHAT THE GIRLS HAVE TO SAY"
    ]
@@ -407,7 +428,6 @@
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
     "14TH - 29TH NOVEMBER",
-    "MEET THE WORLD-CLASS GYMNASTS",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -442,6 +462,7 @@
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
     "LET'S MAKE IT HAPPEN!",
+    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -458,7 +479,6 @@
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
     "TRICK NIGHT UNFILTERED",
-    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -494,8 +514,8 @@
      "what": "WINTER CAMP DATES",
      "when": "14th December – 1st January 2027"
     },
-    "shorter breaks same big energy a few days of nonstop fun that fit perfectly around the uae": {
-     "what": "Shorter breaks, same big energy. A few days of non-stop fun that fit perfectly around the UAE half-term calendar.",
+    "autumn  spring halfterms 12 october  16 october 2026": {
+     "what": "AUTUMN & SPRING HALF-TERMS",
      "when": "12 October - 16 October 2026"
     },
     "midterm camp 12 october  16 october 2026": {
@@ -518,11 +538,6 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
-    "STAY SOCIAL",
-    "PROGRESS & DEVELOP",
-    "COMPETITIVE FUN",
-    "WHAT'S INCLUDED",
     "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
     "FESTIVAL CITY MALL, DUBAI",
@@ -858,11 +873,10 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
-    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
     "MINIBOUNCE TICKET PRICE",
@@ -887,9 +901,6 @@
     "HASSLE-FREE BOOKING",
     "BIRTHDAY PARTIES",
     "FREESTYLE ACADEMY",
-    "VENUE HIRE",
-    "CAFE",
-    "HAVE MORE QUESTIONS?",
     "GET BOUNCING AND LOREM || IPSUM DOLORS SIT AMET"
    ]
   },
@@ -904,11 +915,9 @@
    "dates": {},
    "headings": [
     "أفضل حفلة عيد ميلاد للأطفال في الإمارات",
-    "مزايا أكثر للاحتفال في باونس",
-    "خبراء تنظيم الحفلات",
-    "باقات شاملة",
-    "مضيفون من الخيال",
-    "اختر باقتك",
+    "من الدخول إلى السكر العالي",
+    "احجز حفلتك الأسطورية",
+    "الشروط والأحكام",
     "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
@@ -947,17 +956,13 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
-    "MORE SAFETY, ALWAYS",
-    "BUILDING MORE CONFIDENCE",
-    "MORE TIME OUT FOR MUM",
-    "LITTLE FEET ALL OVER ABU DHABI",
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
     "PARENTS, SIT BACK AND CHILL",
+    "ALL THE FUN IN ONE PLACE",
     "MINIBOUNCE PARTIES",
     "MINIBOUNCE HOLIDAY CAMP",
     "FREESTYLE ACADEMY",
-    "LITTLE KIDS, MASSIVE SMILES",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
@@ -1011,6 +1016,9 @@
     "ICE CREAM",
     "SLUSHIES",
     "CHICKEN TENDERS",
+    "SALADS",
+    "MOZZARELLA STICKS",
+    "MATCHA",
     "FRESH FROM THE CAFE",
     "PLANNING AN EVENT OR PARTY?",
     "LET'S GET JUMPING!"
@@ -1027,6 +1035,7 @@
    "dates": {},
    "headings": [
     "وقتك في القفز يجـيكم بهدايا هالشهر!",
+    "لمسة إضافية… إذا تبغى متعة أكثر",
     "GIFT OF FLIGHT",
     "جاهز تطير؟"
    ]

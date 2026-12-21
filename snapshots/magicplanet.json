@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://www.magicplanetmena.com/en-ae": {
    "ok": true,
@@ -799,12 +799,6 @@
     "Help and support"
    ]
   },
-  "https://www.magicplanetmena.com/en-ae/profile/link-card": {
-   "ok": false,
-   "url": "https://www.magicplanetmena.com/en-ae/profile/link-card",
-   "status": 0,
-   "error": "The operation was aborted due to timeout"
-  },
   "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
@@ -895,6 +889,17 @@
     "Explore",
     "Help and support"
    ]
+  },
+  "https://www.magicplanetmena.com/en-ae/profile/link-card": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/profile/link-card",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/redemption-games": {
    "ok": true,
@@ -1690,9 +1695,9 @@
   }
  },
  "social": {
-  "facebook": "https://www.facebook.com/magicplanetmena\\",
-  "instagram": "https://www.instagram.com/magicplanetmena\\",
-  "x": "https://x.com/MagicPlanetMENA\\"
+  "facebook": "https://www.facebook.com/magicplanetmena",
+  "instagram": "https://www.instagram.com/magicplanetmena",
+  "x": "https://x.com/MagicPlanetMENA"
  },
  "allPaths": [
   "https://www.magicplanetmena.com",

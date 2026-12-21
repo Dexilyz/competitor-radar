@@ -1,5 +1,1420 @@
 [
  {
+  "id": "66e2ea7c9f76",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Woo-Hoo raised a price: BOOK NOW AED 90 → 225",
+   "ru": "Woo-Hoo поднял цену: BOOK NOW 90 → 225 AED"
+  },
+  "url": "https://woo-hoo.ae",
+  "key": "https://woo-hoo.ae[{\"label\":\"BOOK NOW\",\"from\":90,\"to\":225}]",
+  "changes": [
+   {
+    "label": "BOOK NOW",
+    "from": 90,
+    "to": 225
+   }
+  ],
+  "where": "woo"
+ },
+ {
+  "id": "6d6df23a2bdf",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Woo-Hoo: Creative Editions: Jesmonite Art — 1st – 31st December 2026",
+   "ru": "Woo-Hoo: Creative Editions: Jesmonite Art — 1st – 31st December 2026"
+  },
+  "url": "https://woo-hoo.ae",
+  "key": "https://woo-hoo.aecreative editions jesmonite art 1st  31st december 2026",
+  "where": "woo",
+  "when": "1st – 31st December 2026"
+ },
+ {
+  "id": "25d8af7327d8",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Woo-Hoo: Building focus, creative confidence and a sense of achievement. — 1st – 31st December 2026",
+   "ru": "Woo-Hoo: Building focus, creative confidence and a sense of achievement. — 1st – 31st December 2026"
+  },
+  "url": "https://woo-hoo.ae",
+  "key": "https://woo-hoo.aebuilding focus creative confidence and a sense of achievement 1st  31st december 2026",
+  "where": "woo",
+  "when": "1st – 31st December 2026"
+ },
+ {
+  "id": "1b7b48bb4e61",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Woo-Hoo raised a price: Tickets AED 70 → 200 and 1 more",
+   "ru": "Woo-Hoo поднял цену: Tickets 70 → 200 AED и ещё 1"
+  },
+  "url": "https://woo-hoo.ae/tickets",
+  "key": "https://woo-hoo.ae/tickets[{\"label\":\"Tickets\",\"from\":70,\"to\":200},{\"label\":\"BOOK NOW\",\"from\":90,\"to\":225}]",
+  "changes": [
+   {
+    "label": "Tickets",
+    "from": 70,
+    "to": 200
+   },
+   {
+    "label": "BOOK NOW",
+    "from": 90,
+    "to": 225
+   }
+  ],
+  "where": "Tickets"
+ },
+ {
+  "id": "65e3296c6390",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Locations",
+   "ru": "Activate выложил новую страницу «Locations»"
+  },
+  "url": "https://playactivate.com/location/tulsa",
+  "key": "https://playactivate.com/location/tulsa",
+  "where": "Locations",
+  "items": []
+ },
+ {
+  "id": "26d33ca0aaf5",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas — Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas: MARCH 3, 2023; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas» — Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas: MARCH 3, 2023; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-to-open-9-600-sf-entertainment-venue-in-katy-texas",
+  "key": "https://playactivate.com/media/activate-games-to-open-9-600-sf-entertainment-venue-in-katy-texas",
+  "where": "Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas",
+  "when": "MARCH 3, 2023",
+  "items": []
+ },
+ {
+  "id": "22a723addf9b",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games brings live indoor action — Activate Games brings live indoor action: FEBRUARY 14, 2023; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games brings live indoor action» — Activate Games brings live indoor action: FEBRUARY 14, 2023; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-brings-live-indoor-action",
+  "key": "https://playactivate.com/media/activate-games-brings-live-indoor-action",
+  "where": "Activate Games brings live indoor action",
+  "when": "FEBRUARY 14, 2023",
+  "items": []
+ },
+ {
+  "id": "3dc39be54cc8",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate is a New Life-Sized Arcade Where You Play With Your Whole Body — Activate is a New Life-Sized Arcade Where You Play With Your Whole Body: JANUARY 19, 2023; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate is a New Life-Sized Arcade Where You Play With Your Whole Body» — Activate is a New Life-Sized Arcade Where You Play With Your Whole Body: JANUARY 19, 2023; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-is-a-new-life-sized-arcade-where-you-play-with-your-whole-body",
+  "key": "https://playactivate.com/media/activate-is-a-new-life-sized-arcade-where-you-play-with-your-whole-body",
+  "where": "Activate is a New Life",
+  "when": "JANUARY 19, 2023",
+  "items": []
+ },
+ {
+  "id": "60ff550f8ad3",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream — Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream: JULY 29, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream» — Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream: JULY 29, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream-2",
+  "key": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream-2",
+  "where": "Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream",
+  "when": "JULY 29, 2022",
+  "items": []
+ },
+ {
+  "id": "50d575edd5b1",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games Opens In Dallas — Activate Games Opens In Dallas: JULY 28, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games Opens In Dallas» — Activate Games Opens In Dallas: JULY 28, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-opens-in-dallas",
+  "key": "https://playactivate.com/media/activate-games-opens-in-dallas",
+  "where": "Activate Games Opens In Dallas",
+  "when": "JULY 28, 2022",
+  "items": []
+ },
+ {
+  "id": "eb2c2a4223ce",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: American Dream launches new attraction — American Dream launches new attraction: JULY 26, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «American Dream launches new attraction» — American Dream launches new attraction: JULY 26, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/american-dream-launches-new-attraction",
+  "key": "https://playactivate.com/media/american-dream-launches-new-attraction",
+  "where": "American Dream launches new attraction",
+  "when": "JULY 26, 2022",
+  "items": []
+ },
+ {
+  "id": "83a414fe5413",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games Announces Opening of Fourth U.S. Location in Dallas — Activate Games Announces Opening of Fourth U.S. Location in Dallas: JULY 26, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games Announces Opening of Fourth U.S. Location in Dallas» — Activate Games Announces Opening of Fourth U.S. Location in Dallas: JULY 26, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-announces-opening-of-fourth-u-s-location-in-dallas",
+  "key": "https://playactivate.com/media/activate-games-announces-opening-of-fourth-u-s-location-in-dallas",
+  "where": "Activate Games Announces Opening of Fourth U.S. Location in Dallas",
+  "when": "JULY 26, 2022",
+  "items": []
+ },
+ {
+  "id": "caa3217049bf",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games Debuts Gaming And Live Competition Experience — Activate Games Debuts Gaming And Live Competition Experience: JULY 25, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games Debuts Gaming And Live Competition Experience» — Activate Games Debuts Gaming And Live Competition Experience: JULY 25, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-debuts-gaming-and-live-competition-experience",
+  "key": "https://playactivate.com/media/activate-games-debuts-gaming-and-live-competition-experience",
+  "where": "Activate Games Debuts Gaming And Live Competition Experience",
+  "when": "JULY 25, 2022",
+  "items": []
+ },
+ {
+  "id": "e06c6235c0c6",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: American Dream announces new indoor gaming experience — American Dream announces new indoor gaming experience: JULY 25, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «American Dream announces new indoor gaming experience» — American Dream announces new indoor gaming experience: JULY 25, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/american-dream-announces-new-indoor-gaming-experience",
+  "key": "https://playactivate.com/media/american-dream-announces-new-indoor-gaming-experience",
+  "where": "American Dream announces new indoor gaming experience",
+  "when": "JULY 25, 2022",
+  "items": []
+ },
+ {
+  "id": "b5b46c2379b2",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: New attraction coming to American Dream — Activate Games — New attraction coming to American Dream — Activate Games: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «New attraction coming to American Dream — Activate Games» — New attraction coming to American Dream — Activate Games: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/new-attraction-coming-to-american-dream-activate-games",
+  "key": "https://playactivate.com/media/new-attraction-coming-to-american-dream-activate-games",
+  "where": "New attraction coming to American Dream — Activate Games",
+  "when": "JULY 22, 2022",
+  "items": []
+ },
+ {
+  "id": "e6bc2c6b3eb7",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Live-Action Gaming Experience Coming to New Jersey — Live-Action Gaming Experience Coming to New Jersey: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Live-Action Gaming Experience Coming to New Jersey» — Live-Action Gaming Experience Coming to New Jersey: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-new-jersey",
+  "key": "https://playactivate.com/media/live-action-gaming-experience-coming-to-new-jersey",
+  "where": "Live",
+  "when": "JULY 22, 2022",
+  "items": []
+ },
+ {
+  "id": "2b9c2c812a23",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: American Dream adding interactive indoor gaming experience, Activate Games — American Dream adding interactive indoor gaming experience, Activate Games: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «American Dream adding interactive indoor gaming experience, Activate Games» — American Dream adding interactive indoor gaming experience, Activate Games: JULY 22, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/american-dream-adding-interactive-indoor-gaming-experience-activate-games",
+  "key": "https://playactivate.com/media/american-dream-adding-interactive-indoor-gaming-experience-activate-games",
+  "where": "American Dream adding interactive indoor gaming experience, Activate Games",
+  "when": "JULY 22, 2022",
+  "items": []
+ },
+ {
+  "id": "7e4d24d283c7",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Live — Back to Media Live-Action Gaming Experience Coming To American Dream: July 21, 2022; More Posts: September 24, 2026",
+   "ru": "Activate выложил новую страницу «Live» — Back to Media Live-Action Gaming Experience Coming To American Dream: July 21, 2022; More Posts: September 24, 2026"
+  },
+  "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-american-dream",
+  "key": "https://playactivate.com/media/live-action-gaming-experience-coming-to-american-dream",
+  "where": "Live",
+  "when": "July 21, 2022",
+  "items": []
+ },
+ {
+  "id": "8c4e64ac1cd4",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Looking for a Spring Break Activity? — Looking for a Spring Break Activity?: MARCH 10, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Looking for a Spring Break Activity?» — Looking for a Spring Break Activity?: MARCH 10, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/looking-for-a-spring-break-activity",
+  "key": "https://playactivate.com/media/looking-for-a-spring-break-activity",
+  "where": "Looking for a Spring Break Activity?",
+  "when": "MARCH 10, 2022",
+  "items": []
+ },
+ {
+  "id": "615affbb6c9f",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Games is the only one of its kind in the United States — Activate Games is the only one of its kind in the United States: MARCH 3, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Games is the only one of its kind in the United States» — Activate Games is the only one of its kind in the United States: MARCH 3, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-games-is-the-only-one-of-its-kind-in-the-united-states",
+  "key": "https://playactivate.com/media/activate-games-is-the-only-one-of-its-kind-in-the-united-states",
+  "where": "Activate Games is the only one of its kind in the United States",
+  "when": "MARCH 3, 2022",
+  "items": []
+ },
+ {
+  "id": "62689de1bb3d",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: New Game Experience in Gatlinburg — New Game Experience in Gatlinburg: FEBRUARY 10, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «New Game Experience in Gatlinburg» — New Game Experience in Gatlinburg: FEBRUARY 10, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/new-game-experience-in-gatlinburg",
+  "key": "https://playactivate.com/media/new-game-experience-in-gatlinburg",
+  "where": "New Game Experience in Gatlinburg",
+  "when": "FEBRUARY 10, 2022",
+  "items": []
+ },
+ {
+  "id": "733d520f35b2",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: New Game Experience Opens in Gatlinburg — New Game Experience Opens in Gatlinburg: JANUARY 13, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «New Game Experience Opens in Gatlinburg» — New Game Experience Opens in Gatlinburg: JANUARY 13, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/new-game-experience-opens-in-gatlinburg",
+  "key": "https://playactivate.com/media/new-game-experience-opens-in-gatlinburg",
+  "where": "New Game Experience Opens in Gatlinburg",
+  "when": "JANUARY 13, 2022",
+  "items": []
+ },
+ {
+  "id": "456fc2d63bcf",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It’s Ya Boy, Josh — It’s Ya Boy, Josh: JANUARY 7, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «It’s Ya Boy, Josh» — It’s Ya Boy, Josh: JANUARY 7, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/it-s-ya-boy-josh",
+  "key": "https://playactivate.com/media/it-s-ya-boy-josh",
+  "where": "It’s Ya Boy, Josh",
+  "when": "JANUARY 7, 2022",
+  "items": []
+ },
+ {
+  "id": "08e0049a7171",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Is Activate the Future of Arcades? — Is Activate the Future of Arcades?: JANUARY 3, 2022; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Is Activate the Future of Arcades?» — Is Activate the Future of Arcades?: JANUARY 3, 2022; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/is-activate-the-future-of-arcades",
+  "key": "https://playactivate.com/media/is-activate-the-future-of-arcades",
+  "where": "Is Activate the Future of Arcades?",
+  "when": "JANUARY 3, 2022",
+  "items": []
+ },
+ {
+  "id": "1a3e0f7dc18d",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest — Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest: MARCH 17, 2026; More Posts: SEPTEMBER 24, 2026",
+   "ru": "Activate выложил новую страницу «Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest» — Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest: MARCH 17, 2026; More Posts: SEPTEMBER 24, 2026"
+  },
+  "url": "https://playactivate.com/media/activate-debuts-in-norway-and-sweden-accelerating-nordic-expansion-with-realinvest",
+  "key": "https://playactivate.com/media/activate-debuts-in-norway-and-sweden-accelerating-nordic-expansion-with-realinvest",
+  "where": "Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest",
+  "when": "MARCH 17, 2026",
+  "items": []
+ },
+ {
+  "id": "a7fb8d1f1e6d",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Activate may be opening somewhere new: Locations, Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas, Activate Games Announces Opening of Fourth U.S. Location in Dallas",
+   "ru": "Activate, похоже, открывает новое место: Locations, Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas, Activate Games Announces Opening of Fourth U.S. Location in Dallas"
+  },
+  "url": "https://playactivate.com/location/tulsa",
+  "key": "https://playactivate.com/location/tulsa,https://playactivate.com/media/activate-games-to-open-9-600-sf-entertainment-venue-in-katy-texas,https://playactivate.com/media/activate-games-announces-opening-of-fourth-u-s-location-in-dallas"
+ },
+ {
+  "id": "da482ac02dca",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Boo Boo Laand cut a price: Child Ticket (1-15years) AED 350 → 250",
+   "ru": "Boo Boo Laand снизил цену: Child Ticket (1-15years) 350 → 250 AED"
+  },
+  "url": "https://www.booboolaand.com/buy-tickets",
+  "key": "https://www.booboolaand.com/buy-tickets[{\"label\":\"Child Ticket (1-15years)\",\"from\":350,\"to\":250}]",
+  "changes": [
+   {
+    "label": "Child Ticket (1-15years)",
+    "from": 350,
+    "to": 250
+   }
+  ],
+  "where": "Buy Tickets"
+ },
+ {
+  "id": "e2ca2e35f06e",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+   "ru": "Boo Boo Laand выложил новую страницу «Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai»"
+  },
+  "url": "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai",
+  "key": "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai",
+  "where": "Character",
+  "items": []
+ },
+ {
+  "id": "094ac4760dd4",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: How to Plan a Stress-Free Drop & Shop Morning as a Parent",
+   "ru": "Kids Zone выложил новую страницу «How to Plan a Stress-Free Drop & Shop Morning as a Parent»"
+  },
+  "url": "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent",
+  "key": "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent",
+  "where": "How to Plan a Stress",
+  "items": []
+ },
+ {
+  "id": "7a0968585cc4",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Wed (2 days to prepare). — 23 Dec",
+   "ru": "Kids Zone: Ready from Wed (2 days to prepare). — 23 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from wed 2 days to prepare 23 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "23 Dec"
+ },
+ {
+  "id": "bfc748c55730",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/the-art-of-wifery-supporting-you-during-breastfeeding",
+   "ru": "The Hood выложил новую страницу «/event/the-art-of-wifery-supporting-you-during-breastfeeding»"
+  },
+  "url": "https://thehood.ae/event/the-art-of-wifery-supporting-you-during-breastfeeding",
+  "key": "https://thehood.ae/event/the-art-of-wifery-supporting-you-during-breastfeeding",
+  "where": "/event/the-art-of-wifery-supporting-you-during-breastfeeding",
+  "items": []
+ },
+ {
+  "id": "61db773499bc",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/life-saving-skills-for-parents-2",
+   "ru": "The Hood выложил новую страницу «/event/life-saving-skills-for-parents-2»"
+  },
+  "url": "https://thehood.ae/event/life-saving-skills-for-parents-2",
+  "key": "https://thehood.ae/event/life-saving-skills-for-parents-2",
+  "where": "/event/life-saving-skills-for-parents-2",
+  "items": []
+ },
+ {
+  "id": "db0cb33eff7b",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/mommy-me-music-classes-at-the-hood",
+   "ru": "The Hood выложил новую страницу «/event/mommy-me-music-classes-at-the-hood»"
+  },
+  "url": "https://thehood.ae/event/mommy-me-music-classes-at-the-hood",
+  "key": "https://thehood.ae/event/mommy-me-music-classes-at-the-hood",
+  "where": "/event/mommy-me-music-classes-at-the-hood",
+  "items": []
+ },
+ {
+  "id": "f168b5eaffa7",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt",
+   "ru": "The Hood выложил новую страницу «/event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt»"
+  },
+  "url": "https://thehood.ae/event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt",
+  "key": "https://thehood.ae/event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt",
+  "where": "/event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt",
+  "items": []
+ },
+ {
+  "id": "dadbd31a4b51",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/the-hood-pop-up-at-maple-bear-nursery-jumeirah",
+   "ru": "The Hood выложил новую страницу «/event/the-hood-pop-up-at-maple-bear-nursery-jumeirah»"
+  },
+  "url": "https://thehood.ae/event/the-hood-pop-up-at-maple-bear-nursery-jumeirah",
+  "key": "https://thehood.ae/event/the-hood-pop-up-at-maple-bear-nursery-jumeirah",
+  "where": "/event/the-hood-pop-up-at-maple-bear-nursery-jumeirah",
+  "items": []
+ },
+ {
+  "id": "902eb880e9f8",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/emergency-paediatric-first-aid-home-safety-tips",
+   "ru": "The Hood выложил новую страницу «/event/emergency-paediatric-first-aid-home-safety-tips»"
+  },
+  "url": "https://thehood.ae/event/emergency-paediatric-first-aid-home-safety-tips",
+  "key": "https://thehood.ae/event/emergency-paediatric-first-aid-home-safety-tips",
+  "where": "/event/emergency-paediatric-first-aid-home-safety-tips",
+  "items": []
+ },
+ {
+  "id": "dfc9c1594b34",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/safe-well-and-prepared-the-essentials-of-pregnancy",
+   "ru": "The Hood выложил новую страницу «/event/safe-well-and-prepared-the-essentials-of-pregnancy»"
+  },
+  "url": "https://thehood.ae/event/safe-well-and-prepared-the-essentials-of-pregnancy",
+  "key": "https://thehood.ae/event/safe-well-and-prepared-the-essentials-of-pregnancy",
+  "where": "/event/safe-well-and-prepared-the-essentials-of-pregnancy",
+  "items": []
+ },
+ {
+  "id": "fa22d4d12b27",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/supporting-healthy-sleep-in-babies-9-months-and-beyond",
+   "ru": "The Hood выложил новую страницу «/event/supporting-healthy-sleep-in-babies-9-months-and-beyond»"
+  },
+  "url": "https://thehood.ae/event/supporting-healthy-sleep-in-babies-9-months-and-beyond",
+  "key": "https://thehood.ae/event/supporting-healthy-sleep-in-babies-9-months-and-beyond",
+  "where": "/event/supporting-healthy-sleep-in-babies-9-months-and-beyond",
+  "items": []
+ },
+ {
+  "id": "3ee809b13c84",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/is-your-child-ready-for-music-lets-find-out",
+   "ru": "The Hood выложил новую страницу «/event/is-your-child-ready-for-music-lets-find-out»"
+  },
+  "url": "https://thehood.ae/event/is-your-child-ready-for-music-lets-find-out",
+  "key": "https://thehood.ae/event/is-your-child-ready-for-music-lets-find-out",
+  "where": "/event/is-your-child-ready-for-music-lets-find-out",
+  "items": []
+ },
+ {
+  "id": "28bb6759d9a7",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/supporting-your-childs-development-in-the-early-years",
+   "ru": "The Hood выложил новую страницу «/event/supporting-your-childs-development-in-the-early-years»"
+  },
+  "url": "https://thehood.ae/event/supporting-your-childs-development-in-the-early-years",
+  "key": "https://thehood.ae/event/supporting-your-childs-development-in-the-early-years",
+  "where": "/event/supporting-your-childs-development-in-the-early-years",
+  "items": []
+ },
+ {
+  "id": "1f9bd44dc5c8",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/yin-yoga-for-women",
+   "ru": "The Hood выложил новую страницу «/event/yin-yoga-for-women»"
+  },
+  "url": "https://thehood.ae/event/yin-yoga-for-women",
+  "key": "https://thehood.ae/event/yin-yoga-for-women",
+  "where": "/event/yin-yoga-for-women",
+  "items": []
+ },
+ {
+  "id": "a5c96174ef22",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/introducing-solids-with-confidence",
+   "ru": "The Hood выложил новую страницу «/event/introducing-solids-with-confidence»"
+  },
+  "url": "https://thehood.ae/event/introducing-solids-with-confidence",
+  "key": "https://thehood.ae/event/introducing-solids-with-confidence",
+  "where": "/event/introducing-solids-with-confidence",
+  "items": []
+ },
+ {
+  "id": "08a24c025baa",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/conscious-parenting-coffee-morning",
+   "ru": "The Hood выложил новую страницу «/event/conscious-parenting-coffee-morning»"
+  },
+  "url": "https://thehood.ae/event/conscious-parenting-coffee-morning",
+  "key": "https://thehood.ae/event/conscious-parenting-coffee-morning",
+  "where": "/event/conscious-parenting-coffee-morning",
+  "items": []
+ },
+ {
+  "id": "e78f7555e622",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/the-postpartum-mind",
+   "ru": "The Hood выложил новую страницу «/event/the-postpartum-mind»"
+  },
+  "url": "https://thehood.ae/event/the-postpartum-mind",
+  "key": "https://thehood.ae/event/the-postpartum-mind",
+  "where": "/event/the-postpartum-mind",
+  "items": []
+ },
+ {
+  "id": "8521f35416fc",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/ramadan-souq-at-the-hood-2",
+   "ru": "The Hood выложил новую страницу «/event/ramadan-souq-at-the-hood-2»"
+  },
+  "url": "https://thehood.ae/event/ramadan-souq-at-the-hood-2",
+  "key": "https://thehood.ae/event/ramadan-souq-at-the-hood-2",
+  "where": "/event/ramadan-souq-at-the-hood-2",
+  "items": []
+ },
+ {
+  "id": "b19839eed887",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/ihra-art-cake-candle-certification-2-days",
+   "ru": "The Hood выложил новую страницу «/event/ihra-art-cake-candle-certification-2-days»"
+  },
+  "url": "https://thehood.ae/event/ihra-art-cake-candle-certification-2-days",
+  "key": "https://thehood.ae/event/ihra-art-cake-candle-certification-2-days",
+  "where": "/event/ihra-art-cake-candle-certification-2-days",
+  "items": []
+ },
+ {
+  "id": "9c8e32cafaf9",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/beeswax-botanical-art-certification-1-day",
+   "ru": "The Hood выложил новую страницу «/event/beeswax-botanical-art-certification-1-day»"
+  },
+  "url": "https://thehood.ae/event/beeswax-botanical-art-certification-1-day",
+  "key": "https://thehood.ae/event/beeswax-botanical-art-certification-1-day",
+  "where": "/event/beeswax-botanical-art-certification-1-day",
+  "items": []
+ },
+ {
+  "id": "07f5c857fdf9",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/from-picky-to-positive-raising-confident-eaters",
+   "ru": "The Hood выложил новую страницу «/event/from-picky-to-positive-raising-confident-eaters»"
+  },
+  "url": "https://thehood.ae/event/from-picky-to-positive-raising-confident-eaters",
+  "key": "https://thehood.ae/event/from-picky-to-positive-raising-confident-eaters",
+  "where": "/event/from-picky-to-positive-raising-confident-eaters",
+  "items": []
+ },
+ {
+  "id": "db0d569703ae",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/eating-well-for-pregnancy",
+   "ru": "The Hood выложил новую страницу «/event/eating-well-for-pregnancy»"
+  },
+  "url": "https://thehood.ae/event/eating-well-for-pregnancy",
+  "key": "https://thehood.ae/event/eating-well-for-pregnancy",
+  "where": "/event/eating-well-for-pregnancy",
+  "items": []
+ },
+ {
+  "id": "7eb3de35ef5d",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/from-first-sounds-to-clear-speech",
+   "ru": "The Hood выложил новую страницу «/event/from-first-sounds-to-clear-speech»"
+  },
+  "url": "https://thehood.ae/event/from-first-sounds-to-clear-speech",
+  "key": "https://thehood.ae/event/from-first-sounds-to-clear-speech",
+  "where": "/event/from-first-sounds-to-clear-speech",
+  "items": []
+ },
+ {
+  "id": "d3ce7b79f0d0",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines",
+   "ru": "The Hood выложил новую страницу «/event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines»"
+  },
+  "url": "https://thehood.ae/event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines",
+  "key": "https://thehood.ae/event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines",
+  "where": "/event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines",
+  "items": []
+ },
+ {
+  "id": "21d1c8c566d6",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/tiny-tummmies-big-questions",
+   "ru": "The Hood выложил новую страницу «/event/tiny-tummmies-big-questions»"
+  },
+  "url": "https://thehood.ae/event/tiny-tummmies-big-questions",
+  "key": "https://thehood.ae/event/tiny-tummmies-big-questions",
+  "where": "/event/tiny-tummmies-big-questions",
+  "items": []
+ },
+ {
+  "id": "b63f62e6ff39",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/tiny-tummies-big-questions-poop-vomiting-feeding-worries",
+   "ru": "The Hood выложил новую страницу «/event/tiny-tummies-big-questions-poop-vomiting-feeding-worries»"
+  },
+  "url": "https://thehood.ae/event/tiny-tummies-big-questions-poop-vomiting-feeding-worries",
+  "key": "https://thehood.ae/event/tiny-tummies-big-questions-poop-vomiting-feeding-worries",
+  "where": "/event/tiny-tummies-big-questions-poop-vomiting-feeding-worries",
+  "items": []
+ },
+ {
+  "id": "3fcdaba5da24",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/supporting-your-child-after-uncertainty",
+   "ru": "The Hood выложил новую страницу «/event/supporting-your-child-after-uncertainty»"
+  },
+  "url": "https://thehood.ae/event/supporting-your-child-after-uncertainty",
+  "key": "https://thehood.ae/event/supporting-your-child-after-uncertainty",
+  "where": "/event/supporting-your-child-after-uncertainty",
+  "items": []
+ },
+ {
+  "id": "a0c143b4850c",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/understanding-your-childs-development-2",
+   "ru": "The Hood выложил новую страницу «/event/understanding-your-childs-development-2»"
+  },
+  "url": "https://thehood.ae/event/understanding-your-childs-development-2",
+  "key": "https://thehood.ae/event/understanding-your-childs-development-2",
+  "where": "/event/understanding-your-childs-development-2",
+  "items": []
+ },
+ {
+  "id": "1a37ccb64ad5",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/supporting-your-baby-through-the-microbiome",
+   "ru": "The Hood выложил новую страницу «/event/supporting-your-baby-through-the-microbiome»"
+  },
+  "url": "https://thehood.ae/event/supporting-your-baby-through-the-microbiome",
+  "key": "https://thehood.ae/event/supporting-your-baby-through-the-microbiome",
+  "where": "/event/supporting-your-baby-through-the-microbiome",
+  "items": []
+ },
+ {
+  "id": "b5e78870005d",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment",
+   "ru": "The Hood выложил новую страницу «/event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment»"
+  },
+  "url": "https://thehood.ae/event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment",
+  "key": "https://thehood.ae/event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment",
+  "where": "/event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment",
+  "items": []
+ },
+ {
+  "id": "4063a3ee13fe",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/postpartum-weight-loss",
+   "ru": "The Hood выложил новую страницу «/event/postpartum-weight-loss»"
+  },
+  "url": "https://thehood.ae/event/postpartum-weight-loss",
+  "key": "https://thehood.ae/event/postpartum-weight-loss",
+  "where": "/event/postpartum-weight-loss",
+  "items": []
+ },
+ {
+  "id": "f2fa49a24624",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/safe-travel-with-babies-kids",
+   "ru": "The Hood выложил новую страницу «/event/safe-travel-with-babies-kids»"
+  },
+  "url": "https://thehood.ae/event/safe-travel-with-babies-kids",
+  "key": "https://thehood.ae/event/safe-travel-with-babies-kids",
+  "where": "/event/safe-travel-with-babies-kids",
+  "items": []
+ },
+ {
+  "id": "9e91571c212f",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/release-express",
+   "ru": "The Hood выложил новую страницу «/event/release-express»"
+  },
+  "url": "https://thehood.ae/event/release-express",
+  "key": "https://thehood.ae/event/release-express",
+  "where": "/event/release-express",
+  "items": []
+ },
+ {
+  "id": "8ad61e41e567",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/eti-spring-camp-2026",
+   "ru": "The Hood выложил новую страницу «/event/eti-spring-camp-2026»"
+  },
+  "url": "https://thehood.ae/event/eti-spring-camp-2026",
+  "key": "https://thehood.ae/event/eti-spring-camp-2026",
+  "where": "/event/eti-spring-camp-2026",
+  "items": []
+ },
+ {
+  "id": "82c19703421f",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/starting-solids-the-expert-led-hands-on-all-in-one-program",
+   "ru": "The Hood выложил новую страницу «/event/starting-solids-the-expert-led-hands-on-all-in-one-program»"
+  },
+  "url": "https://thehood.ae/event/starting-solids-the-expert-led-hands-on-all-in-one-program",
+  "key": "https://thehood.ae/event/starting-solids-the-expert-led-hands-on-all-in-one-program",
+  "where": "/event/starting-solids-the-expert-led-hands-on-all-in-one-program",
+  "items": []
+ },
+ {
+  "id": "a7f0ed2104b9",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage",
+   "ru": "The Hood выложил новую страницу «/event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage»"
+  },
+  "url": "https://thehood.ae/event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage",
+  "key": "https://thehood.ae/event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage",
+  "where": "/event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage",
+  "items": []
+ },
+ {
+  "id": "48d5f49af3ae",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/potty-training-with-confidence",
+   "ru": "The Hood выложил новую страницу «/event/potty-training-with-confidence»"
+  },
+  "url": "https://thehood.ae/event/potty-training-with-confidence",
+  "key": "https://thehood.ae/event/potty-training-with-confidence",
+  "where": "/event/potty-training-with-confidence",
+  "items": []
+ },
+ {
+  "id": "40e7f7a167d1",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/eternal-wellness-session",
+   "ru": "The Hood выложил новую страницу «/event/eternal-wellness-session»"
+  },
+  "url": "https://thehood.ae/event/eternal-wellness-session",
+  "key": "https://thehood.ae/event/eternal-wellness-session",
+  "where": "/event/eternal-wellness-session",
+  "items": []
+ },
+ {
+  "id": "49765825f4aa",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/from-day-one-newborn-care-essentials-2",
+   "ru": "The Hood выложил новую страницу «/event/from-day-one-newborn-care-essentials-2»"
+  },
+  "url": "https://thehood.ae/event/from-day-one-newborn-care-essentials-2",
+  "key": "https://thehood.ae/event/from-day-one-newborn-care-essentials-2",
+  "where": "/event/from-day-one-newborn-care-essentials-2",
+  "items": []
+ },
+ {
+  "id": "0170554813ff",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
+   "ru": "The Hood выложил новую страницу «/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine»"
+  },
+  "url": "https://thehood.ae/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
+  "key": "https://thehood.ae/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
+  "where": "/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
+  "items": []
+ },
+ {
+  "id": "598088fdd2f3",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
+   "ru": "The Hood выложил новую страницу «/event/emergency-first-aid-for-infants-children-adults-home-safety-tips»"
+  },
+  "url": "https://thehood.ae/event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
+  "key": "https://thehood.ae/event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
+  "where": "/event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
+  "items": []
+ },
+ {
+  "id": "eddaf5d05e63",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/tiny-talkers-happy-eaters-a-guide-for-parents",
+   "ru": "The Hood выложил новую страницу «/event/tiny-talkers-happy-eaters-a-guide-for-parents»"
+  },
+  "url": "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents",
+  "key": "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents",
+  "where": "/event/tiny-talkers-happy-eaters-a-guide-for-parents",
+  "items": []
+ },
+ {
+  "id": "41d40eaa1417",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Leo & Loona published a new page: 404",
+   "ru": "Leo & Loona выложил новую страницу «404»"
+  },
+  "url": "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+  "key": "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+  "where": "This page doesn't exist",
+  "items": []
+ },
+ {
+  "id": "5c8ce8e9130f",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Leo & Loona published a new page: Leo&Loona Park",
+   "ru": "Leo & Loona выложил новую страницу «Leo&Loona Park»"
+  },
+  "url": "https://leoloona.ae/park",
+  "key": "https://leoloona.ae/park",
+  "where": "Indoor Play Area in Dubai for Kids & Birthdays",
+  "items": []
+ },
+ {
+  "id": "d804ddf15c8c",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Leo & Loona published a new page: Pricing — Unlimited Day 129 AED",
+   "ru": "Leo & Loona выложил новую страницу «Pricing» — Unlimited Day 129 AED"
+  },
+  "url": "https://leoloona.ae/price",
+  "key": "https://leoloona.ae/price",
+  "where": "Dalma Price",
+  "items": [
+   {
+    "label": "Unlimited Day",
+    "prices": [
+     129
+    ]
+   }
+  ]
+ },
+ {
+  "id": "84a2e1b8685e",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "leoloona",
+  "name": "Leo & Loona",
+  "own": true,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Leo & Loona may be opening somewhere new: Bahrain's biggest playground and family restaurant awaits you: Leo&Loona Kids Park is now open!",
+   "ru": "Leo & Loona, похоже, открывает новое место: Bahrain's biggest playground and family restaurant awaits you: Leo&Loona Kids Park is now open!"
+  },
+  "url": "https://leoloona.ae/bahrain",
+  "key": "https://leoloona.ae/bahrain"
+ },
+ {
+  "id": "bf3e1e501b58",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids HQ: ​​BEST PLAY AREAS NEAR MALL OF — 20 December 2026",
+   "ru": "Kids HQ: ​​BEST PLAY AREAS NEAR MALL OF — 20 December 2026"
+  },
+  "url": "https://kidshq.ae",
+  "key": "https://kidshq.aebest play areas near mall of 20 december 2026",
+  "where": "Best Kids Play Area for Kids In Al",
+  "when": "20 December 2026"
+ },
+ {
+  "id": "79f85891af62",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: ​​BEST PLAY AREAS NEAR MALL OF THE EMIRATES FOR TODDLERS — Entry: General Pass for two hours, including slime making 89 AED · ARCHIVES: December 20; ARCHIVES: November 20",
+   "ru": "Kids HQ выложил новую страницу «​​BEST PLAY AREAS NEAR MALL OF THE EMIRATES FOR TODDLERS» — Entry: General Pass for two hours, including slime making 89 AED · ARCHIVES: December 20; ARCHIVES: November 20"
+  },
+  "url": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+  "key": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+  "where": "Toddler Play Areas Near Mall of the Emirates",
+  "when": "December 20",
+  "items": [
+   {
+    "label": "Entry: General Pass for two hours, including slime making",
+    "prices": [
+     89
+    ]
+   }
+  ]
+ },
+ {
+  "id": "01d3fa124e31",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: DAY: DECEMBER 20, 2026 — Book Now: DECEMBER 20, 2026; ARCHIVES: December 20",
+   "ru": "Kids HQ выложил новую страницу «DAY: DECEMBER 20, 2026» — Book Now: DECEMBER 20, 2026; ARCHIVES: December 20"
+  },
+  "url": "https://kidshq.ae/2026/12/20",
+  "key": "https://kidshq.ae/2026/12/20",
+  "where": "December 20, 2026",
+  "when": "DECEMBER 20, 2026",
+  "items": []
+ },
+ {
+  "id": "86cdfaa48a90",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: DAY: AUGUST 26, 2026 — Book Now: AUGUST 26, 2026; ARCHIVES: December 20",
+   "ru": "Kids HQ выложил новую страницу «DAY: AUGUST 26, 2026» — Book Now: AUGUST 26, 2026; ARCHIVES: December 20"
+  },
+  "url": "https://kidshq.ae/2026/08/26",
+  "key": "https://kidshq.ae/2026/08/26",
+  "where": "August 26, 2026",
+  "when": "AUGUST 26, 2026",
+  "items": []
+ },
+ {
+  "id": "5de5d8473857",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: DAY: FEBRUARY 20, 2026 — Book Now: FEBRUARY 20, 2026; ARCHIVES: December 20",
+   "ru": "Kids HQ выложил новую страницу «DAY: FEBRUARY 20, 2026» — Book Now: FEBRUARY 20, 2026; ARCHIVES: December 20"
+  },
+  "url": "https://kidshq.ae/2026/02/20",
+  "key": "https://kidshq.ae/2026/02/20",
+  "where": "February 20, 2026",
+  "when": "FEBRUARY 20, 2026",
+  "items": []
+ },
+ {
+  "id": "9cf7b7a74125",
+  "ts": "2026-12-21T16:15:28.824Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Kids HQ may be opening somewhere new: ​​BEST PLAY AREAS NEAR MALL OF THE EMIRATES FOR TODDLERS",
+   "ru": "Kids HQ, похоже, открывает новое место: ​​BEST PLAY AREAS NEAR MALL OF THE EMIRATES FOR TODDLERS"
+  },
+  "url": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+  "key": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates"
+ },
+ {
+  "id": "f9854d816b9f",
+  "ts": "2026-12-21T07:01:49.000Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "news",
+  "importance": 60,
+  "title": {
+   "en": "Christmas at Abracadabra Dubai: Meet Santa, Decorate Gingerbread Houses and More in Al Quoz From AED 129 - Gulfbuzz",
+   "ru": "Christmas at Abracadabra Dubai: Meet Santa, Decorate Gingerbread Houses and More in Al Quoz From AED 129 - Gulfbuzz"
+  },
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMnlENF9tTzlYbGcwTk9aRzVqbkFOQk1CRExnYkROMFZ3cmRnVDZLcXR4QlBreE5VaHY3bGV5eHdReE1XUF9jaDhuVTR2X0Y4MjVaMjFWYm91bDNrM1VNOTgwUmR0ZFVJQ0x2SnJjU3FlU2ZBc2IxM0t0LTFndHQ2bWUwNExhbzJ1VmdhbEhZY1RhbU5wV21NZVVWdnk3eUV2TWNjTlE0NWYzSmVNWVR4UFZDOGtuVmJyU1doWHowWlpIQ1M1YWtr?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMnlENF9tTzlYbGcwTk9aRzVqbkFOQk1CRExnYkROMFZ3cmRnVDZLcXR4QlBreE5VaHY3bGV5eHdReE1XUF9jaDhuVTR2X0Y4MjVaMjFWYm91bDNrM1VNOTgwUmR0ZFVJQ0x2SnJjU3FlU2ZBc2IxM0t0LTFndHQ2bWUwNExhbzJ1VmdhbEhZY1RhbU5wV21NZVVWdnk3eUV2TWNjTlE0NWYzSmVNWVR4UFZDOGtuVmJyU1doWHowWlpIQ1M1YWtr?oc=5",
+  "source": "Gulfbuzz",
+  "lang": "en"
+ },
+ {
   "id": "b92fab49f1a1",
   "ts": "2026-12-19T09:42:52.777Z",
   "competitor": "activate",
@@ -9077,6 +10492,23 @@
   "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas"
  },
  {
+  "id": "a86cb9008975",
+  "ts": "2026-12-17T09:05:13.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Turn breakfast into a family morning out at HuQQabaz Jumeirah - Time Out Dubai",
+   "ru": "Turn breakfast into a family morning out at HuQQabaz Jumeirah - Time Out Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGZ0Tlo2YkhVTGpQbmYwOEFFMFNVcFNQeHJPZjhYc3R0SWMwUWFfRjltV2pHcm02MW1KVmxGRkxpV2hpNHRYYTExYUk2QlpuNVlZWS15cXQ1SnZKY1g4WGE2Q2VZVTh5NnFuOTBmREpoUHZnTVBPOGVxTzBnMTV2N09kdEVSai1Ma2NRclcwSzJ2Vk4zZWhIWXNaUXk2NFlvelJZ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGZ0Tlo2YkhVTGpQbmYwOEFFMFNVcFNQeHJPZjhYc3R0SWMwUWFfRjltV2pHcm02MW1KVmxGRkxpV2hpNHRYYTExYUk2QlpuNVlZWS15cXQ1SnZKY1g4WGE2Q2VZVTh5NnFuOTBmREpoUHZnTVBPOGVxTzBnMTV2N09kdEVSai1Ma2NRclcwSzJ2Vk4zZWhIWXNaUXk2NFlvelJZ?oc=5",
+  "source": "Time Out Dubai",
+  "lang": "en"
+ },
+ {
   "id": "f14f968c9584",
   "ts": "2026-12-17T08:12:00.000Z",
   "competitor": "kidzania",
@@ -14883,6 +16315,23 @@
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY19MUUlvX3c5aG0yUVJpY1BJV083RnljVXZTNG9LRnBnbnBTclB2bVBwWTdaeElPbzFUVEprYmNNc3ZfWlZfUWlKMHl2U2pVNUN6V0luRktFdkJiYi1vbEdweWhJbDV4M1NVUjJzMm54ZXB1cUhWbVNDU1g5S0RRQ3d5ajFSYTZSd1YtaExOM2trTk9CU2tQVHlJbExPd2VmelQtVTRZTDQwVGw3dGdDbFFtaFM1WTZUUGV5RVd4OXFKSWNBaVlBazNmdzJYd3JqMFVNSXBsbkRlYmltclVOWg?oc=5",
   "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY19MUUlvX3c5aG0yUVJpY1BJV083RnljVXZTNG9LRnBnbnBTclB2bVBwWTdaeElPbzFUVEprYmNNc3ZfWlZfUWlKMHl2U2pVNUN6V0luRktFdkJiYi1vbEdweWhJbDV4M1NVUjJzMm54ZXB1cUhWbVNDU1g5S0RRQ3d5ajFSYTZSd1YtaExOM2trTk9CU2tQVHlJbExPd2VmelQtVTRZTDQwVGw3dGdDbFFtaFM1WTZUUGV5RVd4OXFKSWNBaVlBazNmdzJYd3JqMFVNSXBsbkRlYmltclVOWg?oc=5",
   "source": "EIN News",
+  "lang": "en"
+ },
+ {
+  "id": "2a7f53a3a8b4",
+  "ts": "2026-10-29T07:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Dubai's Aquaventure World named world's second most visited water park with two million guests - The National",
+   "ru": "Dubai's Aquaventure World named world's second most visited water park with two million guests - The National"
+  },
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVRnVWR5Vy1aXzBSSkg3TDNoaXBaM3JMR3IzSWkweUo4MmNJbjV2X2xoWjlsN0lLZkNaWmI4eWpIcE12REdCVVBlMEo2djJVSU5hUHF0OUh0UEFxazNTVnNHdkxFYVFfR05Cd1RGTjZQUWRHdFREUVhkQ3ZOVF9JRGlYV1BocGloX1c4ZWtGR3VIeUdHZ01kTnp6M2cyUHlkaHdWV0w0cncwYzNBUjAtbnNUcnlCSU9WU295dEdNTjlsZnozbkZVNy1KYTR4ME5fLTFlUXl3VDRGcEZsMFdEbWU3UG10NjA5NElLT2tJLTc?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRVRnVWR5Vy1aXzBSSkg3TDNoaXBaM3JMR3IzSWkweUo4MmNJbjV2X2xoWjlsN0lLZkNaWmI4eWpIcE12REdCVVBlMEo2djJVSU5hUHF0OUh0UEFxazNTVnNHdkxFYVFfR05Cd1RGTjZQUWRHdFREUVhkQ3ZOVF9JRGlYV1BocGloX1c4ZWtGR3VIeUdHZ01kTnp6M2cyUHlkaHdWV0w0cncwYzNBUjAtbnNUcnlCSU9WU295dEdNTjlsZnozbkZVNy1KYTR4ME5fLTFlUXl3VDRGcEZsMFdEbWU3UG10NjA5NElLT2tJLTc?oc=5",
+  "source": "The National",
   "lang": "en"
  },
  {

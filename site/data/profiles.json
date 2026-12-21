@@ -1,10 +1,10 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 8,
   "owner": null,
   "social": {},
   "pages": [],
@@ -21,18 +21,18 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.magicplanetmena.com/en-ae",
   "reachable": true,
-  "pagesWatched": 37,
+  "pagesWatched": 38,
   "pagesKnown": 87,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
-   "facebook": "https://www.facebook.com/magicplanetmena\\",
+   "facebook": "https://www.facebook.com/magicplanetmena",
    "instagram": "https://www.instagram.com/magicplanetmena",
-   "x": "https://x.com/MagicPlanetMENA\\"
+   "x": "https://x.com/MagicPlanetMENA"
   },
   "pages": [
    {
@@ -206,11 +206,6 @@
     "ok": true
    },
    {
-    "url": "https://www.magicplanetmena.com/en-ae/profile/link-card",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/charms",
     "title": "Collect Magic Planet UAE | Charms Bracelet Experience",
     "ok": true
@@ -228,6 +223,11 @@
    {
     "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race",
     "title": "Magic Planet UAE Daytona Race League | Arcade Competition",
+    "ok": true
+   },
+   {
+    "url": "https://www.magicplanetmena.com/en-ae/profile/link-card",
+    "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
     "ok": true
    },
    {
@@ -665,16 +665,16 @@
   "logo": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2Flogo_compact_5030cf2965_58fe0d82f4.png&w=256&q=100",
   "icon": null,
   "shot": "shots/magicplanet.jpg",
-  "shotAt": "2026-12-19T09:42:15.034Z"
+  "shotAt": "2026-12-21T16:14:49.376Z"
  },
  "kidzania": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 47,
   "sitemapPages": 12,
-  "news": 0,
+  "news": 25,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidzaniaAE",
@@ -738,18 +738,13 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/en-ae/pages/school-visits",
-    "title": "School visits | KidZania Dubai",
-    "ok": true
-   },
-   {
     "url": "https://dubai.kidzania.com/files/3347",
     "title": "",
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
-    "title": "Birthday parties | KidZania Dubai",
+    "url": "https://dubai.kidzania.com/en-ae/pages/school-visits",
+    "title": "School visits | KidZania Dubai",
     "ok": true
    },
    {
@@ -763,13 +758,13 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
-    "title": "What is KidZania | KidZania Dubai",
+    "url": "https://dubai.kidzania.com/en-ae/pages/birthday-parties",
+    "title": "Birthday parties | KidZania Dubai",
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/files/8025",
-    "title": "",
+    "url": "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
+    "title": "What is KidZania | KidZania Dubai",
     "ok": true
    },
    {
@@ -778,13 +773,18 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
-    "title": "Redeeming KidZos | KidZania Dubai",
+    "url": "https://dubai.kidzania.com/files/8025",
+    "title": "",
     "ok": true
    },
    {
     "url": "https://dubai.kidzania.com/files/7952",
     "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
+    "title": "Redeeming KidZos | KidZania Dubai",
     "ok": true
    },
    {
@@ -868,17 +868,17 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
-    "title": "",
-    "ok": true
-   },
-   {
     "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
     "title": "",
     "ok": true
    },
    {
     "url": "https://dubai.kidzania.com/en-ae/pages/cookie-details",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
     "title": "",
     "ok": true
    },
@@ -1410,16 +1410,16 @@
   "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
   "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
   "shot": "shots/kidzania.jpg",
-  "shotAt": "2026-12-19T09:42:15.033Z"
+  "shotAt": "2026-12-21T16:14:49.375Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 27,
   "pagesKnown": 27,
   "sitemapPages": 20,
-  "news": 0,
+  "news": 10,
   "owner": "Landmark Leisure LLC",
   "social": {
    "facebook": "https://www.facebook.com/funcitycomeplay",
@@ -1429,7 +1429,7 @@
   "pages": [
    {
     "url": "https://funcityarabia.com/en-ae",
-    "title": "Fun City: The Ultimate Game Zone for Kids",
+    "title": "Funcity",
     "ok": true
    },
    {
@@ -1570,7 +1570,7 @@
      204
     ],
     "url": "https://funcityarabia.com/en-ae",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
+    "page": "Funcity"
    },
    {
     "label": "Ultimate fun boost: 40 plays for",
@@ -1578,7 +1578,7 @@
      288
     ],
     "url": "https://funcityarabia.com/en-ae",
-    "page": "Fun City: The Ultimate Game Zone for Kids"
+    "page": "Funcity"
    },
    {
     "label": "Fun made easy: 12 plays at .",
@@ -1769,6 +1769,21 @@
     "w": 612
    },
    {
+    "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto",
+    "alt": "",
+    "w": 1200
+   },
+   {
+    "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_mob-banner_winter-special_dd_nov-2026_en_8ATmrOnc8.jpg?tr=w-600,fo-auto",
+    "alt": "mobile image",
+    "w": 600
+   },
+   {
+    "src": "https://funcityarabia.com/images/bg-curve.png",
+    "alt": "",
+    "w": 1440
+   },
+   {
     "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/play_area_2_web_9_21L-Ht6.jpg",
     "alt": "Play Area",
     "w": 1700
@@ -1787,37 +1802,22 @@
     "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_big_rides_GiNZ5GixAy.jpg",
     "alt": "Big Rides",
     "w": 1700
-   },
-   {
-    "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
-    "alt": "Video Games",
-    "w": 1700
-   },
-   {
-    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_balls___walls_MthX5X5xe.jpg",
-    "alt": "Balls & Walls",
-    "w": 1700
-   },
-   {
-    "src": "https://ik.imagekit.io/funcity/lml-cms/media/dd_winter_inpage_en_0k8olFsKMI.jpg",
-    "alt": "Double Deal",
-    "w": 568
    }
   ],
   "ogImage": null,
   "logo": "https://funcityarabia.com/images/fc-logo.svg",
   "icon": "https://funcityarabia.com/apple-touch-icon.png",
   "shot": "shots/funcity.jpg",
-  "shotAt": "2026-12-19T09:42:15.030Z"
+  "shotAt": "2026-12-21T16:14:49.372Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://woo-hoo.ae",
   "reachable": true,
-  "pagesWatched": 12,
+  "pagesWatched": 11,
   "pagesKnown": 12,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/woohoouae",
@@ -1877,29 +1877,29 @@
     "ok": true
    },
    {
-    "url": "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
-    "title": "woo-hoo! Children's Museum Dubai - Play & Learn",
+    "url": "https://woo-hoo.ae/en/privacy-policy",
+    "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
     "ok": true
    },
    {
-    "url": "https://woo-hoo.ae/en/privacy-policy",
-    "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
+    "url": "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
+    "title": "woo-hoo! Children's Museum Dubai - Play & Learn",
     "ok": true
    }
   ],
   "prices": [
    {
-    "label": "SAVE ONLINE",
+    "label": "BOOK NOW",
     "prices": [
-     139
+     225
     ],
     "url": "https://woo-hoo.ae",
     "page": "woo"
    },
    {
-    "label": "BOOK NOW",
+    "label": "SAVE ONLINE",
     "prices": [
-     90
+     139
     ],
     "url": "https://woo-hoo.ae",
     "page": "woo"
@@ -1915,7 +1915,15 @@
    {
     "label": "Tickets",
     "prices": [
-     70
+     200
+    ],
+    "url": "https://woo-hoo.ae/tickets",
+    "page": "Tickets"
+   },
+   {
+    "label": "BOOK NOW",
+    "prices": [
+     225
     ],
     "url": "https://woo-hoo.ae/tickets",
     "page": "Tickets"
@@ -1924,14 +1932,6 @@
     "label": "SAVE ONLINE",
     "prices": [
      139
-    ],
-    "url": "https://woo-hoo.ae/tickets",
-    "page": "Tickets"
-   },
-   {
-    "label": "BOOK NOW",
-    "prices": [
-     90
     ],
     "url": "https://woo-hoo.ae/tickets",
     "page": "Tickets"
@@ -2026,7 +2026,6 @@
    }
   ],
   "offers": [
-   "woo-hoo! Thursdays special: Enjoy 2 hours of gallery exploration at the museum for 1 Child, along with 1 Adult free of charge, at 50% off every Thursday.",
    "Unlimited visits throughout your membership period means there is always another opportunity to come back and play.",
    "Unlimited woo-hoo! visits",
    "Both Monthly and Annual memberships include unlimited visits throughout their respective validity periods, subject to the applicable daily visit duration.",
@@ -2035,13 +2034,13 @@
   ],
   "dates": [
    {
-    "what": "Creative Editions: Jesmonite Workshop Series",
-    "when": "1st – 31st October 2026",
+    "what": "Creative Editions: Jesmonite Art",
+    "when": "1st – 31st December 2026",
     "url": "https://woo-hoo.ae/tickets"
    },
    {
-    "what": "Building focus, patience, confidence, and creativity along the way.",
-    "when": "1st – 31st October 2026",
+    "what": "Building focus, creative confidence and a sense of achievement.",
+    "when": "1st – 31st December 2026",
     "url": "https://woo-hoo.ae/tickets"
    }
   ],
@@ -2053,27 +2052,24 @@
    "The perfect place for children to play, learn, and explore!",
    "woo-hoo! Experience",
    "Ticket Types",
-   "woo-hoo! Happy Thursdays",
+   "woo-hoo! Drop & Shop",
+   "woo-hoo! Winter Camp- Daily Admission",
    "Discovery Ticket",
-   "Creative Editions: Jesmonite Workshop Series",
+   "woo-hoo! Winter Camp- Weekly Admission",
+   "Creative Editions: Jesmonite Art",
    "Innovation Pass",
-   "Explorer Pass",
+   "🎨 Workshop of the Month – Festive Brushstrokes",
    "Discovery Ticket + Expression Studio",
    "Discovery Ticket + Colour Flow Studio",
    "Galleries",
    "Colour Flow Studio",
+   "Discovery Grove",
+   "Builders' Bay",
    "Expression Studio",
-   "Miners' Trove",
    "Toddler's Treehouse",
-   "Cave Explorer",
    "Splash Lab",
-   "Clever Climber",
-   "A-Maze",
-   "Amplify",
    "Creator Space",
    "Up & Away",
-   "woo-town!",
-   "Splatter Studio",
    "woo-hoo! Dubai Reviews",
    "Birthday & School Trip Bookings",
    "Birthday Parties",
@@ -2085,7 +2081,10 @@
    "Tickets",
    "VISIT. REVISIT. REPEAT.",
    "MORE REASONS TO COME BACK.",
-   "PLAY MORE"
+   "PLAY MORE",
+   "DISCOVER MORE",
+   "LEARN THROUGH PLAY",
+   "ENJOY MORE VALUE"
   ],
   "images": [
    {
@@ -2099,50 +2098,50 @@
     "w": 800
    },
    {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fthe_nest_cafe_wzOyQjrFW.webp&w=1920&q=75",
-    "alt": "The Nest Cafe",
-    "w": 1040
-   },
-   {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fhands_on_fun_wezwvu_1wxcyi_HBiyD20nD.webp&w=1920&q=75",
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__13__1__ugd6SJf4W.png&w=1920&q=75",
     "alt": "Hands-On Fun",
-    "w": 533
+    "w": 952
    },
    {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fplay_and_learn_pq2ndy_zedlob_35pesOoMF.webp&w=1920&q=75",
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fdsc_2315__1__q1MrtgeI6.jpg&w=1920&q=75",
     "alt": "Play & Learn Together",
-    "w": 533
+    "w": 1280
    },
    {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcave_gnaewn_poo55_SnX2DIjCv.webp&w=1920&q=75",
-    "alt": "Cave Explorer",
-    "w": 1200
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcolour_flow_studio_qitdte_z26sbnd_ZVPZ9te9Z.webp&w=1920&q=75",
+    "alt": "Colour Flow Studio",
+    "w": 1066
    },
    {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fexp_clever_qzyu8q_18fabk_0SW133LGU.webp&w=1920&q=75",
-    "alt": "Clever Climber",
-    "w": 1200
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__8__1__Gq9s-CQ28.png&w=1920&q=75",
+    "alt": "Discovery Grove",
+    "w": 1114
    },
    {
-    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Famplify_ng6cay_qkfmm_9sOMHeuGt.webp&w=1920&q=75",
-    "alt": "Amplify",
-    "w": 1200
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__9__1___dBzPwH7i.png&w=1920&q=75",
+    "alt": "Builders' Bay",
+    "w": 1114
+   },
+   {
+    "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__7__1__YuW5A59oI.png&w=1920&q=75",
+    "alt": "Expression Studio",
+    "w": 1114
    }
   ],
   "ogImage": "https://ik.imagekit.io/iex/woohoo/media/play_and_learn_pq2ndy_zedlob_35pesOoMF.webp?tr=w-1200,h-630,q-80",
   "logo": "https://woo-hoo.ae/images/woo-hoo-logo-white.webp",
   "icon": "https://woo-hoo.ae/apple-touch-icon.png",
   "shot": "shots/woohoo.jpg",
-  "shotAt": "2026-12-19T09:42:15.036Z"
+  "shotAt": "2026-12-21T16:14:49.378Z"
  },
  "bounce": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 159,
   "sitemapPages": 139,
-  "news": 0,
+  "news": 19,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/bouncemideast/",
@@ -2935,7 +2934,7 @@
     "url": "https://bounce.ae/programs-activities/holiday-camp"
    },
    {
-    "what": "Shorter breaks, same big energy. A few days of non-stop fun that fit perfectly around the UAE half-term calendar.",
+    "what": "AUTUMN & SPRING HALF-TERMS",
     "when": "12 October - 16 October 2026",
     "url": "https://bounce.ae/programs-activities/holiday-camp"
    },
@@ -3046,11 +3045,11 @@
    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
    "1 HOUR + POPCORN 🍿",
    "MINIBUDDIES",
+   "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
    "PARTIES AND EVENTS WITH MORE VIBES",
-   "موسم الجوارب: كل زوج يربح",
-   "معلومات تهمك",
-   "جوربنا ممتلئ. كل زوج يربح."
+   "UNFORGETTABLE BIRTHDAY PARTIES",
+   "EPIC PARTIES MADE MINI"
   ],
   "images": [
    {
@@ -3098,14 +3097,14 @@
   "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
   "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
   "shot": "shots/bounce.jpg",
-  "shotAt": "2026-12-19T09:42:15.030Z"
+  "shotAt": "2026-12-21T16:14:49.372Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://olioli.ae",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 9,
   "owner": null,
   "social": {
    "youtube": "https://youtube.com/@oliolichildrensmuseum3171",
@@ -3915,14 +3914,14 @@
   "logo": "https://olioli.ae/wp-content/uploads/2023/08/footer-logo.png",
   "icon": "https://olioli.ae/wp-content/uploads/2023/09/cropped-cropped-star-ylw-180x180.png",
   "shot": "shots/olioli.jpg",
-  "shotAt": "2026-12-19T09:42:15.034Z"
+  "shotAt": "2026-12-21T16:14:49.376Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://adventureisland.ae",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/people/Adventure-Island-JBR/61558174073404",
@@ -4221,16 +4220,16 @@
   "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
   "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
   "shot": "shots/adventureisland.jpg",
-  "shotAt": "2026-12-19T09:42:15.028Z"
+  "shotAt": "2026-12-21T16:14:49.371Z"
  },
  "activate": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://playactivate.com",
   "reachable": true,
-  "pagesWatched": 20,
-  "pagesKnown": 836,
-  "sitemapPages": 834,
-  "news": 0,
+  "pagesWatched": 26,
+  "pagesKnown": 846,
+  "sitemapPages": 844,
+  "news": 24,
   "owner": "Activate Games",
   "social": {
    "youtube": "https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js",
@@ -4245,6 +4244,201 @@
     "ok": true
    },
    {
+    "url": "https://playactivate.com/location/tulsa",
+    "title": "Locations",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-to-open-9-600-sf-entertainment-venue-in-katy-texas",
+    "title": "Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-brings-live-indoor-action",
+    "title": "Activate Games brings live indoor action | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-is-a-new-life-sized-arcade-where-you-play-with-your-whole-body",
+    "title": "Activate is a New Life-Sized Arcade Where You Play With Your Whole Body",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/bust-out-your-best-james-bond-moves",
+    "title": "Bust out your best James Bond moves | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/winnipeg-games-company-drives-a-retail-transformation",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/exploring-edmonton-activate-games",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream-2",
+    "title": "Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-opens-in-dallas",
+    "title": "Activate Games Opens In Dallas | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/american-dream-launches-new-attraction",
+    "title": "American Dream launches new attraction | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-announces-opening-of-fourth-u-s-location-in-dallas",
+    "title": "Activate Games Announces Opening of Fourth U.S. Location in Dallas",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-debuts-gaming-and-live-competition-experience",
+    "title": "Activate Games Debuts Gaming And Live Competition Experience",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/american-dream-announces-new-indoor-gaming-experience",
+    "title": "American Dream announces new indoor gaming experience | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/new-attraction-coming-to-american-dream-activate-games",
+    "title": "New attraction coming to American Dream — Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-new-jersey",
+    "title": "Live-Action Gaming Experience Coming to New Jersey | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/american-dream-adding-interactive-indoor-gaming-experience-activate-games",
+    "title": "American Dream adding interactive indoor gaming experience, Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/unique-interactive-gaming-experience-coming-to-american-dream",
+    "title": "Unique Interactive Gaming Experience Coming To American Dream",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-american-dream",
+    "title": "Live-Action Gaming Experience Coming To American Dream",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-opens-in-lexington-ky",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-hosts-grand-opening",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-coming-to-lexington",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/inside-activate-a-high-energy-indoor-game-destination-for-spring-break-in-louisville",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/looking-for-a-spring-break-activity",
+    "title": "Looking for a Spring Break Activity? | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-is-the-only-one-of-its-kind-in-the-united-states",
+    "title": "Activate Games is the only one of its kind in the United States",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/espn-s-activate-highlight-reel",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/fun-for-the-parents-and-kids",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/new-game-experience-in-gatlinburg",
+    "title": "New Game Experience in Gatlinburg | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/new-attractions-in-pigeon-forge-and-gatlinburg",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/hidden-gems-in-louisville",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/new-game-experience-opens-in-gatlinburg",
+    "title": "New Game Experience Opens in Gatlinburg | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/it-s-ya-boy-josh",
+    "title": "It’s Ya Boy, Josh | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/is-activate-the-future-of-arcades",
+    "title": "Is Activate the Future of Arcades? | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-games-lexington-ky",
+    "title": "Activate Games - Lexington, KY | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-builds-winnipeg-success-story-with-innovative-game-experience",
+    "title": "Activate Builds Winnipeg Success Story With Innovative Game Experience",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/media/activate-expands-nordic-footprint-with-first-denmark-location",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-opens-first-malaysia-location-in-kuala-lumpur-in-partnership-with-kara-holdings",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-cfo-recognized-on-the-globe-and-mail-s-list-of-canada-s-best-executives",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-named-1-fastest-growing-leisure-entertainment-company-in-the-americas-and-canada-s-fastest-growing-company",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/media/activate-debuts-in-norway-and-sweden-accelerating-nordic-expansion-with-realinvest",
+    "title": "Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest",
+    "ok": true
+   },
+   {
     "url": "https://playactivate.com/media/tourism-winnipeg-feature",
     "title": "Tourism Winnipeg Feature | Activate Games",
     "ok": true
@@ -4253,26 +4447,6 @@
     "url": "https://playactivate.com/media/activate-is-3-of-64-fun-games-in-winnipeg-on-tripadvisor-com",
     "title": "Activate is #3 of 64 Fun & Games in Winnipeg on Tripadvisor.com",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/live-action-gaming-venue-activate-games-opens-first-houston-area-location-in-katy",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/houston-get-ready-to-activate-your-game-mode",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-soft-opens-katy-location-offering-high-tech-games",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-opens-9-600-square-foot-gaming-center-in-houston",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/travel-manitoba",
@@ -4290,11 +4464,6 @@
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/new-live-action-gaming-experience-opens-in-buckhead",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/media/world-s-largest-activate-gaming-facility-opens-at-bramalea-city-centre-near-toronto",
     "title": "World’s Largest ‘Activate’ Gaming Facility Opens at Bramalea City Centre Near Toronto",
     "ok": true
@@ -4303,26 +4472,6 @@
     "url": "https://playactivate.com/media/34-spectacular-family-attractions-and-things-to-do-in-chicago-with-kids",
     "title": "34 Spectacular Family Attractions And Things To Do In Chicago With Kids",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/tours-attractions-in-chicago",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/atlanta-activate-games-comes-to-atlanta",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-game-experience",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-new-gaming-experience-in-new-jersey",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/activate-edmonton",
@@ -4345,34 +4494,9 @@
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/this-futuristic-gaming-experience-is-now-open-at-american-dream-mall",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/media/futuristic-fitness-arcade-activates-in-dartmouth-crossing",
     "title": "Futuristic fitness arcade activates in Dartmouth Crossing",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/activate-brings-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/immersive-gaming-experience-coming-soon-to-american-dream-mall-in-new-jersey",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/good-day-new-york-new-interactive-gaming-adventure",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/futuristic-gaming-center-to-open-at-american-dream-mall-in-early-august",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/texas-to-do-list-activate-games",
@@ -4388,36 +4512,6 @@
     "url": "https://playactivate.com/media/visit-this-brand-new-live-action-gaming-experience-in-chicago",
     "title": "Visit this brand-new live-action gaming experience in Chicago",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/new-indoor-interactive-game-experience-activate-games-comes-to-chicago",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-games",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/fun-things-to-do-with-kids-in-chicagoland-this-weekend",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/new-live-gaming-experience-opens-in-oak-brook",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/gamers-you-need-to-check-activate-in-oak-brook",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-games-has-opened-an-exciting-new-live-action-gaming-experience-in-chicago",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/activate-games-is-opening-an-exciting-new-live-action-gaming-experience-in-htx-this-fall",
@@ -4963,9 +5057,9 @@
   ],
   "dates": [
    {
-    "what": "Travel Manitoba",
-    "when": "NOVEMBER 1, 2023",
-    "url": "https://playactivate.com/media/travel-manitoba"
+    "what": "Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas",
+    "when": "MARCH 3, 2023",
+    "url": "https://playactivate.com/media/activate-games-to-open-9-600-sf-entertainment-venue-in-katy-texas"
    },
    {
     "what": "More Posts",
@@ -4998,6 +5092,106 @@
     "url": "https://playactivate.com/media/best-places-to-play-games-in-austin-on-your-next-trip-to-the-gaming-capital"
    },
    {
+    "what": "Activate Games brings live indoor action",
+    "when": "FEBRUARY 14, 2023",
+    "url": "https://playactivate.com/media/activate-games-brings-live-indoor-action"
+   },
+   {
+    "what": "Activate is a New Life-Sized Arcade Where You Play With Your Whole Body",
+    "when": "JANUARY 19, 2023",
+    "url": "https://playactivate.com/media/activate-is-a-new-life-sized-arcade-where-you-play-with-your-whole-body"
+   },
+   {
+    "what": "Activate Games To Bring A Unique Fusion of Physical Activity and Digital Gaming To American Dream",
+    "when": "JULY 29, 2022",
+    "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream-2"
+   },
+   {
+    "what": "Activate Games Opens In Dallas",
+    "when": "JULY 28, 2022",
+    "url": "https://playactivate.com/media/activate-games-opens-in-dallas"
+   },
+   {
+    "what": "American Dream launches new attraction",
+    "when": "JULY 26, 2022",
+    "url": "https://playactivate.com/media/american-dream-launches-new-attraction"
+   },
+   {
+    "what": "Activate Games Announces Opening of Fourth U.S. Location in Dallas",
+    "when": "JULY 26, 2022",
+    "url": "https://playactivate.com/media/activate-games-announces-opening-of-fourth-u-s-location-in-dallas"
+   },
+   {
+    "what": "Activate Games Debuts Gaming And Live Competition Experience",
+    "when": "JULY 25, 2022",
+    "url": "https://playactivate.com/media/activate-games-debuts-gaming-and-live-competition-experience"
+   },
+   {
+    "what": "American Dream announces new indoor gaming experience",
+    "when": "JULY 25, 2022",
+    "url": "https://playactivate.com/media/american-dream-announces-new-indoor-gaming-experience"
+   },
+   {
+    "what": "New attraction coming to American Dream — Activate Games",
+    "when": "JULY 22, 2022",
+    "url": "https://playactivate.com/media/new-attraction-coming-to-american-dream-activate-games"
+   },
+   {
+    "what": "Live-Action Gaming Experience Coming to New Jersey",
+    "when": "JULY 22, 2022",
+    "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-new-jersey"
+   },
+   {
+    "what": "American Dream adding interactive indoor gaming experience, Activate Games",
+    "when": "JULY 22, 2022",
+    "url": "https://playactivate.com/media/american-dream-adding-interactive-indoor-gaming-experience-activate-games"
+   },
+   {
+    "what": "Back to Media Live-Action Gaming Experience Coming To American Dream",
+    "when": "July 21, 2022",
+    "url": "https://playactivate.com/media/live-action-gaming-experience-coming-to-american-dream"
+   },
+   {
+    "what": "Looking for a Spring Break Activity?",
+    "when": "MARCH 10, 2022",
+    "url": "https://playactivate.com/media/looking-for-a-spring-break-activity"
+   },
+   {
+    "what": "Activate Games is the only one of its kind in the United States",
+    "when": "MARCH 3, 2022",
+    "url": "https://playactivate.com/media/activate-games-is-the-only-one-of-its-kind-in-the-united-states"
+   },
+   {
+    "what": "New Game Experience in Gatlinburg",
+    "when": "FEBRUARY 10, 2022",
+    "url": "https://playactivate.com/media/new-game-experience-in-gatlinburg"
+   },
+   {
+    "what": "New Game Experience Opens in Gatlinburg",
+    "when": "JANUARY 13, 2022",
+    "url": "https://playactivate.com/media/new-game-experience-opens-in-gatlinburg"
+   },
+   {
+    "what": "It’s Ya Boy, Josh",
+    "when": "JANUARY 7, 2022",
+    "url": "https://playactivate.com/media/it-s-ya-boy-josh"
+   },
+   {
+    "what": "Is Activate the Future of Arcades?",
+    "when": "JANUARY 3, 2022",
+    "url": "https://playactivate.com/media/is-activate-the-future-of-arcades"
+   },
+   {
+    "what": "Activate Debuts in Norway and Sweden, Accelerating Nordic Expansion with Realinvest",
+    "when": "MARCH 17, 2026",
+    "url": "https://playactivate.com/media/activate-debuts-in-norway-and-sweden-accelerating-nordic-expansion-with-realinvest"
+   },
+   {
+    "what": "Travel Manitoba",
+    "when": "NOVEMBER 1, 2023",
+    "url": "https://playactivate.com/media/travel-manitoba"
+   },
+   {
     "what": "Escape room creators bring video games to life in new immersive environment",
     "when": "OCTOBER 30, 2023",
     "url": "https://playactivate.com/media/escape-room-creators-bring-video-games-to-life-in-new-immersive-environment"
@@ -5011,106 +5205,6 @@
     "what": "Activate Edmonton",
     "when": "SEPTEMBER 22, 2023",
     "url": "https://playactivate.com/media/activate-edmonton"
-   },
-   {
-    "what": "Activate: Unique gaming centre in Edmonton you have to check out",
-    "when": "AUGUST 30, 2023",
-    "url": "https://playactivate.com/media/activate-unique-gaming-centre-in-edmonton-you-have-to-check-out"
-   },
-   {
-    "what": "Activate Brings Immersive Gaming to American Dream",
-    "when": "AUGUST 22, 2023",
-    "url": "https://playactivate.com/media/activate-brings-immersive-gaming-to-american-dream"
-   },
-   {
-    "what": "Game room that combines virtual, hands-on play opens 1st East Coast location in N.J.",
-    "when": "August 7, 2023",
-    "url": "https://playactivate.com/media/game-room-that-combines-virtual-hands-on-play-opens-1st-east-coast-location-in-n-j"
-   },
-   {
-    "what": "Futuristic fitness arcade activates in Dartmouth Crossing",
-    "when": "July 29, 2023",
-    "url": "https://playactivate.com/media/futuristic-fitness-arcade-activates-in-dartmouth-crossing"
-   },
-   {
-    "what": "Texas To-Do List: Activate Games",
-    "when": "JULY 5, 2023",
-    "url": "https://playactivate.com/media/texas-to-do-list-activate-games"
-   },
-   {
-    "what": "mediaPost.morePostsHeadline",
-    "when": "SEPTEMBER 24, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "MEDIAPOST.READMORE",
-    "when": "AUGUST 20, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "MEDIAPOST.READMORE",
-    "when": "NOVEMBER 18, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "MEDIAPOST.READMORE",
-    "when": "OCTOBER 28, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "MEDIAPOST.READMORE",
-    "when": "SEPTEMBER 28, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "MEDIAPOST.READMORE",
-    "when": "SEPTEMBER 24, 2026",
-    "url": "https://playactivate.com/media/new-action-packed-gaming-facility-on-its-way-to-overland-park"
-   },
-   {
-    "what": "Activate Games Is Opening An Exciting New Live- Action Gaming Experience In HTX This Fall",
-    "when": "APRIL 27, 2023",
-    "url": "https://playactivate.com/media/activate-games-is-opening-an-exciting-new-live-action-gaming-experience-in-htx-this-fall"
-   },
-   {
-    "what": "Dallas’s Newest, Live-Action Gaming Concept Makes Texas Debut",
-    "when": "APRIL 17, 2023",
-    "url": "https://playactivate.com/media/dallas-s-newest-live-action-gaming-concept-makes-texas-debut"
-   },
-   {
-    "what": "DALLAS— —Activate Games, an indoor, interactive gaming experience fusing technology with physical activity, is now open in Dallas at 5013 West Plano Parkway.",
-    "when": "April 17, 2023",
-    "url": "https://playactivate.com/media/dallas-s-newest-live-action-gaming-concept-makes-texas-debut"
-   },
-   {
-    "what": "Activate Games to offer high-tech play from second Texas location in Katy",
-    "when": "MARCH 13, 2023",
-    "url": "https://playactivate.com/media/activate-games-to-offer-high-tech-play-from-second-texas-location-in-katy"
-   },
-   {
-    "what": "Cushman & Wakefield help sign 9,600 SF lease for Activate Games",
-    "when": "MARCH 3, 2023",
-    "url": "https://playactivate.com/media/cushman-wakefield-help-sign-9-600-sf-lease-for-activate-games"
-   },
-   {
-    "what": "ACTIVATE BRINGS HIGH TECH PHYSICAL GAMING TO CHARLOTTE",
-    "when": "APRIL 10, 2024",
-    "url": "https://playactivate.com/media/activate-brings-high-tech-physical-gaming-to-charlotte"
-   },
-   {
-    "what": "Activate Your Next Family Outing with Immersive Gaming and Mother's Day Savings!",
-    "when": "APRIL 8, 2024",
-    "url": "https://playactivate.com/media/activate-your-next-family-outing-with-immersive-gaming-and-mother-s-day-savings"
-   },
-   {
-    "what": "Activate to add new venue in Texas, US",
-    "when": "APRIL 1, 2024",
-    "url": "https://playactivate.com/media/activate-to-add-new-venue-in-texas-us"
-   },
-   {
-    "what": "Due to open on , the new venue will join the 10-strong lineup of Activate venues across the US, which have attracted more than 2.5 million players worldwide. To",
-    "when": "April 12",
-    "url": "https://playactivate.com/media/activate-to-add-new-venue-in-texas-us"
    }
   ],
   "headings": [
@@ -5121,12 +5215,30 @@
    "Ways to Play",
    "Open Mode",
    "THE GAMES AWAIT",
-   "Travel Manitoba",
+   "Activate Games to Open 9,600 SF Entertainment Venue in Katy, Texas",
    "More Posts",
    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
    "Sign up for emails from Winnipeg (East)",
    "LEVEL-UP YOUR NEXT EVENT",
+   "Activate Games brings live indoor action",
+   "Activate is a New Life-Sized Arcade Where You Play With Your Whole Body",
+   "Activate Games Opens In Dallas",
+   "American Dream launches new attraction",
+   "Activate Games Announces Opening of Fourth U.S. Location in Dallas",
+   "Activate Games Debuts Gaming And Live Competition Experience",
+   "American Dream announces new indoor gaming experience",
+   "New attraction coming to American Dream — Activate Games",
+   "Live-Action Gaming Experience Coming to New Jersey",
+   "American Dream adding interactive indoor gaming experience, Activate Games",
+   "Live-Action Gaming Experience Coming To American Dream",
+   "Looking for a Spring Break Activity?",
+   "Activate Games is the only one of its kind in the United States",
+   "New Game Experience in Gatlinburg",
+   "New Game Experience Opens in Gatlinburg",
+   "It’s Ya Boy, Josh",
+   "Is Activate the Future of Arcades?",
+   "Travel Manitoba",
    "Escape room creators bring video games to life in new immersive environment",
    "Eight Canadian rides you need to try",
    "Activate Edmonton",
@@ -5135,25 +5247,7 @@
    "Futuristic fitness arcade activates in Dartmouth Crossing",
    "Texas To-Do List: Activate Games",
    "mediaPost.morePostsHeadline",
-   "Dallas’s Newest, Live-Action Gaming Concept Makes Texas Debut",
-   "Activate Games to offer high-tech play from second Texas location in Katy",
-   "Cushman & Wakefield help sign 9,600 SF lease for Activate Games",
-   "ACTIVATE BRINGS HIGH TECH PHYSICAL GAMING TO CHARLOTTE",
-   "Activate to add new venue in Texas, US",
-   "Activate Brings High-Tech Gaming Experiences To Southlake",
-   "New ‘action-packed’ gaming facility on its way to Overland Park",
-   "Activate Lexington on The Lee and Hayley Show",
-   "Getting active at Activate in Jeffersontown to help with New Year's goals",
-   "Activate Games offering dynamic tests of the body and mind",
-   "ACTIVATE BIRMINGHAM GRAND OPENING",
-   "Activate: A Physical Game Experience for Your Big Kids and Teens",
-   "Everyday Kentucky On The Go - More about Activate - Lexington",
-   "Discover Halifax Feature",
-   "Video games meet physical fitness in this week’s Road Trip",
-   "Activate Opens Second Texas Gaming Experience",
-   "Activate Polaris: Columbus’ newest interactive, adrenaline-filled adventure",
-   "Activate Games bringing ‘unique’ gaming to Naperville",
-   "Immersive gaming Activate opens in Utica"
+   "Dallas’s Newest, Live-Action Gaming Concept Makes Texas Debut"
   ],
   "images": [
    {
@@ -5201,16 +5295,16 @@
   "logo": null,
   "icon": "https://playactivate.com/favicon.ico",
   "shot": "shots/activate.jpg",
-  "shotAt": "2026-12-19T09:42:15.028Z"
+  "shotAt": "2026-12-21T16:14:49.371Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
   "reachable": true,
   "pagesWatched": 1,
   "pagesKnown": 1,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 6,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/TheGalleriaUAE",
@@ -5285,14 +5379,14 @@
   "logo": "https://www.thegalleria.ae/sites/default/files/logo-b-en.svg",
   "icon": "https://www.thegalleria.ae/themes/custom/galleria/images/favicon.ico",
   "shot": "shots/missionplay.jpg",
-  "shotAt": "2026-12-19T09:42:15.034Z"
+  "shotAt": "2026-12-21T16:14:49.376Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://gogovillage.ae",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 9,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/gogovillage/",
@@ -5798,14 +5892,14 @@
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
   "shot": "shots/gogovillage.jpg",
-  "shotAt": "2026-12-19T09:42:15.031Z"
+  "shotAt": "2026-12-21T16:14:49.373Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.blackbunny.ae",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 9,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/blackbunny.in",
@@ -5969,16 +6063,16 @@
   "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
   "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
   "shot": "shots/blackbunny.jpg",
-  "shotAt": "2026-12-19T09:42:15.029Z"
+  "shotAt": "2026-12-21T16:14:49.371Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.house-of-hype.com",
   "reachable": true,
   "pagesWatched": 38,
   "pagesKnown": 38,
   "sitemapPages": 34,
-  "news": 0,
+  "news": 29,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/househype",
@@ -6374,7 +6468,7 @@
     "w": 1280
    },
    {
-    "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0MjQ4NTgyNDA2MTA3MjI0NQ%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3DJc1D7BW2rmEQ7kNvwEEINK-%26_nc_oc%3DAdqFYEkmv96HqNmRanm2i3ttK4740gHU2XNrpEtq7CuKK-CEjTStdcM8phwDXqkfW0g%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DvVu3kSWUWz9VGmgTUcFdhA%26_nc_tpa%3DQ5bMBQICVbVcKCW81b38cG0IFyWKEgEO-Ao4Lnkc04vxLvYSzb7jqZuOpLij1r2koK94EVwduBy7EyVF%26_nc_ct%3DFQQlAhUKLDwVChUCAAAA%26oh%3D00_AQU35QRl_vPiWhPafLF9EMS8rVYJzKJ8lOnfJG2zFsRpZA%26oe%3D6B2C0870&w=1920&q=75",
+    "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0MjQ4NTgyNDA2MTA3MjI0NQ%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3Drt4u-T9WU-MQ7kNvwEPj3d1%26_nc_oc%3DAdqrZ2fJkRF_iaAsGLyfywLX9ie6MK0Bt7_FdiGVldI9eWnjhfi450lP7uThuBaF994%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DlEa3IJndzdHel0Uvr1bQSA%26_nc_tpa%3DQ5bMBQIwuE16TC-S_YtlwCuuhw8xia6e3Pup3giPR9hqF0G6P-XO4GwvsUfFrhopzSyOTJ-scppTqaxN%26_nc_ct%3DFQQlAhUKLDwVChUCAAAA%26oh%3D00_AQUs3-5AwUJwC02YA16EZU540ag8RMX5vvhiDuI_Hxraww%26oe%3D6B2F1BF0&w=1920&q=75",
     "alt": "insta post",
     "w": 800
    }
@@ -6383,16 +6477,16 @@
   "logo": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Ffooter_Logo_2ff959b232.png&w=1920&q=75",
   "icon": "https://www.house-of-hype.com/icon.ico",
   "shot": "shots/houseofhype.jpg",
-  "shotAt": "2026-12-19T09:42:15.031Z"
+  "shotAt": "2026-12-21T16:14:49.373Z"
  },
  "sparkys": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://ae.sparkysme.com",
   "reachable": true,
   "pagesWatched": 5,
   "pagesKnown": 5,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 2,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/sparkysme",
@@ -6535,14 +6629,14 @@
   "logo": "https://ae.sparkysme.com/images/logo_Sparkys.png",
   "icon": "https://ae.sparkysme.com/favicon.ico",
   "shot": "shots/sparkys.jpg",
-  "shotAt": "2026-12-19T09:42:15.035Z"
+  "shotAt": "2026-12-21T16:14:49.377Z"
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 4,
   "owner": null,
   "social": {},
   "pages": [],
@@ -6559,13 +6653,13 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 2,
   "pagesKnown": 511,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 2,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/AdventureHQme/",
@@ -6638,11 +6732,11 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://airmaniax.com",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/airmaniax/",
@@ -6803,10 +6897,10 @@
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
   "shot": "shots/airmaniax.jpg",
-  "shotAt": "2026-12-19T09:42:15.029Z"
+  "shotAt": "2026-12-21T16:14:49.371Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://nakheelmall.ae/en/shops/fabyland",
   "reachable": true,
   "pagesWatched": 1,
@@ -6853,16 +6947,16 @@
   "logo": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6925a6da95c6678791685e99_palm-jumeirah-mall-logo.svg",
   "icon": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6942ac8ff680ed6e8299677e_pjm%20256.png",
   "shot": "shots/fabyland.jpg",
-  "shotAt": "2026-12-19T09:42:15.030Z"
+  "shotAt": "2026-12-21T16:14:49.372Z"
  },
  "zamania": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://zamania.ae",
   "reachable": true,
-  "pagesWatched": 12,
+  "pagesWatched": 11,
   "pagesKnown": 49,
-  "sitemapPages": 11,
-  "news": 0,
+  "sitemapPages": 10,
+  "news": 8,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/zamania.ae",
@@ -6872,7 +6966,7 @@
   "pages": [
    {
     "url": "https://zamania.ae",
-    "title": "MAIN - Zamania park",
+    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
     "ok": true
    },
    {
@@ -6887,7 +6981,7 @@
    },
    {
     "url": "https://zamania.ae/bestparty",
-    "title": "Kids Birthday Party Packages Dubai from AED 2,340 | Zamania",
+    "title": "Birthday Party Packages Dubai | From 2340 AED | Zamania",
     "ok": true
    },
    {
@@ -6911,11 +7005,6 @@
     "ok": true
    },
    {
-    "url": "https://zamania.ae/main",
-    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
-    "ok": true
-   },
-   {
     "url": "https://zamania.ae/ticketsandbooking",
     "title": "Buy Tickets Online | Zamania Sportainment Park Dubai",
     "ok": true
@@ -6928,6 +7017,11 @@
    {
     "url": "https://zamania.ae/privacy",
     "title": "PRIVACY POLICY - Zamania park",
+    "ok": true
+   },
+   {
+    "url": "https://zamania.ae/main",
+    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
     "ok": true
    },
    {
@@ -7123,7 +7217,7 @@
      35
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "(1 hour) — from",
@@ -7131,7 +7225,7 @@
      850
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "Program — from 1",
@@ -7139,7 +7233,7 @@
      500
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "(+1 kg candy)",
@@ -7147,7 +7241,7 @@
      450
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "Package — 10 kids",
@@ -7155,7 +7249,7 @@
      100
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "Photographer — 1 hour",
@@ -7163,7 +7257,7 @@
      990
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "Water 0.5L — 10 kids",
@@ -7171,7 +7265,7 @@
      100
     ],
     "url": "https://zamania.ae/bestparty",
-    "page": "Kids Birthday Party Packages Dubai from AED 2,340"
+    "page": "Birthday Party Packages Dubai"
    },
    {
     "label": "(Fri-Sun)",
@@ -7585,16 +7679,16 @@
   "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
   "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
   "shot": "shots/zamania.jpg",
-  "shotAt": "2026-12-19T09:42:15.037Z"
+  "shotAt": "2026-12-21T16:14:49.379Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://leoloona.ae",
   "reachable": true,
-  "pagesWatched": 25,
-  "pagesKnown": 61,
+  "pagesWatched": 33,
+  "pagesKnown": 69,
   "sitemapPages": 10,
-  "news": 0,
+  "news": 4,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/leo.loona",
@@ -7699,6 +7793,16 @@
     "ok": true
    },
    {
+    "url": "https://leoloona.ae/bahrain",
+    "title": "Bahrain - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+    "title": "This page doesn't exist - Leo&Loona",
+    "ok": true
+   },
+   {
     "url": "https://leoloona.ae/whatsapp",
     "title": "WhatsApp - Leo&Loona Kids Park",
     "ok": true
@@ -7706,6 +7810,36 @@
    {
     "url": "https://leoloona.ae/privacy-policy",
     "title": "Privacy Policy - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/park",
+    "title": "Indoor Play Area in Dubai for Kids & Birthdays | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/price",
+    "title": "Dalma Price - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/restaurant",
+    "title": "Restaurant Dalma Mall - Leo&Loona Kids Park",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/master-classes",
+    "title": "This page doesn't exist - Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/park-dubai-old",
+    "title": "Indoor Play Area in Dubai for Kids & Birthdays | Leo&Loona",
+    "ok": true
+   },
+   {
+    "url": "https://leoloona.ae/kids-birthday-party/%20+%20PRIVACY_URL%20+",
+    "title": "This page doesn't exist - Leo&Loona",
     "ok": true
    },
    {
@@ -8031,6 +8165,14 @@
     "page": "Admission Prices for Kids Park in Dubai"
    },
    {
+    "label": "Unlimited Day",
+    "prices": [
+     129
+    ],
+    "url": "https://leoloona.ae/price",
+    "page": "Dalma Price"
+   },
+   {
     "label": "Tickets from",
     "prices": [
      129
@@ -8241,9 +8383,9 @@
    "UNLIMITED day: 229 AED",
    "2-Hour to UNLIMITED -Day: 70 AED",
    "* 50% off for kids below 2 years old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass",
+   "Unlimited access to 2300 sq.m. of play area",
    "We may also send you promotional messages, special offers, or updates about Leo & Loona, where permitted by law or where you have provided consent.",
-   "For birthday parties, private events, group bookings, workshops, and special offers, specific cancellation or rescheduling rules may be communicated separately at the time of booking.",
-   "Promotions, discounts, vouchers, packages, and special offers are subject to availability and specific terms."
+   "For birthday parties, private events, group bookings, workshops, and special offers, specific cancellation or rescheduling rules may be communicated separately at the time of booking."
   ],
   "dates": [
    {
@@ -8388,10 +8530,10 @@
    "Everything Your Family Needs All in One Place",
    "Make Every Kids Birthday Party a Happy Adventure at Leo&Loona",
    "Why Parents Choose Leo&Loona for Kids Birthday Parties",
-   "FUN GAMES",
-   "DELICIOUS FOOD",
-   "NEXT-GEN ANIMATION",
-   "MULTIMEDIA EXPERIENCES",
+   "Fun Games",
+   "Delicious Food",
+   "Next-Gen Animation",
+   "Multimedia experiences",
    "Inside a Leo&Loona Kids Birthday Party",
    "Exciting Birthday Party Packages for Every Little Star!",
    "Leo&Loona Dubai",
@@ -8445,10 +8587,10 @@
   "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
   "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
   "shot": "shots/leoloona.jpg",
-  "shotAt": "2026-12-19T09:42:15.033Z"
+  "shotAt": "2026-12-21T16:14:49.375Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.kidoos-uae.com",
   "reachable": true,
   "pagesWatched": 40,
@@ -8811,6 +8953,11 @@
     "url": "https://www.kidoos-uae.com/summerdeerfields"
    },
    {
+    "what": "BUY NOW",
+    "when": "28 July to 1 August",
+    "url": "https://www.kidoos-uae.com/summerdalma"
+   },
+   {
     "what": "Let's Move",
     "when": "28 July to 1 August",
     "url": "https://www.kidoos-uae.com/summerdeerfields"
@@ -8868,10 +9015,10 @@
   "logo": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/e61dfff3-84b4-41fa-a3fc-ceb212f7730f/Kidoos+logo+2019.png?format=1500w",
   "icon": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/cd864b44-cf32-4277-bc62-dd89cf40a886/favicon.ico?format=100w",
   "shot": "shots/kidoos.jpg",
-  "shotAt": "2026-12-19T09:42:15.031Z"
+  "shotAt": "2026-12-21T16:14:49.374Z"
  },
  "zeal": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://zealcentre.ae",
   "reachable": true,
   "pagesWatched": 37,
@@ -9276,16 +9423,16 @@
   "logo": "https://zealcentre.ae/media/1047/zeal-entertainment-centre-logo.png",
   "icon": "https://zealcentre.ae/Assets/favicon//apple-touch-icon.png",
   "shot": "shots/zeal.jpg",
-  "shotAt": "2026-12-19T09:42:15.037Z"
+  "shotAt": "2026-12-21T16:14:49.379Z"
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://kidzfactory-uae.com",
   "reachable": true,
   "pagesWatched": 14,
   "pagesKnown": 42,
   "sitemapPages": 14,
-  "news": 0,
+  "news": 1,
   "owner": "Kidz Factory Entertainment LLC",
   "social": {
    "instagram": "https://www.instagram.com/kidzfactoryuae",
@@ -9375,12 +9522,12 @@
     "ok": true
    },
    {
-    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
+    "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
     "title": "",
     "ok": false
    },
    {
-    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+    "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
     "title": "",
     "ok": false
    },
@@ -9395,12 +9542,12 @@
     "ok": false
    },
    {
-    "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.url%20%7D%7D%7D",
+    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
     "title": "",
     "ok": false
    },
    {
-    "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
     "title": "",
     "ok": false
    },
@@ -9550,11 +9697,11 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 1,
   "owner": null,
   "social": {},
   "pages": [],
@@ -9571,7 +9718,7 @@
   "shotAt": null
  },
  "funscape": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9592,11 +9739,11 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 3,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/adventurehubme"
@@ -9615,7 +9762,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9638,11 +9785,11 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 1,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/yellowsubmarinebh"
@@ -9661,7 +9808,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -9689,7 +9836,7 @@
   "shotAt": null
  },
  "funworks": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
   "pagesWatched": 21,
@@ -9974,16 +10121,16 @@
   "logo": "https://funworks.ae/img/base/logo-fw-en.png",
   "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png",
   "shot": "shots/funworks.jpg",
-  "shotAt": "2026-12-19T09:42:15.030Z"
+  "shotAt": "2026-12-21T16:14:49.372Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 178,
   "sitemapPages": 64,
-  "news": 0,
+  "news": 13,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/people/Boo-Boo-Laand/61575279082433",
@@ -10158,23 +10305,8 @@
     "ok": true
    },
    {
-    "url": "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
-    "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
-    "ok": true
-   },
-   {
     "url": "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall",
     "title": "Best Kids Activities Inside Dubai Mall for a Family Day Out",
-    "ok": true
-   },
-   {
-    "url": "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
-    "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
-    "ok": true
-   },
-   {
-    "url": "https://www.booboolaand.com/explore",
-    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
     "ok": true
    },
    {
@@ -10185,6 +10317,36 @@
    {
     "url": "https://www.booboolaand.com/birthday-party/character-themed-birthday-party-ideas-dubai",
     "title": "Character-Themed Birthday Party Ideas for Kids in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/explore",
+    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
+    "title": "How Much Does a Soft Play Area Cost in Dubai?",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai",
+    "title": "Character-Themed Birthday Party Ideas for Kids in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/ar/tickets",
+    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
+    "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "ok": true
+   },
+   {
+    "url": "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
+    "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
     "ok": true
    },
    {
@@ -10365,11 +10527,6 @@
    {
     "url": "https://www.booboolaand.com/ar/dubai-attractions/soft-play-ground-dubai/spot-the-magic-of-dubai-at-boo-boo-laand-a-widely-acclaimed-playground-for-kids",
     "title": "Boo Boo Land | A Top-Rated Kids' Playground in Dubai",
-    "ok": true
-   },
-   {
-    "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
-    "title": "How Much Does a Soft Play Area Cost in Dubai?",
     "ok": true
    },
    {
@@ -10614,11 +10771,6 @@
    },
    {
     "url": "https://www.booboolaand.com/ar/parent-guide",
-    "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-    "ok": true
-   },
-   {
-    "url": "https://www.booboolaand.com/ar/tickets",
     "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
     "ok": true
    },
@@ -10987,17 +11139,17 @@
     "page": "Buy Tickets"
    },
    {
-    "label": "Child Ticket (1-15years)",
+    "label": "Additional Adult",
     "prices": [
-     350
+     70
     ],
     "url": "https://www.booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
    },
    {
-    "label": "Additional Adult",
+    "label": "Child Ticket (1-15years)",
     "prices": [
-     70
+     250
     ],
     "url": "https://www.booboolaand.com/buy-tickets",
     "page": "Buy Tickets"
@@ -11092,30 +11244,6 @@
     "page": "Fun Kids Activities in Dubai"
    },
    {
-    "label": "Age: 4+ — Price",
-    "prices": [
-     65
-    ],
-    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
-    "page": "Fun Kids Activities in Dubai"
-   },
-   {
-    "label": "Age: 4+. — Price: .",
-    "prices": [
-     65
-    ],
-    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
-    "page": "Fun Kids Activities in Dubai"
-   },
-   {
-    "label": "???? Price: per session",
-    "prices": [
-     65
-    ],
-    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
-    "page": "Fun Kids Activities in Dubai"
-   },
-   {
     "label": "Small indoor play centres –70",
     "prices": [
      40
@@ -11173,6 +11301,30 @@
     ],
     "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
     "page": "How Much Does a Soft Play Area Cost in Dubai?"
+   },
+   {
+    "label": "Age: 4+ — Price",
+    "prices": [
+     65
+    ],
+    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
+    "page": "Fun Kids Activities in Dubai"
+   },
+   {
+    "label": "Age: 4+. — Price: .",
+    "prices": [
+     65
+    ],
+    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
+    "page": "Fun Kids Activities in Dubai"
+   },
+   {
+    "label": "???? Price: per session",
+    "prices": [
+     65
+    ],
+    "url": "https://www.booboolaand.com/ar/uncategorized/experience-the-magic-of-ramadan-workshops-at-boo-boo-laand",
+    "page": "Fun Kids Activities in Dubai"
    },
    {
     "label": "Small indoor play centres –70",
@@ -11592,16 +11744,14 @@
   "logo": "https://www.booboolaand.com/wp-content/uploads/2026/05/logo-998x1024-2.webp",
   "icon": "https://www.booboolaand.com/wp-content/uploads/2024/04/cropped-logo-180x180.png",
   "shot": "shots/booboolaand.jpg",
-  "shotAt": "2026-12-19T09:42:15.029Z"
+  "shotAt": "2026-12-21T16:14:49.371Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://locobear.ae",
-  "reachable": true,
-  "pagesWatched": 32,
-  "pagesKnown": 63,
-  "sitemapPages": 33,
-  "news": 0,
+  "reachable": false,
+  "pagesWatched": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/p/Loco-Bear-DXB-61560877314443",
@@ -12160,6 +12310,7 @@
     "url": "https://locobear.ae/arcade-games/school-trips"
    }
   ],
+  "pagesKnown": 0,
   "headings": [
    "GO LOCO WINTER CAMP",
    "GO WILD GO LOCO",
@@ -12248,16 +12399,16 @@
   "logo": "https://locobear.ae/wp-content/uploads/2026/01/logo-bw-600x173.png",
   "icon": "https://locobear.ae/wp-content/uploads/2026/06/Favicon_64.png",
   "shot": "shots/locobear.jpg",
-  "shotAt": "2026-12-19T09:42:15.033Z"
+  "shotAt": "2026-12-21T16:14:49.376Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 22,
   "pagesKnown": 22,
   "sitemapPages": 22,
-  "news": 0,
+  "news": 7,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/abracadabra_dubai",
@@ -12326,13 +12477,13 @@
     "ok": true
    },
    {
-    "url": "https://www.abracadabra.ae/menu-1",
-    "title": "Dinner Menu | Abracadabra - Indoor Playground Dubai",
+    "url": "https://www.abracadabra.ae/online-ordering",
+    "title": "Online Orders | Abracadabra - Indoor Playground Dubai",
     "ok": true
    },
    {
-    "url": "https://www.abracadabra.ae/online-ordering",
-    "title": "Online Orders | Abracadabra - Indoor Playground Dubai",
+    "url": "https://www.abracadabra.ae/menu-1",
+    "title": "Dinner Menu | Abracadabra - Indoor Playground Dubai",
     "ok": true
    },
    {
@@ -12601,16 +12752,16 @@
   "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
   "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
   "shot": "shots/abracadabra.jpg",
-  "shotAt": "2026-12-19T09:42:15.028Z"
+  "shotAt": "2026-12-21T16:14:49.370Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://orangewheels.com/en",
   "reachable": true,
   "pagesWatched": 21,
   "pagesKnown": 25,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 10,
   "owner": null,
   "social": {
    "youtube": "https://www.youtube.com/s/player/32ecd6ef/www-widgetapi.vflset/www-widgetapi.js",
@@ -13064,10 +13215,10 @@
   "logo": "https://ik.imagekit.io/jdrmgoavu/orange-wheels/production/media/ow-uae-logo_KPrIBhe1D.png",
   "icon": "https://orangewheels.com/favicon.png",
   "shot": "shots/orangewheels.jpg",
-  "shotAt": "2026-12-19T09:42:15.034Z"
+  "shotAt": "2026-12-21T16:14:49.376Z"
  },
  "madcap": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -13088,13 +13239,13 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 40,
-  "pagesKnown": 185,
-  "sitemapPages": 89,
-  "news": 0,
+  "pagesKnown": 191,
+  "sitemapPages": 90,
+  "news": 3,
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
@@ -13105,6 +13256,16 @@
    {
     "url": "https://kidshq.ae",
     "title": "Best Kids Play Area for Kids In Al-Barsha, Dubai | Indoor Soft Play",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+    "title": "Toddler Play Areas Near Mall of the Emirates | Kids HQ",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/2026/12/20",
+    "title": "December 20, 2026 - KidsHQ",
     "ok": true
    },
    {
@@ -13130,6 +13291,11 @@
    {
     "url": "https://kidshq.ae/why-soft-play-areas-are-the-perfect-venue-for-birthday-parties",
     "title": "Why Soft Play Areas Are the Perfect Venue for Birthday Parties - KidsHQ",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/2026/08/26",
+    "title": "August 26, 2026 - KidsHQ",
     "ok": true
    },
    {
@@ -13213,18 +13379,8 @@
     "ok": true
    },
    {
-    "url": "https://kidshq.ae/2025/09/23",
-    "title": "September 23, 2025 - KidsHQ",
-    "ok": true
-   },
-   {
     "url": "https://kidshq.ae/indoor-playgrounds-healthy-living-for-kids",
     "title": "Why Indoor Playgrounds Are the Future of Healthy Living for Kids",
-    "ok": true
-   },
-   {
-    "url": "https://kidshq.ae/2025/10/20",
-    "title": "October 20, 2025 - KidsHQ",
     "ok": true
    },
    {
@@ -13258,6 +13414,56 @@
     "ok": true
    },
    {
+    "url": "https://kidshq.ae/day-care-facilities-dubai-what-to-look-for",
+    "title": "Day Care Facilities in Dubai: What Parents Should Look For",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/best-weekend-activities-for-kids-in-dubai",
+    "title": "Best Weekend Activities for Kids in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/social-skills-kids-learn-before-age-5",
+    "title": "Social Skills Kids Learn Before Age 5 Through Play",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/best-kids-activities-al-barsha-dubai",
+    "title": "Best Kids Activities in Al Barsha, Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/things-to-do-with-kids-in-dubai-during-summer",
+    "title": "Things to Do with Kids in Dubai During Summer",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/best-kids-birthday-party-venues-dubai",
+    "title": "Best Kids Birthday Party Venues in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/2026/02/20",
+    "title": "February 20, 2026 - KidsHQ",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/best-indoor-activities-for-kids-in-dubai",
+    "title": "Best Indoor Activities for Kids in Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/2025/09/23",
+    "title": "September 23, 2025 - KidsHQ",
+    "ok": true
+   },
+   {
+    "url": "https://kidshq.ae/2025/10/20",
+    "title": "October 20, 2025 - KidsHQ",
+    "ok": true
+   },
+   {
     "url": "https://kidshq.ae/2025/12/19",
     "title": "December 19, 2025 - KidsHQ",
     "ok": true
@@ -13268,28 +13474,13 @@
     "ok": true
    },
    {
-    "url": "https://kidshq.ae/day-care-facilities-dubai-what-to-look-for",
-    "title": "Day Care Facilities in Dubai: What Parents Should Look For",
-    "ok": true
-   },
-   {
     "url": "https://kidshq.ae/2025/12/21",
     "title": "December 21, 2025 - KidsHQ",
     "ok": true
    },
    {
-    "url": "https://kidshq.ae/best-weekend-activities-for-kids-in-dubai",
-    "title": "Best Weekend Activities for Kids in Dubai",
-    "ok": true
-   },
-   {
     "url": "https://kidshq.ae/2025/12/25",
     "title": "December 25, 2025 - KidsHQ",
-    "ok": true
-   },
-   {
-    "url": "https://kidshq.ae/social-skills-kids-learn-before-age-5",
-    "title": "Social Skills Kids Learn Before Age 5 Through Play",
     "ok": true
    },
    {
@@ -13923,26 +14114,6 @@
     "ok": true
    },
    {
-    "url": "https://kidshq.ae/best-kids-activities-al-barsha-dubai",
-    "title": "Best Kids Activities in Al Barsha, Dubai",
-    "ok": true
-   },
-   {
-    "url": "https://kidshq.ae/things-to-do-with-kids-in-dubai-during-summer",
-    "title": "Things to Do with Kids in Dubai During Summer",
-    "ok": true
-   },
-   {
-    "url": "https://kidshq.ae/best-kids-birthday-party-venues-dubai",
-    "title": "Best Kids Birthday Party Venues in Dubai",
-    "ok": true
-   },
-   {
-    "url": "https://kidshq.ae/best-indoor-activities-for-kids-in-dubai",
-    "title": "Best Indoor Activities for Kids in Dubai",
-    "ok": true
-   },
-   {
     "url": "https://kidshq.ae/kids-birthday-party-cost-in-dubai",
     "title": "Kids Birthday Party Cost in Dubai (2026 Guide)",
     "ok": true
@@ -14028,6 +14199,14 @@
     ],
     "url": "https://kidshq.ae",
     "page": "Best Kids Play Area for Kids In Al"
+   },
+   {
+    "label": "Entry: General Pass for two hours, including slime making",
+    "prices": [
+     89
+    ],
+    "url": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+    "page": "Toddler Play Areas Near Mall of the Emirates"
    },
    {
     "label": "WEEKDAYS",
@@ -14616,36 +14795,20 @@
   "offers": [
    "Host an unforgettable kid’s birthday at Kids HQ with multiple theme decor and unlimited fun.",
    "Free entry for celebrant",
-   "Free entry and breathtaking views",
    "Summer passes quickly, but the experiences children have during that time often stay with them much longer. The friendships they build, the skills they learn, and the confidence they gain can leave a lasting impact.",
    "Ticket Prices: Free Entry",
    "Some kids want trampolines and climbing walls. Others just want a fun indoor play area with their best friends and unlimited energy. The good thing is, Al Barsha has something for every kind of child."
   ],
   "dates": [
    {
+    "what": "​​BEST PLAY AREAS NEAR MALL OF",
+    "when": "20 December 2026",
+    "url": "https://kidshq.ae/best-indoor-activities-for-kids-in-dubai"
+   },
+   {
     "what": "BEST RAMADAN ACTIVITIES FOR KIDS IN",
     "when": "16 December 2026",
     "url": "https://kidshq.ae/2024/07"
-   },
-   {
-    "what": "BEST SCHOOL FIELD TRIP ACTIVITIES IN",
-    "when": "26 November 2026",
-    "url": "https://kidshq.ae/why-al-barsha-is-best-for-family-activities-dubai"
-   },
-   {
-    "what": "BEST WINTER CAMPS FOR KIDS IN",
-    "when": "21 November 2026",
-    "url": "https://kidshq.ae/why-al-barsha-is-best-for-family-activities-dubai"
-   },
-   {
-    "what": "Ramadan 2027 is expected to begin in the UAE around Monday , depending on the moon sighting, with Eid al-Fitr likely on 9 or The month changes the rhythm of fam",
-    "when": "8 February",
-    "url": "https://kidshq.ae/2026/12"
-   },
-   {
-    "what": "Most Winter Camp Dubai 2026 programmes run from , costing from about AED 200 a day or AED 850 to AED 1,350 a week. Most camps take children aged about 2 to 12, ",
-    "when": "14 to 31 December",
-    "url": "https://kidshq.ae/category/camps"
    },
    {
     "what": "ARCHIVES",
@@ -14709,6 +14872,31 @@
    },
    {
     "what": "Book Now",
+    "when": "DECEMBER 20, 2026",
+    "url": "https://kidshq.ae/2026/12/20"
+   },
+   {
+    "what": "BEST SCHOOL FIELD TRIP ACTIVITIES IN",
+    "when": "26 November 2026",
+    "url": "https://kidshq.ae/why-al-barsha-is-best-for-family-activities-dubai"
+   },
+   {
+    "what": "BEST WINTER CAMPS FOR KIDS IN",
+    "when": "21 November 2026",
+    "url": "https://kidshq.ae/why-al-barsha-is-best-for-family-activities-dubai"
+   },
+   {
+    "what": "Book Now",
+    "when": "AUGUST 26, 2026",
+    "url": "https://kidshq.ae/2026/08/26"
+   },
+   {
+    "what": "Book Now",
+    "when": "FEBRUARY 20, 2026",
+    "url": "https://kidshq.ae/2026/02/20"
+   },
+   {
+    "what": "Book Now",
     "when": "SEPTEMBER 23, 2025",
     "url": "https://kidshq.ae/2025/09/23"
    },
@@ -14761,16 +14949,6 @@
     "what": "Book Now",
     "when": "AUGUST 12, 2024",
     "url": "https://kidshq.ae/2024/08/12"
-   },
-   {
-    "what": "Book Now",
-    "when": "FEBRUARY 14, 2025",
-    "url": "https://kidshq.ae/2025/02/14"
-   },
-   {
-    "what": "Book Now",
-    "when": "MARCH 4, 2025",
-    "url": "https://kidshq.ae/2025/03/04"
    }
   ],
   "headings": [
@@ -14796,24 +14974,24 @@
    "HAPPY CUSTOMER = HAPPY US 💜",
    "KIDS PLAY AREA IN AL-BARSHA, DUBAI",
    "UNFORGETTABLE BIRTHDAY PARTIES AND FUN-FILLED CAMPS",
+   "​​BEST PLAY AREAS NEAR MALL OF THE EMIRATES FOR TODDLERS",
+   "1. KIDS HQ, AL BARSHA 2",
+   "2. ORANGE WHEELS, TOWN CENTRE JUMEIRAH",
+   "3. MAGIC PLANET, MALL OF THE EMIRATES",
+   "WORTH THE DRIVE",
+   "AT A GLANCE",
+   "HOW TO PICK THE RIGHT ONE?",
+   "COMMENTS ARE CLOSED",
+   "ARCHIVES",
+   "CATEGORIES",
+   "DAY: DECEMBER 20, 2026",
    "Come celebrate your birthdays",
    "HOST UNFORGETTABLE BIRTHDAYS AT KIDS HQ",
    "BIRTHDAY PACKAGES 🎁",
    "SILVER SPARKLE",
    "CELEBRATE NOW, PAY LATER WITH",
    "THEMES",
-   "ADD-ONS",
-   "Sizzle Reel",
-   "AED 399",
-   "Face Painting",
-   "AED 300",
-   "Organic Balloon",
-   "Balloon Arch",
-   "AED 500",
-   "Balloon Pillar",
-   "AED 150 Each",
-   "Popcorn Station",
-   "AED 250"
+   "ADD-ONS"
   ],
   "images": [
    {
@@ -14851,28 +15029,27 @@
   "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
   "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
   "shot": "shots/kidshq.jpg",
-  "shotAt": "2026-12-19T09:42:15.032Z"
+  "shotAt": "2026-12-21T16:14:49.374Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
   "reachable": true,
-  "pagesWatched": 23,
+  "pagesWatched": 1,
   "pagesKnown": 23,
   "sitemapPages": 0,
-  "news": 0,
+  "news": 20,
   "owner": null,
   "social": {
-   "facebook": "https://facebook.com/@snowauh",
+   "facebook": "https://www.facebook.com/skidxb",
    "instagram": "https://www.instagram.com/snowauh",
-   "youtube": "https://youtube.com/@snowauh",
-   "tiktok": "https://www.tiktok.com/@snow_auh",
-   "x": "https://twitter.com/snow_auh"
+   "x": "https://twitter.com/skidxb",
+   "youtube": "https://www.youtube.com/user/skidubai"
   },
   "pages": [
    {
     "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
-    "title": "Enjoy the Snow & Experience the Snow Park Rides | Snow Abu Dhabi",
+    "title": "Maintenance",
     "ok": true
    },
    {
@@ -15054,16 +15231,6 @@
   ],
   "dates": [
    {
-    "what": "Meet Santa tickets are officially on sale from !",
-    "when": "14-25 Dec",
-    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi"
-   },
-   {
-    "what": "Meet Santa from Grab limited-time Passes now!",
-    "when": "14 to 25 December.",
-    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi"
-   },
-   {
     "what": "The Flight of the Snowy Owl has a height restriction of m and weight restriction of 30-120kg.",
     "when": "1.2-2.0",
     "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/annual-pass"
@@ -15080,14 +15247,7 @@
    }
   ],
   "headings": [
-   "WELCOME TO A WORLD OF SNOW!",
-   "ADVENTURE AWAITS!",
-   "CREATE MEMORIES IN THE SNOW",
-   "EMBARK ON A JOURNEY OF WONDER",
-   "EVEN MORE MAGICAL",
-   "EXPERIENCE THE ULTIMATE BIRTHDAY BASH",
-   "REFUEL WHILE HAVING FUN",
-   "FOOD THAT WARMS YOU FROM THE HEART",
+   "OUR WEBSITE IS CURRENTLY UNDER MAINTENANCE, BUT WE’LL BE BACK SOON.",
    "KIDS' BIRTHDAY PACKAGES",
    "SNOWTASTIC OFFERS",
    "Catch our ice-cool offers and get ready to enjoy the snow",
@@ -15119,54 +15279,30 @@
    "LET'S FIND YOUR BOOKING",
    "Enter your booking reference",
    "BEGIN YOUR ADVENTURE",
-   "WINTER WONDERLAND"
+   "WINTER WONDERLAND",
+   "Meet Santa from 14 to 25 December.",
+   "We are here to help",
+   "SNOW MUCH TO DO, SNOW LITTLE TIME!",
+   "SELECT YOUR SIZES",
+   "WHEN TO ARRIVE FOR YOUR BOOKING",
+   "GETTING TO SNOW ABU DHABI",
+   "AGE GROUPS"
   ],
-  "images": [
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/vector-(2)936c227c-087a-4122-aebe-f65a7deedabd.png?sfvrsn=1ce25d11_1",
-    "alt": "",
-    "w": 512
-   },
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/facebook460b131a-b24e-4e0a-b0fc-70518377697c.png?sfvrsn=4d8612f5_1",
-    "alt": "snow-ab-dhabi-facebook",
-    "w": 512
-   },
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/instagram82868aab-ffde-47f2-be22-8ba6534ed4d7.png?sfvrsn=e0cf8e45_1",
-    "alt": "snow-abu-dhabi-instagram",
-    "w": 512
-   },
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/youtube863a7dc9-4dc9-4fff-a9c5-6fe9d34ff49d.png?sfvrsn=2f8b1b5c_1",
-    "alt": "",
-    "w": 512
-   },
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/tiktok.png?sfvrsn=b51c9df5_1",
-    "alt": "",
-    "w": 512
-   },
-   {
-    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/snapchat.png?sfvrsn=b428919d_3",
-    "alt": "snow-abu-dhabi-snapchat",
-    "w": 512
-   }
-  ],
+  "images": [],
   "ogImage": null,
-  "logo": null,
+  "logo": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/snow_abu_dhabi_logoc17df25926624dcaba05803b6136015f.png?sfvrsn=bf6d686e_1",
   "icon": "https://www.skidxb.com/apple-touch-icon.png",
   "shot": "shots/snowad.jpg",
-  "shotAt": "2026-12-19T09:42:15.035Z"
+  "shotAt": "2026-12-21T16:14:49.377Z"
  },
  "theblast": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
   "pagesKnown": 1,
   "sitemapPages": 1,
-  "news": 0,
+  "news": 52,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/theblast.bh",
@@ -15198,14 +15334,14 @@
   "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
   "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
   "shot": "shots/theblast.jpg",
-  "shotAt": "2026-12-19T09:42:15.036Z"
+  "shotAt": "2026-12-21T16:14:49.378Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 1,
   "owner": null,
   "social": {},
   "pages": [],
@@ -15222,7 +15358,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://360-play.me/bahrain",
   "reachable": true,
   "pagesWatched": 40,
@@ -16294,16 +16430,16 @@
   "logo": "https://360-play.me/storage/image/Logo.png",
   "icon": "https://360-play.me/storage/image/favicon.ico",
   "shot": "shots/play360.jpg",
-  "shotAt": "2026-12-19T09:42:15.034Z"
+  "shotAt": "2026-12-21T16:14:49.377Z"
  },
  "kidszone": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
   "pagesWatched": 40,
-  "pagesKnown": 77,
-  "sitemapPages": 73,
-  "news": 0,
+  "pagesKnown": 78,
+  "sitemapPages": 74,
+  "news": 24,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidszonedubai",
@@ -16315,6 +16451,11 @@
    {
     "url": "https://www.kidszone.ae",
     "title": "Kids Zone Dubai | Indoor Play & Parties near Dubai Mall",
+    "ok": true
+   },
+   {
+    "url": "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent",
+    "title": "How to Plan a Stress-Free Drop & Shop Morning as a Parent",
     "ok": true
    },
    {
@@ -17247,11 +17388,6 @@
   ],
   "dates": [
    {
-    "what": "🎅 Christmas Party with Santa, Sat , 4 to 7 PM. Book your child's place → 🎄 Christmas party venue in Dubai: kids, families and companies, here or at your place",
-    "when": "19 Dec",
-    "url": "https://www.kidszone.ae"
-   },
-   {
     "what": "Google review, 26",
     "when": "November 20",
     "url": "https://www.kidszone.ae/birthday-party"
@@ -17312,8 +17448,8 @@
     "url": "https://www.kidszone.ae/offers/new-years-eve"
    },
    {
-    "what": "Ready from Mon (2 days to prepare).",
-    "when": "21 Dec",
+    "what": "Ready from Wed (2 days to prepare).",
+    "when": "23 Dec",
     "url": "https://www.kidszone.ae/shop/rock-painting-kit"
    },
    {
@@ -17363,48 +17499,78 @@
    "Quick Links",
    "Contact Us",
    "Hi there! Let's chat",
+   "How to Plan a Stress-Free Drop & Shop Morning as a Parent",
+   "Drop & Shop Ideas for Parents: Plan Your Time Before You Drop Off",
+   "Quick Errand Ideas for a Short Drop & Shop",
+   "Drop & Shop Ideas for Parents Who Want a Real Break",
+   "Prepare Your Child for a Happy Drop-Off",
+   "Turn One Drop & Shop Into a Family Routine",
+   "Frequently Asked Questions",
+   "What can I do during a drop & shop?",
+   "Is it okay to leave my child for a few hours?",
+   "What should I bring for my child?",
+   "Where exactly are you located?",
+   "How do I find out about ages, timings and prices?",
+   "Ready to Plan Your Own Drop & Shop?",
+   "Ready to Create Happy Memories?",
    "Kids Play Area near Dubai Mall",
    "Visit Us",
    "Our Indoor Playground",
    "Explore Kids Zone",
    "Soft play and trampoline",
-   "Arts and craft area",
-   "Little ones and role play",
-   "Why Families Love Kids Zone",
-   "Safe & Supervised",
-   "Clean & Hygienic",
-   "Qualified Staff",
-   "Ages 1 to 10",
-   "Open 365 Days",
-   "Near Dubai Mall",
-   "Getting Here from Dubai Mall",
-   "On foot from Dubai Mall",
-   "By car",
-   "By metro",
-   "Find us on the map",
-   "Free play for People of Determination"
+   "Arts and craft area"
   ],
   "images": [
    {
     "src": "https://www.kidszone.ae/img/birthday-1-6d244e44.webp",
     "alt": "Birthday party at Kids Zone Dubai",
     "w": 800
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968995979_18663591829060780_8516132807059224985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=SzajrU20DqUQ7kNvwGlNM2j&_nc_oc=Adp007IFGuXcWWX3STGDfUBhSYrR8IJpqETYZ1q7JfDbLCwONNEBif8tGJnZW7gjAhc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_ct=FQQlFBUILDwVChUCAAAA&oh=00_AQXq7NReUg3nZsRZPn2shPfVgLEgRWamwLGZNzqNUYrzWA&oe=6B2F3C99",
+    "alt": "🎁 GIVEAWAY: win a free play visit at Kids Zone!\n\nTo enter:\n1. Follow @kidszonedubai\n2. Like this pos",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958685604_18663390706060780_3773826341173745450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=ocuvh1Tjxs8Q7kNvwFaZ2Tk&_nc_oc=AdpRbb5s6Bsw9W_4wGEmWgTDBSVx9aQiZxFNI876f_UmUfbCV3xq5XuRK-QBsYDrgE4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_tpa=Q5bMBQLU08HpLQFO2EERqu55qYEN0go1hiJ9jfzUXo34nXmLXacBpFa7nM9W753Gef4BiLkI1E2CKtI08g&_nc_ct=FQQlBhUILDwVChUOAAAA&oh=00_AQXzWkLLtZS7E7wj_hUBPSp79VaMF3K0n0ApKDmK6NsP3w&oe=6B2F280A",
+    "alt": "Celebrate the magic of Christmas at Kids Zone! 🎄✨❤️\n\nA day filled with laughter, smiles, festive fun",
+    "w": 720
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958218004_18663344083060780_8210710735166092644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=Qo_XuHGg9OsQ7kNvwGJv5ns&_nc_oc=AdpVfCkad6S__n1vZN0C00fCzsKrODgfHegVcgaycX81Sh5Gpd9O73bDsY5bFmbDJRg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_tpa=Q5bMBQI_CXc5XLXcDxv81AHvWCGpq6IG9Gi4BbNwXQqdTd_Xi7ODERlP8ThIFrdvzbVKyUm0B7C342HV4A&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQWtzUqHnlmzJXiuUlyKPzonIZK8gbztpjVWM1wTysf3hg&oe=6B2F06EA",
+    "alt": "Is your little one ready for nursery next year? 🎒\nCircle time and songs, phonics and numbers, art an",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966320847_18663049504060780_4945559604384338636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=cHACdCE4-_MQ7kNvwFJnI-g&_nc_oc=AdoCQm78k_8TT-8vNYvuGU4L_kIlq9BoNYXDf_0yUnCi9iFnw7FmMHfzEckHkBThaGA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_tpa=Q5bMBQJsYNikfcvxB_K_h_x01L8qsIQTy88vtzHhil2rqz7Ch4Jcay3VmH9f4EHOp809gPvgKuesPDgIGQ&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQVy0x1CRSEJ8Qv2SxKGL9pr_9Hs2SLJD16i4PJbgKMvVQ&oe=6B2F3993",
+    "alt": "Too much energy this weekend? ⚡\nThe slide and ball pit, the trampoline and the arcade: they play it",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901723_18662572318060780_1719795193033592597_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=ohj5ZENHi9EQ7kNvwFeCZgv&_nc_oc=Adrwp37LadoicNo0NzebWmhewiRrEEC-Z0o1JGs-uqVGF8U_iOLOa3LbA_LZwp82k7g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_tpa=Q5bMBQLBJ3CbobvPbocfEmptogyHaH5SkHDrePqotYMVTt7_hDN4ka9tFIKjcpfQJ9UKyA8y9vddJc0zSQ&_nc_ct=FQQlBhUILDwVChUOAAAA&oh=00_AQVvWlKlAYC275kBYws2avfOtkJSRoOtDqzfi1Dp23qO6w&oe=6B2F29F7",
+    "alt": "❄️ Winter Camp – Week 1 Recap! ⛄✨\n\nWhat an amazing first week at our Winter Camp! From exciting acti",
+    "w": 828
+   },
+   {
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964457224_18662517745060780_2341592304455939708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=joXGvSp2gUcQ7kNvwG4M0gG&_nc_oc=Adqx6EBexEVre-7xY9MLVvrJr2GZHYu0eTUjck7LmmKBFOzi1f6eo9mcqruL65-hpJw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2y9jIhZ574uYwe3hQavqGg&_nc_tpa=Q5bMBQIb5PPEZdBAadgSTocmfl2rMkI65OxlrJG8K10YsgnSsjAnoj1XLSlF95avE5tH4X4dhNR6TQLB1A&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQUzia7kVEYLsk3iWBjm5SbZ9gz7_xJ51MakQwqj69QM2A&oe=6B2F2589",
+    "alt": "Shopping at Dubai Mall this weekend? 🛍️\nLeave the little ones with us to play: the playhouse, the tr",
+    "w": 1080
    }
   ],
   "ogImage": "https://www.kidszone.ae/img/hero-1.jpg",
   "logo": "https://www.kidszone.ae/img/logo.webp",
   "icon": "https://www.kidszone.ae/favicon.png?v=2",
   "shot": "shots/kidszone.jpg",
-  "shotAt": "2026-12-19T09:42:15.032Z"
+  "shotAt": "2026-12-21T16:14:49.375Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 332,
   "sitemapPages": 329,
-  "news": 0,
+  "news": 15,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/thehood_mh"
@@ -17413,6 +17579,201 @@
    {
     "url": "https://thehood.ae",
     "title": "The Hood by Mamahood | Parenting Community, Event & Coworking Space",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/the-art-of-wifery-supporting-you-during-breastfeeding",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/life-saving-skills-for-parents-2",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/mommy-me-music-classes-at-the-hood",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/power-struggles-reset-calm-confident-boundaries-without-shouting-threats-or-guilt",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/the-hood-pop-up-at-maple-bear-nursery-jumeirah",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/emergency-paediatric-first-aid-home-safety-tips",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/safe-well-and-prepared-the-essentials-of-pregnancy",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/supporting-healthy-sleep-in-babies-9-months-and-beyond",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/is-your-child-ready-for-music-lets-find-out",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/supporting-your-childs-development-in-the-early-years",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/yin-yoga-for-women",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/introducing-solids-with-confidence",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/conscious-parenting-coffee-morning",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/the-postpartum-mind",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/ramadan-souq-at-the-hood-2",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/ihra-art-cake-candle-certification-2-days",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/beeswax-botanical-art-certification-1-day",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/from-picky-to-positive-raising-confident-eaters",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/eating-well-for-pregnancy",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/from-first-sounds-to-clear-speech",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/calmer-nights-happier-days-a-guide-to-baby-sleep-routines",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/tiny-tummmies-big-questions",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/tiny-tummies-big-questions-poop-vomiting-feeding-worries",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/supporting-your-child-after-uncertainty",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/understanding-your-childs-development-2",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/supporting-your-baby-through-the-microbiome",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/optimizing-labor-outcomes-through-quality-midwifery-care-and-birth-environment",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/postpartum-weight-loss",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/safe-travel-with-babies-kids",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/release-express",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/eti-spring-camp-2026",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/starting-solids-the-expert-led-hands-on-all-in-one-program",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/circle-of-security-learn-your-childs-emotional-language-for-every-age-and-stage",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/potty-training-with-confidence",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/eternal-wellness-session",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/from-day-one-newborn-care-essentials-2",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/the-secrets-of-childrens-immunity-through-the-lens-of-functional-medicine",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/emergency-first-aid-for-infants-children-adults-home-safety-tips",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents",
+    "title": "",
     "ok": true
    },
    {
@@ -18780,14 +19141,14 @@
   "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
   "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
   "shot": "shots/thehood.jpg",
-  "shotAt": "2026-12-19T09:42:15.036Z"
+  "shotAt": "2026-12-21T16:14:49.378Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-19T09:42:52.777Z",
+  "checkedAt": "2026-12-21T16:15:28.824Z",
   "site": "https://popinandplay.com",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 0,
+  "news": 9,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",
@@ -18990,6 +19351,6 @@
   "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
   "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
   "shot": "shots/popinandplay.jpg",
-  "shotAt": "2026-12-19T09:42:15.035Z"
+  "shotAt": "2026-12-21T16:14:49.377Z"
  }
 }

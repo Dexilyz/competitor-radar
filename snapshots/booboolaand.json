@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://www.booboolaand.com": {
    "ok": true,
@@ -521,16 +521,16 @@
    "h1": "Book Your Adventure Today!",
    "description": "",
    "prices": {
-    "child ticket 115years": {
-     "label": "Child Ticket (1-15years)",
-     "prices": [
-      350
-     ]
-    },
     "additional adult": {
      "label": "Additional Adult",
      "prices": [
       70
+     ]
+    },
+    "child ticket 115years": {
+     "label": "Child Ticket (1-15years)",
+     "prices": [
+      250
      ]
     },
     "child ticket 315years": {
@@ -1069,45 +1069,6 @@
     "Leave a Reply"
    ]
   },
-  "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
-   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
-   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Indoor vs Outdoor Play: Which Is Better for Children?",
-    "1. Benefits of Indoor Play for Children",
-    "Encourages Creativity and Imagination",
-    "Provides Opportunities for Active Play",
-    "Offers a Convenient Option During Hot Weather",
-    "Encourages Social Interaction",
-    "2. Benefits of Outdoor Play for Children",
-    "Supports Physical Development",
-    "Helps Children Explore Nature",
-    "Improves Mood and Reduces Stress",
-    "Builds Confidence and Independence",
-    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
-    "4. Which Type of Play Is Better for Different Age Groups?",
-    "Babies and Infants",
-    "Toddlers (1–3 Years)",
-    "Preschoolers (3–5 Years)",
-    "School-Age Children",
-    "5. How Can Parents Balance Indoor and Outdoor Play?",
-    "6. What Should Parents Consider When Choosing a Play Area?",
-    "7. Indoor Play Options for Families in Dubai",
-    "Frequently Asked Questions",
-    "Is indoor play as beneficial as outdoor play?",
-    "How much time should children spend playing indoors and outdoors?",
-    "Is outdoor play important for toddlers?",
-    "What are some fun indoor activities for children in Dubai?",
-    "Final Thoughts",
-    "اترك تعليقاً"
-   ]
-  },
   "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall": {
    "ok": true,
    "url": "https://www.booboolaand.com/uncategorized/kids-activities-inside-dubai-mall",
@@ -1132,58 +1093,6 @@
     "Frequently Asked Questions",
     "Final Thoughts",
     "Leave a Reply"
-   ]
-  },
-  "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
-   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
-   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
-    "1. Understand the Needs of Different Age Groups",
-    "Toddlers (2–3 Years)",
-    "Preschoolers (4–5 Years)",
-    "Younger School-Age Children (6–8 Years)",
-    "Older Primary-School Children (9–10 Years)",
-    "2. Choose Activities That Different Ages Can Enjoy",
-    "3. Select a Birthday Party Theme Everyone Can Enjoy",
-    "4. Plan a Simple and Flexible Party Schedule",
-    "5. Keep Food and Refreshments Simple",
-    "6. Choose a Birthday Place That Matches Your Guest List",
-    "7. Compare Kids’ Birthday Party Packages Before Booking",
-    "Whimsical Celebration",
-    "Legendary Celebration",
-    "Build Your Own Celebration",
-    "The Lil’ Royal’s Celebration",
-    "8. Prepare a Few Things in Advance",
-    "9. Remember That Children Don’t Need a Perfect Party",
-    "Make Your Child’s Birthday a Celebration to Remember",
-    "اترك تعليقاً"
-   ]
-  },
-  "https://www.booboolaand.com/explore": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/explore",
-   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-   "h1": "Explore Boo Boo Laand!",
-   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Explore Boo Boo Laand!",
-    "Explore Our Zones",
-    "Our Attractions",
-    "Whimsical Welcome",
-    "Brasserie",
-    "Humbleboo’s Wonders",
-    "Tumbleboo’s Paradise",
-    "Boo Boo Town"
    ]
   },
   "https://www.booboolaand.com/dubai-attractions/best-play-area-for-kids-in-dubai": {
@@ -1237,6 +1146,215 @@
     "Why Choose Boo Boo Laand for Your Child’s Birthday Celebration in Dubai?",
     "Frequently Asked Questions",
     "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/explore": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/explore",
+   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+   "h1": "Explore Boo Boo Laand!",
+   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore Boo Boo Laand!",
+    "Explore Our Zones",
+    "Our Attractions",
+    "Whimsical Welcome",
+    "Brasserie",
+    "Humbleboo’s Wonders",
+    "Tumbleboo’s Paradise",
+    "Boo Boo Town"
+   ]
+  },
+  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
+   "title": "How Much Does a Soft Play Area Cost in Dubai?",
+   "h1": "How Much Does a Soft Play Area Cost in Dubai?",
+   "description": "Discover how much a soft play area costs in Dubai. Compare indoor play area prices, kids' tickets, toddler rates and admission options.",
+   "prices": {
+    "small indoor play centres 70": {
+     "label": "Small indoor play centres –70",
+     "prices": [
+      40
+     ]
+    },
+    "standard soft play venues 100": {
+     "label": "Standard soft play venues –100",
+     "prices": [
+      70
+     ]
+    },
+    "larger indoor playgrounds 150": {
+     "label": "Larger indoor playgrounds –150+",
+     "prices": [
+      100
+     ]
+    },
+    "attractionbased play destinations ": {
+     "label": "Attraction-based play destinations +",
+     "prices": [
+      150
+     ]
+    },
+    "2hour pass free": {
+     "label": "2-Hour Pass Free",
+     "prices": [
+      210,
+      150
+     ]
+    },
+    "allday pass free": {
+     "label": "All-Day Pass Free",
+     "prices": [
+      320,
+      210
+     ]
+    },
+    "extra magic hour free": {
+     "label": "Extra Magic Hour Free",
+     "prices": [
+      90,
+      50
+     ]
+    }
+   },
+   "offers": {
+    "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t": "The standard guide lists a two-hour pass at AED 210 for children and AED 150 for toddlers. The all-day pass costs AED 320 for children and AED 210 for toddlers. Infants below one year receive free entry."
+   },
+   "dates": {},
+   "headings": [
+    "How Much Does a Soft Play Area Cost in Dubai?",
+    "What Factors Affect the Indoor Play Area Cost?",
+    "1. Age of the Child",
+    "2. Duration of Play",
+    "3. Attractions and Facilities",
+    "4. Adult Admission",
+    "5. Weekday and Weekend Prices",
+    "5. Weekday and Weekend Pricing",
+    "How Much Do Toddlers and Children Pay for Indoor Play Areas in Dubai?",
+    "Is a Two-Hour Pass or an All-Day Pass Better?",
+    "What Should Parents Check Before Booking a Soft Play Area?",
+    "Where Can You Find a Soft Play Area in Dubai Mall?",
+    "What Is the Cost of Visiting Boo Boo Laand at Dubai Mall?",
+    "How to Choose the Best Soft Play Area Dubai for Your Child?",
+    "Frequently Asked Questions",
+    "Final Thoughts",
+    "Leave a Reply"
+   ]
+  },
+  "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai",
+   "title": "Character-Themed Birthday Party Ideas for Kids in Dubai",
+   "h1": "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+   "description": "Discover magical princess, mermaid and superhero birthday party themes inspired by Elsa, Moana, and other favourite characters in Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Celebrate with Favourite Characters: Creative Kids’ Birthday Party Ideas in Dubai",
+    "1. Elsa Birthday Party: Bring the Magic of Frozen",
+    "2. Jasmine Birthday Party: An Arabian Fairytale Celebration",
+    "3. Belle Birthday Party: A Tale as Old as Time",
+    "4. Moana Birthday Party: An Island Adventure",
+    "5. Wonder Woman Birthday Party: A Superhero Celebration",
+    "6. Cinderella Birthday Party: A Royal Celebration",
+    "7. Little Mermaid Birthday Party: An Underwater Adventure",
+    "Tips for Planning a Character-Themed Birthday Party in Dubai",
+    "Why Choose Boo Boo Laand for Your Child’s Birthday Celebration in Dubai?",
+    "Frequently Asked Questions",
+    "اترك تعليقاً"
+   ]
+  },
+  "https://www.booboolaand.com/ar/tickets": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/tickets",
+   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
+   "h1": "Explore Boo Boo Laand!",
+   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Explore Boo Boo Laand!",
+    "أسعار التذاكر",
+    "تذكرة لمدة ساعتين",
+    "تذكرة اليوم الكامل",
+    "سحر غامر"
+   ]
+  },
+  "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
+   "title": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "h1": "Indoor vs Outdoor Play: Which Is Better for Children?",
+   "description": "Discover the benefits of indoor and outdoor play for children and learn how parents can balance both to support healthy growth and development.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Indoor vs Outdoor Play: Which Is Better for Children?",
+    "1. Benefits of Indoor Play for Children",
+    "Encourages Creativity and Imagination",
+    "Provides Opportunities for Active Play",
+    "Offers a Convenient Option During Hot Weather",
+    "Encourages Social Interaction",
+    "2. Benefits of Outdoor Play for Children",
+    "Supports Physical Development",
+    "Helps Children Explore Nature",
+    "Improves Mood and Reduces Stress",
+    "Builds Confidence and Independence",
+    "3. Indoor Play vs Outdoor Play: Understanding the Differences",
+    "4. Which Type of Play Is Better for Different Age Groups?",
+    "Babies and Infants",
+    "Toddlers (1–3 Years)",
+    "Preschoolers (3–5 Years)",
+    "School-Age Children",
+    "5. How Can Parents Balance Indoor and Outdoor Play?",
+    "6. What Should Parents Consider When Choosing a Play Area?",
+    "7. Indoor Play Options for Families in Dubai",
+    "Frequently Asked Questions",
+    "Is indoor play as beneficial as outdoor play?",
+    "How much time should children spend playing indoors and outdoors?",
+    "Is outdoor play important for toddlers?",
+    "What are some fun indoor activities for children in Dubai?",
+    "Final Thoughts",
+    "اترك تعليقاً"
+   ]
+  },
+  "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party": {
+   "ok": true,
+   "url": "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
+   "title": "How to Plan a Low-Stress Kids' Birthday Party for Different Ages",
+   "h1": "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+   "description": "Explore age-wise party ideas, toddler activities and birthday party packages to make celebrations stress-free.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How to Plan a Low-Stress Kids’ Birthday Party for Different Age Groups",
+    "1. Understand the Needs of Different Age Groups",
+    "Toddlers (2–3 Years)",
+    "Preschoolers (4–5 Years)",
+    "Younger School-Age Children (6–8 Years)",
+    "Older Primary-School Children (9–10 Years)",
+    "2. Choose Activities That Different Ages Can Enjoy",
+    "3. Select a Birthday Party Theme Everyone Can Enjoy",
+    "4. Plan a Simple and Flexible Party Schedule",
+    "5. Keep Food and Refreshments Simple",
+    "6. Choose a Birthday Place That Matches Your Guest List",
+    "7. Compare Kids’ Birthday Party Packages Before Booking",
+    "Whimsical Celebration",
+    "Legendary Celebration",
+    "Build Your Own Celebration",
+    "The Lil’ Royal’s Celebration",
+    "8. Prepare a Few Things in Advance",
+    "9. Remember That Children Don’t Need a Perfect Party",
+    "Make Your Child’s Birthday a Celebration to Remember",
+    "اترك تعليقاً"
    ]
   },
   "https://www.booboolaand.com/ar/dubai-attractions/best-play-area-for-kids-in-dubai": {
@@ -2280,83 +2398,6 @@
     "What is Boo Boo Laand?",
     "Key Features & Highlights:",
     "اترك تعليقاً"
-   ]
-  },
-  "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/dubai-attractions/soft-play-area-cost-dubai",
-   "title": "How Much Does a Soft Play Area Cost in Dubai?",
-   "h1": "How Much Does a Soft Play Area Cost in Dubai?",
-   "description": "Discover how much a soft play area costs in Dubai. Compare indoor play area prices, kids' tickets, toddler rates and admission options.",
-   "prices": {
-    "small indoor play centres 70": {
-     "label": "Small indoor play centres –70",
-     "prices": [
-      40
-     ]
-    },
-    "standard soft play venues 100": {
-     "label": "Standard soft play venues –100",
-     "prices": [
-      70
-     ]
-    },
-    "larger indoor playgrounds 150": {
-     "label": "Larger indoor playgrounds –150+",
-     "prices": [
-      100
-     ]
-    },
-    "attractionbased play destinations ": {
-     "label": "Attraction-based play destinations +",
-     "prices": [
-      150
-     ]
-    },
-    "2hour pass free": {
-     "label": "2-Hour Pass Free",
-     "prices": [
-      210,
-      150
-     ]
-    },
-    "allday pass free": {
-     "label": "All-Day Pass Free",
-     "prices": [
-      320,
-      210
-     ]
-    },
-    "extra magic hour free": {
-     "label": "Extra Magic Hour Free",
-     "prices": [
-      90,
-      50
-     ]
-    }
-   },
-   "offers": {
-    "the standard guide lists a twohour pass at aed 210 for children and aed 150 for toddlers t": "The standard guide lists a two-hour pass at AED 210 for children and AED 150 for toddlers. The all-day pass costs AED 320 for children and AED 210 for toddlers. Infants below one year receive free entry."
-   },
-   "dates": {},
-   "headings": [
-    "How Much Does a Soft Play Area Cost in Dubai?",
-    "What Factors Affect the Indoor Play Area Cost?",
-    "1. Age of the Child",
-    "2. Duration of Play",
-    "3. Attractions and Facilities",
-    "4. Adult Admission",
-    "5. Weekday and Weekend Prices",
-    "5. Weekday and Weekend Pricing",
-    "How Much Do Toddlers and Children Pay for Indoor Play Areas in Dubai?",
-    "Is a Two-Hour Pass or an All-Day Pass Better?",
-    "What Should Parents Check Before Booking a Soft Play Area?",
-    "Where Can You Find a Soft Play Area in Dubai Mall?",
-    "What Is the Cost of Visiting Boo Boo Laand at Dubai Mall?",
-    "How to Choose the Best Soft Play Area Dubai for Your Child?",
-    "Frequently Asked Questions",
-    "Final Thoughts",
-    "Leave a Reply"
    ]
   },
   "https://www.booboolaand.com/dubai-attractions/soft-play-ground-dubai/the-hidden-superpower-of-play": {
@@ -3546,23 +3587,6 @@
    "headings": [
     "Explore Boo Boo Laand!",
     "دليل أولياء الأمور"
-   ]
-  },
-  "https://www.booboolaand.com/ar/tickets": {
-   "ok": true,
-   "url": "https://www.booboolaand.com/ar/tickets",
-   "title": "Explore Dubai’s Best Soft Playgrounds for Kids’ Fun & Play",
-   "h1": "Explore Boo Boo Laand!",
-   "description": "Explore an Indoor soft playground with thrilling activities, interactive zones, and fun-filled adventures.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Explore Boo Boo Laand!",
-    "أسعار التذاكر",
-    "تذكرة لمدة ساعتين",
-    "تذكرة اليوم الكامل",
-    "سحر غامر"
    ]
   },
   "https://www.booboolaand.com/ar/faq": {
@@ -5072,7 +5096,8 @@
   "https://www.booboolaand.com/ar/parenting-tips/how-to-teach-kindness-and-empathy",
   "https://www.booboolaand.com/ar/parenting-tips/indoor-vs-outdoor-play-for-children",
   "https://www.booboolaand.com/ar/birthday-party/low-stress-kids-birthday-party",
-  "https://www.booboolaand.com/ar/dubai-attractions/best-play-area-for-kids-in-dubai"
+  "https://www.booboolaand.com/ar/dubai-attractions/best-play-area-for-kids-in-dubai",
+  "https://www.booboolaand.com/ar/birthday-party/character-themed-birthday-party-ideas-dubai"
  ],
  "seen": {
   "prices": [

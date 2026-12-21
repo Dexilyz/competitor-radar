@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
    "url": "https://funcityarabia.com/en-ae",
-   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "title": "Funcity",
    "h1": "",
-   "description": "Funcity",
+   "description": "",
    "prices": {
     "more joy in every tap 26 plays for ": {
      "label": "More joy in every tap: 26 plays for .",
@@ -911,6 +911,21 @@
    "w": 612
   },
   {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_web-banner_winter-special_dd_nov-2026_en_e26KtiNLuS.jpg?tr=w-1200,fo-auto",
+   "alt": "",
+   "w": 1200
+  },
+  {
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/uae_mob-banner_winter-special_dd_nov-2026_en_8ATmrOnc8.jpg?tr=w-600,fo-auto",
+   "alt": "mobile image",
+   "w": 600
+  },
+  {
+   "src": "https://funcityarabia.com/images/bg-curve.png",
+   "alt": "",
+   "w": 1440
+  },
+  {
    "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/play_area_2_web_9_21L-Ht6.jpg",
    "alt": "Play Area",
    "w": 1700
@@ -941,29 +956,14 @@
    "w": 1700
   },
   {
+   "src": "https://funcityarabia.com/images/birthday.jpg",
+   "alt": "",
+   "w": 701
+  },
+  {
    "src": "https://ik.imagekit.io/funcity/lml-cms/media/dd_winter_inpage_en_0k8olFsKMI.jpg",
    "alt": "Double Deal",
    "w": 568
-  },
-  {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/fc_promotion_page_desktop_1700x870_tLl3AFXZo.jpg",
-   "alt": "",
-   "w": 1700
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/v2/production/media/attractions_kiddie_ride_VsHtzYljs.jpg",
-   "alt": "",
-   "w": 1700
-  },
-  {
-   "src": "https://ik.imagekit.io/funcity/v2/production/media/attractions_play_area_yIINI1rjw.jpg",
-   "alt": "",
-   "w": 1700
-  },
-  {
-   "src": "https://funcityarabia.com/images/home/app-img.png",
-   "alt": "App preview",
-   "w": 503
   }
  ],
  "ogImage": "",

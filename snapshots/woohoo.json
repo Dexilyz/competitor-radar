@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://woo-hoo.ae": {
    "ok": true,
@@ -11,19 +11,19 @@
     "choose your experience all ticket types include gallery exploration": {
      "label": "Choose your experience! All ticket types include gallery exploration.",
      "prices": [
-      70
+      200
+     ]
+    },
+    "book now": {
+     "label": "BOOK NOW",
+     "prices": [
+      225
      ]
     },
     "save online": {
      "label": "SAVE ONLINE",
      "prices": [
       139
-     ]
-    },
-    "book now": {
-     "label": "BOOK NOW",
-     "prices": [
-      90
      ]
     },
     "age requirement 012 years old  price from": {
@@ -33,17 +33,15 @@
      ]
     }
    },
-   "offers": {
-    "woohoo thursdays special enjoy 2 hours of gallery exploration at the museum for 1 child al": "woo-hoo! Thursdays special: Enjoy 2 hours of gallery exploration at the museum for 1 Child, along with 1 Adult free of charge, at 50% off every Thursday."
-   },
+   "offers": {},
    "dates": {
-    "creative editions jesmonite workshop series 1st  31st october 2026": {
-     "what": "Creative Editions: Jesmonite Workshop Series",
-     "when": "1st – 31st October 2026"
+    "creative editions jesmonite art 1st  31st december 2026": {
+     "what": "Creative Editions: Jesmonite Art",
+     "when": "1st – 31st December 2026"
     },
-    "building focus patience confidence and creativity along the way 1st  31st october 2026": {
-     "what": "Building focus, patience, confidence, and creativity along the way.",
-     "when": "1st – 31st October 2026"
+    "building focus creative confidence and a sense of achievement 1st  31st december 2026": {
+     "what": "Building focus, creative confidence and a sense of achievement.",
+     "when": "1st – 31st December 2026"
     }
    },
    "headings": [
@@ -54,27 +52,24 @@
     "The perfect place for children to play, learn, and explore!",
     "woo-hoo! Experience",
     "Ticket Types",
-    "woo-hoo! Happy Thursdays",
+    "woo-hoo! Drop & Shop",
+    "woo-hoo! Winter Camp- Daily Admission",
     "Discovery Ticket",
-    "Creative Editions: Jesmonite Workshop Series",
+    "woo-hoo! Winter Camp- Weekly Admission",
+    "Creative Editions: Jesmonite Art",
     "Innovation Pass",
-    "Explorer Pass",
+    "🎨 Workshop of the Month – Festive Brushstrokes",
     "Discovery Ticket + Expression Studio",
     "Discovery Ticket + Colour Flow Studio",
     "Galleries",
     "Colour Flow Studio",
+    "Discovery Grove",
+    "Builders' Bay",
     "Expression Studio",
-    "Miners' Trove",
     "Toddler's Treehouse",
-    "Cave Explorer",
     "Splash Lab",
-    "Clever Climber",
-    "A-Maze",
-    "Amplify",
     "Creator Space",
     "Up & Away",
-    "woo-town!",
-    "Splatter Studio",
     "woo-hoo! Dubai Reviews",
     "Birthday & School Trip Bookings",
     "Birthday Parties",
@@ -95,7 +90,13 @@
     "tickets": {
      "label": "Tickets",
      "prices": [
-      70
+      200
+     ]
+    },
+    "book now": {
+     "label": "BOOK NOW",
+     "prices": [
+      225
      ]
     },
     "save online": {
@@ -103,34 +104,28 @@
      "prices": [
       139
      ]
-    },
-    "book now": {
-     "label": "BOOK NOW",
-     "prices": [
-      90
-     ]
     }
    },
-   "offers": {
-    "woohoo thursdays special enjoy 2 hours of gallery exploration at the museum for 1 child al": "woo-hoo! Thursdays special: Enjoy 2 hours of gallery exploration at the museum for 1 Child, along with 1 Adult free of charge, at 50% off every Thursday."
-   },
+   "offers": {},
    "dates": {
-    "creative editions jesmonite workshop series 1st  31st october 2026": {
-     "what": "Creative Editions: Jesmonite Workshop Series",
-     "when": "1st – 31st October 2026"
+    "creative editions jesmonite art 1st  31st december 2026": {
+     "what": "Creative Editions: Jesmonite Art",
+     "when": "1st – 31st December 2026"
     },
-    "building focus patience confidence and creativity along the way 1st  31st october 2026": {
-     "what": "Building focus, patience, confidence, and creativity along the way.",
-     "when": "1st – 31st October 2026"
+    "building focus creative confidence and a sense of achievement 1st  31st december 2026": {
+     "what": "Building focus, creative confidence and a sense of achievement.",
+     "when": "1st – 31st December 2026"
     }
    },
    "headings": [
     "Tickets",
-    "woo-hoo! Happy Thursdays",
+    "woo-hoo! Drop & Shop",
+    "woo-hoo! Winter Camp- Daily Admission",
     "Discovery Ticket",
-    "Creative Editions: Jesmonite Workshop Series",
+    "woo-hoo! Winter Camp- Weekly Admission",
+    "Creative Editions: Jesmonite Art",
     "Innovation Pass",
-    "Explorer Pass",
+    "🎨 Workshop of the Month – Festive Brushstrokes",
     "Discovery Ticket + Expression Studio",
     "Discovery Ticket + Colour Flow Studio"
    ]
@@ -192,18 +187,13 @@
    "headings": [
     "Uncover what’s inside woo-hoo! galleries",
     "Colour Flow Studio",
+    "Discovery Grove",
+    "Builders' Bay",
     "Expression Studio",
-    "Miners' Trove",
     "Toddler's Treehouse",
-    "Cave Explorer",
     "Splash Lab",
-    "Clever Climber",
-    "A-Maze",
-    "Amplify",
     "Creator Space",
-    "Up & Away",
-    "woo-town!",
-    "Splatter Studio"
+    "Up & Away"
    ]
   },
   "https://woo-hoo.ae/birthdays": {
@@ -380,6 +370,19 @@
     "22. Governing law and courts"
    ]
   },
+  "https://woo-hoo.ae/en/privacy-policy": {
+   "ok": true,
+   "url": "https://woo-hoo.ae/en/privacy-policy",
+   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
+   "h1": "Privacy Policy",
+   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy"
+   ]
+  },
   "https://woo-hoo.ae/en/galleries/miners-trove_gallery": {
    "ok": true,
    "url": "https://woo-hoo.ae/en/galleries/miners-trove_gallery",
@@ -392,19 +395,6 @@
    "headings": [
     "404",
     "This page could not be found."
-   ]
-  },
-  "https://woo-hoo.ae/en/privacy-policy": {
-   "ok": true,
-   "url": "https://woo-hoo.ae/en/privacy-policy",
-   "title": "Privacy Policy | woo-hoo! Children's Museum Dubai",
-   "h1": "Privacy Policy",
-   "description": "woo-hoo! Children's Museum Dubai is a hands-on play and discovery museum for kids, with immersive galleries, tickets, birthday parties, school trips and memberships.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Privacy Policy"
    ]
   }
  },
@@ -442,44 +432,54 @@
    "w": 800
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fthe_nest_cafe_wzOyQjrFW.webp&w=1920&q=75",
-   "alt": "The Nest Cafe",
-   "w": 1040
-  },
-  {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fhands_on_fun_wezwvu_1wxcyi_HBiyD20nD.webp&w=1920&q=75",
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__13__1__ugd6SJf4W.png&w=1920&q=75",
    "alt": "Hands-On Fun",
-   "w": 533
+   "w": 952
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fplay_and_learn_pq2ndy_zedlob_35pesOoMF.webp&w=1920&q=75",
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fdsc_2315__1__q1MrtgeI6.jpg&w=1920&q=75",
    "alt": "Play & Learn Together",
-   "w": 533
+   "w": 1280
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcave_gnaewn_poo55_SnX2DIjCv.webp&w=1920&q=75",
-   "alt": "Cave Explorer",
-   "w": 1200
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fcolour_flow_studio_qitdte_z26sbnd_ZVPZ9te9Z.webp&w=1920&q=75",
+   "alt": "Colour Flow Studio",
+   "w": 1066
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fexp_clever_qzyu8q_18fabk_0SW133LGU.webp&w=1920&q=75",
-   "alt": "Clever Climber",
-   "w": 1200
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__8__1__Gq9s-CQ28.png&w=1920&q=75",
+   "alt": "Discovery Grove",
+   "w": 1114
   },
   {
-   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Famplify_ng6cay_qkfmm_9sOMHeuGt.webp&w=1920&q=75",
-   "alt": "Amplify",
-   "w": 1200
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__9__1___dBzPwH7i.png&w=1920&q=75",
+   "alt": "Builders' Bay",
+   "w": 1114
   },
   {
-   "src": "https://woo-hoo.ae/images/iaapa-2026.png",
-   "alt": "woo-hoo",
-   "w": 2190
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__7__1__YuW5A59oI.png&w=1920&q=75",
+   "alt": "Expression Studio",
+   "w": 1114
   },
   {
-   "src": "https://whatsapp.iex.ae/dist/media/dp-woohoo.png",
-   "alt": "woo-hoo! team",
-   "w": 1080
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fgal_02_vti3hw_7bccy_qQNxS9zl3.webp&w=1920&q=75",
+   "alt": "Toddler's Treehouse",
+   "w": 736
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__15__2__Woh1DmLUA.png&w=1920&q=75",
+   "alt": "Splash Lab",
+   "w": 724
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fdsc_2279_1__1__XgXMRfT0N.jpg&w=1920&q=75",
+   "alt": "Creator Space",
+   "w": 1280
+  },
+  {
+   "src": "https://woo-hoo.ae/_next/image?url=https%3A%2F%2Fik.imagekit.io%2Fiex%2Fwoohoo%2Fmedia%2Fwoo-hoo__11__1__13bukj9Hm.png&w=1920&q=75",
+   "alt": "Up & Away",
+   "w": 1114
   }
  ],
  "ogImage": "https://ik.imagekit.io/iex/woohoo/media/play_and_learn_pq2ndy_zedlob_35pesOoMF.webp?tr=w-1200,h-630,q-80",
@@ -531,7 +531,9 @@
   ],
   "dates": [
    "creative editions jesmonite workshop series 1st  31st october 2026",
-   "building focus patience confidence and creativity along the way 1st  31st october 2026"
+   "building focus patience confidence and creativity along the way 1st  31st october 2026",
+   "creative editions jesmonite art 1st  31st december 2026",
+   "building focus creative confidence and a sense of achievement 1st  31st december 2026"
   ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T09:42:52.777Z",
+ "checkedAt": "2026-12-21T16:15:28.824Z",
  "pages": {
   "https://leoloona.ae": {
    "ok": true,
@@ -158,7 +158,7 @@
    "ok": true,
    "url": "https://leoloona.ae/kids-birthday-party",
    "title": "Kids Birthday Party in Dubai & Abu Dhabi | Leo&Loona",
-   "h1": "Make Every Kids Birthday Party a Happy Adventure at Leo&Loona",
+   "h1": "",
    "description": "Plan an unforgettable kids birthday party in Dubai & Abu Dhabi. VIP party room, 30+ attractions & a dedicated host — see what's included today!",
    "prices": {},
    "offers": {},
@@ -166,10 +166,10 @@
    "headings": [
     "Make Every Kids Birthday Party a Happy Adventure at Leo&Loona",
     "Why Parents Choose Leo&Loona for Kids Birthday Parties",
-    "FUN GAMES",
-    "DELICIOUS FOOD",
-    "NEXT-GEN ANIMATION",
-    "MULTIMEDIA EXPERIENCES",
+    "Fun Games",
+    "Delicious Food",
+    "Next-Gen Animation",
+    "Multimedia experiences",
     "Inside a Leo&Loona Kids Birthday Party",
     "Exciting Birthday Party Packages for Every Little Star!",
     "Leo&Loona Dubai",
@@ -567,6 +567,52 @@
     "Book your visit in 1 click"
    ]
   },
+  "https://leoloona.ae/bahrain": {
+   "ok": true,
+   "url": "https://leoloona.ae/bahrain",
+   "title": "Bahrain - Leo&Loona Kids Park",
+   "h1": "Bahrain's biggest playground and family restaurant awaits you: Leo&Loona Kids Park is now open!",
+   "description": "",
+   "prices": {},
+   "offers": {
+    "unlimited access to 2300 sqm of play area": "Unlimited access to 2300 sq.m. of play area",
+    "50 discount": "50% Discount"
+   },
+   "dates": {},
+   "headings": [
+    "Bahrain's biggest playground and family restaurant awaits you: Leo&Loona Kids Park is now open!",
+    "The New Leo & Loona Family Park And Restaurant Is Here!",
+    "Make Your Child's Birthday Unforgettable!",
+    "Discover Endless Fun at Leo & Loona Park!",
+    "Party Rooms for Every Age and Interest!",
+    "It’s Good to Know Before You Visit!",
+    "Book Your Fun in Just One Click!",
+    "What Parents Say About Leo & Loona",
+    "Where can you find Leo & Loona?",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'": {
+   "ok": true,
+   "url": "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+   "title": "This page doesn't exist - Leo&Loona",
+   "h1": "404",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "Sorry, this page does not exist!",
+    "What to do next?",
+    "Book Your Visit",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
   "https://leoloona.ae/whatsapp": {
    "ok": true,
    "url": "https://leoloona.ae/whatsapp",
@@ -603,6 +649,145 @@
    },
    "headings": [
     "Privacy Policy",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/park": {
+   "ok": true,
+   "url": "https://leoloona.ae/park",
+   "title": "Indoor Play Area in Dubai for Kids & Birthdays | Leo&Loona",
+   "h1": "Leo&Loona Park",
+   "description": "Give your kids the best day ever at Leo & Loona, the top indoor play area in Dubai. Fun, safe, and perfect for birthdays. Book your family fun today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Leo&Loona Park",
+    "2200",
+    "From 0 to 12 years",
+    "20+",
+    "10+",
+    "Our Dubai Festival City Branch",
+    "Looking for a place to have a fun time with your family?",
+    "Our park in Dubai",
+    "Restaurant",
+    "Banquet rooms",
+    "Workshops",
+    "Birthday Packages",
+    "Contact Us",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/price": {
+   "ok": true,
+   "url": "https://leoloona.ae/price",
+   "title": "Dalma Price - Leo&Loona Kids Park",
+   "h1": "Pricing",
+   "description": "",
+   "prices": {
+    "unlimited day": {
+     "label": "Unlimited Day",
+     "prices": [
+      129
+     ]
+    }
+   },
+   "offers": {
+    "unlimited day 129 aed": "Unlimited Day: 129 AED",
+    "unlimited day 149 aed": "Unlimited Day: 149 AED",
+    " 50 off for kids below 1 year old and people of determination upon provision of official d": "* 50% off for kids below 1 year old and people of determination (upon provision of official documents) - applicable only for UNLIMITED Day Pass"
+   },
+   "dates": {},
+   "headings": [
+    "Pricing",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/restaurant": {
+   "ok": true,
+   "url": "https://leoloona.ae/restaurant",
+   "title": "Restaurant Dalma Mall - Leo&Loona Kids Park",
+   "h1": "Family Restaurant",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Family Restaurant",
+    "We believe that food should be delicious, healthy and varied",
+    "Look at the photos of our restaurant",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/master-classes": {
+   "ok": true,
+   "url": "https://leoloona.ae/master-classes",
+   "title": "This page doesn't exist - Leo&Loona",
+   "h1": "404",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "Sorry, this page does not exist!",
+    "What to do next?",
+    "Book Your Visit",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/park-dubai-old": {
+   "ok": true,
+   "url": "https://leoloona.ae/park-dubai-old",
+   "title": "Indoor Play Area in Dubai for Kids & Birthdays | Leo&Loona",
+   "h1": "Leo&Loona Park",
+   "description": "Give your kids the best day ever at Leo & Loona, the top indoor play area in Dubai. Fun, safe, and perfect for birthdays. Book your family fun today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Leo&Loona Park",
+    "2200",
+    "From 0 to 12 years",
+    "20+",
+    "10+",
+    "Our Dubai Festival City Branch",
+    "Looking for a place to have a fun time with your family?",
+    "Our park in Dubai",
+    "Restaurant",
+    "Banquet rooms",
+    "Workshops",
+    "Birthday Packages",
+    "Contact Us",
+    "Menu",
+    "Birthday enquiry?",
+    "Book your visit in 1 click"
+   ]
+  },
+  "https://leoloona.ae/kids-birthday-party/%20+%20PRIVACY_URL%20+": {
+   "ok": true,
+   "url": "https://leoloona.ae/kids-birthday-party/%20+%20PRIVACY_URL%20+",
+   "title": "This page doesn't exist - Leo&Loona",
+   "h1": "404",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "404",
+    "Sorry, this page does not exist!",
+    "What to do next?",
+    "Book Your Visit",
     "Menu",
     "Birthday enquiry?",
     "Book your visit in 1 click"
@@ -1777,21 +1962,29 @@
   "https://leoloona.ae",
   "https://leoloona.ae/about-us",
   "https://leoloona.ae/abudhabi",
+  "https://leoloona.ae/bahrain",
   "https://leoloona.ae/contacts",
   "https://leoloona.ae/dalma",
   "https://leoloona.ae/dubai",
   "https://leoloona.ae/faq",
   "https://leoloona.ae/invest",
   "https://leoloona.ae/kids-birthday-party",
+  "https://leoloona.ae/kids-birthday-party/%20+%20PRIVACY_URL%20+",
+  "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+  "https://leoloona.ae/master-classes",
   "https://leoloona.ae/packages-dalma",
   "https://leoloona.ae/packages-dubai",
   "https://leoloona.ae/packages-yasmall",
+  "https://leoloona.ae/park",
+  "https://leoloona.ae/park-dubai-old",
   "https://leoloona.ae/parks",
   "https://leoloona.ae/party",
+  "https://leoloona.ae/price",
   "https://leoloona.ae/price-dalma",
   "https://leoloona.ae/price-dubai",
   "https://leoloona.ae/price-yasmall",
   "https://leoloona.ae/privacy-policy",
+  "https://leoloona.ae/restaurant",
   "https://leoloona.ae/restaurant-dalma",
   "https://leoloona.ae/restaurant-dubai",
   "https://leoloona.ae/restaurant-yasmall",
@@ -1940,7 +2133,15 @@
   "https://booking.zamania.ae/book/zamania/ibn-battuta-mall/checkout",
   "https://booking.zamania.ae/book/hello-park/festival-city-mall/checkout",
   "https://leoloona.ae",
-  "https://leoloona.ae/abudhabi"
+  "https://leoloona.ae/abudhabi",
+  "https://leoloona.ae/bahrain",
+  "https://leoloona.ae/kids-birthday-party/'%20+%20PRIVACY_URL%20+%20'",
+  "https://leoloona.ae/park",
+  "https://leoloona.ae/price",
+  "https://leoloona.ae/restaurant",
+  "https://leoloona.ae/master-classes",
+  "https://leoloona.ae/park-dubai-old",
+  "https://leoloona.ae/kids-birthday-party/%20+%20PRIVACY_URL%20+"
  ],
  "seen": {
   "prices": [
@@ -1990,7 +2191,8 @@
    "we may also send you promotional messages special offers or updates about hello park where",
    "enjoy unlimited play across all attractions with your admission",
    "50 discount",
-   "unlimited day pass for people of determination please inquire when booking"
+   "unlimited day pass for people of determination please inquire when booking",
+   "unlimited access to 2300 sqm of play area"
   ],
   "dates": [
    "sands kids entertainment park  llc  last updated 30 september 2026",
