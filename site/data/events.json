@@ -1,5 +1,140 @@
 [
  {
+  "id": "0f047c80c9e9",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Media Pass Request",
+   "ru": "Activate выложил новую страницу «Media Pass Request»"
+  },
+  "url": "https://playactivate.com/media-pass-request",
+  "key": "https://playactivate.com/media-pass-request",
+  "where": "Media Pass Request",
+  "items": []
+ },
+ {
+  "id": "70eb7db0ecf8",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Laissez-passer médias et influenceurs",
+   "ru": "Activate выложил новую страницу «Laissez-passer médias et influenceurs»"
+  },
+  "url": "https://playactivate.com/fr-ca/media-pass-request",
+  "key": "https://playactivate.com/fr-ca/media-pass-request",
+  "where": "Media Pass Request",
+  "items": []
+ },
+ {
+  "id": "6c707963d8e0",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Play 4 Less T&C",
+   "ru": "Activate выложил новую страницу «Play 4 Less T&C»"
+  },
+  "url": "https://playactivate.com/promotion/hq_play4less_2026/locations",
+  "key": "https://playactivate.com/promotion/hq_play4less_2026/locations",
+  "where": "Play 4 Less T&C",
+  "items": []
+ },
+ {
+  "id": "f2e6c33e4edc",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: GROUPS & PARTIES",
+   "ru": "Activate выложил новую страницу «GROUPS & PARTIES»"
+  },
+  "url": "https://playactivate.com/location/tulsa/groups-parties",
+  "key": "https://playactivate.com/location/tulsa/groups-parties",
+  "where": "Groups & Parties in Tulsa",
+  "items": []
+ },
+ {
+  "id": "2dec60152b59",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Tulsa",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Tulsa»"
+  },
+  "url": "https://playactivate.com/location/tulsa/birthday-parties",
+  "key": "https://playactivate.com/location/tulsa/birthday-parties",
+  "where": "Birthday Parties in Tulsa",
+  "items": []
+ },
+ {
+  "id": "3dc7331e2069",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Miami",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Miami»"
+  },
+  "url": "https://playactivate.com/location/miami/birthday-parties",
+  "key": "https://playactivate.com/location/miami/birthday-parties",
+  "where": "Birthday Parties in Miami",
+  "items": []
+ },
+ {
+  "id": "d9df992ccc82",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats» — LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .: Dec 25"
+  },
+  "url": "https://playactivate.com/location/boston-burlington/corporate-events",
+  "key": "https://playactivate.com/location/boston-burlington/corporate-events",
+  "where": "Corporate Events in Burlington",
+  "when": "Dec 25",
+  "items": []
+ },
+ {
+  "id": "a7092e91d674",
+  "ts": "2026-12-22T03:39:50.461Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_location",
+  "importance": 90,
+  "title": {
+   "en": "Activate may be opening somewhere new: Play 4 Less T&C, GROUPS & PARTIES, Birthday Parties in Tulsa, Birthday Parties in Miami, It's game over for traditional workshops and retreats",
+   "ru": "Activate, похоже, открывает новое место: Play 4 Less T&C, GROUPS & PARTIES, Birthday Parties in Tulsa, Birthday Parties in Miami, It's game over for traditional workshops and retreats"
+  },
+  "url": "https://playactivate.com/promotion/hq_play4less_2026/locations",
+  "key": "https://playactivate.com/promotion/hq_play4less_2026/locations,https://playactivate.com/location/tulsa/groups-parties,https://playactivate.com/location/tulsa/birthday-parties,https://playactivate.com/location/miami/birthday-parties,https://playactivate.com/location/boston-burlington/corporate-events"
+ },
+ {
   "id": "39063d034082",
   "ts": "2026-12-22T01:47:40.810Z",
   "competitor": "activate",

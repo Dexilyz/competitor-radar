@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T01:47:40.810Z",
+ "checkedAt": "2026-12-22T03:39:50.461Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -18,6 +18,360 @@
     "Ways to Play",
     "Open Mode",
     "THE GAMES AWAIT"
+   ]
+  },
+  "https://playactivate.com/media-pass-request": {
+   "ok": true,
+   "url": "https://playactivate.com/media-pass-request",
+   "title": "Media Pass Request | Activate Games",
+   "h1": "",
+   "description": "Activate welcomes requests from news media and influencers. Request a pass at least five business days before your visit and share your experience.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/media-pass-request": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/media-pass-request",
+   "title": "Media Pass Request | Activate Games",
+   "h1": "Laissez-passer médias et influenceurs",
+   "description": "Activate welcomes requests from news media and influencers. Request a pass at least five business days before your visit and share your experience.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Laissez-passer médias et influenceurs",
+    "Media Pass Request"
+   ]
+  },
+  "https://playactivate.com/fr-ca/c-est-quoi-activate": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/c-est-quoi-activate",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/fr-ca/mode-team": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/mode-team",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/mode-open": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/mode-open",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/quebec-conditions-generales": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/quebec-conditions-generales",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/resultats": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/resultats",
+   "title": "Scores & Rewards | Activate Games",
+   "h1": "",
+   "description": "View your current game ranks, achievements, and scores. Everyone has a home on the global leaderboard, let’s find out where you stand.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/groupes-scolaires": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/groupes-scolaires",
+   "title": "School Field Trips & Groups | Activate Games",
+   "h1": "",
+   "description": "Book an exciting school field trip at Activate Games. Our interactive games build teamwork, communication, and problem-solving through active play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/fr-ca/groupes-fetes": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/groupes-fetes",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/cartes-cadeaux": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/cartes-cadeaux",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/salles": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/salles",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/faq": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/faq",
+   "title": "FAQs | Activate Games",
+   "h1": "",
+   "description": "Answers to common questions about playing Activate: how sessions work, what to wear, age requirements, group bookings and planning your visit.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/evenements-dentreprise": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/evenements-dentreprise",
+   "title": "Corporate Events & Team Building | Activate Games",
+   "h1": "C'est game over pour les ateliers et les retraites classiques",
+   "description": "Energize your team with a corporate event at Activate Games. Interactive challenges make team building fun and hands-on — no trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "C'est game over pour les ateliers et les retraites classiques",
+    "Organiser un événement sans le travail en plus",
+    "Dis adieu aux exercices de confiance plates"
+   ]
+  },
+  "https://playactivate.com/fr-ca/fetes-danniversaire": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/fetes-danniversaire",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/franchisage": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/franchisage",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/contact": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/contact",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/carrieres": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/carrieres",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/a-propos": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/a-propos",
+   "title": "The Origin Story | Activate Games",
+   "h1": "COMMENT TOUT A COMMENCÉ",
+   "description": "Adam and Megan Schmidt got their start running escape rooms. That’s when they saw a need for something more active and replayable. Something immersive…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "COMMENT TOUT A COMMENCÉ",
+    "Comment tout a commencé",
+    "Activate a commencé dans un cabanon",
+    "DES CHIFFRES TELLEMENT BONS QU’ON DIRAIT DES CODES DE TRICHE",
+    "Prépare ta première visite",
+    "FAIS PASSER TON PROCHAIN ÉVÉNEMENT AU NIVEAU SUPÉRIEUR"
+   ]
+  },
+  "https://playactivate.com/fr-ca/brevets": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/brevets",
+   "title": "Patents | Activate Games",
+   "h1": "BREVETS",
+   "description": "The following ACTIVATE GAMES INC. games, systems, products, or portions thereof, are protected by patents in the United States and elsewhere. This web…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BREVETS"
+   ]
+  },
+  "https://playactivate.com/fr-ca/a-savoir-avant-de-venir": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/a-savoir-avant-de-venir",
+   "title": "Know Before You Go | Activate Games",
+   "h1": "À SAVOIR AVANT DE VENIR",
+   "description": "What to wear and what to expect at Activate. Dress like you would for a workout, wear athletic shoes, and bring a water bottle.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "À SAVOIR AVANT DE VENIR",
+    "Les règles de base",
+    "Ici, on bouge, on ne scrolle pas",
+    "Les enfants ont besoin de renfort",
+    "Bonne humeur obligatoire",
+    "Comment s'habiller?",
+    "Quoi faire avant d'arriver",
+    "Réserve tôt",
+    "Crée un compte",
+    "Il y a quels types de jeux?",
+    "LES JEUX T'ATTENDENT",
+    "Plus que des jeux",
+    "FAIS PASSER TON PROCHAIN ÉVÉNEMENT AU NIVEAU SUPÉRIEUR"
+   ]
+  },
+  "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/holiday-group-party-2026": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/holiday-group-party-2026",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/decharge": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/decharge",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/emplacements": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/emplacements",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/media": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/media",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/promotion/hq_play4less_2026/locations": {
+   "ok": true,
+   "url": "https://playactivate.com/promotion/hq_play4less_2026/locations",
+   "title": "Play 4 Less T&C",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/tulsa/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/tulsa/groups-parties",
+   "title": "Groups & Parties in Tulsa | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Group bookings at Activate Tulsa in Tulsa, OK: game rooms like Pipes and Mega Laser for birthdays, field trips and corporate team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/tulsa/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/tulsa/birthday-parties",
+   "title": "Birthday Parties in Tulsa | Activate Games",
+   "h1": "",
+   "description": "Book a birthday party at Activate Tulsa in Tulsa, OK. Take on Pipes, Mega Laser and more. We handle the games and the party space; you bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/tulsa/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/tulsa/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/tulsa/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/tulsa/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/miami/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/miami/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/miami/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/miami/birthday-parties",
+   "title": "Birthday Parties in Miami | Activate Games",
+   "h1": "",
+   "description": "Book a birthday party at Activate Miami, FL: 11 interactive game rooms, one party space, and a team that runs it. You just bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/miami/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/miami/school-groups",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/miami/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/miami/corporate-events",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/boston-burlington/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/boston-burlington/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/boston-burlington/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/boston-burlington/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/boston-burlington/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/boston-burlington/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/boston-burlington/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/boston-burlington/corporate-events",
+   "title": "Corporate Events in Burlington | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Host a corporate event at Activate Burlington in Boston, MA. Rooms like Pipes and Mega Laser make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25": {
+     "what": "LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .",
+     "when": "Dec 25"
+    }
+   },
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
    ]
   },
   "https://playactivate.com/promotions/sf-participating-locations": {
@@ -55,12 +409,6 @@
     "Texas"
    ]
   },
-  "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location": {
-   "ok": false,
-   "url": "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location": {
    "ok": true,
    "url": "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location",
@@ -71,24 +419,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today": {
-   "ok": false,
-   "url": "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/activate-the-new-way-to-play-expands-internationally": {
    "ok": true,
@@ -259,12 +589,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta": {
    "ok": true,
    "url": "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta",
@@ -314,18 +638,6 @@
     "Sign up for emails from Winnipeg (East)",
     "Level-up your next event"
    ]
-  },
-  "https://playactivate.com/media/patents-assigned-to-activate-games-inc": {
-   "ok": false,
-   "url": "https://playactivate.com/media/patents-assigned-to-activate-games-inc",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-breakout-games": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-breakout-games",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/oak-brook-activate-games-now-open": {
    "ok": true,
@@ -509,24 +821,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience": {
-   "ok": false,
-   "url": "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/activate-games-is-coming-to-lexington": {
    "ok": true,
@@ -756,24 +1050,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend": {
-   "ok": false,
-   "url": "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/fr-ca/tournoi-des-champions": {
-   "ok": false,
-   "url": "https://playactivate.com/fr-ca/tournoi-des-champions",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/las-vegas-town-square": {
-   "ok": false,
-   "url": "https://playactivate.com/las-vegas-town-square",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/fr-ca/politique-de-confidentialite": {
    "ok": true,
    "url": "https://playactivate.com/fr-ca/politique-de-confidentialite",
@@ -815,24 +1091,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/fr-ca/don-communautaire": {
-   "ok": false,
-   "url": "https://playactivate.com/fr-ca/don-communautaire",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/fr-ca/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/fr-ca/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/fr-ca/e-commerce-website-disclosures": {
-   "ok": false,
-   "url": "https://playactivate.com/fr-ca/e-commerce-website-disclosures",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions": {
    "ok": true,
@@ -6404,6 +6662,7 @@
   "https://playactivate.com/fr-ca/ligues/classement",
   "https://playactivate.com/fr-ca/ligues/information-saison",
   "https://playactivate.com/fr-ca/media",
+  "https://playactivate.com/fr-ca/media-pass-request",
   "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
   "https://playactivate.com/fr-ca/mode-open",
   "https://playactivate.com/fr-ca/mode-team",
@@ -6874,6 +7133,7 @@
   "https://playactivate.com/media",
   "https://playactivate.com/media-assets",
   "https://playactivate.com/media-pass",
+  "https://playactivate.com/media-pass-request",
   "https://playactivate.com/media/34-spectacular-family-attractions-and-things-to-do-in-chicago-with-kids",
   "https://playactivate.com/media/5-reasons-kids-and-parents-love-the-new-activate-games-in-birmingham",
   "https://playactivate.com/media/a-gaming-room-went-viral-on-tiktok-now-there-s-a-location-in-charlotte",
@@ -7205,6 +7465,7 @@
  "logo": "",
  "icon": "https://playactivate.com/favicon.ico",
  "sitemap": {
+  "https://playactivate.com/media-pass-request": "2026-12-22",
   "https://playactivate.com/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/tournament-of-champions": "2026-12-18",
   "https://playactivate.com/privacy-policy": "2026-12-15",
@@ -7913,6 +8174,7 @@
   "https://playactivate.com/location/birmingham/corporate-events": "2026-10-21",
   "https://playactivate.com/location/birmingham/sfe-fallplaypass": "2026-09-11",
   "https://playactivate.com/location/birmingham/sfe-holidays": "2026-10-03",
+  "https://playactivate.com/fr-ca/media-pass-request": "2026-12-22",
   "https://playactivate.com/fr-ca/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/fr-ca/tournoi-des-champions": "2026-12-18",
   "https://playactivate.com/fr-ca/politique-de-confidentialite": "2026-12-15",
@@ -8428,7 +8690,46 @@
   "https://playactivate.com/fr-ca/don-communautaire",
   "https://playactivate.com/fr-ca/sfe-holidays",
   "https://playactivate.com/fr-ca/e-commerce-website-disclosures",
-  "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions"
+  "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions",
+  "https://playactivate.com/media-pass-request",
+  "https://playactivate.com/fr-ca/media-pass-request",
+  "https://playactivate.com/fr-ca/c-est-quoi-activate",
+  "https://playactivate.com/fr-ca/mode-team",
+  "https://playactivate.com/fr-ca/mode-open",
+  "https://playactivate.com/fr-ca/quebec-conditions-generales",
+  "https://playactivate.com/fr-ca/resultats",
+  "https://playactivate.com/fr-ca/groupes-scolaires",
+  "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec",
+  "https://playactivate.com/fr-ca/groupes-fetes",
+  "https://playactivate.com/fr-ca/cartes-cadeaux",
+  "https://playactivate.com/fr-ca/salles",
+  "https://playactivate.com/fr-ca/faq",
+  "https://playactivate.com/fr-ca/evenements-dentreprise",
+  "https://playactivate.com/fr-ca/fetes-danniversaire",
+  "https://playactivate.com/fr-ca/franchisage",
+  "https://playactivate.com/fr-ca/contact",
+  "https://playactivate.com/fr-ca/carrieres",
+  "https://playactivate.com/fr-ca/a-propos",
+  "https://playactivate.com/fr-ca/brevets",
+  "https://playactivate.com/fr-ca/a-savoir-avant-de-venir",
+  "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
+  "https://playactivate.com/fr-ca/holiday-group-party-2026",
+  "https://playactivate.com/fr-ca/decharge",
+  "https://playactivate.com/fr-ca/emplacements",
+  "https://playactivate.com/fr-ca/media",
+  "https://playactivate.com/promotion/hq_play4less_2026/locations",
+  "https://playactivate.com/location/tulsa/groups-parties",
+  "https://playactivate.com/location/tulsa/birthday-parties",
+  "https://playactivate.com/location/tulsa/school-groups",
+  "https://playactivate.com/location/tulsa/corporate-events",
+  "https://playactivate.com/location/miami/groups-parties",
+  "https://playactivate.com/location/miami/birthday-parties",
+  "https://playactivate.com/location/miami/school-groups",
+  "https://playactivate.com/location/miami/corporate-events",
+  "https://playactivate.com/location/boston-burlington/groups-parties",
+  "https://playactivate.com/location/boston-burlington/birthday-parties",
+  "https://playactivate.com/location/boston-burlington/school-groups",
+  "https://playactivate.com/location/boston-burlington/corporate-events"
  ],
  "seen": {
   "prices": [],

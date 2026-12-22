@@ -1,6 +1,6 @@
 {
  "explorers": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -21,11 +21,11 @@
   "shotAt": null
  },
  "magicplanet": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.magicplanetmena.com/en-ae",
   "reachable": true,
   "pagesWatched": 39,
-  "pagesKnown": 90,
+  "pagesKnown": 87,
   "sitemapPages": 0,
   "news": 10,
   "owner": null,
@@ -665,16 +665,16 @@
   "logo": "https://www.magicplanetmena.com/_next/image?url=%2Fassets%2Flogo_compact_5030cf2965_58fe0d82f4.png&w=256&q=100",
   "icon": null,
   "shot": "shots/magicplanet.jpg",
-  "shotAt": "2026-12-22T01:47:02.589Z"
+  "shotAt": "2026-12-22T03:39:09.357Z"
  },
  "kidzania": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://dubai.kidzania.com/en-ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 47,
   "sitemapPages": 12,
-  "news": 0,
+  "news": 28,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidzaniaAE",
@@ -753,11 +753,6 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
-    "title": "What is KidZania | KidZania Dubai",
-    "ok": true
-   },
-   {
     "url": "https://dubai.kidzania.com/files/8032",
     "title": "",
     "ok": true
@@ -768,13 +763,13 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/files/7952",
+    "url": "https://dubai.kidzania.com/files/8025",
     "title": "",
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/files/8025",
-    "title": "",
+    "url": "https://dubai.kidzania.com/en-ae/pages/what-is-kidzania",
+    "title": "What is KidZania | KidZania Dubai",
     "ok": true
    },
    {
@@ -785,6 +780,11 @@
    {
     "url": "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption",
     "title": "Redeeming KidZos | KidZania Dubai",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/files/7952",
+    "title": "",
     "ok": true
    },
    {
@@ -843,13 +843,13 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/ar-ae/coming-soon/index",
-    "title": "كيدزانيا دبي",
+    "url": "https://dubai.kidzania.com/files/3615",
+    "title": "",
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/files/3615",
-    "title": "",
+    "url": "https://dubai.kidzania.com/ar-ae/coming-soon/index",
+    "title": "كيدزانيا دبي",
     "ok": true
    },
    {
@@ -868,17 +868,17 @@
     "ok": true
    },
    {
-    "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
-    "title": "",
-    "ok": true
-   },
-   {
     "url": "https://dubai.kidzania.com/ar-ae/pages/cookie-policy",
     "title": "",
     "ok": true
    },
    {
     "url": "https://dubai.kidzania.com/en-ae/pages/cookie-details",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
     "title": "",
     "ok": true
    },
@@ -1410,10 +1410,10 @@
   "logo": "https://d1eilicilqktnj.cloudfront.net/system_configs/white_logos/26/original/kz-logo-2-white.svg?1531902824",
   "icon": "https://dubai.kidzania.com/assets/apple-touch-icon.png",
   "shot": "shots/kidzania.jpg",
-  "shotAt": "2026-12-22T01:47:02.588Z"
+  "shotAt": "2026-12-22T03:39:09.356Z"
  },
  "funcity": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://funcityarabia.com/en-ae",
   "reachable": true,
   "pagesWatched": 27,
@@ -1808,10 +1808,10 @@
   "logo": "https://funcityarabia.com/images/fc-logo.svg",
   "icon": "https://funcityarabia.com/apple-touch-icon.png",
   "shot": "shots/funcity.jpg",
-  "shotAt": "2026-12-22T01:47:02.585Z"
+  "shotAt": "2026-12-22T03:39:09.353Z"
  },
  "woohoo": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://woo-hoo.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -2132,10 +2132,10 @@
   "logo": "https://woo-hoo.ae/images/woo-hoo-logo-white.webp",
   "icon": "https://woo-hoo.ae/apple-touch-icon.png",
   "shot": "shots/woohoo.jpg",
-  "shotAt": "2026-12-22T01:47:02.591Z"
+  "shotAt": "2026-12-22T03:39:09.359Z"
  },
  "bounce": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://bounce.ae",
   "reachable": true,
   "pagesWatched": 40,
@@ -2202,13 +2202,13 @@
     "ok": true
    },
    {
-    "url": "https://bounce.ae/Book-Now",
-    "title": "Book Your Bounce Session at Any UAE Location | Bounce",
+    "url": "https://bounce.ae/parties-events/parties",
+    "title": "Kids Birthday Party Packages Dubai | Fully hosted at BOUNCE",
     "ok": true
    },
    {
-    "url": "https://bounce.ae/parties-events/parties",
-    "title": "Kids Birthday Party Packages Dubai | Fully hosted at BOUNCE",
+    "url": "https://bounce.ae/Book-Now",
+    "title": "Book Your Bounce Session at Any UAE Location | Bounce",
     "ok": true
    },
    {
@@ -3038,18 +3038,18 @@
    "ALJADA, SHARJAH",
    "GET READY FOR MORE | BOUNCE ACTION!",
    "OFFERS AND PRICING",
+   "BOUNCE TICKET PRICES",
    "1 HOUR PASS",
    "1 HOUR PASS - MINIBOUNCE ZONE",
    "MINIBOUNCE ZONE MULTI VISIT PASS",
-   "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+   "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
    "1 HOUR + POPCORN 🍿",
    "MINIBUDDIES",
    "MINIBOUNCE TICKET PRICE",
    "READY FOR MORE? LET'S GET JUMPING!",
    "PARTIES AND EVENTS WITH MORE VIBES",
    "UNFORGETTABLE BIRTHDAY PARTIES",
-   "LADIES NIGHT VIBES",
-   "WHY BOUNCE IS THE PERFECT EVENT VENUE"
+   "EPIC PARTIES MADE MINI"
   ],
   "images": [
    {
@@ -3087,14 +3087,14 @@
   "logo": "https://bounce.ae/wp-content/uploads/2025/05/logo-bounce-1.svg",
   "icon": "https://bounce.ae/wp-content/uploads/2025/06/cropped-BOUNCE-FAVICON_UBER-180x180.png",
   "shot": "shots/bounce.jpg",
-  "shotAt": "2026-12-22T01:47:02.585Z"
+  "shotAt": "2026-12-22T03:39:09.353Z"
  },
  "olioli": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://olioli.ae",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 9,
+  "news": 0,
   "owner": null,
   "social": {
    "youtube": "https://youtube.com/@oliolichildrensmuseum3171",
@@ -3904,10 +3904,10 @@
   "logo": "https://olioli.ae/wp-content/uploads/2023/08/footer-logo.png",
   "icon": "https://olioli.ae/wp-content/uploads/2023/09/cropped-cropped-star-ylw-180x180.png",
   "shot": "shots/olioli.jpg",
-  "shotAt": "2026-12-22T01:47:02.589Z"
+  "shotAt": "2026-12-22T03:39:09.357Z"
  },
  "adventureisland": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://adventureisland.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -4210,15 +4210,15 @@
   "logo": "https://adventureisland.ae/wp-content/uploads/2025/02/Little-island-logo-01-01-2.png",
   "icon": "https://adventureisland.ae/wp-content/uploads/2025/02/cropped-Image-9-180x180.png",
   "shot": "shots/adventureisland.jpg",
-  "shotAt": "2026-12-22T01:47:02.583Z"
+  "shotAt": "2026-12-22T03:39:09.352Z"
  },
  "activate": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://playactivate.com",
   "reachable": true,
-  "pagesWatched": 24,
-  "pagesKnown": 855,
-  "sitemapPages": 844,
+  "pagesWatched": 15,
+  "pagesKnown": 857,
+  "sitemapPages": 846,
   "news": 24,
   "owner": "Activate Games",
   "social": {
@@ -4234,34 +4234,209 @@
     "ok": true
    },
    {
+    "url": "https://playactivate.com/media-pass-request",
+    "title": "Media Pass Request | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/media-pass-request",
+    "title": "Media Pass Request | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/c-est-quoi-activate",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/mode-team",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/mode-open",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/quebec-conditions-generales",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/resultats",
+    "title": "Scores & Rewards | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/groupes-scolaires",
+    "title": "School Field Trips & Groups | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/groupes-fetes",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/cartes-cadeaux",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/salles",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/faq",
+    "title": "FAQs | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/evenements-dentreprise",
+    "title": "Corporate Events & Team Building | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/fetes-danniversaire",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/franchisage",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/contact",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/carrieres",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/a-propos",
+    "title": "The Origin Story | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/brevets",
+    "title": "Patents | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/a-savoir-avant-de-venir",
+    "title": "Know Before You Go | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/holiday-group-party-2026",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/decharge",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/emplacements",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/fr-ca/media",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/promotion/hq_play4less_2026/locations",
+    "title": "Play 4 Less T&C",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/location/tulsa/groups-parties",
+    "title": "Groups & Parties in Tulsa | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/location/tulsa/birthday-parties",
+    "title": "Birthday Parties in Tulsa | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/location/tulsa/school-groups",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/tulsa/corporate-events",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/miami/groups-parties",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/miami/birthday-parties",
+    "title": "Birthday Parties in Miami | Activate Games",
+    "ok": true
+   },
+   {
+    "url": "https://playactivate.com/location/miami/school-groups",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/miami/corporate-events",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/boston-burlington/groups-parties",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/boston-burlington/birthday-parties",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/boston-burlington/school-groups",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://playactivate.com/location/boston-burlington/corporate-events",
+    "title": "Corporate Events in Burlington | Activate Games",
+    "ok": true
+   },
+   {
     "url": "https://playactivate.com/promotions/sf-participating-locations",
     "title": "Participating Locations | Activate Games",
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location",
     "title": "Live-action gaming venue sets opening date for Cincinnati location",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/activate-the-new-way-to-play-expands-internationally",
@@ -4284,24 +4459,9 @@
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta",
     "title": "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/media/patents-assigned-to-activate-games-inc",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-breakout-games",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/media/oak-brook-activate-games-now-open",
@@ -4334,21 +4494,6 @@
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/media/activate-games-is-coming-to-lexington",
     "title": "Activate Games is Coming to Lexington | Activate Games",
     "ok": true
@@ -4379,21 +4524,6 @@
     "ok": true
    },
    {
-    "url": "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/fr-ca/tournoi-des-champions",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/las-vegas-town-square",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://playactivate.com/fr-ca/politique-de-confidentialite",
     "title": "Privacy Policy | Activate Games",
     "ok": true
@@ -4407,21 +4537,6 @@
     "url": "https://playactivate.com/fr-ca/fall-free-90-minute-admission-terms-and-conditions",
     "title": "Modalités et conditions de l’offre automnale d’entrée gratuite de 90 minutes",
     "ok": true
-   },
-   {
-    "url": "https://playactivate.com/fr-ca/don-communautaire",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/fr-ca/sfe-holidays",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://playactivate.com/fr-ca/e-commerce-website-disclosures",
-    "title": "",
-    "ok": false
    },
    {
     "url": "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions",
@@ -5254,6 +5369,11 @@
   ],
   "dates": [
    {
+    "what": "LEVEL UP YOUR GIFTS! Save 20% when you buy $50+ in gift cards with code DEC26 by .",
+    "when": "Dec 25",
+    "url": "https://playactivate.com/location/boston-burlington"
+   },
+   {
     "what": "Save 20% on gift card purchases of $50 or more, now through .",
     "when": "Dec 25",
     "url": "https://playactivate.com/promotions/sf-participating-locations"
@@ -5397,11 +5517,6 @@
     "what": "The World’s Only Active Gaming Experience Brings Fun to Durham Region",
     "when": "FEBRUARY 11, 2025",
     "url": "https://playactivate.com/media/the-world-s-only-active-gaming-experience-brings-fun-to-durham-region"
-   },
-   {
-    "what": "Pickering, ON ( ) Activate Games is excited to announce the grand opening of its newest location in Pickering, Ontario, on Tuesday, . To celebrate, guests are i",
-    "when": "February 11, 2024",
-    "url": "https://playactivate.com/media/the-world-s-only-active-gaming-experience-brings-fun-to-durham-region"
    }
   ],
   "headings": [
@@ -5412,39 +5527,39 @@
    "Ways to Play",
    "Open Mode",
    "THE GAMES AWAIT",
-   "Give the gift of play. Get 20% off.",
-   "Alabama",
-   "Georgia",
-   "Illinois",
-   "Indiana",
-   "Kansas",
-   "Kentucky",
-   "Massachusetts",
-   "Michigan",
-   "Missouri",
-   "Nevada",
-   "New Jersey",
-   "New York",
-   "North Carolina",
-   "Ohio",
-   "Texas",
-   "Activate, the New Way To Play, Expands Internationally",
-   "More Posts",
-   "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
-   "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
-   "Sign up for emails from Winnipeg (East)",
-   "LEVEL-UP YOUR NEXT EVENT",
-   "Activate Games opening NEW Birmingham location in December",
-   "Activate Games to open first Alabama location in Birmingham",
-   "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
-   "OAK BROOK | Activate Games now open",
-   "Activate gaming facility now open in Brampton",
-   "Activate Games is Coming to Lexington",
-   "The nation's first live-action gaming experience to open in Louisville",
-   "Activate Games is bringing an immersive gaming experience to Louisville",
-   "MODALITÉS ET CONDITIONS",
-   "Welcome to ACTIVATE!",
-   "III. Supplemental Terms and Conditions for ACTIVATE programs"
+   "Laissez-passer médias et influenceurs",
+   "Media Pass Request",
+   "C'est game over pour les ateliers et les retraites classiques",
+   "Organiser un événement sans le travail en plus",
+   "Dis adieu aux exercices de confiance plates",
+   "COMMENT TOUT A COMMENCÉ",
+   "Comment tout a commencé",
+   "Activate a commencé dans un cabanon",
+   "DES CHIFFRES TELLEMENT BONS QU’ON DIRAIT DES CODES DE TRICHE",
+   "Prépare ta première visite",
+   "FAIS PASSER TON PROCHAIN ÉVÉNEMENT AU NIVEAU SUPÉRIEUR",
+   "BREVETS",
+   "À SAVOIR AVANT DE VENIR",
+   "Les règles de base",
+   "Ici, on bouge, on ne scrolle pas",
+   "Les enfants ont besoin de renfort",
+   "Bonne humeur obligatoire",
+   "Comment s'habiller?",
+   "Quoi faire avant d'arriver",
+   "Réserve tôt",
+   "Crée un compte",
+   "Il y a quels types de jeux?",
+   "LES JEUX T'ATTENDENT",
+   "Plus que des jeux",
+   "GROUPS & PARTIES",
+   "Level-up your next birthday",
+   "Nothing teaches students like play",
+   "It's game over for traditional workshops and retreats",
+   "Book a Large Group",
+   "Event planning without the extra work",
+   "Say goodbye to boring trust exercises",
+   "What do we need?",
+   "Date & Time"
   ],
   "images": [
    {
@@ -5492,10 +5607,10 @@
   "logo": null,
   "icon": "https://playactivate.com/favicon.ico",
   "shot": "shots/activate.jpg",
-  "shotAt": "2026-12-22T01:47:02.583Z"
+  "shotAt": "2026-12-22T03:39:09.352Z"
  },
  "missionplay": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.thegalleria.ae/en/play/mission-play-by-mattel",
   "reachable": true,
   "pagesWatched": 1,
@@ -5576,10 +5691,10 @@
   "logo": "https://www.thegalleria.ae/sites/default/files/logo-b-en.svg",
   "icon": "https://www.thegalleria.ae/themes/custom/galleria/images/favicon.ico",
   "shot": "shots/missionplay.jpg",
-  "shotAt": "2026-12-22T01:47:02.589Z"
+  "shotAt": "2026-12-22T03:39:09.357Z"
  },
  "gogovillage": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://gogovillage.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -6089,10 +6204,10 @@
   "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
   "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
   "shot": "shots/gogovillage.jpg",
-  "shotAt": "2026-12-22T01:47:02.586Z"
+  "shotAt": "2026-12-22T03:39:09.354Z"
  },
  "blackbunny": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.blackbunny.ae",
   "reachable": false,
   "pagesWatched": 0,
@@ -6260,10 +6375,10 @@
   "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
   "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
   "shot": "shots/blackbunny.jpg",
-  "shotAt": "2026-12-22T01:47:02.584Z"
+  "shotAt": "2026-12-22T03:39:09.352Z"
  },
  "houseofhype": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.house-of-hype.com",
   "reachable": true,
   "pagesWatched": 38,
@@ -6665,7 +6780,7 @@
     "w": 1280
    },
    {
-    "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0MjQ4NTgyNDA2MTA3MjI0NQ%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3Drt4u-T9WU-MQ7kNvwEmkk8v%26_nc_oc%3DAdqfg4NMnBAtbQ1lceJcU5QTa5kOkL8kLI0CS51VhG97j0nq_1i-CBiPvnJZfFEPXdQ%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3D0aH1nKcyp4e1A_2hIsvnAQ%26_nc_tpa%3DQ5bMBQLgkkT2njROSQUf_1juXW_UpMHYHxrRj9WkzuvKz751hAvTYDQzJAz5EpYwAxd6-eHy-gZ9rtFs%26_nc_ct%3DFQQlAhUKLDwVChUCAAAA%26oh%3D00_AQUtzK2In3EQBW-8-NU5Y5woVmb4qtgcc-jL0h_Q1rzytw%26oe%3D6B2F8C70&w=1920&q=75",
+    "src": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fscontent-iad3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F937669844_18112932698627131_5039780880177733812_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26_nc_map%3Durlgen_bucketless%26ig_cache_key%3DNDA0MjQ4NTgyNDA2MTA3MjI0NQ%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3Drt4u-T9WU-MQ7kNvwGYlB__%26_nc_oc%3DAdp3wM_ZpYJIj_eYLPtqheYjTXUQY4woKY1zLaMOIhY831e5rGpKuCOzm0ad671Ia98%26_nc_zt%3D23%26_nc_ht%3Dscontent-iad3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DmHtro1A1P85mnt9mPDbBfQ%26_nc_tpa%3DQ5bMBQKLvk_Uz9Rrnn9TXLfVC2SUlYIPhEqMTvSBDhqvNyXaYVIIUb38wXbfpEvFwpFYUdJGSvInM4uX%26_nc_ct%3DFQQlAhUKLDwVChUCAAAA%26oh%3D00_AQUzf2AjgFEns7EWGlW7rG0bMTwz5he4xY5OpGnTublO6Q%26oe%3D6B2FC4B0&w=1920&q=75",
     "alt": "insta post",
     "w": 800
    }
@@ -6674,10 +6789,10 @@
   "logo": "https://www.house-of-hype.com/_next/image?url=https%3A%2F%2Fhoh-ksa-website.s3.me-central-1.amazonaws.com%2Ffooter_Logo_2ff959b232.png&w=1920&q=75",
   "icon": "https://www.house-of-hype.com/icon.ico",
   "shot": "shots/houseofhype.jpg",
-  "shotAt": "2026-12-22T01:47:02.586Z"
+  "shotAt": "2026-12-22T03:39:09.354Z"
  },
  "sparkys": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://ae.sparkysme.com",
   "reachable": true,
   "pagesWatched": 5,
@@ -6826,10 +6941,10 @@
   "logo": "https://ae.sparkysme.com/images/logo_Sparkys.png",
   "icon": "https://ae.sparkysme.com/favicon.ico",
   "shot": "shots/sparkys.jpg",
-  "shotAt": "2026-12-22T01:47:02.590Z"
+  "shotAt": "2026-12-22T03:39:09.359Z"
  },
  "cheekymonkeys": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -6850,7 +6965,7 @@
   "shotAt": null
  },
  "adventurehq": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://adventurehq.ae",
   "reachable": true,
   "pagesWatched": 2,
@@ -6929,7 +7044,7 @@
   "shotAt": null
  },
  "airmaniax": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://airmaniax.com",
   "reachable": false,
   "pagesWatched": 0,
@@ -7094,10 +7209,10 @@
   "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
   "icon": null,
   "shot": "shots/airmaniax.jpg",
-  "shotAt": "2026-12-22T01:47:02.584Z"
+  "shotAt": "2026-12-22T03:39:09.352Z"
  },
  "fabyland": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://nakheelmall.ae/en/shops/fabyland",
   "reachable": true,
   "pagesWatched": 1,
@@ -7144,10 +7259,10 @@
   "logo": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6925a6da95c6678791685e99_palm-jumeirah-mall-logo.svg",
   "icon": "https://cdn.prod.website-files.com/6925a4ea276ebac30ee5c5ff/6942ac8ff680ed6e8299677e_pjm%20256.png",
   "shot": "shots/fabyland.jpg",
-  "shotAt": "2026-12-22T01:47:02.585Z"
+  "shotAt": "2026-12-22T03:39:09.353Z"
  },
  "zamania": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://zamania.ae",
   "reachable": true,
   "pagesWatched": 11,
@@ -7876,10 +7991,10 @@
   "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
   "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
   "shot": "shots/zamania.jpg",
-  "shotAt": "2026-12-22T01:47:02.592Z"
+  "shotAt": "2026-12-22T03:39:09.360Z"
  },
  "leoloona": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://leoloona.ae",
   "reachable": true,
   "pagesWatched": 33,
@@ -8784,10 +8899,10 @@
   "logo": "https://leoloona.ae/wp-content/uploads/2024/12/header-logo.png",
   "icon": "https://leoloona.ae/wp-content/uploads/2025/11/cropped-favicon-180x180.png",
   "shot": "shots/leoloona.jpg",
-  "shotAt": "2026-12-22T01:47:02.588Z"
+  "shotAt": "2026-12-22T03:39:09.356Z"
  },
  "kidoos": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.kidoos-uae.com",
   "reachable": true,
   "pagesWatched": 40,
@@ -9207,10 +9322,10 @@
   "logo": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/e61dfff3-84b4-41fa-a3fc-ceb212f7730f/Kidoos+logo+2019.png?format=1500w",
   "icon": "https://images.squarespace-cdn.com/content/v1/686a68caa337cb7d77312fa9/cd864b44-cf32-4277-bc62-dd89cf40a886/favicon.ico?format=100w",
   "shot": "shots/kidoos.jpg",
-  "shotAt": "2026-12-22T01:47:02.587Z"
+  "shotAt": "2026-12-22T03:39:09.355Z"
  },
  "zeal": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://zealcentre.ae",
   "reachable": true,
   "pagesWatched": 37,
@@ -9615,10 +9730,10 @@
   "logo": "https://zealcentre.ae/media/1047/zeal-entertainment-centre-logo.png",
   "icon": "https://zealcentre.ae/Assets/favicon//apple-touch-icon.png",
   "shot": "shots/zeal.jpg",
-  "shotAt": "2026-12-22T01:47:02.592Z"
+  "shotAt": "2026-12-22T03:39:09.360Z"
  },
  "kidzfactory": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://kidzfactory-uae.com",
   "reachable": true,
   "pagesWatched": 14,
@@ -9714,16 +9829,6 @@
     "ok": true
    },
    {
-    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
-    "title": "",
-    "ok": false
-   },
-   {
-    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
-    "title": "",
-    "ok": false
-   },
-   {
     "url": "https://kidzfactory-uae.com/factory-goes-outdoor/%7B%7B%7B%20data.url%20%7D%7D%7D",
     "title": "",
     "ok": false
@@ -9740,6 +9845,16 @@
    },
    {
     "url": "https://kidzfactory-uae.com/at-the-factory/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.url%20%7D%7D%7D",
+    "title": "",
+    "ok": false
+   },
+   {
+    "url": "https://kidzfactory-uae.com/how-it-began/%7B%7B%7B%20data.editLink%20%7D%7D%7D",
     "title": "",
     "ok": false
    },
@@ -9889,7 +10004,7 @@
   "shotAt": null
  },
  "wahooo": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9910,7 +10025,7 @@
   "shotAt": null
  },
  "funscape": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9931,7 +10046,7 @@
   "shotAt": null
  },
  "adventurehub": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9954,7 +10069,7 @@
   "shotAt": null
  },
  "hawa": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -9977,7 +10092,7 @@
   "shotAt": null
  },
  "yellowsubmarine": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -10000,7 +10115,7 @@
   "shotAt": null
  },
  "yabeela": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://yabeela.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -10028,7 +10143,7 @@
   "shotAt": null
  },
  "funworks": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://funworks.ae/en-ae",
   "reachable": true,
   "pagesWatched": 21,
@@ -10313,10 +10428,10 @@
   "logo": "https://funworks.ae/img/base/logo-fw-en.png",
   "icon": "https://funworks.ae/favicon/fw/apple-touch-icon.png",
   "shot": "shots/funworks.jpg",
-  "shotAt": "2026-12-22T01:47:02.585Z"
+  "shotAt": "2026-12-22T03:39:09.353Z"
  },
  "booboolaand": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.booboolaand.com",
   "reachable": true,
   "pagesWatched": 40,
@@ -11932,10 +12047,10 @@
   "logo": "https://www.booboolaand.com/assets/logo.webp?dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
   "icon": "https://www.booboolaand.com/apple-icon.png?apple-icon.2squmoqputaz9.png?dpl=dpl_5ReYpd9Um3tezzCQ2x2B1iAHR1oX",
   "shot": "shots/booboolaand.jpg",
-  "shotAt": "2026-12-22T01:47:02.584Z"
+  "shotAt": "2026-12-22T03:39:09.352Z"
  },
  "locobear": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://locobear.ae",
   "reachable": true,
   "pagesWatched": 34,
@@ -12588,10 +12703,10 @@
   "logo": "https://locobear.ae/wp-content/uploads/2026/01/logo-bw-600x173.png",
   "icon": "https://locobear.ae/wp-content/uploads/2026/06/Favicon_64.png",
   "shot": "shots/locobear.jpg",
-  "shotAt": "2026-12-22T01:47:02.589Z"
+  "shotAt": "2026-12-22T03:39:09.357Z"
  },
  "abracadabra": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.abracadabra.ae",
   "reachable": true,
   "pagesWatched": 22,
@@ -12941,10 +13056,10 @@
   "logo": "https://static.wixstatic.com/media/1ae557_7e90ef551fb947399898abc54dcaf010~mv2.png/v1/crop/x_227,y_226,w_1057,h_334/fill/w_49,h_15,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/LOGO_white_transparant_balloncolour.png",
   "icon": "https://static.wixstatic.com/media/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/1ae557_5db7c45089214873854fc825c14a712f%7Emv2.png",
   "shot": "shots/abracadabra.jpg",
-  "shotAt": "2026-12-22T01:47:02.583Z"
+  "shotAt": "2026-12-22T03:39:09.351Z"
  },
  "orangewheels": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://orangewheels.com/en",
   "reachable": true,
   "pagesWatched": 21,
@@ -13404,10 +13519,10 @@
   "logo": "https://ik.imagekit.io/jdrmgoavu/orange-wheels/production/media/ow-uae-logo_KPrIBhe1D.png",
   "icon": "https://orangewheels.com/favicon.png",
   "shot": "shots/orangewheels.jpg",
-  "shotAt": "2026-12-22T01:47:02.589Z"
+  "shotAt": "2026-12-22T03:39:09.357Z"
  },
  "madcap": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -13428,13 +13543,13 @@
   "shotAt": null
  },
  "kidshq": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://kidshq.ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 191,
   "sitemapPages": 90,
-  "news": 3,
+  "news": 1,
   "owner": "Kids HQ Arcade LLC",
   "social": {
    "facebook": "https://www.facebook.com/kidshq",
@@ -15175,7 +15290,7 @@
    "UNFORGETTABLE BIRTHDAY PARTIES AND FUN-FILLED CAMPS",
    "Come celebrate your birthdays",
    "HOST UNFORGETTABLE BIRTHDAYS AT KIDS HQ",
-   "BIRTHDAY PACKAGES 🎁",
+   "BIRTHDAY PACKAGES",
    "SILVER SPARKLE",
    "CELEBRATE NOW, PAY LATER WITH",
    "THEMES",
@@ -15228,10 +15343,10 @@
   "logo": "https://kidshq.ae/wp-content/uploads/2022/01/Flipped-logo-08-1-2048x890-1-768x334.webp",
   "icon": "https://kidshq.ae/wp-content/uploads/2023/12/cropped-Asset-1-1-180x180.png",
   "shot": "shots/kidshq.jpg",
-  "shotAt": "2026-12-22T01:47:02.587Z"
+  "shotAt": "2026-12-22T03:39:09.355Z"
  },
  "snowad": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
   "reachable": true,
   "pagesWatched": 1,
@@ -15492,10 +15607,10 @@
   "logo": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/snow_abu_dhabi_logoc17df25926624dcaba05803b6136015f.png?sfvrsn=bf6d686e_1",
   "icon": "https://www.skidxb.com/apple-touch-icon.png",
   "shot": "shots/snowad.jpg",
-  "shotAt": "2026-12-22T01:47:02.590Z"
+  "shotAt": "2026-12-22T03:39:09.358Z"
  },
  "theblast": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://theblastbh.com",
   "reachable": true,
   "pagesWatched": 1,
@@ -15533,10 +15648,10 @@
   "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
   "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
   "shot": "shots/theblast.jpg",
-  "shotAt": "2026-12-22T01:47:02.591Z"
+  "shotAt": "2026-12-22T03:39:09.359Z"
  },
  "madpark": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": null,
   "reachable": null,
   "pagesWatched": 0,
@@ -15557,7 +15672,7 @@
   "shotAt": null
  },
  "play360": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://360-play.me/bahrain",
   "reachable": true,
   "pagesWatched": 40,
@@ -16629,16 +16744,16 @@
   "logo": "https://360-play.me/storage/image/Logo.png",
   "icon": "https://360-play.me/storage/image/favicon.ico",
   "shot": "shots/play360.jpg",
-  "shotAt": "2026-12-22T01:47:02.590Z"
+  "shotAt": "2026-12-22T03:39:09.358Z"
  },
  "kidszone": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://www.kidszone.ae",
   "reachable": true,
   "pagesWatched": 40,
   "pagesKnown": 78,
   "sitemapPages": 74,
-  "news": 24,
+  "news": 25,
   "owner": null,
   "social": {
    "instagram": "https://www.instagram.com/kidszonedubai",
@@ -17726,22 +17841,32 @@
     "w": 800
    },
    {
-    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968995979_18663591829060780_8516132807059224985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SzajrU20DqUQ7kNvwGlNM2j&_nc_oc=Adp007IFGuXcWWX3STGDfUBhSYrR8IJpqETYZ1q7JfDbLCwONNEBif8tGJnZW7gjAhc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=yqk3qKaNwo2pXm26bEp4Vw&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQW4COhtKuvZiETM8V2dmIm5t3k-W8etN3v1hpCEOX6PaQ&oe=6B2FAD19",
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968995979_18663591829060780_8516132807059224985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SzajrU20DqUQ7kNvwGlNM2j&_nc_oc=Adp007IFGuXcWWX3STGDfUBhSYrR8IJpqETYZ1q7JfDbLCwONNEBif8tGJnZW7gjAhc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWGG2K1zjULbx8WXZuaCx5nUXHv_B13BHF3663u_Yjh1A&oe=6B2FAD19",
     "alt": "🎁 GIVEAWAY: win a free play visit at Kids Zone!\n\nTo enter:\n1. Follow @kidszonedubai\n2. Like this pos",
     "w": 1080
    },
    {
-    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958218004_18663344083060780_8210710735166092644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Qo_XuHGg9OsQ7kNvwGJv5ns&_nc_oc=AdpVfCkad6S__n1vZN0C00fCzsKrODgfHegVcgaycX81Sh5Gpd9O73bDsY5bFmbDJRg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=yqk3qKaNwo2pXm26bEp4Vw&_nc_tpa=Q5bMBQJaAZ6FFgBXkY1zt34zxTeVEYUjZacLwAC0qQ2X1imsIv_VtIAEiJjqwqCr9b3MAcqq_BQbwpoOYA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUpSjBq2wKepYljLQgH-gpSYv_12_IxcVj9-_GlI9bRjQ&oe=6B2FAFAA",
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958685604_18663390706060780_3773826341173745450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ocuvh1Tjxs8Q7kNvwFaZ2Tk&_nc_oc=AdpRbb5s6Bsw9W_4wGEmWgTDBSVx9aQiZxFNI876f_UmUfbCV3xq5XuRK-QBsYDrgE4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQLzoULjLjo9KHvVSI3rEEiP1srj49Aqmt7zu58uoLMjbP6-nEnOqFx4tIjqejXCrh0IWrEbG8I-LQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXwDWaT41tsIqxQfT5b5K4rqnLlYMOqU1cOAlLgsqo-KQ&oe=6B2FD0CA",
+    "alt": "Celebrate the magic of Christmas at Kids Zone! 🎄✨❤️\n\nA day filled with laughter, smiles, festive fun",
+    "w": 720
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958218004_18663344083060780_8210710735166092644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Qo_XuHGg9OsQ7kNvwGJv5ns&_nc_oc=AdpVfCkad6S__n1vZN0C00fCzsKrODgfHegVcgaycX81Sh5Gpd9O73bDsY5bFmbDJRg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQI4X0NONecXKo2f8LElPYT_ZoMDt5CTuttG2n6huBl-p7yBHOjzRH_8sKbugK1Pn4csbkbvvf6XrA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWnPPwDLse_p7B6ry-oD8FxY9IdljMHUXEjjD_e8gq1sA&oe=6B2FAFAA",
     "alt": "Is your little one ready for nursery next year? 🎒\nCircle time and songs, phonics and numbers, art an",
     "w": 1080
    },
    {
-    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901723_18662572318060780_1719795193033592597_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ohj5ZENHi9EQ7kNvwFeCZgv&_nc_oc=Adrwp37LadoicNo0NzebWmhewiRrEEC-Z0o1JGs-uqVGF8U_iOLOa3LbA_LZwp82k7g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=yqk3qKaNwo2pXm26bEp4Vw&_nc_tpa=Q5bMBQJR94CeiuL4pzcoudCYQVkvUCokKdU-XB5_uqevgkXvxy8nxnGgwmxnVuELpGNH_gYlrnIvC9XrQQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVSf3ybkkKOBxsfTxAyORCLqTsI2aSeFZIev9v9kkWFOg&oe=6B2F9A77",
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966320847_18663049504060780_4945559604384338636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cHACdCE4-_MQ7kNvwFJnI-g&_nc_oc=AdoCQm78k_8TT-8vNYvuGU4L_kIlq9BoNYXDf_0yUnCi9iFnw7FmMHfzEckHkBThaGA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQJlCT3kMG7yTstLejW4KXymHaGWL3oEN5NXhnAkRd9VPEt5nDeE8mLWe0sA4P1uzLSVKNEvSsEuiA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW23YFHfxJWLeMbTSqauffxD_NTAdgdydMfhlWqOIYOsg&oe=6B2FAA13",
+    "alt": "Too much energy this weekend? ⚡\nThe slide and ball pit, the trampoline and the arcade: they play it",
+    "w": 1080
+   },
+   {
+    "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901723_18662572318060780_1719795193033592597_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ohj5ZENHi9EQ7kNvwFeCZgv&_nc_oc=Adrwp37LadoicNo0NzebWmhewiRrEEC-Z0o1JGs-uqVGF8U_iOLOa3LbA_LZwp82k7g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQK_oUlW0DnbMcYd5VzjSRBnAq6Zn-6IqBYFf5wa5twCaM9xCi5bpKTwCj6k92ciQiCAoGg6suC82Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV3_LBcPhzACB_zlmEmect1odIIlMrlpayXEiqtqb99xw&oe=6B2FD2B7",
     "alt": "❄️ Winter Camp – Week 1 Recap! ⛄✨\n\nWhat an amazing first week at our Winter Camp! From exciting acti",
     "w": 828
    },
    {
-    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964457224_18662517745060780_2341592304455939708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=joXGvSp2gUcQ7kNvwG4M0gG&_nc_oc=Adqx6EBexEVre-7xY9MLVvrJr2GZHYu0eTUjck7LmmKBFOzi1f6eo9mcqruL65-hpJw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=yqk3qKaNwo2pXm26bEp4Vw&_nc_tpa=Q5bMBQJDpJDb5RFTPGV1QhukUQ4vhmVWJkeSFiYxCEiDDIsBEfB7TZ0OnnXklWrt41vhbG-kFIo7d5xzmA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUJ0E0JXyrSMTnxnfEld5ofOCF1zTiI6BMHhy_Xtzzglw&oe=6B2F9609",
+    "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964457224_18662517745060780_2341592304455939708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=joXGvSp2gUcQ7kNvwG4M0gG&_nc_oc=Adqx6EBexEVre-7xY9MLVvrJr2GZHYu0eTUjck7LmmKBFOzi1f6eo9mcqruL65-hpJw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQK9M0JWJNC_4pFJ47WUKTPu2rox3dO0tjleu2X9LN9VVtWUwaYfMFlSX-nCJ6R3h5jJ7yJpfWT5AA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVXcQnaM_JD-hSQW0v64eSIb1_8noStj3svR9H9AJUabw&oe=6B2FCE49",
     "alt": "Shopping at Dubai Mall this weekend? 🛍️\nLeave the little ones with us to play: the playhouse, the tr",
     "w": 1080
    }
@@ -17750,10 +17875,10 @@
   "logo": "https://www.kidszone.ae/img/logo.webp",
   "icon": "https://www.kidszone.ae/favicon.png?v=2",
   "shot": "shots/kidszone.jpg",
-  "shotAt": "2026-12-22T01:47:02.588Z"
+  "shotAt": "2026-12-22T03:39:09.356Z"
  },
  "thehood": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://thehood.ae",
   "reachable": true,
   "pagesWatched": 40,
@@ -17765,56 +17890,6 @@
   "pages": [
    {
     "url": "https://thehood.ae",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/tree-of-strength-a-workshop-using-creative-expression-for-self-reflection",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/full-term-the-complete-pregnancy-birth-workshop-%f0%9f%a4%8d",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/labour-delivery-and-birth-preparation",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/preparing-your-body-for-birth",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/mamahood-x-medcare-topic-to-be-confirmed",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/your-health-from-motherhood-to-perimenopause",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/babys-first-foods-getting-started-with-solids-%f0%9f%a5%91",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/every-sunday-of-the-month-emergency-paediatric-first-aid-home-safety-tips",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2",
     "title": "",
     "ok": true
    },
@@ -17960,6 +18035,106 @@
    },
    {
     "url": "https://thehood.ae/blog/space-for-kids-activities-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/kids-yoga-dubai-jumeirah",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/art-classes-kids-jumeirah-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/spring-camp-dubai-kids",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/conference-planning-in-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/office-space-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/flexible-workshop-space-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/office-space-for-rent-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/how-to-host-a-workshop-dubai",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/moms-coffee-morning",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/blog/venue-for-coffee-morning",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/tree-of-strength-a-workshop-using-creative-expression-for-self-reflection",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/full-term-the-complete-pregnancy-birth-workshop-%f0%9f%a4%8d",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/labour-delivery-and-birth-preparation",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/preparing-your-body-for-birth",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/mamahood-x-medcare-topic-to-be-confirmed",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/your-health-from-motherhood-to-perimenopause",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/babys-first-foods-getting-started-with-solids-%f0%9f%a5%91",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/every-sunday-of-the-month-emergency-paediatric-first-aid-home-safety-tips",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/art-workshop-drawing-creative-expression-%f0%9f%8e%a8",
+    "title": "",
+    "ok": true
+   },
+   {
+    "url": "https://thehood.ae/event/%f0%9f%8c%bf-paddington-park-pop-up-at-the-hood%f0%9f%8c%bf-2",
     "title": "",
     "ok": true
    },
@@ -19329,56 +19504,6 @@
     "ok": true
    },
    {
-    "url": "https://thehood.ae/blog/kids-yoga-dubai-jumeirah",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/art-classes-kids-jumeirah-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/spring-camp-dubai-kids",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/conference-planning-in-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/office-space-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/flexible-workshop-space-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/office-space-for-rent-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/how-to-host-a-workshop-dubai",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/moms-coffee-morning",
-    "title": "",
-    "ok": true
-   },
-   {
-    "url": "https://thehood.ae/blog/venue-for-coffee-morning",
-    "title": "",
-    "ok": true
-   },
-   {
     "url": "https://thehood.ae/blog/perfect-venue-for-small-event-in-dubai",
     "title": "",
     "ok": true
@@ -19505,14 +19630,14 @@
   "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
   "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
   "shot": "shots/thehood.jpg",
-  "shotAt": "2026-12-22T01:47:02.591Z"
+  "shotAt": "2026-12-22T03:39:09.359Z"
  },
  "popinandplay": {
-  "checkedAt": "2026-12-22T01:47:40.810Z",
+  "checkedAt": "2026-12-22T03:39:50.461Z",
   "site": "https://popinandplay.com",
   "reachable": false,
   "pagesWatched": 0,
-  "news": 9,
+  "news": 0,
   "owner": null,
   "social": {
    "facebook": "https://www.facebook.com/popinandplayuae",
@@ -19715,6 +19840,6 @@
   "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
   "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
   "shot": "shots/popinandplay.jpg",
-  "shotAt": "2026-12-22T01:47:02.590Z"
+  "shotAt": "2026-12-22T03:39:09.358Z"
  }
 }
