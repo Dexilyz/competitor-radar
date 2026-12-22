@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T21:37:03.819Z",
+ "checkedAt": "2026-12-22T01:47:40.810Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -18,6 +18,868 @@
     "Ways to Play",
     "Open Mode",
     "THE GAMES AWAIT"
+   ]
+  },
+  "https://playactivate.com/promotions/sf-participating-locations": {
+   "ok": true,
+   "url": "https://playactivate.com/promotions/sf-participating-locations",
+   "title": "Participating Locations | Activate Games",
+   "h1": "Give the gift of play. Get 20% off.",
+   "description": "View participating locations for these deals.",
+   "prices": {},
+   "offers": {
+    "give the gift of play get 20 off": "Give the gift of play. Get 20% off."
+   },
+   "dates": {
+    "save 20 on gift card purchases of 50 or more now through  dec 25": {
+     "what": "Save 20% on gift card purchases of $50 or more, now through .",
+     "when": "Dec 25"
+    }
+   },
+   "headings": [
+    "Give the gift of play. Get 20% off.",
+    "Alabama",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Kansas",
+    "Kentucky",
+    "Massachusetts",
+    "Michigan",
+    "Missouri",
+    "Nevada",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Texas"
+   ]
+  },
+  "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location": {
+   "ok": false,
+   "url": "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location": {
+   "ok": true,
+   "url": "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location",
+   "title": "Live-action gaming venue sets opening date for Cincinnati location",
+   "h1": "",
+   "description": "Activate Games, a Canadian-founded company, is coming to the former Upper Deck Batting Cages location in Oakley, at 3103 Disney St. The entertainment…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today": {
+   "ok": false,
+   "url": "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-the-new-way-to-play-expands-internationally": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-the-new-way-to-play-expands-internationally",
+   "title": "Activate, the New Way To Play, Expands Internationally",
+   "h1": "Activate, the New Way To Play, Expands Internationally",
+   "description": "Winnipeg, Manitoba, November 14, 2023 - Activate Games Inc. announced today that the company has signed an exclusive partnership with Majid Al Futtaim…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate the new way to play expands internationally november 14 2023": {
+     "what": "Activate, the New Way To Play, Expands Internationally",
+     "when": "NOVEMBER 14, 2023"
+    },
+    "winnipeg manitoba  activate games inc announced today that the company has signed an exclu": {
+     "what": "Winnipeg, Manitoba, - Activate Games Inc. announced today that the company has signed an exclusive partnership with Majid Al Futtaim Entertainment to bring the ",
+     "when": "November 14, 2023"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate, the New Way To Play, Expands Internationally",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-games-opening-new-birmingham-location-in-december": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-opening-new-birmingham-location-in-december",
+   "title": "Activate Games opening NEW Birmingham location in December",
+   "h1": "Activate Games opening NEW Birmingham location in December",
+   "description": "Activate is the world’s first active gaming facility. Not sure what that means? Rather than playing with a traditional controller or even a Virtual…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate games opening new birmingham location in december november 10 2023": {
+     "what": "Activate Games opening NEW Birmingham location in December",
+     "when": "NOVEMBER 10, 2023"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games opening NEW Birmingham location in December",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-games-to-open-first-alabama-location-in-birmingham": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-to-open-first-alabama-location-in-birmingham",
+   "title": "Activate Games to open first Alabama location in Birmingham",
+   "h1": "Activate Games to open first Alabama location in Birmingham",
+   "description": "Activate Games Birmingham will host an official grand opening for its location at the Park South Plaza at 1425 Montgomery Highway on Dec. 14 and 15. Read…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate games to open first alabama location in birmingham november 9 2023": {
+     "what": "Activate Games to open first Alabama location in Birmingham",
+     "when": "NOVEMBER 9, 2023"
+    },
+    "activate games birmingham will host an official grand opening for its location at the park": {
+     "what": "Activate Games Birmingham will host an official grand opening for its location at the Park South Plaza at 1425 Montgomery Highway on and 15.",
+     "when": "Dec. 14"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games to open first Alabama location in Birmingham",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-games-opening-second-winnipeg-location": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-opening-second-winnipeg-location",
+   "title": "Activate Games opening second Winnipeg location | Activate Games",
+   "h1": "",
+   "description": "Read the full article here. Read the full story on Winnipeg Free Press →",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta",
+   "title": "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
+   "h1": "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
+   "description": "Activate, the high-tech interactive gaming experience, has opened its first location in Georgia, marking its seventh venue in the U.S., offering a unique…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate an interactive gaming experience now open in atlanta october 12 2023": {
+     "what": "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
+     "when": "October 12, 2023"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "September 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "Read More",
+     "when": "August 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "Read More",
+     "when": "November 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "Read More",
+     "when": "October 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "Read More",
+     "when": "September 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "Read More",
+     "when": "September 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate, An Interactive Gaming Experience, Now Open in Atlanta",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "Level-up your next event"
+   ]
+  },
+  "https://playactivate.com/media/patents-assigned-to-activate-games-inc": {
+   "ok": false,
+   "url": "https://playactivate.com/media/patents-assigned-to-activate-games-inc",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-breakout-games": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-breakout-games",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/oak-brook-activate-games-now-open": {
+   "ok": true,
+   "url": "https://playactivate.com/media/oak-brook-activate-games-now-open",
+   "title": "OAK BROOK | Activate Games now open | Activate Games",
+   "h1": "OAK BROOK | Activate Games now open",
+   "description": "Read more here. Read the full story on Glancer Magazine →",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "oak brook  activate games now open may 19 2023": {
+     "what": "OAK BROOK | Activate Games now open",
+     "when": "MAY 19, 2023"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "OAK BROOK | Activate Games now open",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-games-has-opened-an-exciting-new-live-action-gaming-experience-in-dallas": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-has-opened-an-exciting-new-live-action-gaming-experience-in-dallas",
+   "title": "Activate Games Has Opened An Exciting New Live-Action Gaming Experience In Dallas",
+   "h1": "Activate Games Has Opened An Exciting New Live-Action Gaming Experience In Dallas",
+   "description": "The indoor, high-tech interactive gaming facility has opened in Plano offering fun tests of physical and mental agility. Read more here. Read the full…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate games has opened an exciting new liveaction gaming experience in dallas may 18 20": {
+     "what": "Activate Games Has Opened An Exciting New Live-Action Gaming Experience In Dallas",
+     "when": "MAY 18, 2023"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games Has Opened An Exciting New Live-Action Gaming Experience In Dallas",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-gaming-facility-now-open-in-brampton": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-gaming-facility-now-open-in-brampton",
+   "title": "Activate gaming facility now open in Brampton | Activate Games",
+   "h1": "Activate gaming facility now open in Brampton",
+   "description": "Called “the world’s first active game facility,” Activate Games challenges players to put their brain and body to the test and play arcade style games by…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate gaming facility now open in brampton november 3 2022": {
+     "what": "Activate gaming facility now open in Brampton",
+     "when": "NOVEMBER 3, 2022"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate gaming facility now open in Brampton",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/escape-room-and-video-game-experience-activate-comes-to-edmonton": {
+   "ok": true,
+   "url": "https://playactivate.com/media/escape-room-and-video-game-experience-activate-comes-to-edmonton",
+   "title": "Escape room and video game experience “Activate” comes to Edmonton",
+   "h1": "",
+   "description": "Imagine an escape room, video game and a playground all in one. Activate is the first immersive active gaming experience of its kind in Edmonton — here’s…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/coming-soon-to-chicago": {
+   "ok": true,
+   "url": "https://playactivate.com/media/coming-soon-to-chicago",
+   "title": "Coming Soon To Chicago | Activate Games",
+   "h1": "",
+   "description": "Activate Games, an indoor, interactive gaming experience, has officially announced the opening of a new location in Chicago this winter with an…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/activate-games-is-bringing-its-live-action-indoor-experience-to-plano-this-fall": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-is-bringing-its-live-action-indoor-experience-to-plano-this-fall",
+   "title": "Activate Games Is Bringing Its Live-Action Indoor Experience to Plano This Fall",
+   "h1": "",
+   "description": "Activate Games, known for its fusion of technology and physical activity in live-action gaming experiences, is opening a new location in Plano, Texas…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience": {
+   "ok": false,
+   "url": "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas": {
+   "ok": false,
+   "url": "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/media/activate-games-is-coming-to-lexington": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-is-coming-to-lexington",
+   "title": "Activate Games is Coming to Lexington | Activate Games",
+   "h1": "Activate Games is Coming to Lexington",
+   "description": "Our newest Activate location will be in Lexington, Kentucky. We're excited to be opening our second facility in Kentucky — be on the lookout for updates…",
+   "prices": {},
+   "offers": {
+    "be sure to head over to our lexington page and signup for our newsletter to receive 50 off": "Be sure to head over to our Lexington page and sign-up for our newsletter to receive 50% off at opening."
+   },
+   "dates": {
+    "activate games is coming to lexington february 20 2022": {
+     "what": "Activate Games is Coming to Lexington",
+     "when": "FEBRUARY 20, 2022"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games is Coming to Lexington",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/the-nation-s-first-live-action-gaming-experience-to-open-in-louisville": {
+   "ok": true,
+   "url": "https://playactivate.com/media/the-nation-s-first-live-action-gaming-experience-to-open-in-louisville",
+   "title": "The nation's first live-action gaming experience to open in Louisville",
+   "h1": "The nation's first live-action gaming experience to open in Louisville",
+   "description": "Read more here. Read the full story on Whas11 →",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "the nations first liveaction gaming experience to open in louisville november 29 2019": {
+     "what": "The nation's first live-action gaming experience to open in Louisville",
+     "when": "NOVEMBER 29, 2019"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "The nation's first live-action gaming experience to open in Louisville",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-games-is-bringing-an-immersive-gaming-experience-to-louisville": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-games-is-bringing-an-immersive-gaming-experience-to-louisville",
+   "title": "Activate Games is bringing an immersive gaming experience to Louisville",
+   "h1": "Activate Games is bringing an immersive gaming experience to Louisville",
+   "description": "Activate Games, an immersive gaming experience, is set to open its first U.S. location in Louisville, Kentucky, offering teams the chance to engage in…",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "activate games is bringing an immersive gaming experience to louisville november 22 2019": {
+     "what": "Activate Games is bringing an immersive gaming experience to Louisville",
+     "when": "NOVEMBER 22, 2019"
+    },
+    "more posts september 24 2026": {
+     "what": "More Posts",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 28 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    }
+   },
+   "headings": [
+    "Activate Games is bringing an immersive gaming experience to Louisville",
+    "More Posts",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-appoints-scott-shultz-as-chief-technology-officer": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-appoints-scott-shultz-as-chief-technology-officer",
+   "title": "Activate Appoints Scott Shultz as Chief Technology Officer",
+   "h1": "",
+   "description": "Activate, the world's leading active gaming company and North America's fastest-growing entertainment experience, today announced the appointment of Scott…",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location": {
+   "ok": true,
+   "url": "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location",
+   "title": "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+   "h1": "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+   "description": "Auntie Anne's and Activate Games are teaming up to kick off National Pretzel Month as Activate, the world’s first active-gaming experience, celebrates the grand opening of its first Nevada location at Las Vegas Town Square on Saturday, Oct. 3.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "back to media september 28 2026": {
+     "what": "BACK TO MEDIA",
+     "when": "SEPTEMBER 28, 2026"
+    },
+    "partnership brings limitededition auntie annes version of activates scan game free pretzel": {
+     "what": "Partnership Brings Limited-Edition Auntie Anne's Version of Activate's Scan Game, Free Pretzels and Lemonade for First 100 Guests, Golden Pretzel Pass Giveaways",
+     "when": "Oct. 3-4"
+    },
+    "more posts august 20 2026": {
+     "what": "More Posts",
+     "when": "AUGUST 20, 2026"
+    },
+    "read more august 17 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 17, 2026"
+    },
+    "read more november 18 2026": {
+     "what": "READ MORE",
+     "when": "NOVEMBER 18, 2026"
+    },
+    "read more october 28 2026": {
+     "what": "READ MORE",
+     "when": "OCTOBER 28, 2026"
+    },
+    "read more september 24 2026": {
+     "what": "READ MORE",
+     "when": "SEPTEMBER 24, 2026"
+    },
+    "read more august 20 2026": {
+     "what": "READ MORE",
+     "when": "AUGUST 20, 2026"
+    }
+   },
+   "headings": [
+    "Auntie Anne's® Twists the Game: Pretzel Brand Kicks Off National Pretzel Month Inside Activate's First Las Vegas Location",
+    "More Posts",
+    "CARVEL’S FLYING SAUCER LANDS AT ACTIVATE UNION SQUARE FOR GRAND OPENING WEEKEND",
+    "PLAY HAS ARRIVED IN GERMANY - ACTIVATE OPENS FIRST GERMANY LOCATION IN BERLIN IN PARTNERSHIP WITH VREX ENTERTAINMENT & SOUNDS FUN ENTERTAINMENT",
+    "Activate Named One Of North America's Fastest-Growing Technology Companies On Deloitte's 2026 Technology Fast 500™ List",
+    "Activate Ranks No. 26 on Deloitte's Technology Fast 50™ List With 958% Revenue Growth",
+    "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year",
+    "Sign up for emails from Winnipeg (East)",
+    "LEVEL-UP YOUR NEXT EVENT"
+   ]
+  },
+  "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year": {
+   "ok": true,
+   "url": "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year",
+   "title": "Activate Named One of Canada’s Top Growing Companies for Third Consecutive Year | Activate Games",
+   "h1": "",
+   "description": "Activate has been named to The Globe and Mail's 2026 list of Canada's Top Growing Companies with a growth percentage of 958%. The recognition marks the company's third consecutive appearance on the annual ranking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend": {
+   "ok": false,
+   "url": "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/tournoi-des-champions": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/tournoi-des-champions",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/las-vegas-town-square": {
+   "ok": false,
+   "url": "https://playactivate.com/las-vegas-town-square",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/politique-de-confidentialite": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/politique-de-confidentialite",
+   "title": "Privacy Policy | Activate Games",
+   "h1": "",
+   "description": "How Activate Games collects, uses and protects your personal information, and the choices you have about your data.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/conditions-generales": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/conditions-generales",
+   "title": "Terms & Conditions | Activate Games",
+   "h1": "MODALITÉS ET CONDITIONS",
+   "description": "The terms and conditions that apply when you book, visit or play at Activate Games, and when you use our website.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "MODALITÉS ET CONDITIONS",
+    "Welcome to ACTIVATE!",
+    "III. Supplemental Terms and Conditions for ACTIVATE programs",
+    "ACTIVATE NEXT LEVEL REWARDS PROGRAM Supplemental Terms and Conditions – LAST UPDATED: January 30, 2026",
+    "ACTIVATE Tournament of Champions Supplemental Terms and Conditions – LAST UPDATED: JANUARY 30, 2026",
+    "ACTIVATE GLOBAL LEAGUE Supplemental Terms and Conditions – LAST UPDATED: JANUARY 30, 2026",
+    "ACTIVATE® Rewards Program Terms and Conditions",
+    "FAIS PASSER TON PROCHAIN ÉVÉNEMENT AU NIVEAU SUPÉRIEUR"
+   ]
+  },
+  "https://playactivate.com/fr-ca/fall-free-90-minute-admission-terms-and-conditions": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/fall-free-90-minute-admission-terms-and-conditions",
+   "title": "Modalités et conditions de l’offre automnale d’entrée gratuite de 90 minutes",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/fr-ca/don-communautaire": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/don-communautaire",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/fr-ca/e-commerce-website-disclosures": {
+   "ok": false,
+   "url": "https://playactivate.com/fr-ca/e-commerce-website-disclosures",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions": {
+   "ok": true,
+   "url": "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions",
+   "title": "Birthday Party Packages",
+   "h1": "BIRTHDAY PARTY PACKAGES TERMS AND CONDITIONS",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BIRTHDAY PARTY PACKAGES TERMS AND CONDITIONS",
+    "ACTIVATE BIRTHDAY PARTY PACKAGES Supplemental Terms and Conditions – LAST UPDATED: NOVEMBER 2026",
+    "Booking and the Party Host:",
+    "Party Package Inclusions:",
+    "Party Timing and Arrival:",
+    "Payment, Deposit and Cancellation:",
+    "Rescheduling:",
+    "Waivers, Age Restrictions and Conduct:",
+    "Supervision of Party Guests:",
+    "Premium Upgrade – Dedicated Party Room Attendant:",
+    "Food, Drinks and Allergies:",
+    "Decorations:",
+    "Cleaning, Damage and Belongings:",
+    "Loot Bags:",
+    "Birthday Return Visit Card:",
+    "Changes and Availability:",
+    "Privacy:",
+    "SUPPLEMENTAL WAIVER, RELEASE & LIMITATION OF LIABILITY:",
+    "Indemnity:",
+    "General Conditions:",
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan",
+    "Arizona",
+    "California",
+    "Colorado",
+    "Florida",
+    "Maryland",
+    "Minnesota",
+    "Utah",
+    "Virginia",
+    "Washington"
    ]
   },
   "https://playactivate.com/location/brooklyn-city-point": {
@@ -41,30 +903,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/media/activate-announces-strategic-partnership-with-kara-holdings-to-expand-award-winning-active-gaming-experience-to-malaysia-and-singapore": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-announces-strategic-partnership-with-kara-holdings-to-expand-award-winning-active-gaming-experience-to-malaysia-and-singapore",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/media/activate-opens-first-france-location-at-val-d-europe-in-partnership-with-hadrena": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-opens-first-france-location-at-val-d-europe-in-partnership-with-hadrena",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-ranks-7-overall-1-in-entertainment-on-the-globe-and-mail-s-list-of-canada-s-top-growing-companies": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-ranks-7-overall-1-in-entertainment-on-the-globe-and-mail-s-list-of-canada-s-top-growing-companies",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-brings-immersive-gaming-experience-to-miami-suburbs": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-brings-immersive-gaming-experience-to-miami-suburbs",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/activate-celebrates-milestone-50th-location-continuing-rapid-global-expansion": {
    "ok": true,
@@ -270,30 +1108,6 @@
     "Level-up your next event"
    ]
   },
-  "https://playactivate.com/san-francisco-stonestown": {
-   "ok": false,
-   "url": "https://playactivate.com/san-francisco-stonestown",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/pointe-orlando": {
-   "ok": false,
-   "url": "https://playactivate.com/pointe-orlando",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-ranked-1-in-leisure-and-entertainment-on-the-financial-times-list-of-the-americas-fastest-growing-companies": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-ranked-1-in-leisure-and-entertainment-on-the-financial-times-list-of-the-americas-fastest-growing-companies",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-and-hadrena-join-forces-to-revolutionize-entertainment-in-france-spain-belgium-the-netherlands-luxembourg-and-portugal": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-and-hadrena-join-forces-to-revolutionize-entertainment-in-france-spain-belgium-the-netherlands-luxembourg-and-portugal",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/media/the-world-s-only-active-gaming-experience-brings-fun-to-durham-region": {
    "ok": true,
    "url": "https://playactivate.com/media/the-world-s-only-active-gaming-experience-brings-fun-to-durham-region",
@@ -456,42 +1270,6 @@
     "LEVEL-UP YOUR NEXT EVENT"
    ]
   },
-  "https://playactivate.com/pickering": {
-   "ok": false,
-   "url": "https://playactivate.com/pickering",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/coquitlam": {
-   "ok": false,
-   "url": "https://playactivate.com/coquitlam",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/immersive-game-room-brings-full-body-multiplayer-challenges-to-austin": {
-   "ok": false,
-   "url": "https://playactivate.com/media/immersive-game-room-brings-full-body-multiplayer-challenges-to-austin",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-expands-as-the-world-s-leading-entertainment-giant-with-an-ambitious-launch-into-the-dach-region-of-central-europe": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-expands-as-the-world-s-leading-entertainment-giant-with-an-ambitious-launch-into-the-dach-region-of-central-europe",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-launches-unmatched-immersive-gaming-adventure-in-st-louis-missouri": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-launches-unmatched-immersive-gaming-adventure-in-st-louis-missouri",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/activate-unveils-new-active-gaming-experience-at-mall-of-america": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-unveils-new-active-gaming-experience-at-mall-of-america",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/media/activate-solidifies-title-of-fastest-growing-entertainment-company-in-the-world-with-major-expansion-into-scandinavia": {
    "ok": true,
    "url": "https://playactivate.com/media/activate-solidifies-title-of-fastest-growing-entertainment-company-in-the-world-with-major-expansion-into-scandinavia",
@@ -641,42 +1419,6 @@
     "Sign up for emails from Winnipeg (East)",
     "LEVEL-UP YOUR NEXT EVENT"
    ]
-  },
-  "https://playactivate.com/media/activate-recognized-among-canada-s-top-growing-companies-by-the-globe-and-mail": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-recognized-among-canada-s-top-growing-companies-by-the-globe-and-mail",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/largest-immersive-gaming-facility-in-the-world-is-now-open-at-toronto-s-stockyards": {
-   "ok": false,
-   "url": "https://playactivate.com/media/largest-immersive-gaming-facility-in-the-world-is-now-open-at-toronto-s-stockyards",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/columbus": {
-   "ok": false,
-   "url": "https://playactivate.com/columbus",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/the-world-s-premier-immersive-gaming-experience-to-unveil-its-first-location-in-columbus-this-september": {
-   "ok": false,
-   "url": "https://playactivate.com/media/the-world-s-premier-immersive-gaming-experience-to-unveil-its-first-location-in-columbus-this-september",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/the-world-s-first-immersive-gaming-experience-to-launch-second-houston-location-this-august": {
-   "ok": false,
-   "url": "https://playactivate.com/media/the-world-s-first-immersive-gaming-experience-to-launch-second-houston-location-this-august",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/media/the-fastest-growing-entertainment-concept-in-the-world-opens-today-in-roseville-minnesota": {
-   "ok": false,
-   "url": "https://playactivate.com/media/the-fastest-growing-entertainment-concept-in-the-world-opens-today-in-roseville-minnesota",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/local-entrepreneurs-bring-activate-games-the-fastest-growing-entertainment-concept-home-to-cambridge-on": {
    "ok": true,
@@ -831,24 +1573,6 @@
     "Sign up for emails from Winnipeg (East)",
     "LEVEL-UP YOUR NEXT EVENT"
    ]
-  },
-  "https://playactivate.com/cambridge": {
-   "ok": false,
-   "url": "https://playactivate.com/cambridge",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/media/activate-games-inc-announces-expansion-with-30-new-stores-in-the-uk-and-ireland": {
-   "ok": false,
-   "url": "https://playactivate.com/media/activate-games-inc-announces-expansion-with-30-new-stores-in-the-uk-and-ireland",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/mississauga": {
-   "ok": false,
-   "url": "https://playactivate.com/mississauga",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/media/activate-introduces-innovative-gaming-experience-featuring-state-of-the-art-technology-to-cincinnatians": {
    "ok": true,
@@ -5679,11 +6403,13 @@
   "https://playactivate.com/fr-ca/ligues/calendrier",
   "https://playactivate.com/fr-ca/ligues/classement",
   "https://playactivate.com/fr-ca/ligues/information-saison",
+  "https://playactivate.com/fr-ca/media",
   "https://playactivate.com/fr-ca/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes",
   "https://playactivate.com/fr-ca/mode-open",
   "https://playactivate.com/fr-ca/mode-team",
   "https://playactivate.com/fr-ca/politique-de-confidentialite",
   "https://playactivate.com/fr-ca/politique-de-confidentialite-quebec",
+  "https://playactivate.com/fr-ca/promotions/sf-participating-locations",
   "https://playactivate.com/fr-ca/quebec-conditions-generales",
   "https://playactivate.com/fr-ca/resultats",
   "https://playactivate.com/fr-ca/salle/arena",
@@ -5713,6 +6439,7 @@
   "https://playactivate.com/holiday-group-party-2026",
   "https://playactivate.com/hq-birthday-packages-terms-and-conditions",
   "https://playactivate.com/know-before-you-go",
+  "https://playactivate.com/las-vegas-town-square",
   "https://playactivate.com/leagues/leaderboard",
   "https://playactivate.com/leagues/schedule",
   "https://playactivate.com/leagues/season-info",
@@ -6361,7 +7088,6 @@
   "https://playactivate.com/media/unique-interactive-gaming-experience-coming-to-american-dream",
   "https://playactivate.com/media/up-n-adam-activate-charlotte",
   "https://playactivate.com/media/video-games-meet-physical-fitness-in-this-week-s-road-trip",
-  "https://playactivate.com/media/video-photography",
   "https://playactivate.com/media/video-we-visited-oakley-s-live-action-gaming-facility-here-s-how-it-went",
   "https://playactivate.com/media/viral-sensation-activate-games-to-open-first-california-location",
   "https://playactivate.com/media/visit-this-brand-new-live-action-gaming-experience-in-chicago",
@@ -6380,6 +7106,7 @@
   "https://playactivate.com/promotion/hq_play4less_2026/locations",
   "https://playactivate.com/promotion/sfe-fallplaypass",
   "https://playactivate.com/promotion/sfe-holidays",
+  "https://playactivate.com/promotions/sf-participating-locations",
   "https://playactivate.com/quebec-terms-and-conditions",
   "https://playactivate.com/room/arena",
   "https://playactivate.com/room/climb",
@@ -6478,6 +7205,7 @@
  "logo": "",
  "icon": "https://playactivate.com/favicon.ico",
  "sitemap": {
+  "https://playactivate.com/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/tournament-of-champions": "2026-12-18",
   "https://playactivate.com/privacy-policy": "2026-12-15",
   "https://playactivate.com/terms-conditions": "2026-12-15",
@@ -7185,6 +7913,7 @@
   "https://playactivate.com/location/birmingham/corporate-events": "2026-10-21",
   "https://playactivate.com/location/birmingham/sfe-fallplaypass": "2026-09-11",
   "https://playactivate.com/location/birmingham/sfe-holidays": "2026-10-03",
+  "https://playactivate.com/fr-ca/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/fr-ca/tournoi-des-champions": "2026-12-18",
   "https://playactivate.com/fr-ca/politique-de-confidentialite": "2026-12-15",
   "https://playactivate.com/fr-ca/conditions-generales": "2026-12-15",
@@ -7660,14 +8389,55 @@
   "https://playactivate.com/cambridge",
   "https://playactivate.com/media/activate-games-inc-announces-expansion-with-30-new-stores-in-the-uk-and-ireland",
   "https://playactivate.com/mississauga",
-  "https://playactivate.com/media/activate-introduces-innovative-gaming-experience-featuring-state-of-the-art-technology-to-cincinnatians"
+  "https://playactivate.com/media/activate-introduces-innovative-gaming-experience-featuring-state-of-the-art-technology-to-cincinnatians",
+  "https://playactivate.com/promotions/sf-participating-locations",
+  "https://playactivate.com/media/immersive-gaming-experience-activate-to-open-cincinnati-location",
+  "https://playactivate.com/media/live-action-gaming-venue-sets-opening-date-for-cincinnati-location",
+  "https://playactivate.com/media/activate-brings-high-tech-gaming-experience-to-dallas-southlake-2",
+  "https://playactivate.com/media/edmonton-wants-more-activate-delivers-the-second-location-opens-today",
+  "https://playactivate.com/media/activate-brings-immersive-gaming-to-charlotte",
+  "https://playactivate.com/media/activate-the-new-way-to-play-expands-internationally",
+  "https://playactivate.com/media/activate-games-opening-new-birmingham-location-in-december",
+  "https://playactivate.com/media/activate-games-to-open-first-alabama-location-in-birmingham",
+  "https://playactivate.com/media/activate-games-opening-second-winnipeg-location",
+  "https://playactivate.com/media/activate-atlanta-opens-its-doors-with-ribbon-cutting-and-grand-opening-celebration-october-19-and-20",
+  "https://playactivate.com/media/activate-an-interactive-gaming-experience-now-open-in-atlanta",
+  "https://playactivate.com/media/patents-assigned-to-activate-games-inc",
+  "https://playactivate.com/media/activate-breakout-games",
+  "https://playactivate.com/media/oak-brook-activate-games-now-open",
+  "https://playactivate.com/media/activate-games-has-opened-an-exciting-new-live-action-gaming-experience-in-dallas",
+  "https://playactivate.com/media/activate-gaming-facility-now-open-in-brampton",
+  "https://playactivate.com/media/escape-room-and-video-game-experience-activate-comes-to-edmonton",
+  "https://playactivate.com/media/coming-soon-to-chicago",
+  "https://playactivate.com/media/activate-games-is-bringing-its-live-action-indoor-experience-to-plano-this-fall",
+  "https://playactivate.com/media/american-dream-announces-a-new-interactive-gaming-experience",
+  "https://playactivate.com/media/activate-games-to-bring-a-unique-fusion-of-physical-activity-and-digital-gaming-to-american-dream",
+  "https://playactivate.com/media/activate-games-is-coming-to-dallas-plano-texas",
+  "https://playactivate.com/media/activate-games-is-coming-to-lexington",
+  "https://playactivate.com/media/the-nation-s-first-live-action-gaming-experience-to-open-in-louisville",
+  "https://playactivate.com/media/activate-games-is-bringing-an-immersive-gaming-experience-to-louisville",
+  "https://playactivate.com/media/activate-appoints-scott-shultz-as-chief-technology-officer",
+  "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location",
+  "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year",
+  "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend",
+  "https://playactivate.com/fr-ca/tournoi-des-champions",
+  "https://playactivate.com/las-vegas-town-square",
+  "https://playactivate.com/fr-ca/politique-de-confidentialite",
+  "https://playactivate.com/fr-ca/conditions-generales",
+  "https://playactivate.com/fr-ca/fall-free-90-minute-admission-terms-and-conditions",
+  "https://playactivate.com/fr-ca/don-communautaire",
+  "https://playactivate.com/fr-ca/sfe-holidays",
+  "https://playactivate.com/fr-ca/e-commerce-website-disclosures",
+  "https://playactivate.com/fr-ca/hq-birthday-packages-terms-and-conditions"
  ],
  "seen": {
   "prices": [],
   "offers": [
    "get 50 off at opening",
    "get 50 off at openingget 50 off at opening",
-   "how do i apply a promo code"
+   "how do i apply a promo code",
+   "give the gift of play get 20 off",
+   "be sure to head over to our lexington page and signup for our newsletter to receive 50 off"
   ],
   "dates": [
    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25",
@@ -7773,7 +8543,22 @@
    "back to media june 25 2024",
    "winnipeg manitoba    activate games inc activate the pioneering force behind the worlds fi",
    "activates cuttingedge gaming expands to mississauga june 14 2024",
-   "activate introduces innovative gaming experience featuring stateoftheart technology to cin"
+   "activate introduces innovative gaming experience featuring stateoftheart technology to cin",
+   "save 20 on gift card purchases of 50 or more now through  dec 25",
+   "activate the new way to play expands internationally november 14 2023",
+   "winnipeg manitoba  activate games inc announced today that the company has signed an exclu",
+   "activate games opening new birmingham location in december november 10 2023",
+   "activate games to open first alabama location in birmingham november 9 2023",
+   "activate games birmingham will host an official grand opening for its location at the park",
+   "activate an interactive gaming experience now open in atlanta october 12 2023",
+   "oak brook  activate games now open may 19 2023",
+   "activate games has opened an exciting new liveaction gaming experience in dallas may 18 20",
+   "activate gaming facility now open in brampton november 3 2022",
+   "activate games is coming to lexington february 20 2022",
+   "the nations first liveaction gaming experience to open in louisville november 29 2019",
+   "activate games is bringing an immersive gaming experience to louisville november 22 2019",
+   "back to media september 28 2026",
+   "partnership brings limitededition auntie annes version of activates scan game free pretzel"
   ]
  }
 }
