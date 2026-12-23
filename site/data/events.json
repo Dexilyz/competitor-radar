@@ -1,5 +1,488 @@
 [
  {
+  "id": "8254584c4b01",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Fun City published a new page: Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays — The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.: 14 December 2026",
+   "ru": "Fun City выложил новую страницу «Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays» — The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.: 14 December 2026"
+  },
+  "url": "https://funcityarabia.com/en-ae/blogs/testing",
+  "key": "https://funcityarabia.com/en-ae/blogs/testing",
+  "where": "Fun City: The Ultimate Game Zone for Kids",
+  "when": "14 December 2026",
+  "items": []
+ },
+ {
+  "id": "ec0c4f8ba82a",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Woo-Hoo cut a price: BOOK NOW AED 225 → 159",
+   "ru": "Woo-Hoo снизил цену: BOOK NOW 225 → 159 AED"
+  },
+  "url": "https://woo-hoo.ae",
+  "key": "https://woo-hoo.ae[{\"label\":\"BOOK NOW\",\"from\":225,\"to\":159}]",
+  "changes": [
+   {
+    "label": "BOOK NOW",
+    "from": 225,
+    "to": 159
+   }
+  ],
+  "where": "woo"
+ },
+ {
+  "id": "6e263a07e4d0",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "woohoo",
+  "name": "Woo-Hoo",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Woo-Hoo cut a price: Tickets AED 200 → 129 and 1 more",
+   "ru": "Woo-Hoo снизил цену: Tickets 200 → 129 AED и ещё 1"
+  },
+  "url": "https://woo-hoo.ae/tickets",
+  "key": "https://woo-hoo.ae/tickets[{\"label\":\"Tickets\",\"from\":200,\"to\":129},{\"label\":\"BOOK NOW\",\"from\":225,\"to\":159}]",
+  "changes": [
+   {
+    "label": "Tickets",
+    "from": 200,
+    "to": 129
+   },
+   {
+    "label": "BOOK NOW",
+    "from": 225,
+    "to": 159
+   }
+  ],
+  "where": "Tickets"
+ },
+ {
+  "id": "ea3f405e1d25",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties",
+   "ru": "Activate выложил новую страницу «Groups & Parties»"
+  },
+  "url": "https://playactivate.com/location/sacramento/groups-parties",
+  "key": "https://playactivate.com/location/sacramento/groups-parties",
+  "where": "Groups & Parties in Sacramento",
+  "items": []
+ },
+ {
+  "id": "ab8779655fbf",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/sacramento/corporate-events",
+  "key": "https://playactivate.com/location/sacramento/corporate-events",
+  "where": "Corporate Events in Sacramento",
+  "items": []
+ },
+ {
+  "id": "d89be00c04ef",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Level-up your next birthday",
+   "ru": "Activate выложил новую страницу «Level-up your next birthday»"
+  },
+  "url": "https://playactivate.com/location/san-francisco-stonestown/birthday-parties",
+  "key": "https://playactivate.com/location/san-francisco-stonestown/birthday-parties",
+  "where": "Birthday Parties in San Francisco",
+  "items": []
+ },
+ {
+  "id": "ee8765089934",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in San Francisco",
+   "ru": "Activate выложил новую страницу «School Field Trips in San Francisco»"
+  },
+  "url": "https://playactivate.com/location/san-francisco-stonestown/school-groups",
+  "key": "https://playactivate.com/location/san-francisco-stonestown/school-groups",
+  "where": "School Field Trips in San Francisco",
+  "items": []
+ },
+ {
+  "id": "30afbd939e64",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Dublin",
+   "ru": "Activate выложил новую страницу «Corporate Events in Dublin»"
+  },
+  "url": "https://playactivate.com/location/dublin/corporate-events",
+  "key": "https://playactivate.com/location/dublin/corporate-events",
+  "where": "Corporate Events in Dublin",
+  "items": []
+ },
+ {
+  "id": "de9249329bf8",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Manhattan",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Manhattan»"
+  },
+  "url": "https://playactivate.com/location/union-square/groups-parties",
+  "key": "https://playactivate.com/location/union-square/groups-parties",
+  "where": "Groups & Parties in Manhattan",
+  "items": []
+ },
+ {
+  "id": "e3dd719bf60e",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: GROUPS & PARTIES",
+   "ru": "Activate выложил новую страницу «GROUPS & PARTIES»"
+  },
+  "url": "https://playactivate.com/location/milwaukee/groups-parties",
+  "key": "https://playactivate.com/location/milwaukee/groups-parties",
+  "where": "Groups & Parties in Milwaukee",
+  "items": []
+ },
+ {
+  "id": "2339ad0fdc67",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Milwaukee",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Milwaukee»"
+  },
+  "url": "https://playactivate.com/location/milwaukee/birthday-parties",
+  "key": "https://playactivate.com/location/milwaukee/birthday-parties",
+  "where": "Birthday Parties in Milwaukee",
+  "items": []
+ },
+ {
+  "id": "457e173ee869",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/milwaukee/school-groups",
+  "key": "https://playactivate.com/location/milwaukee/school-groups",
+  "where": "School Field Trips in Milwaukee",
+  "items": []
+ },
+ {
+  "id": "899f35db9792",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Jacksonville",
+   "ru": "Activate выложил новую страницу «School Field Trips in Jacksonville»"
+  },
+  "url": "https://playactivate.com/location/jacksonville/school-groups",
+  "key": "https://playactivate.com/location/jacksonville/school-groups",
+  "where": "School Field Trips in Jacksonville",
+  "items": []
+ },
+ {
+  "id": "387f692c2d47",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Jacksonville",
+   "ru": "Activate выложил новую страницу «Corporate Events in Jacksonville»"
+  },
+  "url": "https://playactivate.com/location/jacksonville/corporate-events",
+  "key": "https://playactivate.com/location/jacksonville/corporate-events",
+  "where": "Corporate Events in Jacksonville",
+  "items": []
+ },
+ {
+  "id": "20d7c76e0be1",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Baybrook",
+   "ru": "Activate выложил новую страницу «School Field Trips in Baybrook»"
+  },
+  "url": "https://playactivate.com/location/houston-baybrook/school-groups",
+  "key": "https://playactivate.com/location/houston-baybrook/school-groups",
+  "where": "School Field Trips in Baybrook",
+  "items": []
+ },
+ {
+  "id": "92609e171ae9",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "promo",
+  "importance": 80,
+  "title": {
+   "en": "Boo Boo Laand started a promotion: 20 VISITS OF ENDLESS FUN, FOR A LIMITED TIME ONLY. BOOK NOW",
+   "ru": "Boo Boo Laand запустил акцию: 20 VISITS OF ENDLESS FUN, FOR A LIMITED TIME ONLY. BOOK NOW"
+  },
+  "url": "https://www.booboolaand.com",
+  "key": "https://www.booboolaand.compromo20 visits of endless fun for a limited time only book now",
+  "items": [
+   "20 VISITS OF ENDLESS FUN, FOR A LIMITED TIME ONLY. BOOK NOW"
+  ],
+  "where": "Best Indoor Play Area in Dubai"
+ },
+ {
+  "id": "8c3cbc7acab4",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Where Can Busy Parents Find Safe Places for Kids in Dubai? — More from the Blog: DECEMBER 14, 2026; How Much Does a Soft Play Area Cost in Dubai?: DECEMBER 9, 2026",
+   "ru": "Boo Boo Laand выложил новую страницу «Where Can Busy Parents Find Safe Places for Kids in Dubai?» — More from the Blog: DECEMBER 14, 2026; How Much Does a Soft Play Area Cost in Dubai?: DECEMBER 9, 2026"
+  },
+  "url": "https://www.booboolaand.com/safe-place-for-their-children",
+  "key": "https://www.booboolaand.com/safe-place-for-their-children",
+  "where": "Drop Off Service in Dubai: A Guide for Busy Parents",
+  "when": "DECEMBER 14, 2026",
+  "items": []
+ },
+ {
+  "id": "ba4e1419047b",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Boo Boo Laand: GENERAL — DECEMBER 22, 2026",
+   "ru": "Boo Boo Laand: GENERAL — DECEMBER 22, 2026"
+  },
+  "url": "https://www.booboolaand.com/blogs",
+  "key": "https://www.booboolaand.com/blogsgeneral december 22 2026",
+  "where": "Blogs",
+  "when": "DECEMBER 22, 2026"
+ },
+ {
+  "id": "b06444260008",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Boo Boo Laand: Create Magical Moments at Boo Boo Land — DECEMBER 22, 2026",
+   "ru": "Boo Boo Laand: Create Magical Moments at Boo Boo Land — DECEMBER 22, 2026"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
+  "key": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-partycreate magical moments at boo boo land december 22 2026",
+  "where": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+  "when": "DECEMBER 22, 2026"
+ },
+ {
+  "id": "b39b4b358456",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Boo Boo Laand: Where Can Busy Parents Find Safe Places for Kids in Dubai? — DECEMBER 14, 2026",
+   "ru": "Boo Boo Laand: Where Can Busy Parents Find Safe Places for Kids in Dubai? — DECEMBER 14, 2026"
+  },
+  "url": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-party",
+  "key": "https://www.booboolaand.com/dubai-attractions/boobooland-the-perfect-place-for-a-kids-indoor-birthday-partywhere can busy parents find safe places for kids in dubai december 14 2026",
+  "where": "BooBooLaand: The Perfect Place for a Kids’ Indoor Birthday Party",
+  "when": "DECEMBER 14, 2026"
+ },
+ {
+  "id": "d1d927dffa8a",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: ✨ Winter Glow Party, Friday : book now 🎄 Christmas party venue in Dubai: kids, families and companies, here or at your place → — 22 January",
+   "ru": "Kids Zone: ✨ Winter Glow Party, Friday : book now 🎄 Christmas party venue in Dubai: kids, families and companies, here or at your place → — 22 January"
+  },
+  "url": "https://www.kidszone.ae",
+  "key": "https://www.kidszone.ae winter glow party friday  book now  christmas party venue in dubai kids families and comp",
+  "where": "Kids Zone Dubai",
+  "when": "22 January"
+ },
+ {
+  "id": "5b5e79f9a423",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Lights off. Glow on. — Lights off. Glow on. 159 AED, 👧👦 Siblings 10% off: every extra child on the same order 143.10 AED, = (sibling 10% off) 302.10 AED · Friday , 5 to 8 PM: 22 January",
+   "ru": "Kids Zone выложил новую страницу «Lights off. Glow on.» — Lights off. Glow on. 159 AED, 👧👦 Siblings 10% off: every extra child on the same order 143.10 AED, = (sibling 10% off) 302.10 AED · Friday , 5 to 8 PM: 22 January"
+  },
+  "url": "https://www.kidszone.ae/offers/winter-glow-party",
+  "key": "https://www.kidszone.ae/offers/winter-glow-party",
+  "where": "Lights off. Glow on.",
+  "when": "22 January",
+  "items": [
+   {
+    "label": "Lights off. Glow on.",
+    "prices": [
+     159
+    ]
+   },
+   {
+    "label": "👧👦 Siblings 10% off: every extra child on the same order",
+    "prices": [
+     143.1
+    ]
+   },
+   {
+    "label": "= (sibling 10% off)",
+    "prices": [
+     302.1
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4e6dc01c86f1",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: What Is Driving the UAE Kids Entertainment Market?",
+   "ru": "Kids Zone выложил новую страницу «What Is Driving the UAE Kids Entertainment Market?»"
+  },
+  "url": "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market",
+  "key": "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market",
+  "where": "What Is Driving the UAE Kids Entertainment Market?",
+  "items": []
+ },
+ {
+  "id": "717a75f6da0c",
+  "ts": "2026-12-23T12:52:01.560Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Fri (2 days to prepare). — 25 Dec",
+   "ru": "Kids Zone: Ready from Fri (2 days to prepare). — 25 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from fri 2 days to prepare 25 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "25 Dec"
+ },
+ {
+  "id": "873904a7dd7a",
+  "ts": "2026-12-22T20:33:22.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "ASICS opens new store in Abu Dhabi’s Yas Mall store - アラブニュース",
+   "ru": "ASICS opens new store in Abu Dhabi’s Yas Mall store - アラブニュース"
+  },
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDVaOVBaYkF3VTR3c0s3R0dyQnRvYXdjQlRGM25FZThPcWV5dEhpbHUwWWU3S2dHeW1QbDJoOW9nSW1WaTFTc211ZW9Da3JJbmkxUUQ0U0dwYWVRZlZxQmhXNmVnLXFuVVgzcC0xVWFjUUVBSTZzNXoxQnlDNHFwRkpRWTE0NFNZQWFCZTVWazZQX0tKT1NPcExB?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDVaOVBaYkF3VTR3c0s3R0dyQnRvYXdjQlRGM25FZThPcWV5dEhpbHUwWWU3S2dHeW1QbDJoOW9nSW1WaTFTc211ZW9Da3JJbmkxUUQ0U0dwYWVRZlZxQmhXNmVnLXFuVVgzcC0xVWFjUUVBSTZzNXoxQnlDNHFwRkpRWTE0NFNZQWFCZTVWazZQX0tKT1NPcExB?oc=5",
+  "source": "アラブニュース",
+  "lang": "en"
+ },
+ {
+  "id": "d59c8ba0ad40",
+  "ts": "2026-12-22T04:15:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence - Travels Dubai",
+   "ru": "Shama Perfumes opens new Abu Dhabi pop-up at Yas Mall, expanding UAE presence - Travels Dubai"
+  },
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGxRTkJ4RjVXWG5Vb0d3cnpnQXVYa2x1dmtNNG9YeGdPVm0yQy1ISDZiOWlINm1tdU40bm15VWVDV3NVb3lCNENabG45NmlLbHppNFlGTW9sV3JaOGJZQVFGVVJyMEc4dEtLdC1VNVN1SHB2bV9fLW9WYTQ4OUZHSGQ3SS1CREU4dTI1cGlVREYtV2xJeF9IUWhyQk9ydFhwZVBEeWd0aW4zWjAzcktKWXAxbGE?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGxRTkJ4RjVXWG5Vb0d3cnpnQXVYa2x1dmtNNG9YeGdPVm0yQy1ISDZiOWlINm1tdU40bm15VWVDV3NVb3lCNENabG45NmlLbHppNFlGTW9sV3JaOGJZQVFGVVJyMEc4dEtLdC1VNVN1SHB2bV9fLW9WYTQ4OUZHSGQ3SS1CREU4dTI1cGlVREYtV2xJeF9IUWhyQk9ydFhwZVBEeWd0aW4zWjAzcktKWXAxbGE?oc=5",
+  "source": "Travels Dubai",
+  "lang": "en"
+ },
+ {
   "id": "0f047c80c9e9",
   "ts": "2026-12-22T03:39:50.461Z",
   "competitor": "activate",
@@ -118,21 +601,6 @@
   "where": "Corporate Events in Burlington",
   "when": "Dec 25",
   "items": []
- },
- {
-  "id": "a7092e91d674",
-  "ts": "2026-12-22T03:39:50.461Z",
-  "competitor": "activate",
-  "name": "Activate",
-  "own": false,
-  "type": "new_location",
-  "importance": 90,
-  "title": {
-   "en": "Activate may be opening somewhere new: Play 4 Less T&C, GROUPS & PARTIES, Birthday Parties in Tulsa, Birthday Parties in Miami, It's game over for traditional workshops and retreats",
-   "ru": "Activate, похоже, открывает новое место: Play 4 Less T&C, GROUPS & PARTIES, Birthday Parties in Tulsa, Birthday Parties in Miami, It's game over for traditional workshops and retreats"
-  },
-  "url": "https://playactivate.com/promotion/hq_play4less_2026/locations",
-  "key": "https://playactivate.com/promotion/hq_play4less_2026/locations,https://playactivate.com/location/tulsa/groups-parties,https://playactivate.com/location/tulsa/birthday-parties,https://playactivate.com/location/miami/birthday-parties,https://playactivate.com/location/boston-burlington/corporate-events"
  },
  {
   "id": "39063d034082",

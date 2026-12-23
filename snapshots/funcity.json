@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T03:39:50.461Z",
+ "checkedAt": "2026-12-23T12:52:01.560Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -42,6 +42,37 @@
     "Double Deal",
     "Funday Tuesday",
     "The Fun Journal",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/blogs/testing": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/blogs/testing",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "the uae ministry of education calendar lists the winter break from to  with classes resumi": {
+     "what": "The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.",
+     "when": "14 December 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays",
+    "What can kids do at home while parents are working?",
+    "What are flexible indoor activities for children during winter break in Dubai?",
+    "Can parents drop off children at Fun City and go to work?",
+    "How can I limit screen time during winter school holidays?",
+    "How can working families save money on holiday activities in the UAE?",
+    "What can parents do with kids after work during winter break?",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -886,6 +917,7 @@
   "https://funcityarabia.com/en-ae/attractions/video-games",
   "https://funcityarabia.com/en-ae/birthdays",
   "https://funcityarabia.com/en-ae/blogs/importance-of-active-play-in-kids",
+  "https://funcityarabia.com/en-ae/blogs/testing",
   "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city",
   "https://funcityarabia.com/en-ae/blogs/whats-new",
   "https://funcityarabia.com/en-ae/contact",
@@ -1018,7 +1050,8 @@
   "https://funcityarabia.com/en-ae/contact",
   "https://funcityarabia.com/en-ae/page/mombassador",
   "https://funcityarabia.com/en-ae/page/share-a-toy",
-  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy"
+  "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
+  "https://funcityarabia.com/en-ae/blogs/testing"
  ],
  "seen": {
   "prices": [
@@ -1066,7 +1099,8 @@
    "fun city made a grand entrance into kuwait with its launch at the renowed gate mall februa",
    "fun works debuted at yas mall abu dhabi uae featuring a twostorey arena and an innovative ",
    "expanding the leisure brand portfolio jumble the first of its kind indoor adventure park w",
-   "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting "
+   "fun block at oasis mall sharjah was revamped and rebranded with fresh new look reflecting ",
+   "the uae ministry of education calendar lists the winter break from to  with classes resumi"
   ]
  }
 }

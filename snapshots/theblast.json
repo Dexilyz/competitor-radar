@@ -1,44 +1,52 @@
 {
- "checkedAt": "2026-12-22T03:39:50.461Z",
+ "checkedAt": "2026-12-23T12:52:01.560Z",
  "pages": {
   "https://theblastbh.com": {
    "ok": true,
    "url": "https://theblastbh.com",
-   "title": "The Blast – Indoor Playground Bahrain | City Center Mall",
-   "h1": "Adventure Awaits at City Center Mall Bahrain",
-   "description": "Bahrain's top indoor playground at City Center Mall, Seef. 2,000+ sqm of trampolines, maze & toddler fun for kids of all ages!",
+   "title": "Mega Blast Bahrain | Indoor Playground & Trampoline Park",
+   "h1": "Indoor Playground & Trampoline Park at City Centre Bahrain",
+   "description": "Trampolines, maze and toddler play at Mega Blast, City Centre Bahrain. Play from BD 4.4, birthday parties from BD 12.9 per child. Open daily from 10 am.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "Adventure Awaits at City Center Mall Bahrain",
+    "Indoor Playground & Trampoline Park at City Centre Bahrain",
     "Explore the Fun: Our Indoor Playground Adventures",
-    "Price List",
+    "Mega Blast Price List",
     "Trampoline",
-    "Maz",
+    "Maze",
     "Toddler Area",
     "Combos & Packages",
     "Pixel, BasketBall, & Football",
-    "Birthday Packages",
+    "Mega Blast Birthday Packages",
+    "Frequently Asked Questions",
+    "More from The Blast",
     "Contact Us"
    ]
   }
  },
  "social": {
   "facebook": "https://www.facebook.com/theblast.bh",
-  "instagram": "https://www.instagram.com/theblast.bh"
+  "instagram": "https://www.instagram.com/megablastbh"
  },
  "allPaths": [
   "https://theblastbh.com"
  ],
  "owner": "",
  "home": "https://theblastbh.com/",
- "images": [],
+ "images": [
+  {
+   "src": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MegaBlast_Birthday_Packages_AB_AddOns_4K.png/:/rs=w:1240,cg:true,m",
+   "alt": "Mega Blast birthday packages: weekdays BD 12.9 per kid, weekend BD 16.5 per kid, plus add-ons",
+   "w": 1240
+  }
+ ],
  "ogImage": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/2.png",
  "logo": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:283,h:200,cg:true,m/cr=w:283,h:200/qt=q:95",
  "icon": "https://img1.wsimg.com/isteam/ip/51265dc2-4576-4376-ad83-ef3418a0d5e4/MB%20Vertical%20logo.png/:/rs=w:57,h:57,m",
  "sitemap": {
-  "http://theblastbh.com/": "2026-05-05"
+  "https://theblastbh.com/": "2026-12-22"
  },
  "knownUrls": [
   "https://theblastbh.com"

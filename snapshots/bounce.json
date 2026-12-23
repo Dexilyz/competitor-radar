@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T03:39:50.461Z",
+ "checkedAt": "2026-12-23T12:52:01.560Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -123,7 +123,7 @@
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
     "MINIBOUNCE TICKET PRICE",
@@ -142,8 +142,6 @@
    "headings": [
     "PARTIES AND EVENTS WITH MORE VIBES",
     "UNFORGETTABLE BIRTHDAY PARTIES",
-    "EPIC PARTIES MADE MINI",
-    "TEAM BUILDINGS THAT BRING IT",
     "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
@@ -164,8 +162,6 @@
    "headings": [
     "موسم الجوارب: كل زوج يربح",
     "كيف تشارك",
-    "كل زوج من الجوارب يربح",
-    "وجدت ميدالية؟ استلم جائزتك فوراً.",
     "معلومات تهمك",
     "جوربنا ممتلئ. كل زوج يربح."
    ]
@@ -223,6 +219,11 @@
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
     "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
+    "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
+    "PARTY PROS",
+    "ALL-IN PACKAGES",
+    "ALL-STAR HOSTS",
+    "HOW A BOUNCE BIRTHDAY RUNS?",
     "BOUNCE: THE PLACE FOR UNFORGETTABLE BIRTHDAY FUN",
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
@@ -345,6 +346,7 @@
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
     "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
+    "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
@@ -353,7 +355,10 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "CAKE AND FREESTYLE VIBES",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
+    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -438,6 +443,7 @@
     "NEXT-LEVEL TRICKS",
     "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
+    "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
     "LOCK IN YOUR SPOT"
    ]
@@ -458,6 +464,7 @@
     "EVERYTHING HANDLED",
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
+    "LET'S MAKE IT HAPPEN!",
     "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
@@ -475,11 +482,9 @@
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
     "TRICK NIGHT UNFILTERED",
-    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
-    "OWN THE NIGHT",
     "WHAT THE FREESTYLERS HAVE TO SAY"
    ]
   },
@@ -511,17 +516,9 @@
      "what": "WINTER CAMP DATES",
      "when": "14th December – 1st January 2027"
     },
-    "shorter breaks same big energy a few days of nonstop fun that fit perfectly around the uae": {
-     "what": "Shorter breaks, same big energy. A few days of non-stop fun that fit perfectly around the UAE half-term calendar.",
+    "autumn  spring halfterms 12 october  16 october 2026": {
+     "what": "AUTUMN & SPRING HALF-TERMS",
      "when": "12 October - 16 October 2026"
-    },
-    "midterm camp 12 october  16 october 2026": {
-     "what": "Mid-Term Camp",
-     "when": "12 October – 16 October 2026"
-    },
-    "summer camp 6 july  28 august 2026": {
-     "what": "Summer Camp",
-     "when": "6 July – 28 August 2026"
     }
    },
    "headings": [
@@ -535,12 +532,6 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
-    "STAY SOCIAL",
-    "PROGRESS & DEVELOP",
-    "COMPETITIVE FUN",
-    "WHAT'S INCLUDED",
-    "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
     "FESTIVAL CITY MALL, DUBAI",
     "AL QUOZ, DUBAI",
@@ -552,7 +543,7 @@
     "MINIBOUNCE DALMA MALL, ABU DHABI",
     "MINIBOUNCE REEM MALL, ABU DHABI",
     "ALJADA, SHARJAH",
-    "SCHOOL'S OUT. CAMP'S IN.",
+    "EPIC CAMP HIGHLIGHTS",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -874,14 +865,12 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
-    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
-    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -928,7 +917,6 @@
     "من الدخول إلى السكر العالي",
     "احجز حفلتك الأسطورية",
     "الشروط والأحكام",
-    "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
     "عندك أسئلة أكثر؟",
@@ -966,7 +954,6 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
-    "BUILT FOR LITTLE LEGENDS",
     "MORE SAFETY, ALWAYS",
     "BUILDING MORE CONFIDENCE",
     "MORE TIME OUT FOR MUM",
@@ -1030,6 +1017,20 @@
     "جاهز تطير؟"
    ]
   },
+  "https://bounce.ae/book-now/motor-city-dubai": {
+   "ok": true,
+   "url": "https://bounce.ae/book-now/motor-city-dubai",
+   "title": "Trampoline Booking - Motor City, Dubai - Bounce",
+   "h1": "Motor City, Dubai",
+   "description": "Visit BOUNCE at Motor City Dubai. Dive into epic indoor fun with freestyle arenas, slam dunk courts, and high-flying action, freestyle zones for all ages",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Motor City, Dubai",
+    "HAVE A QUESTION? || GET IN TOUCH!"
+   ]
+  },
   "https://bounce.ae/cafe": {
    "ok": true,
    "url": "https://bounce.ae/cafe",
@@ -1054,20 +1055,6 @@
     "FRESH FROM THE CAFE",
     "PLANNING AN EVENT OR PARTY?",
     "LET'S GET JUMPING!"
-   ]
-  },
-  "https://bounce.ae/book-now/motor-city-dubai": {
-   "ok": true,
-   "url": "https://bounce.ae/book-now/motor-city-dubai",
-   "title": "Trampoline Booking - Motor City, Dubai - Bounce",
-   "h1": "Motor City, Dubai",
-   "description": "Visit BOUNCE at Motor City Dubai. Dive into epic indoor fun with freestyle arenas, slam dunk courts, and high-flying action, freestyle zones for all ages",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Motor City, Dubai",
-    "HAVE A QUESTION? || GET IN TOUCH!"
    ]
   },
   "https://bounce.ae/book-now/festival-city-dubai": {

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T03:39:50.461Z",
+ "checkedAt": "2026-12-23T12:52:01.560Z",
  "pages": {
   "https://woo-hoo.ae": {
    "ok": true,
@@ -11,19 +11,13 @@
     "choose your experience all ticket types include gallery exploration": {
      "label": "Choose your experience! All ticket types include gallery exploration.",
      "prices": [
-      200
+      129
      ]
     },
     "book now": {
      "label": "BOOK NOW",
      "prices": [
-      225
-     ]
-    },
-    "save online": {
-     "label": "SAVE ONLINE",
-     "prices": [
-      139
+      159
      ]
     },
     "age requirement 012 years old  price from": {
@@ -34,16 +28,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "creative editions jesmonite art 1st  31st december 2026": {
-     "what": "Creative Editions: Jesmonite Art",
-     "when": "1st – 31st December 2026"
-    },
-    "building focus creative confidence and a sense of achievement 1st  31st december 2026": {
-     "what": "Building focus, creative confidence and a sense of achievement.",
-     "when": "1st – 31st December 2026"
-    }
-   },
+   "dates": {},
    "headings": [
     "Step into a world where play meets wonder - every moment is a new adventure!",
     "Sensory-rich experiences",
@@ -52,15 +37,16 @@
     "The perfect place for children to play, learn, and explore!",
     "woo-hoo! Experience",
     "Ticket Types",
+    "woo-hoo! Discovery Ticket",
+    "woo-hoo! Innovation Pass",
+    "woo-hoo! Discovery Ticket + Expression Studio",
+    "woo-hoo! Discovery Ticket + Colour Flow Studio",
     "woo-hoo! Drop & Shop",
-    "woo-hoo! Winter Camp- Daily Admission",
-    "Discovery Ticket",
-    "woo-hoo! Winter Camp- Weekly Admission",
-    "Creative Editions: Jesmonite Art",
-    "Innovation Pass",
-    "🎨 Workshop of the Month – Festive Brushstrokes",
-    "Discovery Ticket + Expression Studio",
-    "Discovery Ticket + Colour Flow Studio",
+    "woo-hoo! Monthly Membership",
+    "woo-hoo! Annual Membership",
+    "woo-hoo! Jesmonite Workshop Series",
+    "woo-hoo! Winter Camp Weekly Admission",
+    "woo-hoo! Winter Camp Daily Admission",
     "Galleries",
     "Colour Flow Studio",
     "Discovery Grove",
@@ -90,44 +76,30 @@
     "tickets": {
      "label": "Tickets",
      "prices": [
-      200
+      129
      ]
     },
     "book now": {
      "label": "BOOK NOW",
      "prices": [
-      225
-     ]
-    },
-    "save online": {
-     "label": "SAVE ONLINE",
-     "prices": [
-      139
+      159
      ]
     }
    },
    "offers": {},
-   "dates": {
-    "creative editions jesmonite art 1st  31st december 2026": {
-     "what": "Creative Editions: Jesmonite Art",
-     "when": "1st – 31st December 2026"
-    },
-    "building focus creative confidence and a sense of achievement 1st  31st december 2026": {
-     "what": "Building focus, creative confidence and a sense of achievement.",
-     "when": "1st – 31st December 2026"
-    }
-   },
+   "dates": {},
    "headings": [
     "Tickets",
+    "woo-hoo! Discovery Ticket",
+    "woo-hoo! Innovation Pass",
+    "woo-hoo! Discovery Ticket + Expression Studio",
+    "woo-hoo! Discovery Ticket + Colour Flow Studio",
     "woo-hoo! Drop & Shop",
-    "woo-hoo! Winter Camp- Daily Admission",
-    "Discovery Ticket",
-    "woo-hoo! Winter Camp- Weekly Admission",
-    "Creative Editions: Jesmonite Art",
-    "Innovation Pass",
-    "🎨 Workshop of the Month – Festive Brushstrokes",
-    "Discovery Ticket + Expression Studio",
-    "Discovery Ticket + Colour Flow Studio"
+    "woo-hoo! Monthly Membership",
+    "woo-hoo! Annual Membership",
+    "woo-hoo! Jesmonite Workshop Series",
+    "woo-hoo! Winter Camp Weekly Admission",
+    "woo-hoo! Winter Camp Daily Admission"
    ]
   },
   "https://woo-hoo.ae/membership": {

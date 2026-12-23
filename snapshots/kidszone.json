@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T03:39:50.461Z",
+ "checkedAt": "2026-12-23T12:52:01.560Z",
  "pages": {
   "https://www.kidszone.ae": {
    "ok": true,
@@ -46,7 +46,12 @@
     }
    },
    "offers": {},
-   "dates": {},
+   "dates": {
+    " winter glow party friday  book now  christmas party venue in dubai kids families and comp": {
+     "what": "✨ Winter Glow Party, Friday : book now 🎄 Christmas party venue in Dubai: kids, families and companies, here or at your place →",
+     "when": "22 January"
+    }
+   },
    "headings": [
     "Kids Play Area & Birthday Parties next to Dubai Mall",
     "Kids Activities & Entertainment in Dubai",
@@ -64,6 +69,80 @@
     "What Parents Are Saying",
     "Ready to Create Unforgettable Memories?",
     "Visit Kids Zone Dubai",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/offers/winter-glow-party": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/offers/winter-glow-party",
+   "title": "Lights off. Glow on. | Kids Zone Dubai",
+   "h1": "Lights off. Glow on.",
+   "description": "Our kids' Winter Wonderland glow party at Souk Al Bahar. AED 159 per child (normally AED 189). Limited spots, book early.",
+   "prices": {
+    "lights off glow on": {
+     "label": "Lights off. Glow on.",
+     "prices": [
+      159
+     ]
+    },
+    " siblings 10 off every extra child on the same order": {
+     "label": "👧👦 Siblings 10% off: every extra child on the same order",
+     "prices": [
+      143.1
+     ]
+    },
+    " sibling 10 off": {
+     "label": "= (sibling 10% off)",
+     "prices": [
+      302.1
+     ]
+    }
+   },
+   "offers": {
+    " siblings 10 off every extra child on the same order aed 14310": "👧👦 Siblings 10% off: every extra child on the same order AED 143.10",
+    " aed 3021 sibling 10 off": "= AED 302.1 (sibling 10% off)"
+   },
+   "dates": {
+    "friday  5 to 8 pm 22 january": {
+     "what": "Friday , 5 to 8 PM",
+     "when": "22 January"
+    }
+   },
+   "headings": [
+    "Lights off. Glow on.",
+    "Our Services",
+    "Quick Links",
+    "Contact Us",
+    "Hi there! Let's chat"
+   ]
+  },
+  "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market": {
+   "ok": true,
+   "url": "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market",
+   "title": "What Is Driving the UAE Kids Entertainment Market?",
+   "h1": "What Is Driving the UAE Kids Entertainment Market?",
+   "description": "Explore the UAE children entertainment centers market: what drives demand, what separates strong centres from weak ones, and how to assess your own...",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "What Is Driving the UAE Kids Entertainment Market?",
+    "The UAE Children Entertainment Centers Market in Numbers",
+    "Why Demand for Kids Entertainment Centres in the UAE Is Structural",
+    "Why a Mix of Income Lines Matters",
+    "What Separates Strong Children Entertainment Centres From Weak Ones",
+    "How to Assess the Opportunity for Your Own Location",
+    "Frequently Asked Questions",
+    "Is the UAE children entertainment centers market still growing?",
+    "Who is the typical customer of a kids entertainment centre in Dubai?",
+    "How much does it cost to open a children's entertainment centre in the UAE?",
+    "Can I convert my existing play centre instead of starting from scratch?",
+    "What support does a new operator receive?",
+    "Request the Information Pack",
+    "Thinking About a Kids Zone Franchise?",
     "Our Services",
     "Quick Links",
     "Contact Us",
@@ -806,7 +885,8 @@
     "Play all day at Kids Zone",
     "Our Services",
     "Quick Links",
-    "Contact Us"
+    "Contact Us",
+    "Hi there! Let's chat"
    ]
   },
   "https://www.kidszone.ae/shop/deluxe-surprise-bag": {
@@ -855,9 +935,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -917,9 +997,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -979,9 +1059,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -1041,9 +1121,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -1053,8 +1133,7 @@
     "You may also like",
     "Our Services",
     "Quick Links",
-    "Contact Us",
-    "Hi there! Let's chat"
+    "Contact Us"
    ]
   },
   "https://www.kidszone.ae/shop/slime-lab-kit": {
@@ -1103,9 +1182,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -1115,8 +1194,7 @@
     "You may also like",
     "Our Services",
     "Quick Links",
-    "Contact Us",
-    "Hi there! Let's chat"
+    "Contact Us"
    ]
   },
   "https://www.kidszone.ae/shop/rock-painting-kit": {
@@ -1165,9 +1243,9 @@
    },
    "offers": {},
    "dates": {
-    "ready from thu 2 days to prepare 24 dec": {
-     "what": "Ready from Thu (2 days to prepare).",
-     "when": "24 Dec"
+    "ready from fri 2 days to prepare 25 dec": {
+     "what": "Ready from Fri (2 days to prepare).",
+     "when": "25 Dec"
     }
    },
    "headings": [
@@ -2302,6 +2380,7 @@
   "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-12-simple-activities-to-try",
   "https://www.kidszone.ae/blog/seasonal-events-ideas-for-dubai-parents-a-year-guide",
   "https://www.kidszone.ae/blog/uae-national-day-activities-for-toddlers-in-downtown-dubai",
+  "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market",
   "https://www.kidszone.ae/blog/what-is-messy-play-for-kids-a-parent-s-guide",
   "https://www.kidszone.ae/blog/what-to-do-at-an-outdoor-birthday-party-a-parent-s-guide",
   "https://www.kidszone.ae/blog/what-to-do-with-a-free-afternoon-a-parent-s-checklist",
@@ -2333,6 +2412,7 @@
   "https://www.kidszone.ae/offers/halloween-spooky-play-pass",
   "https://www.kidszone.ae/offers/new-years-eve",
   "https://www.kidszone.ae/offers/play-and-pamper",
+  "https://www.kidszone.ae/offers/winter-glow-party",
   "https://www.kidszone.ae/party-anywhere-dubai",
   "https://www.kidszone.ae/people-of-determination",
   "https://www.kidszone.ae/play-passes",
@@ -2361,33 +2441,33 @@
    "w": 800
   },
   {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968995979_18663591829060780_8516132807059224985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SzajrU20DqUQ7kNvwGlNM2j&_nc_oc=Adp007IFGuXcWWX3STGDfUBhSYrR8IJpqETYZ1q7JfDbLCwONNEBif8tGJnZW7gjAhc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQWGG2K1zjULbx8WXZuaCx5nUXHv_B13BHF3663u_Yjh1A&oe=6B2FAD19",
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966320755_18664262263060780_714977587312760038_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1PRSih-pqgcQ7kNvwEISveb&_nc_oc=Adq-IqfICayV9wU5AjMWtUigViNcWphHCRjFvDVrLzN4TUYiTW0I2gqcQlYXL4WiTGc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_tpa=Q5bMBQLiclvAHDVLW4qma6nseqjllcOq1OQ0Achz1IJ9Uynv3WjkFv_OtPr70VhUZ0B3TqMpFRXI1MjHMg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQX94McKO2gl3oiF83bnKePHfXtHd4O0nqWl6daSJIHHsA&oe=6B318F30",
+   "alt": "Winter break plans? Let them create something 🎨\n\nPainting, crafts and play dough, with new themes ev",
+   "w": 1080
+  },
+  {
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958296549_1802254707520884_1612132768458991530_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NdN6aD8B_kgQ7kNvwF_2BxD&_nc_oc=AdoNNYRup_kRc31656odQgGeMfP4KWidpWNvlv1NhuiY2xDrG1sa0A-xZKA4UC1M_Fc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_tpa=Q5bMBQIg7zC5jAe4Pa5CK5NsbPYhd1bM1vSHf5BHvlIW4T6Mlqudo9Xp-f8Q2YMBsGKWd3_sWGE_w5XZRw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWuAoC9KIrgwsCHYiUSF7QBpPhTeRULOck3bR9ZBUvsRA&oe=6B318DF8",
+   "alt": "Christmas party at the office? 🎄🎅\nWe turned a corporate office in Dubai into Christmas: a candy cane",
+   "w": 640
+  },
+  {
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/968995979_18663591829060780_8516132807059224985_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=SzajrU20DqUQ7kNvwGlNM2j&_nc_oc=Adp007IFGuXcWWX3STGDfUBhSYrR8IJpqETYZ1q7JfDbLCwONNEBif8tGJnZW7gjAhc&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUWGCQGd21pbYAhLL4EWVXUURY7qRyhXtbxl5kLFmHA0Q&oe=6B31A759",
    "alt": "🎁 GIVEAWAY: win a free play visit at Kids Zone!\n\nTo enter:\n1. Follow @kidszonedubai\n2. Like this pos",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958685604_18663390706060780_3773826341173745450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ocuvh1Tjxs8Q7kNvwFaZ2Tk&_nc_oc=AdpRbb5s6Bsw9W_4wGEmWgTDBSVx9aQiZxFNI876f_UmUfbCV3xq5XuRK-QBsYDrgE4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQLzoULjLjo9KHvVSI3rEEiP1srj49Aqmt7zu58uoLMjbP6-nEnOqFx4tIjqejXCrh0IWrEbG8I-LQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXwDWaT41tsIqxQfT5b5K4rqnLlYMOqU1cOAlLgsqo-KQ&oe=6B2FD0CA",
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958685604_18663390706060780_3773826341173745450_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ocuvh1Tjxs8Q7kNvwFaZ2Tk&_nc_oc=AdpRbb5s6Bsw9W_4wGEmWgTDBSVx9aQiZxFNI876f_UmUfbCV3xq5XuRK-QBsYDrgE4&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_tpa=Q5bMBQJgpdH3LRkLwVNzw8p94Ai4ByuZd2riLhpzUIt9Gl_ziOghC5C2s0D2du6TO7oAc-5_jRGEF_4YcQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQX0Tbqqi1wMGPTRXNlawZEymAs-h7stnG1QhkvX6ioLEQ&oe=6B3192CA",
    "alt": "Celebrate the magic of Christmas at Kids Zone! 🎄✨❤️\n\nA day filled with laughter, smiles, festive fun",
    "w": 720
   },
   {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958218004_18663344083060780_8210710735166092644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Qo_XuHGg9OsQ7kNvwGJv5ns&_nc_oc=AdpVfCkad6S__n1vZN0C00fCzsKrODgfHegVcgaycX81Sh5Gpd9O73bDsY5bFmbDJRg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQI4X0NONecXKo2f8LElPYT_ZoMDt5CTuttG2n6huBl-p7yBHOjzRH_8sKbugK1Pn4csbkbvvf6XrA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWnPPwDLse_p7B6ry-oD8FxY9IdljMHUXEjjD_e8gq1sA&oe=6B2FAFAA",
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958218004_18663344083060780_8210710735166092644_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=D8Dys-O4G2AQ7kNvwGAbNdD&_nc_oc=Adr-_0TMZvJ1hePAgtDsCnCFY0KymNBhES1qekeNllEDJY1JhOO5ItKCbeAh_ZVlOLU&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_tpa=Q5bMBQKsUsdyZ9GD1wbyDAeMeBqYB5BOi_19B7hiwrUFU_kH-bHV8CoDScopTzrJ5HwMltRw91rmg_EPdw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU2h8EkaFcadMWylvFoY5pY93wnatTXEcCTmeXPf_k7Ew&oe=6B31A9EA",
    "alt": "Is your little one ready for nursery next year? 🎒\nCircle time and songs, phonics and numbers, art an",
    "w": 1080
   },
   {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966320847_18663049504060780_4945559604384338636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cHACdCE4-_MQ7kNvwFJnI-g&_nc_oc=AdoCQm78k_8TT-8vNYvuGU4L_kIlq9BoNYXDf_0yUnCi9iFnw7FmMHfzEckHkBThaGA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQJlCT3kMG7yTstLejW4KXymHaGWL3oEN5NXhnAkRd9VPEt5nDeE8mLWe0sA4P1uzLSVKNEvSsEuiA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW23YFHfxJWLeMbTSqauffxD_NTAdgdydMfhlWqOIYOsg&oe=6B2FAA13",
+   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966320847_18663049504060780_4945559604384338636_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cHACdCE4-_MQ7kNvwFJnI-g&_nc_oc=AdoCQm78k_8TT-8vNYvuGU4L_kIlq9BoNYXDf_0yUnCi9iFnw7FmMHfzEckHkBThaGA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=amASIyVU1UdHWtgCw5VLPA&_nc_tpa=Q5bMBQJZ36ps_o8H-SDVjiCiqxfZP6oRSm9o7r69hoKIFdWK3QlEs9spp2GkRthfFqgf1jrLsFtCODwkOQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVmI-FAoT_ZuzH-VqzFHh8Pa7qb2tUnxVS77_6qsPL-AA&oe=6B31A453",
    "alt": "Too much energy this weekend? ⚡\nThe slide and ball pit, the trampoline and the arcade: they play it",
-   "w": 1080
-  },
-  {
-   "src": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958901723_18662572318060780_1719795193033592597_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ohj5ZENHi9EQ7kNvwFeCZgv&_nc_oc=Adrwp37LadoicNo0NzebWmhewiRrEEC-Z0o1JGs-uqVGF8U_iOLOa3LbA_LZwp82k7g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQK_oUlW0DnbMcYd5VzjSRBnAq6Zn-6IqBYFf5wa5twCaM9xCi5bpKTwCj6k92ciQiCAoGg6suC82Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQV3_LBcPhzACB_zlmEmect1odIIlMrlpayXEiqtqb99xw&oe=6B2FD2B7",
-   "alt": "❄️ Winter Camp – Week 1 Recap! ⛄✨\n\nWhat an amazing first week at our Winter Camp! From exciting acti",
-   "w": 828
-  },
-  {
-   "src": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/964457224_18662517745060780_2341592304455939708_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=joXGvSp2gUcQ7kNvwG4M0gG&_nc_oc=Adqx6EBexEVre-7xY9MLVvrJr2GZHYu0eTUjck7LmmKBFOzi1f6eo9mcqruL65-hpJw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=FF6326I_qsIxySEPfXziNA&_nc_tpa=Q5bMBQK9M0JWJNC_4pFJ47WUKTPu2rox3dO0tjleu2X9LN9VVtWUwaYfMFlSX-nCJ6R3h5jJ7yJpfWT5AA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVXcQnaM_JD-hSQW0v64eSIb1_8noStj3svR9H9AJUabw&oe=6B2FCE49",
-   "alt": "Shopping at Dubai Mall this weekend? 🛍️\nLeave the little ones with us to play: the playhouse, the tr",
    "w": 1080
   }
  ],
@@ -2460,6 +2540,7 @@
   "https://www.kidszone.ae/blog/kids-play-area-business-what-makes-one-earn-in-the-uae/": "2026-12-16",
   "https://www.kidszone.ae/blog/how-to-pick-indoor-kids-activities-in-dubai-by-age/": "2026-12-17",
   "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent/": "2026-12-21",
+  "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market/": "2026-12-23",
   "https://www.kidszone.ae/privacy-policy/": "2026-06-01",
   "https://www.kidszone.ae/terms-and-conditions/": "2026-06-01",
   "https://www.kidszone.ae/playdate-dxb/": "2026-10-15",
@@ -2548,7 +2629,9 @@
   "https://www.kidszone.ae/blog/what-to-do-at-an-outdoor-birthday-party-a-parent-s-guide",
   "https://www.kidszone.ae/blog/kids-play-area-business-what-makes-one-earn-in-the-uae",
   "https://www.kidszone.ae/blog/how-to-pick-indoor-kids-activities-in-dubai-by-age",
-  "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent"
+  "https://www.kidszone.ae/blog/how-to-plan-a-stress-free-drop-shop-morning-as-a-parent",
+  "https://www.kidszone.ae/offers/winter-glow-party",
+  "https://www.kidszone.ae/blog/what-is-driving-the-uae-kids-entertainment-market"
  ],
  "seen": {
   "prices": [
@@ -2647,7 +2730,9 @@
    "adult day pass",
    "  total for 1 ticket",
    "book party at your venue  pay deposit to confirm your date",
-   "christmas games and dancing  per child  parents stay free  siblings 10 off"
+   "christmas games and dancing  per child  parents stay free  siblings 10 off",
+   "lights off glow on",
+   " sibling 10 off"
   ],
   "offers": [
    "do you offer free entry for people of determination",
@@ -2670,7 +2755,8 @@
    "leave the little ones with us for 2 hours of play aed 100 and treat yourself at beauty lou",
    "15 off eligible salon services at beauty lounge right next door the same day drop the kids",
    "bonus 10 off your next kids zone play emailed after your visit",
-   "yes families who visit often can choose an unlimited monthly play area membership with pri"
+   "yes families who visit often can choose an unlimited monthly play area membership with pri",
+   " aed 3021 sibling 10 off"
   ],
   "dates": [
    " christmas party with santa sat  4 to 7 pm book your childs place   christmas party venue ",
@@ -2696,7 +2782,10 @@
    "ready from sun 2 days to prepare 20 dec",
    "ready from mon 2 days to prepare 21 dec",
    "ready from wed 2 days to prepare 23 dec",
-   "ready from thu 2 days to prepare 24 dec"
+   "ready from thu 2 days to prepare 24 dec",
+   " winter glow party friday  book now  christmas party venue in dubai kids families and comp",
+   "friday  5 to 8 pm 22 january",
+   "ready from fri 2 days to prepare 25 dec"
   ]
  }
 }
