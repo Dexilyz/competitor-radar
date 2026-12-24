@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23T12:52:01.560Z",
+ "checkedAt": "2026-12-24T06:08:01.622Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,11 +20,391 @@
     "THE GAMES AWAIT"
    ]
   },
-  "https://playactivate.com/participating-locations": {
+  "https://playactivate.com/location/roosevelt-field/groups-parties": {
    "ok": false,
-   "url": "https://playactivate.com/participating-locations",
+   "url": "https://playactivate.com/location/roosevelt-field/groups-parties",
    "status": 429,
    "error": null
+  },
+  "https://playactivate.com/location/roosevelt-field/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/roosevelt-field/birthday-parties",
+   "title": "Birthday Parties in New York | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate New York, NY. Take on Scan, Hide and more. We handle the games and the party space; you bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/roosevelt-field/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/roosevelt-field/school-groups",
+   "title": "School Field Trips in New York | Activate Games",
+   "h1": "",
+   "description": "Plan a school field trip to Activate New York, NY. Rooms like Scan and Hide turn teamwork and problem-solving into active play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/roosevelt-field/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roosevelt-field/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/roosevelt-field/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roosevelt-field/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/roosevelt-field/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/roosevelt-field/sfe-holidays",
+   "title": "Holiday Parties in New York | Activate Games",
+   "h1": "You bring the party. We’ll bring the games.",
+   "description": "Book a holiday party for 20 or more players at Activate New York, NY before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "offer valid at participating locations only must book a group of 20 or more players and pa": {
+     "what": "Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h",
+     "when": "November 15"
+    }
+   },
+   "headings": [
+    "You bring the party. We’ll bring the games.",
+    "Everyone’s Invited",
+    "Birthday parties",
+    "Celebrations",
+    "Team building",
+    "BOOK A HOLIDAY PARTY, GET $50",
+    "How it works",
+    "Choose your package",
+    "Send your invites",
+    "Enter the game",
+    "Get the recap",
+    "Assemble Your Crew. We’ll Take Care of the Rest.",
+    "Varsity Package",
+    "Legend Package",
+    "A game. A workout. A party.",
+    "Lock in. Level up.",
+    "The event everyone’s talking about",
+    "STILL ON THE FENCE?"
+   ]
+  },
+  "https://playactivate.com/location/altamonte-springs/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/altamonte-springs/groups-parties",
+   "title": "Groups & Parties in Altamonte Springs | Activate Games",
+   "h1": "",
+   "description": "Group bookings at Activate Altamonte Springs, FL: 11 interactive game rooms for birthdays, field trips, corporate team building and large groups.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/altamonte-springs/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/altamonte-springs/birthday-parties",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/altamonte-springs/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/altamonte-springs/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/altamonte-springs/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/altamonte-springs/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/ottawa/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/ottawa/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/ottawa/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/ottawa/birthday-parties",
+   "title": "Birthday Parties in Ottawa | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate Ottawa, ON: 14 interactive game rooms, one party space, and a team that runs it. You just bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "Birthday Party Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/ottawa/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/ottawa/school-groups",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/ottawa/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/ottawa/corporate-events",
+   "title": "Corporate Events in Ottawa | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Host a corporate event at Activate Ottawa, ON. 14 interactive game rooms make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/saskatoon/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/saskatoon/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/westminster/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/westminster/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/westminster/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/westminster/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/westminster/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/westminster/school-groups",
+   "title": "School Field Trips in Westminster | Activate Games",
+   "h1": "",
+   "description": "Plan a school field trip to Activate Westminster, CO. 13 interactive game rooms turn teamwork and problem-solving into active play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/westminster/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/westminster/corporate-events",
+   "title": "Corporate Events in Westminster | Activate Games",
+   "h1": "",
+   "description": "Host a corporate event at Activate Westminster, CO. 13 interactive game rooms make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/sterling/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/sterling/groups-parties",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/sterling/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/sterling/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/sterling/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/sterling/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/sterling/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/sterling/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/st-louis/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/st-louis/groups-parties",
+   "title": "Groups & Parties in St. Louis | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate St. Louis, MO has a room for it: Strike, Hoops and more, for birthdays, field trips and team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/st-louis/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/st-louis/birthday-parties",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/st-louis/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/st-louis/school-groups",
+   "title": "School Field Trips in St. Louis | Activate Games",
+   "h1": "",
+   "description": "Bring your class to Activate St. Louis, MO. Strike, Hoops and more get every student moving, competing and working together. Groups welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/st-louis/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/st-louis/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/st-louis/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/st-louis/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/st-louis/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/st-louis/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/tukwila-seattle/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/tukwila-seattle/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/tukwila-seattle/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/tukwila-seattle/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/tukwila-seattle/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/tukwila-seattle/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/tukwila-seattle/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/tukwila-seattle/corporate-events",
+   "title": "Corporate Events in Seattle | Activate Games",
+   "h1": "",
+   "description": "Host a corporate event at Activate Seattle, WA. 12 interactive game rooms make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/scottsdale-paradise-valley/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/scottsdale-paradise-valley/groups-parties",
+   "title": "Groups & Parties in Scottsdale | Activate Games",
+   "h1": "Groups & Parties",
+   "description": "Group bookings at Activate Scottsdale, AZ: 13 interactive game rooms for birthdays, field trips, corporate team building and large groups.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Groups & Parties",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/scottsdale-paradise-valley/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/scottsdale-paradise-valley/birthday-parties",
+   "title": "Birthday Parties in Scottsdale | Activate Games",
+   "h1": "",
+   "description": "Book a birthday party at Activate Scottsdale, AZ. 13 interactive game rooms, one party space, and a team that runs it. You just bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "Birthday Party Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/scottsdale-paradise-valley/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/scottsdale-paradise-valley/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/salt-lake-city/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/salt-lake-city/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/salt-lake-city/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/salt-lake-city/birthday-parties",
+   "title": "Birthday Parties in Salt Lake City | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate Salt Lake City, UT. 11 interactive game rooms, one party space, and a team that runs it. You just bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "Birthday Party Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
   },
   "https://playactivate.com/fr-ca/emplacements-participants": {
    "ok": true,
@@ -54,18 +434,6 @@
     "Book a Large Group"
    ]
   },
-  "https://playactivate.com/location/sacramento/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sacramento/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sacramento/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sacramento/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/sacramento/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/sacramento/corporate-events",
@@ -86,36 +454,6 @@
     "Contact Information",
     "Book a Corporate Event"
    ]
-  },
-  "https://playactivate.com/location/oxnard/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oxnard/groups-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/oxnard/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oxnard/birthday-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/oxnard/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oxnard/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/oxnard/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oxnard/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/san-francisco-stonestown/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/san-francisco-stonestown/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/san-francisco-stonestown/birthday-parties": {
    "ok": true,
@@ -150,30 +488,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/san-francisco-stonestown/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/san-francisco-stonestown/corporate-events",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/tustin/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tustin/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/tustin/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tustin/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/tustin/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tustin/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/tustin/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/tustin/corporate-events",
@@ -194,12 +508,6 @@
     "Contact Information",
     "Book a Corporate Event"
    ]
-  },
-  "https://playactivate.com/location/dublin/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/dublin/groups-parties",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/location/dublin/birthday-parties": {
    "ok": true,
@@ -222,12 +530,6 @@
     "Contact Information",
     "Book a Large Birthday Party"
    ]
-  },
-  "https://playactivate.com/location/dublin/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/dublin/school-groups",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/dublin/corporate-events": {
    "ok": true,
@@ -270,24 +572,6 @@
     "Contact Information",
     "Book a Large Birthday Party"
    ]
-  },
-  "https://playactivate.com/location/union-square/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/union-square/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/union-square/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/union-square/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/union-square/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/union-square/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/milwaukee/groups-parties": {
    "ok": true,
@@ -339,24 +623,6 @@
     "Book a School Group"
    ]
   },
-  "https://playactivate.com/location/milwaukee/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/milwaukee/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/jacksonville/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/jacksonville/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/jacksonville/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/jacksonville/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/jacksonville/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/jacksonville/school-groups",
@@ -379,18 +645,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/houston-baybrook/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/houston-baybrook/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/houston-baybrook/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/houston-baybrook/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/houston-baybrook/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/houston-baybrook/school-groups",
@@ -401,12 +655,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/houston-baybrook/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/houston-baybrook/corporate-events",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/media-pass-request": {
    "ok": true,
@@ -7705,9 +7953,9 @@
  "logo": "",
  "icon": "https://playactivate.com/favicon.ico",
  "sitemap": {
+  "https://playactivate.com/media-pass": "2026-12-23",
   "https://playactivate.com/tournament-of-champions": "2026-12-23",
   "https://playactivate.com/participating-locations": "2026-12-22",
-  "https://playactivate.com/media-pass-request": "2026-12-22",
   "https://playactivate.com/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/privacy-policy": "2026-12-15",
   "https://playactivate.com/terms-conditions": "2026-12-15",
@@ -7741,7 +7989,6 @@
   "https://playactivate.com/": "2026-11-20",
   "https://playactivate.com/modalites-et-conditions-de-loffre-automnale-dentree-gratuite-de-90-minutes": "2026-11-18",
   "https://playactivate.com/promotion/sfe-fallplaypass": "2026-11-18",
-  "https://playactivate.com/media-pass": "2026-11-18",
   "https://playactivate.com/media-assets": "2026-11-18",
   "https://playactivate.com/london": "2026-11-18",
   "https://playactivate.com/holiday-group-party-2026": "2026-11-18",
@@ -7751,17 +7998,17 @@
   "https://playactivate.com/leagues/season-info": "",
   "https://playactivate.com/leagues/leaderboard": "",
   "https://playactivate.com/leagues/schedule": "",
+  "https://playactivate.com/location/tulsa": "2026-12-23",
+  "https://playactivate.com/location/milwaukee": "2026-12-23",
   "https://playactivate.com/location/sacramento": "2026-12-22",
   "https://playactivate.com/location/oxnard": "2026-12-22",
   "https://playactivate.com/location/san-francisco-stonestown": "2026-12-22",
   "https://playactivate.com/location/tustin": "2026-12-22",
   "https://playactivate.com/location/dublin": "2026-12-22",
-  "https://playactivate.com/location/tulsa": "2026-12-21",
   "https://playactivate.com/location/brooklyn-city-point": "2026-12-21",
   "https://playactivate.com/location/miami": "2026-12-17",
   "https://playactivate.com/location/boston-burlington": "2026-12-14",
   "https://playactivate.com/location/union-square": "2026-12-14",
-  "https://playactivate.com/location/milwaukee": "2026-12-11",
   "https://playactivate.com/location/jacksonville": "2026-12-11",
   "https://playactivate.com/location/houston-baybrook": "2026-12-11",
   "https://playactivate.com/location/ontario-ontario-mills": "2026-12-09",
@@ -8067,6 +8314,14 @@
   "https://playactivate.com/media/auntie-anne-s-twists-the-game-pretzel-brand-kicks-off-national-pretzel-month-inside-activate-s-first-las-vegas-location": "2026-09-29",
   "https://playactivate.com/media/activate-named-one-of-canadas-top-growing-companies-for-third-consecutive-year": "2026-09-25",
   "https://playactivate.com/media/carvel-s-flying-saucer-lands-at-activate-union-square-for-grand-opening-weekend": "2026-09-07",
+  "https://playactivate.com/location/tulsa/groups-parties": "2026-12-21",
+  "https://playactivate.com/location/tulsa/birthday-parties": "2026-12-21",
+  "https://playactivate.com/location/tulsa/school-groups": "2026-12-21",
+  "https://playactivate.com/location/tulsa/corporate-events": "2026-12-21",
+  "https://playactivate.com/location/milwaukee/groups-parties": "2026-10-21",
+  "https://playactivate.com/location/milwaukee/birthday-parties": "2026-10-02",
+  "https://playactivate.com/location/milwaukee/school-groups": "2026-10-21",
+  "https://playactivate.com/location/milwaukee/corporate-events": "2026-10-21",
   "https://playactivate.com/location/sacramento/groups-parties": "2026-10-21",
   "https://playactivate.com/location/sacramento/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/sacramento/school-groups": "2026-10-21",
@@ -8087,10 +8342,6 @@
   "https://playactivate.com/location/dublin/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/dublin/school-groups": "2026-10-21",
   "https://playactivate.com/location/dublin/corporate-events": "2026-10-21",
-  "https://playactivate.com/location/tulsa/groups-parties": "2026-12-21",
-  "https://playactivate.com/location/tulsa/birthday-parties": "2026-12-21",
-  "https://playactivate.com/location/tulsa/school-groups": "2026-12-21",
-  "https://playactivate.com/location/tulsa/corporate-events": "2026-12-21",
   "https://playactivate.com/location/miami/groups-parties": "2026-10-21",
   "https://playactivate.com/location/miami/birthday-parties": "2026-10-29",
   "https://playactivate.com/location/miami/school-groups": "2026-10-21",
@@ -8104,10 +8355,6 @@
   "https://playactivate.com/location/union-square/school-groups": "2026-10-21",
   "https://playactivate.com/location/union-square/corporate-events": "2026-10-21",
   "https://playactivate.com/location/union-square/sfe-holidays": "2026-10-03",
-  "https://playactivate.com/location/milwaukee/groups-parties": "2026-10-21",
-  "https://playactivate.com/location/milwaukee/birthday-parties": "2026-10-02",
-  "https://playactivate.com/location/milwaukee/school-groups": "2026-10-21",
-  "https://playactivate.com/location/milwaukee/corporate-events": "2026-10-21",
   "https://playactivate.com/location/jacksonville/groups-parties": "2026-10-21",
   "https://playactivate.com/location/jacksonville/birthday-parties": "2026-10-21",
   "https://playactivate.com/location/jacksonville/school-groups": "2026-10-21",
@@ -8417,7 +8664,6 @@
   "https://playactivate.com/location/birmingham/sfe-holidays": "2026-10-03",
   "https://playactivate.com/fr-ca/tournoi-des-champions": "2026-12-23",
   "https://playactivate.com/fr-ca/emplacements-participants": "2026-12-22",
-  "https://playactivate.com/fr-ca/media-pass-request": "2026-12-22",
   "https://playactivate.com/fr-ca/promotions/sf-participating-locations": "2026-12-21",
   "https://playactivate.com/fr-ca/politique-de-confidentialite": "2026-12-15",
   "https://playactivate.com/fr-ca/conditions-generales": "2026-12-15",
@@ -8454,17 +8700,17 @@
   "https://playactivate.com/fr-ca/ligues/information-saison": "",
   "https://playactivate.com/fr-ca/ligues/classement": "",
   "https://playactivate.com/fr-ca/ligues/calendrier": "",
+  "https://playactivate.com/fr-ca/emplacement/tulsa": "2026-12-23",
+  "https://playactivate.com/fr-ca/emplacement/milwaukee": "2026-12-23",
   "https://playactivate.com/fr-ca/emplacement/sacramento": "2026-12-22",
   "https://playactivate.com/fr-ca/emplacement/oxnard": "2026-12-22",
   "https://playactivate.com/fr-ca/emplacement/san-francisco-stonestown": "2026-12-22",
   "https://playactivate.com/fr-ca/emplacement/tustin": "2026-12-22",
   "https://playactivate.com/fr-ca/emplacement/dublin": "2026-12-22",
-  "https://playactivate.com/fr-ca/emplacement/tulsa": "2026-12-21",
   "https://playactivate.com/fr-ca/emplacement/brooklyn-city-point": "2026-12-21",
   "https://playactivate.com/fr-ca/emplacement/miami": "2026-12-17",
   "https://playactivate.com/fr-ca/emplacement/boston-burlington": "2026-12-14",
   "https://playactivate.com/fr-ca/emplacement/union-square": "2026-12-14",
-  "https://playactivate.com/fr-ca/emplacement/milwaukee": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/jacksonville": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/houston-baybrook": "2026-12-11",
   "https://playactivate.com/fr-ca/emplacement/ontario-ontario-mills": "2026-12-09",
@@ -9010,7 +9256,46 @@
   "https://playactivate.com/location/houston-baybrook/groups-parties",
   "https://playactivate.com/location/houston-baybrook/birthday-parties",
   "https://playactivate.com/location/houston-baybrook/school-groups",
-  "https://playactivate.com/location/houston-baybrook/corporate-events"
+  "https://playactivate.com/location/houston-baybrook/corporate-events",
+  "https://playactivate.com/location/roosevelt-field/groups-parties",
+  "https://playactivate.com/location/roosevelt-field/birthday-parties",
+  "https://playactivate.com/location/roosevelt-field/school-groups",
+  "https://playactivate.com/location/roosevelt-field/corporate-events",
+  "https://playactivate.com/location/roosevelt-field/sfe-fallplaypass",
+  "https://playactivate.com/location/roosevelt-field/sfe-holidays",
+  "https://playactivate.com/location/altamonte-springs/groups-parties",
+  "https://playactivate.com/location/altamonte-springs/birthday-parties",
+  "https://playactivate.com/location/altamonte-springs/school-groups",
+  "https://playactivate.com/location/altamonte-springs/corporate-events",
+  "https://playactivate.com/location/ottawa/groups-parties",
+  "https://playactivate.com/location/ottawa/birthday-parties",
+  "https://playactivate.com/location/ottawa/school-groups",
+  "https://playactivate.com/location/ottawa/corporate-events",
+  "https://playactivate.com/location/saskatoon/groups-parties",
+  "https://playactivate.com/location/westminster/groups-parties",
+  "https://playactivate.com/location/westminster/birthday-parties",
+  "https://playactivate.com/location/westminster/school-groups",
+  "https://playactivate.com/location/westminster/corporate-events",
+  "https://playactivate.com/location/sterling/groups-parties",
+  "https://playactivate.com/location/sterling/birthday-parties",
+  "https://playactivate.com/location/sterling/school-groups",
+  "https://playactivate.com/location/sterling/corporate-events",
+  "https://playactivate.com/location/st-louis/groups-parties",
+  "https://playactivate.com/location/st-louis/birthday-parties",
+  "https://playactivate.com/location/st-louis/school-groups",
+  "https://playactivate.com/location/st-louis/corporate-events",
+  "https://playactivate.com/location/st-louis/sfe-fallplaypass",
+  "https://playactivate.com/location/st-louis/sfe-holidays",
+  "https://playactivate.com/location/tukwila-seattle/groups-parties",
+  "https://playactivate.com/location/tukwila-seattle/birthday-parties",
+  "https://playactivate.com/location/tukwila-seattle/school-groups",
+  "https://playactivate.com/location/tukwila-seattle/corporate-events",
+  "https://playactivate.com/location/scottsdale-paradise-valley/groups-parties",
+  "https://playactivate.com/location/scottsdale-paradise-valley/birthday-parties",
+  "https://playactivate.com/location/scottsdale-paradise-valley/school-groups",
+  "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events",
+  "https://playactivate.com/location/salt-lake-city/groups-parties",
+  "https://playactivate.com/location/salt-lake-city/birthday-parties"
  ],
  "seen": {
   "prices": [],
@@ -9140,7 +9425,8 @@
    "the nations first liveaction gaming experience to open in louisville november 29 2019",
    "activate games is bringing an immersive gaming experience to louisville november 22 2019",
    "back to media september 28 2026",
-   "partnership brings limitededition auntie annes version of activates scan game free pretzel"
+   "partnership brings limitededition auntie annes version of activates scan game free pretzel",
+   "offer valid at participating locations only must book a group of 20 or more players and pa"
   ]
  }
 }

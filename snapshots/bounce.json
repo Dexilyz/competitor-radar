@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23T12:52:01.560Z",
+ "checkedAt": "2026-12-24T06:08:01.622Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -134,14 +134,12 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events",
    "title": "Epic Parties, Big Fun & Nonstop Play for All | Bounce",
-   "h1": "PARTIES AND EVENTS WITH MORE VIBES",
+   "h1": "",
    "description": "Unleash the ultimate party vibes at BOUNCE! Nonstop jumping, laughter, and games in a high-energy space made for epic birthdays and unforgettable memories.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "PARTIES AND EVENTS WITH MORE VIBES",
-    "UNFORGETTABLE BIRTHDAY PARTIES",
     "LADIES NIGHT VIBES",
     "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
@@ -162,6 +160,7 @@
    "headings": [
     "موسم الجوارب: كل زوج يربح",
     "كيف تشارك",
+    "وجدت ميدالية؟ استلم جائزتك فوراً.",
     "معلومات تهمك",
     "جوربنا ممتلئ. كل زوج يربح."
    ]
@@ -228,8 +227,8 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "CAKE AND FREESTYLE VIBES",
     "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
@@ -356,9 +355,7 @@
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
     "CAKE AND FREESTYLE VIBES",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
-    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -403,7 +400,6 @@
    },
    "headings": [
     "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
-    "GIRL TAKE OVER",
     "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
@@ -430,7 +426,6 @@
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
     "14TH - 29TH NOVEMBER",
-    "MEET THE WORLD-CLASS GYMNASTS",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -481,7 +476,6 @@
    "dates": {},
    "headings": [
     "TURN IT UP AT TRICK NIGHT",
-    "TRICK NIGHT UNFILTERED",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
@@ -519,6 +513,14 @@
     "autumn  spring halfterms 12 october  16 october 2026": {
      "what": "AUTUMN & SPRING HALF-TERMS",
      "when": "12 October - 16 October 2026"
+    },
+    "midterm camp 12 october  16 october 2026": {
+     "what": "Mid-Term Camp",
+     "when": "12 October – 16 October 2026"
+    },
+    "summer camp 6 july  28 august 2026": {
+     "what": "Summer Camp",
+     "when": "6 July – 28 August 2026"
     }
    },
    "headings": [
@@ -532,6 +534,11 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
+    "STAY SOCIAL",
+    "PROGRESS & DEVELOP",
+    "COMPETITIVE FUN",
+    "WHAT'S INCLUDED",
+    "CAMP CALENDAR",
     "LET'S FIND YOUR CLOSEST VENUE!​",
     "FESTIVAL CITY MALL, DUBAI",
     "AL QUOZ, DUBAI",
@@ -543,7 +550,7 @@
     "MINIBOUNCE DALMA MALL, ABU DHABI",
     "MINIBOUNCE REEM MALL, ABU DHABI",
     "ALJADA, SHARJAH",
-    "EPIC CAMP HIGHLIGHTS",
+    "SCHOOL'S OUT. CAMP'S IN.",
     "EXHAUSTED CAMPERS, HAPPY PARENTS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -865,12 +872,14 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
+    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
+    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -892,7 +901,6 @@
     "HASSLE-FREE BOOKING",
     "BIRTHDAY PARTIES",
     "FREESTYLE ACADEMY",
-    "VENUE HIRE",
     "CAFE",
     "HAVE MORE QUESTIONS?",
     "GET BOUNCING AND LOREM || IPSUM DOLORS SIT AMET"
@@ -916,7 +924,7 @@
     "اختر باقتك",
     "من الدخول إلى السكر العالي",
     "احجز حفلتك الأسطورية",
-    "الشروط والأحكام",
+    "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
     "عندك أسئلة أكثر؟",
@@ -954,6 +962,7 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
+    "BUILT FOR LITTLE LEGENDS",
     "MORE SAFETY, ALWAYS",
     "BUILDING MORE CONFIDENCE",
     "MORE TIME OUT FOR MUM",
@@ -961,11 +970,6 @@
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
     "PARENTS, SIT BACK AND CHILL",
-    "ALL THE FUN IN ONE PLACE",
-    "MINIBOUNCE PARTIES",
-    "MINIBOUNCE HOLIDAY CAMP",
-    "FREESTYLE ACADEMY",
-    "LITTLE KIDS, MASSIVE SMILES",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
@@ -1001,6 +1005,32 @@
     "HAVE A QUESTION? ||GET IN TOUCH!"
    ]
   },
+  "https://bounce.ae/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/cafe",
+   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
+   "h1": "REFUEL AT THE BOUNCE CAFE",
+   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "REFUEL AT THE BOUNCE CAFE",
+    "OUR TASTY TREATS",
+    "COFFEE",
+    "PIZZA",
+    "TORNADO TWIST",
+    "ICE CREAM",
+    "SLUSHIES",
+    "CHICKEN TENDERS",
+    "SALADS",
+    "MOZZARELLA STICKS",
+    "MATCHA",
+    "FRESH FROM THE CAFE",
+    "PLANNING AN EVENT OR PARTY?",
+    "LET'S GET JUMPING!"
+   ]
+  },
   "https://bounce.ae/ar/gift-of-flight": {
    "ok": true,
    "url": "https://bounce.ae/ar/gift-of-flight",
@@ -1029,32 +1059,6 @@
    "headings": [
     "Motor City, Dubai",
     "HAVE A QUESTION? || GET IN TOUCH!"
-   ]
-  },
-  "https://bounce.ae/cafe": {
-   "ok": true,
-   "url": "https://bounce.ae/cafe",
-   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
-   "h1": "REFUEL AT THE BOUNCE CAFE",
-   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "REFUEL AT THE BOUNCE CAFE",
-    "OUR TASTY TREATS",
-    "COFFEE",
-    "PIZZA",
-    "TORNADO TWIST",
-    "ICE CREAM",
-    "SLUSHIES",
-    "CHICKEN TENDERS",
-    "SALADS",
-    "MOZZARELLA STICKS",
-    "MATCHA",
-    "FRESH FROM THE CAFE",
-    "PLANNING AN EVENT OR PARTY?",
-    "LET'S GET JUMPING!"
    ]
   },
   "https://bounce.ae/book-now/festival-city-dubai": {

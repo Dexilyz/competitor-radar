@@ -1,5 +1,312 @@
 [
  {
+  "id": "08fc7fb18515",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Level-up your next birthday",
+   "ru": "Activate выложил новую страницу «Level-up your next birthday»"
+  },
+  "url": "https://playactivate.com/location/roosevelt-field/birthday-parties",
+  "key": "https://playactivate.com/location/roosevelt-field/birthday-parties",
+  "where": "Birthday Parties in New York",
+  "items": []
+ },
+ {
+  "id": "0f2f534ea807",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in New York",
+   "ru": "Activate выложил новую страницу «School Field Trips in New York»"
+  },
+  "url": "https://playactivate.com/location/roosevelt-field/school-groups",
+  "key": "https://playactivate.com/location/roosevelt-field/school-groups",
+  "where": "School Field Trips in New York",
+  "items": []
+ },
+ {
+  "id": "588ad7fae0b5",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: You bring the party. We’ll bring the games. — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15",
+   "ru": "Activate выложил новую страницу «You bring the party. We’ll bring the games.» — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15"
+  },
+  "url": "https://playactivate.com/location/roosevelt-field/sfe-holidays",
+  "key": "https://playactivate.com/location/roosevelt-field/sfe-holidays",
+  "where": "Holiday Parties in New York",
+  "when": "November 15",
+  "items": []
+ },
+ {
+  "id": "24176d7f6ac5",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Altamonte Springs",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Altamonte Springs»"
+  },
+  "url": "https://playactivate.com/location/altamonte-springs/groups-parties",
+  "key": "https://playactivate.com/location/altamonte-springs/groups-parties",
+  "where": "Groups & Parties in Altamonte Springs",
+  "items": []
+ },
+ {
+  "id": "c16f36057cbc",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/ottawa/corporate-events",
+  "key": "https://playactivate.com/location/ottawa/corporate-events",
+  "where": "Corporate Events in Ottawa",
+  "items": []
+ },
+ {
+  "id": "3e98cb1bec26",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Westminster",
+   "ru": "Activate выложил новую страницу «School Field Trips in Westminster»"
+  },
+  "url": "https://playactivate.com/location/westminster/school-groups",
+  "key": "https://playactivate.com/location/westminster/school-groups",
+  "where": "School Field Trips in Westminster",
+  "items": []
+ },
+ {
+  "id": "f923d3a20961",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Westminster",
+   "ru": "Activate выложил новую страницу «Corporate Events in Westminster»"
+  },
+  "url": "https://playactivate.com/location/westminster/corporate-events",
+  "key": "https://playactivate.com/location/westminster/corporate-events",
+  "where": "Corporate Events in Westminster",
+  "items": []
+ },
+ {
+  "id": "017baf74f85d",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in St. Louis",
+   "ru": "Activate выложил новую страницу «Groups & Parties in St. Louis»"
+  },
+  "url": "https://playactivate.com/location/st-louis/groups-parties",
+  "key": "https://playactivate.com/location/st-louis/groups-parties",
+  "where": "Groups & Parties in St. Louis",
+  "items": []
+ },
+ {
+  "id": "9984434eb09c",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in St. Louis",
+   "ru": "Activate выложил новую страницу «School Field Trips in St. Louis»"
+  },
+  "url": "https://playactivate.com/location/st-louis/school-groups",
+  "key": "https://playactivate.com/location/st-louis/school-groups",
+  "where": "School Field Trips in St. Louis",
+  "items": []
+ },
+ {
+  "id": "3dc04a1a0802",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Seattle",
+   "ru": "Activate выложил новую страницу «Corporate Events in Seattle»"
+  },
+  "url": "https://playactivate.com/location/tukwila-seattle/corporate-events",
+  "key": "https://playactivate.com/location/tukwila-seattle/corporate-events",
+  "where": "Corporate Events in Seattle",
+  "items": []
+ },
+ {
+  "id": "c445867abeed",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties",
+   "ru": "Activate выложил новую страницу «Groups & Parties»"
+  },
+  "url": "https://playactivate.com/location/scottsdale-paradise-valley/groups-parties",
+  "key": "https://playactivate.com/location/scottsdale-paradise-valley/groups-parties",
+  "where": "Groups & Parties in Scottsdale",
+  "items": []
+ },
+ {
+  "id": "d903e2d75db3",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Scottsdale",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Scottsdale»"
+  },
+  "url": "https://playactivate.com/location/scottsdale-paradise-valley/birthday-parties",
+  "key": "https://playactivate.com/location/scottsdale-paradise-valley/birthday-parties",
+  "where": "Birthday Parties in Scottsdale",
+  "items": []
+ },
+ {
+  "id": "32018dee5439",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: A Dubai Mall Day With Kids: How to Plan It Without the Meltdowns",
+   "ru": "Kids Zone выложил новую страницу «A Dubai Mall Day With Kids: How to Plan It Without the Meltdowns»"
+  },
+  "url": "https://www.kidszone.ae/blog/best-play-area-in-dubai-mall-kids-zone-dubai-guide",
+  "key": "https://www.kidszone.ae/blog/best-play-area-in-dubai-mall-kids-zone-dubai-guide",
+  "where": "A Dubai Mall Day With Kids: How to Plan It Without the Meltdowns",
+  "items": []
+ },
+ {
+  "id": "e3f9874a61ef",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Planning an Outdoor Celebration for Kids: Shade, Timing and Set-Up Tips",
+   "ru": "Kids Zone выложил новую страницу «Planning an Outdoor Celebration for Kids: Shade, Timing and Set-Up Tips»"
+  },
+  "url": "https://www.kidszone.ae/blog/outdoor-birthday-party-venues-in-dubai-a-parent-s-guide",
+  "key": "https://www.kidszone.ae/blog/outdoor-birthday-party-venues-in-dubai-a-parent-s-guide",
+  "where": "Planning an Outdoor Celebration for Kids: Shade, Timing and Set",
+  "items": []
+ },
+ {
+  "id": "58186755b8e8",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Choosing Where to Celebrate Your Child: A Parent's Checklist",
+   "ru": "Kids Zone выложил новую страницу «Choosing Where to Celebrate Your Child: A Parent's Checklist»"
+  },
+  "url": "https://www.kidszone.ae/blog/best-birthday-party-places-in-dubai-for-kids-2025",
+  "key": "https://www.kidszone.ae/blog/best-birthday-party-places-in-dubai-for-kids-2025",
+  "where": "Choosing Where to Celebrate Your Child: A Parent's Checklist",
+  "items": []
+ },
+ {
+  "id": "a29b0e049bbf",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Garden, Park or Hotel? How to Pick the Spot for an Outdoor Celebration",
+   "ru": "Kids Zone выложил новую страницу «Garden, Park or Hotel? How to Pick the Spot for an Outdoor Celebration»"
+  },
+  "url": "https://www.kidszone.ae/blog/outdoor-birthday-places-in-dubai-pick-the-right-spot",
+  "key": "https://www.kidszone.ae/blog/outdoor-birthday-places-in-dubai-pick-the-right-spot",
+  "where": "Garden, Park or Hotel? How to Pick the Spot for an Outdoor Celebration",
+  "items": []
+ },
+ {
+  "id": "53046f26feea",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Playgroup Ideas for Parents: How to Plan Your First Session",
+   "ru": "Kids Zone выложил новую страницу «Playgroup Ideas for Parents: How to Plan Your First Session»"
+  },
+  "url": "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-how-to-plan-your-first-session",
+  "key": "https://www.kidszone.ae/blog/playgroup-ideas-for-parents-how-to-plan-your-first-session",
+  "where": "Playgroup Ideas for Parents: How to Plan Your First Session",
+  "items": []
+ },
+ {
+  "id": "b48d513853e7",
+  "ts": "2026-12-24T06:08:01.622Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Sat (2 days to prepare). — 26 Dec",
+   "ru": "Kids Zone: Ready from Sat (2 days to prepare). — 26 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from sat 2 days to prepare 26 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "26 Dec"
+ },
+ {
   "id": "8254584c4b01",
   "ts": "2026-12-23T12:52:01.560Z",
   "competitor": "funcity",
@@ -19282,6 +19589,23 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9keDVBQXVaZVlDYy1YOXAxZ2hGOXZJckNLd0ZpejhiMXJXQjdVOXhMVlBwZ2wzLTg1UnU3NGJpWG92ejlzSFhvX3BjZHVqbnNfOWpJRHllWHp3V29OTVcwSXZLLXY4bVdoMXlpc19fb0lqSjBYa2c?oc=5",
   "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9keDVBQXVaZVlDYy1YOXAxZ2hGOXZJckNLd0ZpejhiMXJXQjdVOXhMVlBwZ2wzLTg1UnU3NGJpWG92ejlzSFhvX3BjZHVqbnNfOWpJRHllWHp3V29OTVcwSXZLLXY4bVdoMXlpc19fb0lqSjBYa2c?oc=5",
   "source": "Tbreak UAE",
+  "lang": "en"
+ },
+ {
+  "id": "59887a4898f3",
+  "ts": "2026-11-09T08:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "Emirati fintech edutainment startup SouqView launches to make simulated trading and financial literacy accessible to all - Zawya",
+   "ru": "Emirati fintech edutainment startup SouqView launches to make simulated trading and financial literacy accessible to all - Zawya"
+  },
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVEtBTjdmNWk3RWdNeVZ3d2NjajRXR25mN1RaM2dFbmJfcVlNX0dDaFlqemItODVQc1l0RmlyVE01R2xERThwQ2Y4Y2VBSU5rUEtZNzJJaUtYbHRCcURlaktJU2w5Ql9yUGgwZzlLdHBHSzVCRjFXNzY0ejVoQWlhRHJOSjI4QnpBSHhzYk0tM0ZFVmdOZzJ4QW53SjFDZ3hGZXV0SHhRX2tHRmlOUko5RGdDY3E2VWhsaWI4RXpWWFhTZ2NyOWo4bEsybEV5a1Q5bFBDbHR1OGFFbmNpRmVudWFuR0RmSzh1RVZWQk5qbXJYZXdNb29ZMGFmM2p5ZTNfUm5kM2JHeEREVWF6Ti1j?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVEtBTjdmNWk3RWdNeVZ3d2NjajRXR25mN1RaM2dFbmJfcVlNX0dDaFlqemItODVQc1l0RmlyVE01R2xERThwQ2Y4Y2VBSU5rUEtZNzJJaUtYbHRCcURlaktJU2w5Ql9yUGgwZzlLdHBHSzVCRjFXNzY0ejVoQWlhRHJOSjI4QnpBSHhzYk0tM0ZFVmdOZzJ4QW53SjFDZ3hGZXV0SHhRX2tHRmlOUko5RGdDY3E2VWhsaWI4RXpWWFhTZ2NyOWo4bEsybEV5a1Q5bFBDbHR1OGFFbmNpRmVudWFuR0RmSzh1RVZWQk5qbXJYZXdNb29ZMGFmM2p5ZTNfUm5kM2JHeEREVWF6Ti1j?oc=5",
+  "source": "Zawya",
   "lang": "en"
  },
  {
