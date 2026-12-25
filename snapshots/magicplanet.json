@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T16:27:59.991Z",
+ "checkedAt": "2026-12-25T17:47:18.314Z",
  "pages": {
   "https://www.magicplanetmena.com/en-ae": {
    "ok": true,
@@ -517,6 +517,28 @@
     "Help and support"
    ]
   },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
+   "title": "Magic Planet UAE Attractions & Yalla! Bowling",
+   "h1": "Explore Magic Planet",
+   "description": "Discover exciting attractions at Magic Planet UAE including Yalla! Bowling, trampolines, climbing walls, and fun indoor experiences for kids and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Yalla! Bowling Dubai & Sharjah",
+    "Highway 66",
+    "Air Park",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
   "https://www.magicplanetmena.com/en-ae/explore-magic-planet": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet",
@@ -533,28 +555,6 @@
     "Multi Player Skill Games",
     "Redemption Games",
     "Merchandising Games",
-    "Join the Fun",
-    "E-Wallet",
-    "Magic Planet",
-    "Explore",
-    "Help and support"
-   ]
-  },
-  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
-   "title": "Magic Planet UAE Attractions & Yalla! Bowling",
-   "h1": "Explore Magic Planet",
-   "description": "Discover exciting attractions at Magic Planet UAE including Yalla! Bowling, trampolines, climbing walls, and fun indoor experiences for kids and families.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
-    "Explore Magic Planet",
-    "Yalla! Bowling Dubai & Sharjah",
-    "Highway 66",
-    "Air Park",
     "Join the Fun",
     "E-Wallet",
     "Magic Planet",
@@ -691,22 +691,6 @@
    "dates": {},
    "headings": []
   },
-  "https://www.magicplanetmena.com/en-ae/birthday-enquiry": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
-   "title": "Birthday Enquiry Form",
-   "h1": "Birthday Enquiry",
-   "description": "Get in touch with us for questions, support, or inquiries. We’re here to help and will respond as soon as possible.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Birthday Enquiry",
-    "Magic Planet",
-    "Explore",
-    "Help and support"
-   ]
-  },
   "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor",
@@ -732,6 +716,22 @@
    "headings": [
     "Magic Planet Outdoor is Back!",
     "Magic Planet Outdoor",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/birthday-enquiry": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
+   "title": "Birthday Enquiry Form",
+   "h1": "Birthday Enquiry",
+   "description": "Get in touch with us for questions, support, or inquiries. We’re here to help and will respond as soon as possible.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Birthday Enquiry",
     "Magic Planet",
     "Explore",
     "Help and support"

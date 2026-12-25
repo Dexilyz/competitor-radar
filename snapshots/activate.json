@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T16:27:59.991Z",
+ "checkedAt": "2026-12-25T17:47:18.314Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,6 +20,360 @@
     "THE GAMES AWAIT"
    ]
   },
+  "https://playactivate.com/location/lexington/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/lexington/birthday-parties",
+   "title": "Birthday Parties in Lexington | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Celebrate at Activate Lexington, KY. Let your guests loose on Push, Laser and the rest while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/lexington/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/lexington/school-groups",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/lexington/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/lexington/corporate-events",
+   "title": "Corporate Events in Lexington | Activate Games",
+   "h1": "",
+   "description": "Take the team to Activate Lexington, KY for Push, Laser and more, plus a leaderboard they will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/lexington/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/lexington/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/lexington/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/lexington/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/las-vegas-town-square/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/las-vegas-town-square/groups-parties",
+   "title": "Groups & Parties in Las Vegas | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Plan your group event at Activate Las Vegas, NV: birthday parties, school field trips, corporate team building and large group bookings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/las-vegas-town-square/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/las-vegas-town-square/birthday-parties",
+   "title": "Birthday Parties in Las Vegas | Activate Games",
+   "h1": "",
+   "description": "Book a birthday party at Activate Las Vegas, NV. We plan the games and the party space; you bring the cake. Book online or host a large group.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/las-vegas-town-square/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/las-vegas-town-square/school-groups",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/las-vegas-town-square/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/las-vegas-town-square/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/las-vegas-town-square/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/las-vegas-town-square/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/kansas-city/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/kansas-city/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/kansas-city/birthday-parties",
+   "title": "Birthday Parties in Kansas City | Activate Games",
+   "h1": "",
+   "description": "Celebrate at Activate Kansas City, KS. Let your guests loose on Mega Grid, Strike and the rest while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/kansas-city/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city/school-groups",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/kansas-city/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/kansas-city/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/kansas-city/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/kansas-city/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/fishers/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/fishers/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/fishers/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/fishers/birthday-parties",
+   "title": "Birthday Parties in Indianapolis | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate Indianapolis, IN. Take on Hide, Control and more. We handle the games and the party space; you bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/fishers/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/fishers/school-groups",
+   "title": "School Field Trips in Indianapolis | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "Plan a school field trip to Activate Indianapolis, IN. Rooms like Hide and Control turn teamwork and problem-solving into active play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/fishers/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/fishers/corporate-events",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/fishers/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/fishers/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/fishers/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/fishers/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodlands/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodlands/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodlands/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/woodlands/birthday-parties",
+   "title": "Birthday Parties in The Woodlands | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Celebrate at Activate The Woodlands in Houston, TX. Let your guests loose on Mega Grid, Strike and the rest while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/woodlands/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/woodlands/school-groups",
+   "title": "School Field Trips in The Woodlands | Activate Games",
+   "h1": "",
+   "description": "Bring your class to Activate The Woodlands in Houston, TX. Mega Grid, Strike and more get every student moving, competing and working together. Groups welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/woodlands/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodlands/corporate-events",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/woodlands/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodlands/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodlands/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodlands/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/katy/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/katy/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/katy/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/katy/birthday-parties",
+   "title": "Birthday Parties in Katy | Activate Games",
+   "h1": "",
+   "description": "Celebrate at Activate Katy in Houston, TX. Let your guests loose on Hoops, Mega Grid and the rest while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/katy/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/katy/school-groups",
+   "title": "School Field Trips in Katy | Activate Games",
+   "h1": "",
+   "description": "Bring your class to Activate Katy in Houston, TX. Hoops, Mega Grid and more get every student moving, competing and working together. Groups welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/katy/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/katy/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/katy/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/katy/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/katy/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/katy/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/americandream/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/americandream/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/americandream/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/americandream/birthday-parties",
+   "title": "Birthday Parties in East Rutherford | Activate Games",
+   "h1": "",
+   "description": "Birthday parties at Activate East Rutherford, NJ: game rooms like Scan and Grid, a party space, and none of the setup. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/americandream/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/americandream/school-groups",
+   "title": "School Field Trips in East Rutherford | Activate Games",
+   "h1": "",
+   "description": "School groups at Activate East Rutherford, NJ: game rooms including Scan and Grid, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/americandream/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/americandream/corporate-events",
+   "title": "Corporate Events in East Rutherford | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Team building at Activate East Rutherford, NJ: active game rooms including Scan and Grid. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/americandream/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/americandream/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
   "https://playactivate.com/location/salt-lake-city/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/salt-lake-city/school-groups",
@@ -31,36 +385,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/salt-lake-city/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/salt-lake-city/corporate-events",
-   "status": 200,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/roseville/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roseville/groups-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/roseville/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roseville/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/roseville/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roseville/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/roseville/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roseville/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/raleigh/groups-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/raleigh/groups-parties",
@@ -71,12 +395,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/raleigh/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/raleigh/birthday-parties",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/location/raleigh/school-groups": {
    "ok": true,
@@ -96,18 +414,6 @@
     "Contact Information",
     "Book a School Group"
    ]
-  },
-  "https://playactivate.com/location/raleigh/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/raleigh/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/raleigh/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/raleigh/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/raleigh/sfe-holidays": {
    "ok": true,
@@ -130,30 +436,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/pembroke-pines/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pembroke-pines/birthday-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/pembroke-pines/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pembroke-pines/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/pembroke-pines/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pembroke-pines/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/pointe-orlando/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pointe-orlando/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/pointe-orlando/birthday-parties": {
    "ok": true,
@@ -188,30 +470,6 @@
     "Book a School Group"
    ]
   },
-  "https://playactivate.com/location/pointe-orlando/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/pointe-orlando/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodbridge/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodbridge/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodbridge/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodbridge/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodbridge/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodbridge/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/woodbridge/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/woodbridge/corporate-events",
@@ -242,30 +500,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/woodbridge/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodbridge/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/new-jersey-cherry-hill/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/new-jersey-cherry-hill/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/new-jersey-cherry-hill/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/new-jersey-cherry-hill/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/new-jersey-cherry-hill/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/new-jersey-cherry-hill/school-groups",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/new-jersey-cherry-hill/corporate-events": {
    "ok": true,
@@ -298,30 +532,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/louisville/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/louisville/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/louisville/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/louisville/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/louisville/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/louisville/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/louisville/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/louisville/corporate-events",
@@ -332,12 +542,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/louisville/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/louisville/sfe-fallplaypass",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/location/louisville/sfe-holidays": {
    "ok": true,
@@ -373,12 +577,6 @@
     "The event everyone’s talking about",
     "Still on the fence?"
    ]
-  },
-  "https://playactivate.com/location/lexington/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/lexington/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/roosevelt-field/birthday-parties": {
    "ok": true,
@@ -9544,7 +9742,46 @@
   "https://playactivate.com/location/louisville/corporate-events",
   "https://playactivate.com/location/louisville/sfe-fallplaypass",
   "https://playactivate.com/location/louisville/sfe-holidays",
-  "https://playactivate.com/location/lexington/groups-parties"
+  "https://playactivate.com/location/lexington/groups-parties",
+  "https://playactivate.com/location/lexington/birthday-parties",
+  "https://playactivate.com/location/lexington/school-groups",
+  "https://playactivate.com/location/lexington/corporate-events",
+  "https://playactivate.com/location/lexington/sfe-fallplaypass",
+  "https://playactivate.com/location/lexington/sfe-holidays",
+  "https://playactivate.com/location/las-vegas-town-square/groups-parties",
+  "https://playactivate.com/location/las-vegas-town-square/birthday-parties",
+  "https://playactivate.com/location/las-vegas-town-square/school-groups",
+  "https://playactivate.com/location/las-vegas-town-square/corporate-events",
+  "https://playactivate.com/location/las-vegas-town-square/sfe-holidays",
+  "https://playactivate.com/location/kansas-city/groups-parties",
+  "https://playactivate.com/location/kansas-city/birthday-parties",
+  "https://playactivate.com/location/kansas-city/school-groups",
+  "https://playactivate.com/location/kansas-city/corporate-events",
+  "https://playactivate.com/location/kansas-city/sfe-fallplaypass",
+  "https://playactivate.com/location/kansas-city/sfe-holidays",
+  "https://playactivate.com/location/fishers/groups-parties",
+  "https://playactivate.com/location/fishers/birthday-parties",
+  "https://playactivate.com/location/fishers/school-groups",
+  "https://playactivate.com/location/fishers/corporate-events",
+  "https://playactivate.com/location/fishers/sfe-fallplaypass",
+  "https://playactivate.com/location/fishers/sfe-holidays",
+  "https://playactivate.com/location/woodlands/groups-parties",
+  "https://playactivate.com/location/woodlands/birthday-parties",
+  "https://playactivate.com/location/woodlands/school-groups",
+  "https://playactivate.com/location/woodlands/corporate-events",
+  "https://playactivate.com/location/woodlands/sfe-fallplaypass",
+  "https://playactivate.com/location/woodlands/sfe-holidays",
+  "https://playactivate.com/location/katy/groups-parties",
+  "https://playactivate.com/location/katy/birthday-parties",
+  "https://playactivate.com/location/katy/school-groups",
+  "https://playactivate.com/location/katy/corporate-events",
+  "https://playactivate.com/location/katy/sfe-fallplaypass",
+  "https://playactivate.com/location/katy/sfe-holidays",
+  "https://playactivate.com/location/americandream/groups-parties",
+  "https://playactivate.com/location/americandream/birthday-parties",
+  "https://playactivate.com/location/americandream/school-groups",
+  "https://playactivate.com/location/americandream/corporate-events",
+  "https://playactivate.com/location/americandream/sfe-fallplaypass"
  ],
  "seen": {
   "prices": [],

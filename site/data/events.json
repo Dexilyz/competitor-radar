@@ -1,5 +1,908 @@
 [
  {
+  "id": "fd0d4aa00b26",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "gogovillage",
+  "name": "Gogo Village",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Gogo Village published a new page: DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND! — Samira Najafi: December 14, 2025; Karen Yeoh: October 18, 2025",
+   "ru": "Gogo Village выложил новую страницу «DUBAI'S BEST SOFT PLAY AND INDOOR PLAYGROUND!» — Samira Najafi: December 14, 2025; Karen Yeoh: October 18, 2025"
+  },
+  "url": "https://gogovillage.ae",
+  "key": "https://gogovillage.ae",
+  "where": "Play. Learn. Celebrate.",
+  "when": "December 14, 2025",
+  "items": []
+ },
+ {
+  "id": "24b3d610a97d",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Level-up your next birthday",
+   "ru": "Activate выложил новую страницу «Level-up your next birthday»"
+  },
+  "url": "https://playactivate.com/location/lexington/birthday-parties",
+  "key": "https://playactivate.com/location/lexington/birthday-parties",
+  "where": "Birthday Parties in Lexington",
+  "items": []
+ },
+ {
+  "id": "032426863cfe",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Lexington",
+   "ru": "Activate выложил новую страницу «Corporate Events in Lexington»"
+  },
+  "url": "https://playactivate.com/location/lexington/corporate-events",
+  "key": "https://playactivate.com/location/lexington/corporate-events",
+  "where": "Corporate Events in Lexington",
+  "items": []
+ },
+ {
+  "id": "347d415bf145",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: GROUPS & PARTIES",
+   "ru": "Activate выложил новую страницу «GROUPS & PARTIES»"
+  },
+  "url": "https://playactivate.com/location/las-vegas-town-square/groups-parties",
+  "key": "https://playactivate.com/location/las-vegas-town-square/groups-parties",
+  "where": "Groups & Parties in Las Vegas",
+  "items": []
+ },
+ {
+  "id": "32c3ad283e85",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Las Vegas",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Las Vegas»"
+  },
+  "url": "https://playactivate.com/location/las-vegas-town-square/birthday-parties",
+  "key": "https://playactivate.com/location/las-vegas-town-square/birthday-parties",
+  "where": "Birthday Parties in Las Vegas",
+  "items": []
+ },
+ {
+  "id": "e0726e89ac25",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Kansas City",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Kansas City»"
+  },
+  "url": "https://playactivate.com/location/kansas-city/birthday-parties",
+  "key": "https://playactivate.com/location/kansas-city/birthday-parties",
+  "where": "Birthday Parties in Kansas City",
+  "items": []
+ },
+ {
+  "id": "33b5ebd34ceb",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/fishers/school-groups",
+  "key": "https://playactivate.com/location/fishers/school-groups",
+  "where": "School Field Trips in Indianapolis",
+  "items": []
+ },
+ {
+  "id": "9800be34b7e7",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in The Woodlands",
+   "ru": "Activate выложил новую страницу «School Field Trips in The Woodlands»"
+  },
+  "url": "https://playactivate.com/location/woodlands/school-groups",
+  "key": "https://playactivate.com/location/woodlands/school-groups",
+  "where": "School Field Trips in The Woodlands",
+  "items": []
+ },
+ {
+  "id": "51e9d4cf434b",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Katy",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Katy»"
+  },
+  "url": "https://playactivate.com/location/katy/birthday-parties",
+  "key": "https://playactivate.com/location/katy/birthday-parties",
+  "where": "Birthday Parties in Katy",
+  "items": []
+ },
+ {
+  "id": "b6f05edf1796",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Katy",
+   "ru": "Activate выложил новую страницу «School Field Trips in Katy»"
+  },
+  "url": "https://playactivate.com/location/katy/school-groups",
+  "key": "https://playactivate.com/location/katy/school-groups",
+  "where": "School Field Trips in Katy",
+  "items": []
+ },
+ {
+  "id": "d14e149de876",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in East Rutherford",
+   "ru": "Activate выложил новую страницу «Birthday Parties in East Rutherford»"
+  },
+  "url": "https://playactivate.com/location/americandream/birthday-parties",
+  "key": "https://playactivate.com/location/americandream/birthday-parties",
+  "where": "Birthday Parties in East Rutherford",
+  "items": []
+ },
+ {
+  "id": "bc368813e9f8",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in East Rutherford",
+   "ru": "Activate выложил новую страницу «School Field Trips in East Rutherford»"
+  },
+  "url": "https://playactivate.com/location/americandream/school-groups",
+  "key": "https://playactivate.com/location/americandream/school-groups",
+  "where": "School Field Trips in East Rutherford",
+  "items": []
+ },
+ {
+  "id": "3e8e4658f770",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/americandream/corporate-events",
+  "key": "https://playactivate.com/location/americandream/corporate-events",
+  "where": "Corporate Events in East Rutherford",
+  "items": []
+ },
+ {
+  "id": "158eeabbae6d",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: BRICK BUILDING ACTIVITIES FOR KIDS — First hour 69 AED, Extra hour 59 AED, BIRTHDAY PARTY PACKAGE — per child minimum 10 children 128 AED",
+   "ru": "Pop In and Play выложил новую страницу «BRICK BUILDING ACTIVITIES FOR KIDS» — First hour 69 AED, Extra hour 59 AED, BIRTHDAY PARTY PACKAGE — per child minimum 10 children 128 AED"
+  },
+  "url": "https://popinandplay.com",
+  "key": "https://popinandplay.com",
+  "where": "Fun and Educational Activities for Children",
+  "items": [
+   {
+    "label": "First hour",
+    "prices": [
+     69
+    ]
+   },
+   {
+    "label": "Extra hour",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "BIRTHDAY PARTY PACKAGE — per child minimum 10 children",
+    "prices": [
+     128
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c748e02d5497",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: HALLOWEEN PARTY ON NOVEMBER 1ST, 2024 — HALLOWEEN PARTY ON: NOVEMBER 1ST, 2024; Become a: 1 NOVEMBER 2024",
+   "ru": "Pop In and Play выложил новую страницу «HALLOWEEN PARTY ON NOVEMBER 1ST, 2024» — HALLOWEEN PARTY ON: NOVEMBER 1ST, 2024; Become a: 1 NOVEMBER 2024"
+  },
+  "url": "https://popinandplay.com/halloween-event-photo-recap",
+  "key": "https://popinandplay.com/halloween-event-photo-recap",
+  "where": "Halloween Event Photo Recap",
+  "when": "NOVEMBER 1ST, 2024",
+  "items": []
+ },
+ {
+  "id": "f445ad1340ba",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO — POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO: 8 DECEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO» — POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO: 8 DECEMBER 2023"
+  },
+  "url": "https://popinandplay.com/parent-child-bonding-through-lego",
+  "key": "https://popinandplay.com/parent-child-bonding-through-lego",
+  "where": "The Art of Parent",
+  "when": "8 DECEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "a59289bed31a",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME — NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME: 24 NOVEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME» — NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME: 24 NOVEMBER 2023"
+  },
+  "url": "https://popinandplay.com/nurturing-social-skills-building-friendships-lego",
+  "key": "https://popinandplay.com/nurturing-social-skills-building-friendships-lego",
+  "where": "Nurturing Social Skills at Pop In and Play with LEGO",
+  "when": "24 NOVEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "1476e478ab73",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI — POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI: 17 NOVEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI» — POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI: 17 NOVEMBER 2023"
+  },
+  "url": "https://popinandplay.com/ultimate-family-adventure-abu-dhabi",
+  "key": "https://popinandplay.com/ultimate-family-adventure-abu-dhabi",
+  "where": "Ultimate Family Adventure in Abu Dhabi",
+  "when": "17 NOVEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "ca7f6c1067b3",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON — REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON: 16 NOVEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON» — REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON: 16 NOVEMBER 2023"
+  },
+  "url": "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season",
+  "key": "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season",
+  "where": "Reasons To Visit Pop in and Play in Abu Dhabi this Christmas Season",
+  "when": "16 NOVEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "9d25f14c004e",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS! — POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!: 10 NOVEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!» — POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!: 10 NOVEMBER 2023"
+  },
+  "url": "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds",
+  "key": "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds",
+  "where": "Pop in and Play: Where Imagination Knows No Bounds!",
+  "when": "10 NOVEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "1e7166d2236f",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: 5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON! — 5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!: 27 OCTOBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!» — 5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!: 27 OCTOBER 2023"
+  },
+  "url": "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season",
+  "key": "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season",
+  "where": "5 Reasons to Visit Pop in and Play this Halloween Season!",
+  "when": "27 OCTOBER 2023",
+  "items": []
+ },
+ {
+  "id": "87b53c2df39c",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO — TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO: 27 OCTOBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO» — TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO: 27 OCTOBER 2023"
+  },
+  "url": "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego",
+  "key": "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego",
+  "where": "Transforming Playtime: How Pop In and Play Brings Joy and Learning Together with LEGO",
+  "when": "27 OCTOBER 2023",
+  "items": []
+ },
+ {
+  "id": "14ca954dac35",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY — BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY: 13 OCTOBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY» — BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY: 13 OCTOBER 2023"
+  },
+  "url": "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play",
+  "key": "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play",
+  "where": "Beyond Fun and Games: The Cognitive Benefits of LEGO Play",
+  "when": "13 OCTOBER 2023",
+  "items": []
+ },
+ {
+  "id": "4022ca0422df",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA — UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA: 6 OCTOBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA» — UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA: 6 OCTOBER 2023"
+  },
+  "url": "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area",
+  "key": "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area",
+  "where": "Unlock Your Child's Potential with Pop In and Play: An Exclusive LEGO Play Area",
+  "when": "6 OCTOBER 2023",
+  "items": []
+ },
+ {
+  "id": "46a30779b789",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING — THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING: 29 SEPTEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING» — THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING: 29 SEPTEMBER 2023"
+  },
+  "url": "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging",
+  "key": "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging",
+  "where": "The Joy of Learning through Play: How LEGO Makes Education Engaging",
+  "when": "29 SEPTEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "cbc919fdf391",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN — STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN: 22 SEPTEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN» — STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN: 22 SEPTEMBER 2023"
+  },
+  "url": "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children",
+  "key": "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children",
+  "where": "Stepping Stone to Success: How LEGO Develops Problem",
+  "when": "22 SEPTEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "96a2ee8ea919",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING — BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING: 15 SEPTEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING» — BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING: 15 SEPTEMBER 2023"
+  },
+  "url": "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding",
+  "key": "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding",
+  "where": "Bringing Families Together: Why LEGO Is a Perfect Activity for Parent",
+  "when": "15 SEPTEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "d65694a0737c",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN — FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN: 1 SEPTEMBER 2023",
+   "ru": "Pop In and Play выложил новую страницу «FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN» — FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN: 1 SEPTEMBER 2023"
+  },
+  "url": "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children",
+  "key": "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children",
+  "where": "From Screen Time to Playtime: Using LEGO to Foster Healthy Habits in Children",
+  "when": "1 SEPTEMBER 2023",
+  "items": []
+ },
+ {
+  "id": "c2e896dfb91a",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL! — EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!: 25 AUGUST 2023",
+   "ru": "Pop In and Play выложил новую страницу «EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!» — EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!: 25 AUGUST 2023"
+  },
+  "url": "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall",
+  "key": "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall",
+  "where": "Exciting News Alert: New Pop in and Play Branches Coming Soon to Capital Mall and Reem Mall!",
+  "when": "25 AUGUST 2023",
+  "items": []
+ },
+ {
+  "id": "370d704486dc",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION — BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION: 4 AUGUST 2023",
+   "ru": "Pop In and Play выложил новую страницу «BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION» — BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION: 4 AUGUST 2023"
+  },
+  "url": "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration",
+  "key": "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration",
+  "where": "Building Social Skills Brick by Brick: LEGO Play as a Tool for Collaboration",
+  "when": "4 AUGUST 2023",
+  "items": []
+ },
+ {
+  "id": "51795d0978ba",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO — EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO: 25 AUGUST 2023",
+   "ru": "Pop In and Play выложил новую страницу «EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO» — EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO: 25 AUGUST 2023"
+  },
+  "url": "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego",
+  "key": "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego",
+  "where": "Experience the Magic of Pop in and Play: A Place for Families to Bond and Build Memories with LEGO",
+  "when": "25 AUGUST 2023",
+  "items": []
+ },
+ {
+  "id": "8c7181e78cd4",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT — UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT: 28 JULY 2023",
+   "ru": "Pop In and Play выложил новую страницу «UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT» — UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT: 28 JULY 2023"
+  },
+  "url": "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development",
+  "key": "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development",
+  "where": "Unlocking the Power of Play: The Benefits of LEGO for Child Development",
+  "when": "28 JULY 2023",
+  "items": []
+ },
+ {
+  "id": "9f79ecd661e8",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN AND PLAY: WHERE LEARNING MEETS FUN — POP IN AND PLAY: WHERE LEARNING MEETS FUN: 14 JULY 2023",
+   "ru": "Pop In and Play выложил новую страницу «POP IN AND PLAY: WHERE LEARNING MEETS FUN» — POP IN AND PLAY: WHERE LEARNING MEETS FUN: 14 JULY 2023"
+  },
+  "url": "https://popinandplay.com/where-learning-meets-fun",
+  "key": "https://popinandplay.com/where-learning-meets-fun",
+  "where": "Pop in and Play: Where Learning Meets Fun",
+  "when": "14 JULY 2023",
+  "items": []
+ },
+ {
+  "id": "8ae7deee6277",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI — POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI: 12 JUNE 2025",
+   "ru": "Pop In and Play выложил новую страницу «POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI» — POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI: 12 JUNE 2025"
+  },
+  "url": "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi",
+  "key": "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi",
+  "where": "Pop In & Play Opens Its 6th Branch at Deerfields Mall, Abu Dhabi",
+  "when": "12 JUNE 2025",
+  "items": []
+ },
+ {
+  "id": "ee8088c6e806",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS! — MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!: 7 OCTOBER 2025",
+   "ru": "Pop In and Play выложил новую страницу «MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!» — MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!: 7 OCTOBER 2025"
+  },
+  "url": "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86",
+  "key": "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86",
+  "where": "Meet Our September Builder of the Month Winners!",
+  "when": "7 OCTOBER 2025",
+  "items": []
+ },
+ {
+  "id": "13515ba740d5",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION! — Package 1: The Essential Fun — Price: per child (PP) 120 AED, Package 2: The Extra Excitement — Price: per child (PP) 150 AED, Package 3: The Ultimate VIP Celebration — Price: per child (PP) 180 AED · PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!: 27 OCTOBER 2025",
+   "ru": "Pop In and Play выложил новую страницу «PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!» — Package 1: The Essential Fun — Price: per child (PP) 120 AED, Package 2: The Extra Excitement — Price: per child (PP) 150 AED, Package 3: The Ultimate VIP Celebration — Price: per child (PP) 180 AED · PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!: 27 OCTOBER 2025"
+  },
+  "url": "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration",
+  "key": "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration",
+  "where": "Plan the Ultimate Kids’ Birthday Party in Abu Dhabi: Pop In & Play Has a Package for Every Celebration!",
+  "when": "27 OCTOBER 2025",
+  "items": [
+   {
+    "label": "Package 1: The Essential Fun — Price: per child (PP)",
+    "prices": [
+     120
+    ]
+   },
+   {
+    "label": "Package 2: The Extra Excitement — Price: per child (PP)",
+    "prices": [
+     150
+    ]
+   },
+   {
+    "label": "Package 3: The Ultimate VIP Celebration — Price: per child (PP)",
+    "prices": [
+     180
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2e2d165104df",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY — First Hour Off Peak 49 AED, Pop Builder Area Pricing at a Glance — Each Additional Hour 39 AED, First Hour Peak 59 AED · PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY: 27 OCTOBER 2025",
+   "ru": "Pop In and Play выложил новую страницу «PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY» — First Hour Off Peak 49 AED, Pop Builder Area Pricing at a Glance — Each Additional Hour 39 AED, First Hour Peak 59 AED · PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY: 27 OCTOBER 2025"
+  },
+  "url": "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play",
+  "key": "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play",
+  "where": "Play Is Just The Beginning! Get 2 Hours for the Price of 1 & A Break for Mom at Pop In & Play",
+  "when": "27 OCTOBER 2025",
+  "items": [
+   {
+    "label": "First Hour Off Peak",
+    "prices": [
+     49
+    ]
+   },
+   {
+    "label": "Pop Builder Area Pricing at a Glance — Each Additional Hour",
+    "prices": [
+     39
+    ]
+   },
+   {
+    "label": "First Hour Peak",
+    "prices": [
+     59
+    ]
+   }
+  ]
+ },
+ {
+  "id": "441b33090660",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: LITTLE PRICING UPDATE — First Hour 59 AED, Additional Hours 49 AED · LITTLE PRICING UPDATE: 2 NOVEMBER 2025; Starting Monday, , our new simple rates apply across all branches: November 3rd",
+   "ru": "Pop In and Play выложил новую страницу «LITTLE PRICING UPDATE» — First Hour 59 AED, Additional Hours 49 AED · LITTLE PRICING UPDATE: 2 NOVEMBER 2025; Starting Monday, , our new simple rates apply across all branches: November 3rd"
+  },
+  "url": "https://popinandplay.com/little-pricing-update",
+  "key": "https://popinandplay.com/little-pricing-update",
+  "where": "Little Pricing Update",
+  "when": "2 NOVEMBER 2025",
+  "items": [
+   {
+    "label": "First Hour",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Additional Hours",
+    "prices": [
+     49
+    ]
+   }
+  ]
+ },
+ {
+  "id": "22e476083d18",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall — ⭐ 4 Hours of Play + a Free Gift Only 150 AED, ⭐ 3 Hours of Play + a Free Gift Only 125 AED · Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall: 9 December 2025",
+   "ru": "Pop In and Play выложил новую страницу «Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall» — ⭐ 4 Hours of Play + a Free Gift Only 150 AED, ⭐ 3 Hours of Play + a Free Gift Only 125 AED · Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall: 9 December 2025"
+  },
+  "url": "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall",
+  "key": "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall",
+  "where": "Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall",
+  "when": "9 December 2025",
+  "items": [
+   {
+    "label": "⭐ 4 Hours of Play + a Free Gift Only",
+    "prices": [
+     150
+    ]
+   },
+   {
+    "label": "⭐ 3 Hours of Play + a Free Gift Only",
+    "prices": [
+     125
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f8fae73975e1",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair — Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until - Pop in and Play: 31 March; Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until: 31 March",
+   "ru": "Pop In and Play выложил новую страницу «Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair» — Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until - Pop in and Play: 31 March; Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until: 31 March"
+  },
+  "url": "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march",
+  "key": "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march",
+  "where": "Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair",
+  "when": "31 March",
+  "items": []
+ },
+ {
+  "id": "249532a2c8a0",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI — DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI: 22 JANUARY 2026",
+   "ru": "Pop In and Play выложил новую страницу «DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI» — DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI: 22 JANUARY 2026"
+  },
+  "url": "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi",
+  "key": "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi",
+  "where": "Discover Endless Fun at Pop In & Play: The Ultimate Kids Play Destination in Abu Dhabi",
+  "when": "22 JANUARY 2026",
+  "items": []
+ },
+ {
+  "id": "6b2e255dbcb5",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: 20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE — Safe and supervised play spaces — Price 300 AED · 20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE: 26 FEBRUARY 2026",
+   "ru": "Pop In and Play выложил новую страницу «20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE» — Safe and supervised play spaces — Price 300 AED · 20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE: 26 FEBRUARY 2026"
+  },
+  "url": "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle",
+  "key": "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle",
+  "where": "20",
+  "when": "26 FEBRUARY 2026",
+  "items": [
+   {
+    "label": "Safe and supervised play spaces — Price",
+    "prices": [
+     300
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c5d66e302ce8",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE — POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE: 26 FEBRUARY 2026",
+   "ru": "Pop In and Play выложил новую страницу «POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE» — POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE: 26 FEBRUARY 2026"
+  },
+  "url": "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose",
+  "key": "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose",
+  "where": "Pop In & Play Is Opening at Al Qana, Abu Dhabi",
+  "when": "26 FEBRUARY 2026",
+  "items": []
+ },
+ {
+  "id": "42f372f0ce9c",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: Big news for our little builders! — Big news for our little builders!: 13 March 2026",
+   "ru": "Pop In and Play выложил новую страницу «Big news for our little builders!» — Big news for our little builders!: 13 March 2026"
+  },
+  "url": "https://popinandplay.com/big-news-for-our-little-builders",
+  "key": "https://popinandplay.com/big-news-for-our-little-builders",
+  "where": "Big news for our little builders!",
+  "when": "13 March 2026",
+  "items": []
+ },
+ {
+  "id": "d5bde45a263f",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids HQ: 338 Views 0 Comment — December 20, 2026",
+   "ru": "Kids HQ: 338 Views 0 Comment — December 20, 2026"
+  },
+  "url": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates",
+  "key": "https://kidshq.ae/toddler-play-areas-near-mall-of-the-emirates338 views 0 comment december 20 2026",
+  "where": "Toddler Play Areas Near Mall of the Emirates",
+  "when": "December 20, 2026"
+ },
+ {
+  "id": "2dc307b8e4f1",
+  "ts": "2026-12-25T17:47:18.314Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids HQ: 1368 Views 0 Comment — September 19, 2025",
+   "ru": "Kids HQ: 1368 Views 0 Comment — September 19, 2025"
+  },
+  "url": "https://kidshq.ae/signs-your-child-needs-more-active-playtime",
+  "key": "https://kidshq.ae/signs-your-child-needs-more-active-playtime1368 views 0 comment september 19 2025",
+  "where": "5 Signs Your Child Needs More Active Playtime",
+  "when": "September 19, 2025"
+ },
+ {
   "id": "2fc634eadbd2",
   "ts": "2026-12-25T16:27:59.991Z",
   "competitor": "funcity",

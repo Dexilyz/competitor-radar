@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T16:27:59.991Z",
+ "checkedAt": "2026-12-25T17:47:18.314Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -26,6 +26,7 @@
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
     "BIG ENERGY... AND NON STOP MOVES!",
+    "EPIC PARTIES, FREESTYLE VIBES",
     "Jump In. Level Up. Repeat.",
     "LEARN NEXT LEVEL SKILLS AT BOUNCE FREESTYLE ACADEMY",
     "HOLIDAY CAMP.... GOOD TIMES!",
@@ -122,10 +123,9 @@
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
-    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -142,9 +142,6 @@
     "PARTIES AND EVENTS WITH MORE VIBES",
     "UNFORGETTABLE BIRTHDAY PARTIES",
     "EPIC PARTIES MADE MINI",
-    "TEAM BUILDINGS THAT BRING IT",
-    "LADIES NIGHT VIBES",
-    "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
     "NO BORING BITS",
@@ -231,11 +228,11 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
-    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
+    "CAKE AND FREESTYLE VIBES",
     "GET A CALL BACK",
     "LOCK IN YOUR PARTY PACKAGE",
-    "TERMS & CONDITIONS"
+    "TERMS & CONDITIONS",
+    "HAVE MORE QUESTIONS?"
    ]
   },
   "https://bounce.ae/kids-activities": {
@@ -250,10 +247,8 @@
    "headings": [
     "KIDS ACTIVITIES FOR LITTLE ADVENTURERS",
     "PARENT-APPROVED, KID-LOVED",
-    "PLAY WITH A PURPOSE",
-    "SAFE, SUPERVISED, AND SERIOUSLY FUN",
-    "AWESOME HOSTS TO HELP YOU ALONG THE WAY",
-    "READYFORMORE?LET'SGETJUMPING.",
+    "READY FOR MORE? LET'S GET JUMPING.",
+    "CHOOSE YOUR ADVENTURE",
     "SMILES AND FUN VIBES",
     "ALL THE FUN IN ONE PLACE",
     "BIRTHDAY PARTIES",
@@ -313,7 +308,6 @@
    "dates": {},
    "headings": [
     "JUMP TIME, NOW WITH GIFTS",
-    "A LITTLE SOMETHING EXTRA (IF YOU WANT MORE)",
     "READY TO FLY?",
     "GIFT OF FLIGHT"
    ]
@@ -330,6 +324,12 @@
      "prices": [
       115
      ]
+    },
+    "minimum spend of 0 per booking": {
+     "label": "Minimum spend of 0 per booking.",
+     "prices": [
+      1.15
+     ]
     }
    },
    "offers": {
@@ -341,6 +341,7 @@
     "BIRTHDAY PARTY PACKAGES AT BOUNCE",
     "BIRTHDAY PARTY PACKAGES",
     "WHY CELEBRATE AT BOUNCE?",
+    "WHY BOUNCE BIRTHDAYS HIT DIFFERENT?",
     "PARTY PROS",
     "ALL-IN PACKAGES",
     "ALL-STAR HOSTS",
@@ -349,9 +350,7 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
-    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
     "GET A CALL BACK",
-    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -384,19 +383,12 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events/ladies-night",
    "title": "Ladies Fun Night | Games For Ladies Night | Bounce",
-   "h1": "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
+   "h1": "",
    "description": "It’s bounce o’clock, ladies! Join our monthly girls-only night of fun, flips, music, games and laughter in a trampoline-packed space built for fierce fun.",
    "prices": {},
    "offers": {},
-   "dates": {
-    "next ladies night at bounce khalifa city 25th november": {
-     "what": "NEXT LADIES NIGHT: AT BOUNCE KHALIFA CITY",
-     "when": "25th NOVEMBER"
-    }
-   },
+   "dates": {},
    "headings": [
-    "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
-    "GIRL TAKE OVER",
     "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
@@ -423,6 +415,7 @@
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
     "14TH - 29TH NOVEMBER",
+    "MEET THE WORLD-CLASS GYMNASTS",
     "LUCAS SANTOS",
     "MELANIA RODRIGUEZ",
     "PEDRO FERREIRA",
@@ -457,7 +450,6 @@
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
     "LET'S MAKE IT HAPPEN!",
-    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -466,16 +458,19 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events/trick-night",
    "title": "Show your moves at Trick Night Every Friday! | Bounce",
-   "h1": "",
+   "h1": "TURN IT UP AT TRICK NIGHT",
    "description": "Join us every Friday for Trick Night at BOUNCE - an epic freestyle session packed with flips, tricks, music and high-energy vibes. Perfect for teens, freestylers and first-timers.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
+    "TURN IT UP AT TRICK NIGHT",
     "TRICK NIGHT UNFILTERED",
+    "WHY TRICK NIGHT HITS HARD",
     "WEEKEND STARTS HERE",
     "FULL PARTY MODE",
     "ALL STYLES, NO LIMITS",
+    "OWN THE NIGHT",
     "WHAT THE FREESTYLERS HAVE TO SAY"
    ]
   },
@@ -531,7 +526,6 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
-    "WHY OUR CAMPS ARE LEGENDARY",
     "STAY SOCIAL",
     "PROGRESS & DEVELOP",
     "COMPETITIVE FUN",
@@ -871,7 +865,6 @@
     "DOUBLE DEAL 🇦🇪",
     "HOLIDAY SPECIAL",
     "MULTI VISIT PASS",
-    "BOUNCE TICKET PRICES",
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
@@ -963,14 +956,13 @@
    "dates": {},
    "headings": [
     "BIG SMILES START AT MINIBOUNCE ABU DHABI",
-    "LITTLE FEET ALL OVER ABU DHABI",
+    "BUILT FOR LITTLE LEGENDS",
+    "MORE SAFETY, ALWAYS",
+    "BUILDING MORE CONFIDENCE",
+    "MORE TIME OUT FOR MUM",
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
     "PARENTS, SIT BACK AND CHILL",
-    "MINIBOUNCE PARTIES",
-    "MINIBOUNCE HOLIDAY CAMP",
-    "FREESTYLE ACADEMY",
-    "LITTLE KIDS, MASSIVE SMILES",
     "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
@@ -1006,17 +998,33 @@
     "HAVE A QUESTION? ||GET IN TOUCH!"
    ]
   },
+  "https://bounce.ae/ar/gift-of-flight": {
+   "ok": true,
+   "url": "https://bounce.ae/ar/gift-of-flight",
+   "title": "هدية الطيران | Bounce UAE",
+   "h1": "وقتك في القفز يجـيكم بهدايا هالشهر!",
+   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "وقتك في القفز يجـيكم بهدايا هالشهر!",
+    "لمسة إضافية… إذا تبغى متعة أكثر",
+    "GIFT OF FLIGHT",
+    "جاهز تطير؟"
+   ]
+  },
   "https://bounce.ae/cafe": {
    "ok": true,
    "url": "https://bounce.ae/cafe",
    "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
-   "h1": "",
+   "h1": "REFUEL AT THE BOUNCE CAFE",
    "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "OUR TASTY TREATS",
+    "REFUEL AT THE BOUNCE CAFE",
     "COFFEE",
     "PIZZA",
     "TORNADO TWIST",
@@ -1026,22 +1034,9 @@
     "SALADS",
     "MOZZARELLA STICKS",
     "MATCHA",
+    "FRESH FROM THE CAFE",
     "PLANNING AN EVENT OR PARTY?",
     "LET'S GET JUMPING!"
-   ]
-  },
-  "https://bounce.ae/ar/gift-of-flight": {
-   "ok": true,
-   "url": "https://bounce.ae/ar/gift-of-flight",
-   "title": "هدية الطيران | Bounce UAE",
-   "h1": "",
-   "description": "استمتع بساعتين في باونس هذا الموسم واحصل على باقة هدايا مليانة مفاجآت. وللمزيد… افتح هدايا أكبر مع تذاكر الزيارات المتعددة. احصل على هدية الطيران الآن!",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "GIFT OF FLIGHT",
-    "جاهز تطير؟"
    ]
   },
   "https://bounce.ae/book-now/motor-city-dubai": {

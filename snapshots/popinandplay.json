@@ -1,10 +1,11 @@
 {
- "checkedAt": "2026-12-25T16:27:59.991Z",
+ "checkedAt": "2026-12-25T17:47:18.314Z",
  "pages": {
-  "https://popinandplay.com/": {
+  "https://popinandplay.com": {
    "ok": true,
-   "url": "https://popinandplay.com/",
+   "url": "https://popinandplay.com",
    "title": "Fun and Educational Activities for Children | Pop in and Play",
+   "h1": "BRICK BUILDING ACTIVITIES FOR KIDS",
    "description": "Discover fun and educational activities for children at Pop in and Play, a safe space where kids learn, play, and have fun.",
    "prices": {
     "first hour": {
@@ -19,20 +20,780 @@
       59
      ]
     },
-    "per child minimum 10 children": {
-     "label": "per child minimum 10 children",
+    "birthday party package  per child minimum 10 children": {
+     "label": "BIRTHDAY PARTY PACKAGE — per child minimum 10 children",
      "prices": [
       128
      ]
     }
    },
    "offers": {},
+   "dates": {},
    "headings": [
     "BRICK BUILDING ACTIVITIES FOR KIDS",
     "PLAY IS JUST THE BEGINNING!",
     "EDUCATIONAL BUILDING BRICK ACTIVITIES FOR KIDS",
     "BIRTHDAY PARTY PACKAGE"
    ]
+  },
+  "https://popinandplay.com/halloween-event-photo-recap": {
+   "ok": true,
+   "url": "https://popinandplay.com/halloween-event-photo-recap",
+   "title": "Halloween Event Photo Recap | Pop in and Play",
+   "h1": "HALLOWEEN PARTY ON NOVEMBER 1ST, 2024",
+   "description": "Relive the excitement of our Halloween event with this photo recap of costumes, games, and fun moments at Pop in and Play. Spooky fun awaits!",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "halloween party on november 1st 2024": {
+     "what": "HALLOWEEN PARTY ON",
+     "when": "NOVEMBER 1ST, 2024"
+    },
+    "become a 1 november 2024": {
+     "what": "Become a",
+     "when": "1 NOVEMBER 2024"
+    }
+   },
+   "headings": [
+    "HALLOWEEN PARTY ON NOVEMBER 1ST, 2024"
+   ]
+  },
+  "https://popinandplay.com/parent-child-bonding-through-lego": {
+   "ok": true,
+   "url": "https://popinandplay.com/parent-child-bonding-through-lego",
+   "title": "The Art of Parent-Child Bonding through LEGO | Pop in and Play",
+   "h1": "POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO",
+   "description": "Discover parent-child bonding through LEGO at Pop in and Play. Learn how LEGO play strengthens family connections, communication, and fun.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in and play the art of parentchild bonding through lego 8 december 2023": {
+     "what": "POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO",
+     "when": "8 DECEMBER 2023"
+    }
+   },
+   "headings": [
+    "POP IN AND PLAY: THE ART OF PARENT-CHILD BONDING THROUGH LEGO"
+   ]
+  },
+  "https://popinandplay.com/nurturing-social-skills-building-friendships-lego": {
+   "ok": true,
+   "url": "https://popinandplay.com/nurturing-social-skills-building-friendships-lego",
+   "title": "Nurturing Social Skills at Pop In and Play with LEGO",
+   "h1": "NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME",
+   "description": "At Pop in and Play, kids develop social skills and build lasting friendships through creative LEGO play, fostering communication and teamwork",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "nurturing social skills at pop in and play building friendships one lego brick at a time 2": {
+     "what": "NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME",
+     "when": "24 NOVEMBER 2023"
+    }
+   },
+   "headings": [
+    "NURTURING SOCIAL SKILLS AT POP IN AND PLAY: BUILDING FRIENDSHIPS, ONE LEGO BRICK AT A TIME"
+   ]
+  },
+  "https://popinandplay.com/ultimate-family-adventure-abu-dhabi": {
+   "ok": true,
+   "url": "https://popinandplay.com/ultimate-family-adventure-abu-dhabi",
+   "title": "Ultimate Family Adventure in Abu Dhabi | Pop In and Play",
+   "h1": "POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI",
+   "description": "Experience the ultimate family adventure at Pop In and Play in Abu Dhabi with fun activities that promote bonding and create lasting memories",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in and play the ultimate family adventure in abu dhabi 17 november 2023": {
+     "what": "POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI",
+     "when": "17 NOVEMBER 2023"
+    }
+   },
+   "headings": [
+    "POP IN AND PLAY: THE ULTIMATE FAMILY ADVENTURE IN ABU DHABI"
+   ]
+  },
+  "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season": {
+   "ok": true,
+   "url": "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season",
+   "title": "Reasons To Visit Pop in and Play in Abu Dhabi this Christmas Season - Pop in and Play",
+   "h1": "REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "reasons to visit pop in and play in abu dhabi this christmas season 16 november 2023": {
+     "what": "REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON",
+     "when": "16 NOVEMBER 2023"
+    }
+   },
+   "headings": [
+    "REASONS TO VISIT POP IN AND PLAY IN ABU DHABI THIS CHRISTMAS SEASON"
+   ]
+  },
+  "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds": {
+   "ok": true,
+   "url": "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds",
+   "title": "Pop in and Play: Where Imagination Knows No Bounds! - Pop in and Play",
+   "h1": "POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in and play where imagination knows no bounds 10 november 2023": {
+     "what": "POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!",
+     "when": "10 NOVEMBER 2023"
+    }
+   },
+   "headings": [
+    "POP IN AND PLAY: WHERE IMAGINATION KNOWS NO BOUNDS!",
+    "1. Creative Playgrounds Galore",
+    "2. An Escape from Screens",
+    "3. Fun for All Ages",
+    "4. Building Skills and Confidence",
+    "5. Memorable Experiences",
+    "6. Learning Through Play",
+    "7. Quality Family Time"
+   ]
+  },
+  "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season": {
+   "ok": true,
+   "url": "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season",
+   "title": "5 Reasons to Visit Pop in and Play this Halloween Season! - Pop in and Play",
+   "h1": "5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "5 reasons to visit pop in and play this halloween season 27 october 2023": {
+     "what": "5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!",
+     "when": "27 OCTOBER 2023"
+    }
+   },
+   "headings": [
+    "5 REASONS TO VISIT POP IN AND PLAY THIS HALLOWEEN SEASON!",
+    "1. Spooky Attire Encouraged",
+    "2. Thrilling Games",
+    "3. Enchanting Music",
+    "4. Themed LEGO Builds",
+    "5. Spooktacular Decor"
+   ]
+  },
+  "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego": {
+   "ok": true,
+   "url": "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego",
+   "title": "Transforming Playtime: How Pop In and Play Brings Joy and Learning Together with LEGO - Pop in and Play",
+   "h1": "TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "transforming playtime how pop in and play brings joy and learning together with lego 27 oc": {
+     "what": "TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO",
+     "when": "27 OCTOBER 2023"
+    }
+   },
+   "headings": [
+    "TRANSFORMING PLAYTIME: HOW POP IN AND PLAY BRINGS JOY AND LEARNING TOGETHER WITH LEGO",
+    "1. Embracing Mistakes and Learning from Failure",
+    "2. Developing Patience and Perseverance",
+    "3. Overcoming Complex Challenges",
+    "4. Encouraging Adaptability",
+    "5. Celebrating Achievements",
+    "Pop In and Play: Where Resilience Flourishes",
+    "1. Expert Guidance",
+    "2. Diverse Play Zones",
+    "3. Family Bonding",
+    "4. Lifelong Lessons",
+    "Unlock Resilience at Pop In and Play"
+   ]
+  },
+  "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play": {
+   "ok": true,
+   "url": "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play",
+   "title": "Beyond Fun and Games: The Cognitive Benefits of LEGO Play - Pop in and Play",
+   "h1": "BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "beyond fun and games the cognitive benefits of lego play 13 october 2023": {
+     "what": "BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY",
+     "when": "13 OCTOBER 2023"
+    }
+   },
+   "headings": [
+    "BEYOND FUN AND GAMES: THE COGNITIVE BENEFITS OF LEGO PLAY",
+    "1. Spatial Awareness and Geometry",
+    "2. Fine Motor Skills",
+    "3. Problem-Solving and Critical Thinking",
+    "4. Creativity and Imagination",
+    "5. Patience and Persistence"
+   ]
+  },
+  "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area": {
+   "ok": true,
+   "url": "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area",
+   "title": "Unlock Your Child's Potential with Pop In and Play: An Exclusive LEGO Play Area - Pop in and Play",
+   "h1": "UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "unlock your childs potential with pop in and play an exclusive lego play area 6 october 20": {
+     "what": "UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA",
+     "when": "6 OCTOBER 2023"
+    }
+   },
+   "headings": [
+    "UNLOCK YOUR CHILD’S POTENTIAL WITH POP IN AND PLAY: AN EXCLUSIVE LEGO PLAY AREA",
+    "The LEGO Magic",
+    "Pop In and Play: The Ultimate LEGO Experience",
+    "Unlocking Potential, One Brick at a Time"
+   ]
+  },
+  "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging": {
+   "ok": true,
+   "url": "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging",
+   "title": "The Joy of Learning through Play: How LEGO Makes Education Engaging - Pop in and Play",
+   "h1": "THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "the joy of learning through play how lego makes education engaging 29 september 2023": {
+     "what": "THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING",
+     "when": "29 SEPTEMBER 2023"
+    }
+   },
+   "headings": [
+    "THE JOY OF LEARNING THROUGH PLAY: HOW LEGO MAKES EDUCATION ENGAGING",
+    "The LEGO Approach to Learning",
+    "Pop in and Play – Where Learning Meets Fun"
+   ]
+  },
+  "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children": {
+   "ok": true,
+   "url": "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children",
+   "title": "Stepping Stone to Success: How LEGO Develops Problem-Solving Skill in Children - Pop in and Play",
+   "h1": "STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "stepping stone to success how lego develops problemsolving skill in children 22 september ": {
+     "what": "STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN",
+     "when": "22 SEPTEMBER 2023"
+    }
+   },
+   "headings": [
+    "STEPPING STONE TO SUCCESS: HOW LEGO DEVELOPS PROBLEM-SOLVING SKILL IN CHILDREN",
+    "1. Encouraging Creativity and Imagination",
+    "2. Hands-On Learning",
+    "3. Trial and Error",
+    "4. Developing Spatial Intelligence",
+    "5. Storytelling and Role-Play",
+    "6. Collaboration and Communication",
+    "7. Encouraging Structured Thinking",
+    "8. Developing Patience and Perseverance"
+   ]
+  },
+  "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding": {
+   "ok": true,
+   "url": "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding",
+   "title": "Bringing Families Together: Why LEGO Is a Perfect Activity for Parent-Child Bonding - Pop in and Play",
+   "h1": "BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING",
+   "description": "",
+   "prices": {},
+   "offers": {
+    "limited time together children grow up fast and the time you have with them at this age is": "Limited Time Together: Children grow up fast, and the time you have with them at this age is precious. Pop in and Play provides a unique opportunity to spend quality time together in a creative and engaging environment."
+   },
+   "dates": {
+    "bringing families together why lego is a perfect activity for parentchild bonding 15 septe": {
+     "what": "BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING",
+     "when": "15 SEPTEMBER 2023"
+    }
+   },
+   "headings": [
+    "BRINGING FAMILIES TOGETHER: WHY LEGO IS A PERFECT ACTIVITY FOR PARENT-CHILD BONDING",
+    "The Power of LEGO in Parent-Child Bonding",
+    "Pop in and Play – The Ultimate LEGO Family Experience",
+    "Why should you book your Pop in and Play experience now?"
+   ]
+  },
+  "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children": {
+   "ok": true,
+   "url": "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children",
+   "title": "From Screen Time to Playtime: Using LEGO to Foster Healthy Habits in Children - Pop in and Play",
+   "h1": "FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "from screen time to playtime using lego to foster healthy habits in children 1 september 2": {
+     "what": "FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN",
+     "when": "1 SEPTEMBER 2023"
+    }
+   },
+   "headings": [
+    "FROM SCREEN TIME TO PLAYTIME: USING LEGO TO FOSTER HEALTHY HABITS IN CHILDREN",
+    "1. Stimulates Creativity",
+    "2. Encourages Social Interaction",
+    "3. Enhances Fine Motor Skills",
+    "4. Promotes Cognitive Development",
+    "5. Reduces Screen Time",
+    "Choose Your Preferred Venue"
+   ]
+  },
+  "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall": {
+   "ok": true,
+   "url": "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall",
+   "title": "Exciting News Alert: New Pop in and Play Branches Coming Soon to Capital Mall and Reem Mall! - Pop in and Play",
+   "h1": "EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "exciting news alert new pop in and play branches coming soon to capital mall and reem mall": {
+     "what": "EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!",
+     "when": "25 AUGUST 2023"
+    }
+   },
+   "headings": [
+    "EXCITING NEWS ALERT: NEW POP IN AND PLAY BRANCHES COMING SOON TO CAPITAL MALL AND REEM MALL!",
+    "Capital Mall Branch Opening in September",
+    "Reem Mall Branch Opening in October"
+   ]
+  },
+  "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration": {
+   "ok": true,
+   "url": "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration",
+   "title": "Building Social Skills Brick by Brick: LEGO Play as a Tool for Collaboration - Pop in and Play",
+   "h1": "BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "building social skills brick by brick lego play as a tool for collaboration 4 august 2023": {
+     "what": "BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION",
+     "when": "4 AUGUST 2023"
+    }
+   },
+   "headings": [
+    "BUILDING SOCIAL SKILLS BRICK BY BRICK: LEGO PLAY AS A TOOL FOR COLLABORATION"
+   ]
+  },
+  "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego": {
+   "ok": true,
+   "url": "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego",
+   "title": "Experience the Magic of Pop in and Play: A Place for Families to Bond and Build Memories with LEGO - Pop in and Play",
+   "h1": "EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "experience the magic of pop in and play a place for families to bond and build memories wi": {
+     "what": "EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO",
+     "when": "25 AUGUST 2023"
+    }
+   },
+   "headings": [
+    "EXPERIENCE THE MAGIC OF POP IN AND PLAY: A PLACE FOR FAMILIES TO BOND AND BUILD MEMORIES WITH LEGO"
+   ]
+  },
+  "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development": {
+   "ok": true,
+   "url": "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development",
+   "title": "Unlocking the Power of Play: The Benefits of LEGO for Child Development - Pop in and Play",
+   "h1": "UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "unlocking the power of play the benefits of lego for child development 28 july 2023": {
+     "what": "UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT",
+     "when": "28 JULY 2023"
+    }
+   },
+   "headings": [
+    "UNLOCKING THE POWER OF PLAY: THE BENEFITS OF LEGO FOR CHILD DEVELOPMENT",
+    "1. Cognitive Development",
+    "2. Creativity and Imagination",
+    "3. Fine Motor Skills",
+    "4. Social Skills"
+   ]
+  },
+  "https://popinandplay.com/where-learning-meets-fun": {
+   "ok": true,
+   "url": "https://popinandplay.com/where-learning-meets-fun",
+   "title": "Pop in and Play: Where Learning Meets Fun - Pop in and Play",
+   "h1": "POP IN AND PLAY: WHERE LEARNING MEETS FUN",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in and play where learning meets fun 14 july 2023": {
+     "what": "POP IN AND PLAY: WHERE LEARNING MEETS FUN",
+     "when": "14 JULY 2023"
+    }
+   },
+   "headings": [
+    "POP IN AND PLAY: WHERE LEARNING MEETS FUN",
+    "1. Learning through play",
+    "2. Hands-on exploration",
+    "3. Social interaction",
+    "4. Expert supervision",
+    "5. Variety of activities",
+    "6. Convenient locations"
+   ]
+  },
+  "https://popinandplay.com/why-pop-in-play-is-the-best-place-to-host-your-childs-birthday-party-in-abu-dhabi": {
+   "ok": false,
+   "url": "https://popinandplay.com/why-pop-in-play-is-the-best-place-to-host-your-childs-birthday-party-in-abu-dhabi",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/big-news-abu-dhabi-were-expanding": {
+   "ok": false,
+   "url": "https://popinandplay.com/big-news-abu-dhabi-were-expanding",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/pop-in-play-summer-camp-2025-is-here-4-hours-of-non-stop-fun-for-kidspop-in-play": {
+   "ok": false,
+   "url": "https://popinandplay.com/pop-in-play-summer-camp-2025-is-here-4-hours-of-non-stop-fun-for-kidspop-in-play",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi": {
+   "ok": true,
+   "url": "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi",
+   "title": "Pop In & Play Opens Its 6th Branch at Deerfields Mall, Abu Dhabi - Pop in and Play",
+   "h1": "POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in  play opens its 6th branch at deerfields mall abu dhabi 12 june 2025": {
+     "what": "POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI",
+     "when": "12 JUNE 2025"
+    }
+   },
+   "headings": [
+    "POP IN & PLAY OPENS ITS 6TH BRANCH AT DEERFIELDS MALL, ABU DHABI"
+   ]
+  },
+  "https://popinandplay.com/%f0%9f%8e%83%f0%9f%91%bb-its-time-to-get-spooky-creative": {
+   "ok": false,
+   "url": "https://popinandplay.com/%f0%9f%8e%83%f0%9f%91%bb-its-time-to-get-spooky-creative",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86": {
+   "ok": true,
+   "url": "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86",
+   "title": "Meet Our September Builder of the Month Winners! - Pop in and Play",
+   "h1": "MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "meet our september builder of the month winners 7 october 2025": {
+     "what": "MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!",
+     "when": "7 OCTOBER 2025"
+    }
+   },
+   "headings": [
+    "MEET OUR SEPTEMBER BUILDER OF THE MONTH WINNERS!"
+   ]
+  },
+  "https://popinandplay.com/diwali-lantern-making-workshop": {
+   "ok": false,
+   "url": "https://popinandplay.com/diwali-lantern-making-workshop",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration": {
+   "ok": true,
+   "url": "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration",
+   "title": "Plan the Ultimate Kids’ Birthday Party in Abu Dhabi: Pop In & Play Has a Package for Every Celebration! - Pop in and Play",
+   "h1": "PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!",
+   "description": "",
+   "prices": {
+    "package 1 the essential fun  price per child pp": {
+     "label": "Package 1: The Essential Fun — Price: per child (PP)",
+     "prices": [
+      120
+     ]
+    },
+    "package 2 the extra excitement  price per child pp": {
+     "label": "Package 2: The Extra Excitement — Price: per child (PP)",
+     "prices": [
+      150
+     ]
+    },
+    "package 3 the ultimate vip celebration  price per child pp": {
+     "label": "Package 3: The Ultimate VIP Celebration — Price: per child (PP)",
+     "prices": [
+      180
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "plan the ultimate kids birthday party in abu dhabi pop in  play has a package for every ce": {
+     "what": "PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!",
+     "when": "27 OCTOBER 2025"
+    }
+   },
+   "headings": [
+    "PLAN THE ULTIMATE KIDS’ BIRTHDAY PARTY IN ABU DHABI: POP IN & PLAY HAS A PACKAGE FOR EVERY CELEBRATION!"
+   ]
+  },
+  "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play": {
+   "ok": true,
+   "url": "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play",
+   "title": "Play Is Just The Beginning! Get 2 Hours for the Price of 1 & A Break for Mom at Pop In & Play - Pop in and Play",
+   "h1": "PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY",
+   "description": "",
+   "prices": {
+    "first hour off peak": {
+     "label": "First Hour Off Peak",
+     "prices": [
+      49
+     ]
+    },
+    "pop builder area pricing at a glance  each additional hour": {
+     "label": "Pop Builder Area Pricing at a Glance — Each Additional Hour",
+     "prices": [
+      39
+     ]
+    },
+    "first hour peak": {
+     "label": "First Hour Peak",
+     "prices": [
+      59
+     ]
+    }
+   },
+   "offers": {
+    "our special bogo offer is based on our regular prices for the pop builder area which vary ": "Our special BOGO offer is based on our regular prices for the POP builder AREA, which vary based on peak and off-peak timing."
+   },
+   "dates": {
+    "play is just the beginning get 2 hours for the price of 1  a break for mom at pop in  play": {
+     "what": "PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY",
+     "when": "27 OCTOBER 2025"
+    }
+   },
+   "headings": [
+    "PLAY IS JUST THE BEGINNING! GET 2 HOURS FOR THE PRICE OF 1 & A BREAK FOR MOM AT POP IN & PLAY"
+   ]
+  },
+  "https://popinandplay.com/little-pricing-update": {
+   "ok": true,
+   "url": "https://popinandplay.com/little-pricing-update",
+   "title": "Little Pricing Update - Pop in and Play",
+   "h1": "LITTLE PRICING UPDATE",
+   "description": "",
+   "prices": {
+    "first hour": {
+     "label": "First Hour",
+     "prices": [
+      59
+     ]
+    },
+    "additional hours": {
+     "label": "Additional Hours",
+     "prices": [
+      49
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "little pricing update 2 november 2025": {
+     "what": "LITTLE PRICING UPDATE",
+     "when": "2 NOVEMBER 2025"
+    },
+    "starting monday  our new simple rates apply across all branches november 3rd": {
+     "what": "Starting Monday, , our new simple rates apply across all branches",
+     "when": "November 3rd"
+    }
+   },
+   "headings": [
+    "LITTLE PRICING UPDATE"
+   ]
+  },
+  "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall": {
+   "ok": true,
+   "url": "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall",
+   "title": "Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall - Pop in and Play",
+   "h1": "",
+   "description": "",
+   "prices": {
+    " 4 hours of play  a free gift only": {
+     "label": "⭐ 4 Hours of Play + a Free Gift Only",
+     "prices": [
+      150
+     ]
+    },
+    " 3 hours of play  a free gift only": {
+     "label": "⭐ 3 Hours of Play + a Free Gift Only",
+     "prices": [
+      125
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "weekend deals at the galleria reem mall wtc abu dhabi  capital mall 9 december 2025": {
+     "what": "Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall",
+     "when": "9 December 2025"
+    }
+   },
+   "headings": [
+    "Weekend Deals at The Galleria, Reem Mall, WTC Abu Dhabi & Capital Mall"
+   ]
+  },
+  "https://popinandplay.com/a-ramadan-full-of-play-at-pop-in-play-special-ramadan-pass-for-kids-in-abu-dhabi": {
+   "ok": false,
+   "url": "https://popinandplay.com/a-ramadan-full-of-play-at-pop-in-play-special-ramadan-pass-for-kids-in-abu-dhabi",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march": {
+   "ok": true,
+   "url": "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march",
+   "title": "Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until 31 March - Pop in and Play",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {
+    "with free entry to the funfair families can enjoy an evening or weekend outing and include": "With free entry to the Funfair, families can enjoy an evening or weekend outing and include a creative stop at the Pop In & Play outdoor village."
+   },
+   "dates": {
+    "pop in  play brings creative outdoor fun to al forsan funfair  until  pop in and play 31 m": {
+     "what": "Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until - Pop in and Play",
+     "when": "31 March"
+    },
+    "pop in  play brings creative outdoor fun to al forsan funfair  until 31 march": {
+     "what": "Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until",
+     "when": "31 March"
+    },
+    "contact 24 february 2026": {
+     "what": "Contact",
+     "when": "24 February 2026"
+    },
+    " available until 31 march 2026": {
+     "what": "📅 Available until",
+     "when": "31 March 2026"
+    },
+    "the pop in  play outdoor popup at al forsan funfair is available daily until  31 march 202": {
+     "what": "The Pop In & Play outdoor popup at Al Forsan Funfair is available daily until .",
+     "when": "31 March 2026"
+    }
+   },
+   "headings": [
+    "Pop In & Play Brings Creative Outdoor Fun to Al Forsan Funfair – Until 31 March"
+   ]
+  },
+  "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi": {
+   "ok": true,
+   "url": "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi",
+   "title": "Discover Endless Fun at Pop In & Play: The Ultimate Kids Play Destination in Abu Dhabi - Pop in and Play",
+   "h1": "DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "discover endless fun at pop in  play the ultimate kids play destination in abu dhabi 22 ja": {
+     "what": "DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI",
+     "when": "22 JANUARY 2026"
+    }
+   },
+   "headings": [
+    "DISCOVER ENDLESS FUN AT POP IN & PLAY: THE ULTIMATE KIDS PLAY DESTINATION IN ABU DHABI"
+   ]
+  },
+  "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle": {
+   "ok": true,
+   "url": "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle",
+   "title": "20-hour Kids Play Pass in Abu Dhabi – Pop In & Play Builder Bundle - Pop in and Play",
+   "h1": "20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE",
+   "description": "",
+   "prices": {
+    "safe and supervised play spaces  price": {
+     "label": "Safe and supervised play spaces — Price",
+     "prices": [
+      300
+     ]
+    }
+   },
+   "offers": {
+    "secure your ramadan play pass today and let your child enjoy unlimited fun across the mont": "Secure your Ramadan play pass today and let your child enjoy unlimited fun across the month."
+   },
+   "dates": {
+    "20hour kids play pass in abu dhabi  pop in  play builder bundle 26 february 2026": {
+     "what": "20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE",
+     "when": "26 FEBRUARY 2026"
+    }
+   },
+   "headings": [
+    "20-HOUR KIDS PLAY PASS IN ABU DHABI – POP IN & PLAY BUILDER BUNDLE"
+   ]
+  },
+  "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose": {
+   "ok": true,
+   "url": "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose",
+   "title": "Pop In & Play Is Opening at Al Qana, Abu Dhabi – Level 1 Above Grandiose - Pop in and Play",
+   "h1": "POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "pop in  play is opening at al qana abu dhabi  level 1 above grandiose 26 february 2026": {
+     "what": "POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE",
+     "when": "26 FEBRUARY 2026"
+    }
+   },
+   "headings": [
+    "POP IN & PLAY IS OPENING AT AL QANA, ABU DHABI – LEVEL 1 ABOVE GRANDIOSE"
+   ]
+  },
+  "https://popinandplay.com/design-your-own-mini-figure-exclusive-at-al-forsan-al-qana": {
+   "ok": false,
+   "url": "https://popinandplay.com/design-your-own-mini-figure-exclusive-at-al-forsan-al-qana",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/big-news-for-our-little-builders": {
+   "ok": true,
+   "url": "https://popinandplay.com/big-news-for-our-little-builders",
+   "title": "Big news for our little builders! - Pop in and Play",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "big news for our little builders 13 march 2026": {
+     "what": "Big news for our little builders!",
+     "when": "13 March 2026"
+    }
+   },
+   "headings": [
+    "Big news for our little builders!"
+   ]
+  },
+  "https://popinandplay.com/celebrate-easter-with-an-egg-stra-special-event-at-pop-in-play": {
+   "ok": false,
+   "url": "https://popinandplay.com/celebrate-easter-with-an-egg-stra-special-event-at-pop-in-play",
+   "status": 429,
+   "error": null
+  },
+  "https://popinandplay.com/this-fathers-day-creativity-comes-from-the-heart": {
+   "ok": false,
+   "url": "https://popinandplay.com/this-fathers-day-creativity-comes-from-the-heart",
+   "status": 429,
+   "error": null
   },
   "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi": {
    "ok": true,
@@ -187,95 +948,132 @@
   "instagram": "https://www.instagram.com/popinandplay"
  },
  "allPaths": [
+  "https://popinandplay.com",
+  "https://popinandplay.com/%f0%9f%8e%83%f0%9f%91%bb-its-time-to-get-spooky-creative",
+  "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86",
+  "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle",
   "https://popinandplay.com/2851-2",
+  "https://popinandplay.com/5-building-block-games-that-teach-counting-and-colors",
+  "https://popinandplay.com/5-signs-your-child-is-ready-for-structured-play-classes-vs-free-play",
+  "https://popinandplay.com/5-signs-your-child-needs-more-social-play-not-more-screen-time",
+  "https://popinandplay.com/5-skills-children-learn-through-building-brick-activities",
+  "https://popinandplay.com/8-fun-kids-birthday-party-themes-that-children-love",
+  "https://popinandplay.com/a-ramadan-full-of-play-at-pop-in-play-special-ramadan-pass-for-kids-in-abu-dhabi",
   "https://popinandplay.com/about-pop-in-play",
+  "https://popinandplay.com/are-building-brick-activities-good-for-child-development-benefits-for-kids",
+  "https://popinandplay.com/best-educational-school-trips-in-abu-dhabi",
+  "https://popinandplay.com/best-indoor-play-areas-in-abu-dhabi",
+  "https://popinandplay.com/best-indoor-play-areas-in-abu-dhabi-for-kids-under-5",
+  "https://popinandplay.com/best-summer-activities-for-kids-in-abu-dhabi",
+  "https://popinandplay.com/best-weekend-family-outings-near-abu-dhabi",
+  "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play",
+  "https://popinandplay.com/big-news-abu-dhabi-were-expanding",
+  "https://popinandplay.com/big-news-for-our-little-builders",
+  "https://popinandplay.com/birthday-party-games-ideas",
+  "https://popinandplay.com/birthday-party-theme-ideas",
+  "https://popinandplay.com/bricks-play-vs-soft-play-vs-trampoline-parks-which-is-best-for-toddlers",
+  "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding",
+  "https://popinandplay.com/building-brick-play-vs-screen-time",
+  "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration",
+  "https://popinandplay.com/cart",
+  "https://popinandplay.com/celebrate-easter-with-an-egg-stra-special-event-at-pop-in-play",
+  "https://popinandplay.com/checkout",
+  "https://popinandplay.com/children-play-area-abu-dhabi",
   "https://popinandplay.com/contact",
   "https://popinandplay.com/contact-pop-in-play",
+  "https://popinandplay.com/creative-activities-for-kids-abu-dhabi",
+  "https://popinandplay.com/design-your-own-mini-figure-exclusive-at-al-forsan-al-qana",
+  "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi",
+  "https://popinandplay.com/diwali-lantern-making-workshop",
+  "https://popinandplay.com/educational-activities-for-kids-in-abu-dhabi",
+  "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall",
+  "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego",
+  "https://popinandplay.com/family-day-out-abu-dhabi",
+  "https://popinandplay.com/family-friendly-indoor-attractions-in-abu-dhabi",
+  "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children",
   "https://popinandplay.com/gallery",
+  "https://popinandplay.com/halloween-event-photo-recap",
+  "https://popinandplay.com/halloween-party-kids-abu-dhabi",
+  "https://popinandplay.com/how-educational-school-trips-support-classroom-learning",
+  "https://popinandplay.com/how-much-screen-time-is-too-much-for-kids",
+  "https://popinandplay.com/how-pop-in-play-helps-toddlers-build-motor-skills-through-play",
+  "https://popinandplay.com/how-to-plan-kids-birthday-party",
+  "https://popinandplay.com/how-to-set-screen-time-rules-without-a-meltdown",
+  "https://popinandplay.com/indoor-play-area-abu-dhabi",
   "https://popinandplay.com/kids-birthday-parties",
   "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi",
+  "https://popinandplay.com/kids-birthday-party-abu-dhabi",
+  "https://popinandplay.com/kids-birthday-party-packages-abu-dhabi",
+  "https://popinandplay.com/kids-birthday-party-places",
+  "https://popinandplay.com/kids-drop-off-play-abu-dhabi",
+  "https://popinandplay.com/kids-entertainment-abu-dhabi",
+  "https://popinandplay.com/kids-play-area-offers",
+  "https://popinandplay.com/kids-play-area-opening-hours-abu-dhabi",
+  "https://popinandplay.com/kids-play-area-prices-in-abu-dhabi",
+  "https://popinandplay.com/kids-play-areas-in-abu-dhabi-malls",
+  "https://popinandplay.com/kids-play-membership-abu-dhabi",
+  "https://popinandplay.com/kids-soft-play-abu-dhabi",
+  "https://popinandplay.com/kids-soft-play-area-abu-dhabi",
+  "https://popinandplay.com/lego-activities-for-kids-creativity-critical-thinking",
+  "https://popinandplay.com/lego-activities-for-kids-indoors",
+  "https://popinandplay.com/little-pricing-update",
+  "https://popinandplay.com/location/capital-mall",
+  "https://popinandplay.com/location/deerfields-mall",
+  "https://popinandplay.com/location/galleria-mall",
+  "https://popinandplay.com/location/wtc-mall",
+  "https://popinandplay.com/location/yas-mall",
+  "https://popinandplay.com/locations",
   "https://popinandplay.com/login",
+  "https://popinandplay.com/loyalty-program",
+  "https://popinandplay.com/mid-term-break-activities-in-abu-dhabi",
+  "https://popinandplay.com/my-account",
   "https://popinandplay.com/news-pop-in-play",
+  "https://popinandplay.com/nurturing-social-skills-building-friendships-lego",
+  "https://popinandplay.com/parent-child-bonding-through-lego",
+  "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration",
+  "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play",
+  "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds",
+  "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march",
   "https://popinandplay.com/pop-in-play-find-our-play-centers-in-abu-dhabi",
+  "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose",
+  "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi",
+  "https://popinandplay.com/pop-in-play-summer-camp-2025-is-here-4-hours-of-non-stop-fun-for-kidspop-in-play",
   "https://popinandplay.com/product/book",
   "https://popinandplay.com/promotions-news-pop-in-play",
+  "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season",
+  "https://popinandplay.com/school-holiday-activities-for-kids",
+  "https://popinandplay.com/school-trips-abu-dhabi",
+  "https://popinandplay.com/school-trips-in-abu-dhabi-guide",
   "https://popinandplay.com/school-visits-pop-in-play",
-  "https://popinandplay.com/shop"
+  "https://popinandplay.com/sensory-play-and-child-development-what-every-parent-should-know",
+  "https://popinandplay.com/shop",
+  "https://popinandplay.com/soft-play-near-me",
+  "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season",
+  "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children",
+  "https://popinandplay.com/supervised-play-area-abu-dhabi",
+  "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging",
+  "https://popinandplay.com/things-to-do-in-yas-mall",
+  "https://popinandplay.com/things-to-do-near-world-trade-center-abu-dhabi-with-kids",
+  "https://popinandplay.com/things-to-do-with-kids-in-abu-dhabi-this-weekend",
+  "https://popinandplay.com/this-fathers-day-creativity-comes-from-the-heart",
+  "https://popinandplay.com/toddler-play-areas-abu-dhabi",
+  "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego",
+  "https://popinandplay.com/ultimate-family-adventure-abu-dhabi",
+  "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area",
+  "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development",
+  "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall",
+  "https://popinandplay.com/where-learning-meets-fun",
+  "https://popinandplay.com/why-building-brick-birthday-parties-are-more-than-just-fun",
+  "https://popinandplay.com/why-hands-on-learning-is-important-for-early-childhood",
+  "https://popinandplay.com/why-indoor-play-areas-are-perfect-for-child-development",
+  "https://popinandplay.com/why-pop-in-play-is-the-best-place-to-host-your-childs-birthday-party-in-abu-dhabi",
+  "https://popinandplay.com/why-school-visits-are-important-for-childrens-learning-and-development",
+  "https://popinandplay.com/working-parents-guide-weekend-activities-that-actually-tire-kids-out",
+  "https://popinandplay.com/world-cup-party",
+  "https://popinandplay.com/your-complete-guide-to-kids-birthday-parties-in-abu-dhabi"
  ],
- "knownUrls": [
-  "https://popinandplay.com/2851-2",
-  "https://popinandplay.com/about-pop-in-play",
-  "https://popinandplay.com/contact",
-  "https://popinandplay.com/contact-pop-in-play",
-  "https://popinandplay.com/gallery",
-  "https://popinandplay.com/kids-birthday-parties",
-  "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi",
-  "https://popinandplay.com/login",
-  "https://popinandplay.com/news-pop-in-play",
-  "https://popinandplay.com/pop-in-play-find-our-play-centers-in-abu-dhabi",
-  "https://popinandplay.com/product/book",
-  "https://popinandplay.com/promotions-news-pop-in-play",
-  "https://popinandplay.com/school-visits-pop-in-play",
-  "https://popinandplay.com/shop"
- ],
- "seen": {
-  "prices": [
-   "first hour",
-   "extra hour",
-   "per child minimum 10 children",
-   "when booked online in advance",
-   "on the day",
-   "package up to 10 kids  2 hours exclusive party time  endless fun for",
-   "from",
-   "a supervised play area abu dhabi parents can trust lets children aged 5 and above stay wit",
-   "the best things to do in yas mall with kids are lego building at pop in  play soft play at",
-   "when booked in advance",
-   "dec 1423  daily 57 pm"
-  ],
-  "offers": [
-   "book online  get 10 off"
-  ],
-  "headings": [
-   "brick building activities for kids",
-   "play is just the beginning",
-   "educational building brick activities for kids",
-   "birthday party package",
-   "kids birthday parties abu dhabi",
-   "party theme options",
-   "addons",
-   "lets get your party booked",
-   "our locations",
-   "discover our centres",
-   "the mall world trade center",
-   "yas mall yas island",
-   "galleria mall",
-   "capital mall",
-   "deerfields mall",
-   "speak with the team",
-   "our promotions",
-   "offers and deals",
-   "national day party",
-   "day play",
-   "exclusive party room",
-   "2 hours for the price of 1 every monday  tuesday",
-   "the entertainer app",
-   "book now",
-   "session ticket",
-   "reviews",
-   "latest news",
-   "celebrate your birthday with us",
-   "newsarticles",
-   "how to plan a kids birthday party in abu dhabi stepbystep timeline",
-   "indoor birthday party games for kids ages 510",
-   "day play explained supervised play packages for busy parents",
-   "things to do in yas mall with kids play eat  explore",
-   "best kids activity deals  offers in abu dhabi for new year vacation",
-   "12 birthday party theme ideas for 2027 sorted by age and budget",
-   "christmas magic party",
-   "santas grotto",
-   "indoor play area abu dhabi what parents should look for before choosing a play centre"
-  ]
- },
+ "owner": "",
+ "home": "https://popinandplay.com/",
  "images": [
   {
    "src": "https://popinandplay.com/wp-content/uploads/2026/07/entertainer-screen.webp",
@@ -326,16 +1124,14 @@
  "ogImage": "https://popinandplay.com/wp-content/uploads/2023/05/DSC_3985-2-scaled.webp",
  "logo": "https://popinandplay.com/wp-content/uploads/2026/07/pop-play-logo.webp",
  "icon": "https://popinandplay.com/wp-content/themes/ripcord/assets/favicon/favi.ico",
- "home": "https://popinandplay.com/",
  "sitemap": {
-  "https://popinandplay.com/news-pop-in-play/": "2026-12-08T15:09:13+00:00",
+  "https://popinandplay.com/news-pop-in-play/": "2026-12-16T14:46:49+00:00",
   "https://popinandplay.com/halloween-event-photo-recap/": "2025-03-19T19:05:44+00:00",
   "https://popinandplay.com/parent-child-bonding-through-lego/": "2025-04-08T11:59:28+00:00",
   "https://popinandplay.com/nurturing-social-skills-building-friendships-lego/": "2025-04-08T11:59:40+00:00",
   "https://popinandplay.com/ultimate-family-adventure-abu-dhabi/": "2025-04-08T12:00:19+00:00",
   "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season/": "2025-04-08T12:00:26+00:00",
   "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds/": "2025-04-08T12:00:34+00:00",
-  "https://popinandplay.com/unleashing-the-power-of-persistence-how-lego-builds-resilience-in-children/": "2025-04-08T12:00:40+00:00",
   "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season/": "2025-04-08T12:00:47+00:00",
   "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego/": "2025-04-08T12:00:58+00:00",
   "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play/": "2025-04-08T12:01:04+00:00",
@@ -345,7 +1141,6 @@
   "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding/": "2025-04-08T12:01:36+00:00",
   "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children/": "2025-04-08T12:01:45+00:00",
   "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall/": "2025-04-08T12:01:52+00:00",
-  "https://popinandplay.com/building-blocks-of-creativity-how-lego-enhances-imagination-in-children/": "2025-04-08T12:01:59+00:00",
   "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration/": "2025-04-08T12:02:03+00:00",
   "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego/": "2025-04-08T12:02:10+00:00",
   "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development/": "2025-04-08T12:02:28+00:00",
@@ -396,7 +1191,6 @@
   "https://popinandplay.com/lego-activities-for-kids-creativity-critical-thinking/": "2026-09-14T11:24:12+00:00",
   "https://popinandplay.com/how-pop-in-play-helps-toddlers-build-motor-skills-through-play/": "2026-09-14T11:38:32+00:00",
   "https://popinandplay.com/best-weekend-family-outings-near-abu-dhabi/": "2026-09-14T11:42:48+00:00",
-  "https://popinandplay.com/lego-play-vs-soft-play-vs-trampoline-parks-which-is-best-for-toddlers/": "2026-09-28T14:13:03+00:00",
   "https://popinandplay.com/5-signs-your-child-needs-more-social-play-not-more-screen-time/": "2026-09-28T14:14:56+00:00",
   "https://popinandplay.com/best-indoor-play-areas-in-abu-dhabi-for-kids-under-5/": "2026-09-28T14:18:15+00:00",
   "https://popinandplay.com/halloween-party-kids-abu-dhabi/": "2026-10-12T12:59:08+00:00",
@@ -427,7 +1221,9 @@
   "https://popinandplay.com/how-to-plan-kids-birthday-party/": "2026-11-24T06:14:13+00:00",
   "https://popinandplay.com/birthday-party-theme-ideas/": "2026-12-05T12:19:55+00:00",
   "https://popinandplay.com/kids-play-area-offers/": "2026-12-05T12:40:15+00:00",
-  "https://popinandplay.com/indoor-play-area-abu-dhabi/": "2026-12-08T15:09:13+00:00",
+  "https://popinandplay.com/kids-soft-play-area-abu-dhabi/": "2026-12-15T18:24:39+00:00",
+  "https://popinandplay.com/indoor-play-area-abu-dhabi/": "2026-12-16T14:45:08+00:00",
+  "https://popinandplay.com/bricks-play-vs-soft-play-vs-trampoline-parks-which-is-best-for-toddlers/": "2026-12-16T14:46:49+00:00",
   "https://popinandplay.com/": "2026-12-06T09:35:33+00:00",
   "https://popinandplay.com/cart/": "2023-06-09T15:52:31+00:00",
   "https://popinandplay.com/checkout/": "2023-06-09T15:52:31+00:00",
@@ -443,10 +1239,137 @@
   "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi/": "2026-10-05T14:45:16+00:00",
   "https://popinandplay.com/gallery/": "2026-10-07T12:41:20+00:00",
   "https://popinandplay.com/promotions-news-pop-in-play/": "2026-12-06T09:35:21+00:00",
-  "https://popinandplay.com/location/yas-mall/": "2026-10-13T13:02:09+00:00",
   "https://popinandplay.com/location/wtc-mall/": "2026-10-13T13:02:21+00:00",
   "https://popinandplay.com/location/deerfields-mall/": "2026-10-16T08:09:44+00:00",
-  "https://popinandplay.com/location/capital-mall/": "2026-10-16T08:10:12+00:00",
-  "https://popinandplay.com/location/galleria-mall/": "2026-10-16T08:10:30+00:00"
+  "https://popinandplay.com/location/galleria-mall/": "2026-10-16T08:10:30+00:00",
+  "https://popinandplay.com/location/yas-mall/": "2026-12-16T07:36:34+00:00",
+  "https://popinandplay.com/location/capital-mall/": "2026-12-16T14:51:57+00:00"
+ },
+ "knownUrls": [
+  "https://popinandplay.com/2851-2",
+  "https://popinandplay.com/about-pop-in-play",
+  "https://popinandplay.com/contact",
+  "https://popinandplay.com/contact-pop-in-play",
+  "https://popinandplay.com/gallery",
+  "https://popinandplay.com/kids-birthday-parties",
+  "https://popinandplay.com/kids-birthday-parties-places-abu-dhabi",
+  "https://popinandplay.com/login",
+  "https://popinandplay.com/news-pop-in-play",
+  "https://popinandplay.com/pop-in-play-find-our-play-centers-in-abu-dhabi",
+  "https://popinandplay.com/product/book",
+  "https://popinandplay.com/promotions-news-pop-in-play",
+  "https://popinandplay.com/school-visits-pop-in-play",
+  "https://popinandplay.com/shop",
+  "https://popinandplay.com",
+  "https://popinandplay.com/halloween-event-photo-recap",
+  "https://popinandplay.com/parent-child-bonding-through-lego",
+  "https://popinandplay.com/nurturing-social-skills-building-friendships-lego",
+  "https://popinandplay.com/ultimate-family-adventure-abu-dhabi",
+  "https://popinandplay.com/reasons-to-visit-pop-in-and-play-in-abu-dhabi-this-christmas-season",
+  "https://popinandplay.com/pop-in-and-play-where-imagination-knows-no-bounds",
+  "https://popinandplay.com/spooktacular-reasons-to-visit-pop-in-and-play-this-halloween-season",
+  "https://popinandplay.com/transforming-playtime-how-pop-in-and-play-brings-joy-and-learning-together-with-lego",
+  "https://popinandplay.com/beyond-fun-and-games-the-cognitive-benefits-of-lego-play",
+  "https://popinandplay.com/unlock-your-childs-potential-with-pop-in-and-play-an-exclusive-lego-play-area",
+  "https://popinandplay.com/the-joy-of-learning-through-play-how-lego-makes-education-engaging",
+  "https://popinandplay.com/stepping-stones-to-success-how-lego-develops-problem-solving-skill-in-children",
+  "https://popinandplay.com/bringing-families-together-why-lego-is-a-perfect-activity-for-parent-child-bonding",
+  "https://popinandplay.com/from-screen-time-to-playtime-using-lego-to-foster-healthy-habits-in-children",
+  "https://popinandplay.com/exciting-news-alert-new-pop-in-and-play-branches-coming-soon-to-capital-mall-and-reem-mall",
+  "https://popinandplay.com/building-social-skills-brick-by-brick-lego-play-as-a-tool-for-collaboration",
+  "https://popinandplay.com/experience-the-magic-of-pop-in-and-play-a-place-for-families-to-bond-and-build-memories-with-lego",
+  "https://popinandplay.com/unlocking-the-power-of-play-the-benefits-of-lego-for-child-development",
+  "https://popinandplay.com/where-learning-meets-fun",
+  "https://popinandplay.com/why-pop-in-play-is-the-best-place-to-host-your-childs-birthday-party-in-abu-dhabi",
+  "https://popinandplay.com/big-news-abu-dhabi-were-expanding",
+  "https://popinandplay.com/pop-in-play-summer-camp-2025-is-here-4-hours-of-non-stop-fun-for-kidspop-in-play",
+  "https://popinandplay.com/pop-in-play-opens-its-6th-branch-at-deerfields-mall-abu-dhabi",
+  "https://popinandplay.com/%f0%9f%8e%83%f0%9f%91%bb-its-time-to-get-spooky-creative",
+  "https://popinandplay.com/%f0%9f%8f%86-meet-our-september-builder-of-the-month-winners-%f0%9f%8f%86",
+  "https://popinandplay.com/diwali-lantern-making-workshop",
+  "https://popinandplay.com/plan-the-ultimate-kids-birthday-party-in-abu-dhabi-pop-in-play-has-a-package-for-every-celebration",
+  "https://popinandplay.com/play-is-just-the-beginning-get-2-hours-for-the-price-of-1-a-break-for-mom-at-pop-in-play",
+  "https://popinandplay.com/little-pricing-update",
+  "https://popinandplay.com/weekend-deals-at-the-galleria-reem-mall-wtc-abu-dhabi-capital-mall",
+  "https://popinandplay.com/a-ramadan-full-of-play-at-pop-in-play-special-ramadan-pass-for-kids-in-abu-dhabi",
+  "https://popinandplay.com/pop-in-play-brings-creative-outdoor-fun-to-al-forsan-funfair-until-31-march",
+  "https://popinandplay.com/discover-endless-fun-at-pop-in-play-the-ultimate-kids-play-destination-in-abu-dhabi",
+  "https://popinandplay.com/20-hours-kids-play-pass-in-abu-dhabi-pop-in-play-builder-bundle",
+  "https://popinandplay.com/pop-in-play-is-opening-at-al-qana-abu-dhabi-level-1-above-grandiose",
+  "https://popinandplay.com/design-your-own-mini-figure-exclusive-at-al-forsan-al-qana",
+  "https://popinandplay.com/big-news-for-our-little-builders",
+  "https://popinandplay.com/celebrate-easter-with-an-egg-stra-special-event-at-pop-in-play",
+  "https://popinandplay.com/this-fathers-day-creativity-comes-from-the-heart"
+ ],
+ "seen": {
+  "prices": [
+   "first hour",
+   "extra hour",
+   "per child minimum 10 children",
+   "when booked online in advance",
+   "on the day",
+   "package up to 10 kids  2 hours exclusive party time  endless fun for",
+   "from",
+   "a supervised play area abu dhabi parents can trust lets children aged 5 and above stay wit",
+   "the best things to do in yas mall with kids are lego building at pop in  play soft play at",
+   "when booked in advance",
+   "dec 1423  daily 57 pm",
+   "birthday party package  per child minimum 10 children",
+   "package 1 the essential fun  price per child pp",
+   "package 2 the extra excitement  price per child pp",
+   "package 3 the ultimate vip celebration  price per child pp",
+   "first hour off peak",
+   "pop builder area pricing at a glance  each additional hour",
+   "first hour peak",
+   "additional hours",
+   " 4 hours of play  a free gift only",
+   " 3 hours of play  a free gift only",
+   "safe and supervised play spaces  price"
+  ],
+  "offers": [
+   "book online  get 10 off",
+   "limited time together children grow up fast and the time you have with them at this age is",
+   "our special bogo offer is based on our regular prices for the pop builder area which vary ",
+   "with free entry to the funfair families can enjoy an evening or weekend outing and include",
+   "secure your ramadan play pass today and let your child enjoy unlimited fun across the mont"
+  ],
+  "dates": [
+   "halloween party on november 1st 2024",
+   "become a 1 november 2024",
+   "pop in and play the art of parentchild bonding through lego 8 december 2023",
+   "nurturing social skills at pop in and play building friendships one lego brick at a time 2",
+   "pop in and play the ultimate family adventure in abu dhabi 17 november 2023",
+   "reasons to visit pop in and play in abu dhabi this christmas season 16 november 2023",
+   "pop in and play where imagination knows no bounds 10 november 2023",
+   "5 reasons to visit pop in and play this halloween season 27 october 2023",
+   "transforming playtime how pop in and play brings joy and learning together with lego 27 oc",
+   "beyond fun and games the cognitive benefits of lego play 13 october 2023",
+   "unlock your childs potential with pop in and play an exclusive lego play area 6 october 20",
+   "the joy of learning through play how lego makes education engaging 29 september 2023",
+   "stepping stone to success how lego develops problemsolving skill in children 22 september ",
+   "bringing families together why lego is a perfect activity for parentchild bonding 15 septe",
+   "from screen time to playtime using lego to foster healthy habits in children 1 september 2",
+   "exciting news alert new pop in and play branches coming soon to capital mall and reem mall",
+   "building social skills brick by brick lego play as a tool for collaboration 4 august 2023",
+   "experience the magic of pop in and play a place for families to bond and build memories wi",
+   "unlocking the power of play the benefits of lego for child development 28 july 2023",
+   "pop in and play where learning meets fun 14 july 2023",
+   "pop in  play opens its 6th branch at deerfields mall abu dhabi 12 june 2025",
+   "meet our september builder of the month winners 7 october 2025",
+   "plan the ultimate kids birthday party in abu dhabi pop in  play has a package for every ce",
+   "play is just the beginning get 2 hours for the price of 1  a break for mom at pop in  play",
+   "little pricing update 2 november 2025",
+   "starting monday  our new simple rates apply across all branches november 3rd",
+   "weekend deals at the galleria reem mall wtc abu dhabi  capital mall 9 december 2025",
+   "pop in  play brings creative outdoor fun to al forsan funfair  until  pop in and play 31 m",
+   "pop in  play brings creative outdoor fun to al forsan funfair  until 31 march",
+   "contact 24 february 2026",
+   " available until 31 march 2026",
+   "the pop in  play outdoor popup at al forsan funfair is available daily until  31 march 202",
+   "discover endless fun at pop in  play the ultimate kids play destination in abu dhabi 22 ja",
+   "20hour kids play pass in abu dhabi  pop in  play builder bundle 26 february 2026",
+   "pop in  play is opening at al qana abu dhabi  level 1 above grandiose 26 february 2026",
+   "big news for our little builders 13 march 2026"
+  ]
  }
 }

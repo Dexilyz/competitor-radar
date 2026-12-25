@@ -1,9 +1,89 @@
 {
- "checkedAt": "2026-12-25T16:27:59.991Z",
+ "checkedAt": "2026-12-25T17:47:18.314Z",
  "pages": {
   "https://thehood.ae": {
    "ok": true,
    "url": "https://thehood.ae",
+   "title": "The Hood by Mamahood | Parenting Community, Event & Coworking Space",
+   "h1": "A Place to Thrive, Play, and Connect",
+   "description": "The Hood by Mamahood is Dubai's boutique coworking & event space for baby showers, kids' birthday parties, workshops and family gatherings, with a children's play room and parenting community. Book your visit today.",
+   "prices": {
+    "work comfortably let you child play all day ": {
+     "label": "Work comfortably. Let you child play. All day, .",
+     "prices": [
+      75
+     ]
+    },
+    "day pass ": {
+     "label": "Day Pass —",
+     "prices": [
+      75
+     ]
+    },
+    "need a helping hand optional  hour": {
+     "label": "Need a helping hand? Optional — hour",
+     "prices": [
+      75
+     ]
+    },
+    "810  price": {
+     "label": "8-10 — Price",
+     "prices": [
+      75
+     ]
+    },
+    "click to pay  book day pass": {
+     "label": "Click to Pay — Book Day Pass",
+     "prices": [
+      75
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "A Place to Thrive, Play, and Connect",
+    "One Price. Everything Included",
+    "Work, Relax, and let your Child play",
+    "AED 75 / day",
+    "Need a helping hand? Optional",
+    "AED 75 / hour",
+    "About US",
+    "Find Your Balance at The Hood: Work, Relax, and Connect",
+    "The Hood Environment",
+    "Use the Time for You:",
+    "Community space",
+    "Flexible Childcare",
+    "Children’s Play Room",
+    "High-Speed Wi-Fi",
+    "Meeting Rooms with Presentation-Ready TV",
+    "Private Phone Booth",
+    "Lactation Room",
+    "Workstations",
+    "Specialty Coffee",
+    "Free Parking",
+    "Community Events",
+    "Hear From Our Guests",
+    "Hear From Our Community",
+    "Our Brand Partners",
+    "Visit Our Location",
+    "The Hood by Mamahood"
+   ]
+  },
+  "https://thehood.ae/event-space": {
+   "ok": true,
+   "url": "https://thehood.ae/event-space",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/events": {
+   "ok": true,
+   "url": "https://thehood.ae/events",
    "title": "",
    "h1": "",
    "description": "",
@@ -34,9 +114,9 @@
    "dates": {},
    "headings": []
   },
-  "https://thehood.ae/events": {
+  "https://thehood.ae/event/understanding-the-so-called-terrible-twos-whats-really-going-on": {
    "ok": true,
-   "url": "https://thehood.ae/events",
+   "url": "https://thehood.ae/event/understanding-the-so-called-terrible-twos-whats-really-going-on",
    "title": "",
    "h1": "",
    "description": "",
@@ -45,9 +125,20 @@
    "dates": {},
    "headings": []
   },
-  "https://thehood.ae/event-space": {
+  "https://thehood.ae/event/a-creative-moment-for-moms-to-be": {
    "ok": true,
-   "url": "https://thehood.ae/event-space",
+   "url": "https://thehood.ae/event/a-creative-moment-for-moms-to-be",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://thehood.ae/event/full-term-the-complete-pregnancy-and-birth-workshop": {
+   "ok": true,
+   "url": "https://thehood.ae/event/full-term-the-complete-pregnancy-and-birth-workshop",
    "title": "",
    "h1": "",
    "description": "",
@@ -1420,39 +1511,6 @@
   "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents": {
    "ok": true,
    "url": "https://thehood.ae/event/tiny-talkers-happy-eaters-a-guide-for-parents",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://thehood.ae/event/understanding-the-so-called-terrible-twos-whats-really-going-on": {
-   "ok": true,
-   "url": "https://thehood.ae/event/understanding-the-so-called-terrible-twos-whats-really-going-on",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://thehood.ae/event/a-creative-moment-for-moms-to-be": {
-   "ok": true,
-   "url": "https://thehood.ae/event/a-creative-moment-for-moms-to-be",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://thehood.ae/event/full-term-the-complete-pregnancy-and-birth-workshop": {
-   "ok": true,
-   "url": "https://thehood.ae/event/full-term-the-complete-pregnancy-and-birth-workshop",
    "title": "",
    "h1": "",
    "description": "",
@@ -3713,7 +3771,9 @@
    ]
   }
  },
- "social": {},
+ "social": {
+  "instagram": "https://www.instagram.com/thehood_mh"
+ },
  "allPaths": [
   "https://thehood.ae",
   "https://thehood.ae/blog",
@@ -4050,7 +4110,68 @@
  ],
  "owner": "",
  "home": "https://thehood.ae/",
- "images": [],
+ "images": [
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-about-us.webp",
+   "alt": "",
+   "w": 960
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-home-768x1024.webp",
+   "alt": "",
+   "w": 768
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-1-683x1024.webp",
+   "alt": "rest area",
+   "w": 683
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-4-768x1024.webp",
+   "alt": "",
+   "w": 768
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-3-689x1024.webp",
+   "alt": "meeting room",
+   "w": 689
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-11-768x1024.webp",
+   "alt": "",
+   "w": 768
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/09/the-hood-by-mehmood-9-768x1024.webp",
+   "alt": "",
+   "w": 768
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2025/01/a-2-700x1024.webp",
+   "alt": "Play area",
+   "w": 700
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-5-683x1024.webp",
+   "alt": "children play area",
+   "w": 683
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2025/01/g-6-683x1024.webp",
+   "alt": "event place",
+   "w": 683
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/10/Woman-reading-book-Hood-coffee-cup.webp",
+   "alt": "",
+   "w": 600
+  },
+  {
+   "src": "https://thehood.ae/wp-content/uploads/2026/10/3-women-talking-books-in-background.webp",
+   "alt": "",
+   "w": 600
+  }
+ ],
  "ogImage": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
  "logo": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2.svg",
  "icon": "https://thehood.ae/wp-content/uploads/2024/10/hood-logo-2-1.png",
