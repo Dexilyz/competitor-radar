@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
    "ok": true,
@@ -352,14 +352,29 @@
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park": {
    "ok": true,
    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
-   "title": "Buy Snow Park Tickets & Passes Online | Snow Abu Dhabi",
+   "title": "Snow Abu Dhabi 1-Day Winter Camp | Ages 4–10 | Abu Dhabi",
    "h1": "BEGIN YOUR ADVENTURE",
-   "description": "Begin your adventure with us and book your Snow Abu Dhabi tickets and passes through our website, from single Snow Park passes to multi-day passes.",
-   "prices": {},
+   "description": "Discover snow adventures, activities and fun for children aged 4–10 at Snow Abu Dhabi Winter Camp.",
+   "prices": {
+    "1 day winter camp": {
+     "label": "1 DAY WINTER CAMP",
+     "prices": [
+      229
+     ]
+    },
+    "1 week winter camp": {
+     "label": "1 WEEK WINTER CAMP",
+     "prices": [
+      999
+     ]
+    }
+   },
    "offers": {},
    "dates": {},
    "headings": [
-    "BEGIN YOUR ADVENTURE"
+    "BEGIN YOUR ADVENTURE",
+    "WINTER CAMPS",
+    "Experience an action-packed Winter Camp for kids aged 4–10."
    ]
   },
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/contact-us/birthdays": {
@@ -542,7 +557,9 @@
    "back",
    "meet santa",
    "meet santa  snow park",
-   "meet santa  snow premium"
+   "meet santa  snow premium",
+   "1 day winter camp",
+   "1 week winter camp"
   ],
   "offers": [
    "special offers and discounts",

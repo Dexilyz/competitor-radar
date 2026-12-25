@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://zamania.ae": {
    "ok": true,
    "url": "https://zamania.ae",
    "title": "Indoor Playground & Adventure Park in Dubai | Zamania",
    "h1": "FIRST INDOOR ADVENTURE AND SPORTAINMENT PARK IN DUBAI",
-   "description": "",
+   "description": "GIANT SPORTS AREA",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -41,9 +41,7 @@
    "offers": {},
    "dates": {},
    "headings": [
-    "Book Their Dream Birthday Party!",
-    "BOOK RIGHT NOW!",
-    ""
+    "Book Their Dream Birthday Party!"
    ]
   },
   "https://zamania.ae/kids-park": {
@@ -51,7 +49,7 @@
    "url": "https://zamania.ae/kids-park",
    "title": "Ninja Course, Climbing Walls & Trampolines Dubai | Zamania",
    "h1": "",
-   "description": "",
+   "description": "Explore Zamania's indoor sportainment park in Dubai. Ninja Warrior course, climbing walls, trampolines & more. Built for kids 7+ and teens. Book now!",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -65,7 +63,7 @@
    "url": "https://zamania.ae/bestparty",
    "title": "Birthday Party Packages Dubai | From 2340 AED | Zamania",
    "h1": "ALL-IN-ONE BIRTHDAY PARTY PACKAGES",
-   "description": "",
+   "description": "Host an unforgettable birthday party in Dubai at Zamania! Explore Ninja, Master & Zip packages from AED 2,340, with games, food, cake and full-day park access.",
    "prices": {
     "1 little warrior  1 adult free  each additional adult needs a ticket": {
      "label": "1 little warrior = 1 adult free. — Each additional adult needs a ticket",
@@ -137,7 +135,7 @@
    "url": "https://zamania.ae/restaurant",
    "title": "Anime-Themed Restaurant at Zamania | Ibn Battuta Mall Dubai",
    "h1": "",
-   "description": "",
+   "description": "Zamania's family restaurant serves meals, snacks and beverages in a comfortable setting, making every family visit even more enjoyable.",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -164,7 +162,7 @@
    "url": "https://zamania.ae/workshops",
    "title": "Creative Kids Workshops in Dubai | Zamania Sportainment Park",
    "h1": "",
-   "description": "",
+   "description": "From arts and crafts to interactive learning, Zamania's creative kids workshops in Dubai encourage imagination, creativity and hands-on fun.",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -178,7 +176,7 @@
    "url": "https://zamania.ae/contacts",
    "title": "Contact Zamania Sportainment Park | Location & Opening Hours",
    "h1": "",
-   "description": "",
+   "description": "Get in touch with Zamania for bookings, enquiries and visitor information. Find our location, opening hours and contact details in Dubai.",
    "prices": {},
    "offers": {},
    "dates": {},
@@ -194,7 +192,7 @@
    "url": "https://zamania.ae/privacy_policy",
    "title": "PRIVACY POLICY - Zamania park",
    "h1": "Privacy Policy",
-   "description": "",
+   "description": "Zamania Family app",
    "prices": {},
    "offers": {
     "when you use the app rewards promo codes feedback support requests notification settings": "When you use the App: rewards, promo codes, feedback, support requests, notification settings.",
@@ -255,7 +253,7 @@
    "url": "https://zamania.ae/ticketsandbooking",
    "title": "Buy Tickets Online | Zamania Sportainment Park Dubai",
    "h1": "",
-   "description": "",
+   "description": "Tickets start from AED 85, with flexible weekday, weekend and holiday pricing for Zamania's interactive indoor attractions. Book online today.",
    "prices": {
     "frisun": {
      "label": "(Fri-Sun)",
@@ -271,28 +269,12 @@
     ""
    ]
   },
-  "https://zamania.ae/privacy-policy": {
-   "ok": true,
-   "url": "https://zamania.ae/privacy-policy",
-   "title": "USER AGREEMENT - Zamania park",
-   "h1": "Privacy Policy",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Privacy Policy",
-    "Definitions",
-    "BOOK RIGHT NOW!",
-    ""
-   ]
-  },
   "https://zamania.ae/privacy": {
    "ok": true,
    "url": "https://zamania.ae/privacy",
    "title": "PRIVACY POLICY - Zamania park",
    "h1": "Privacy Policy",
-   "description": "",
+   "description": "Zamania Family app",
    "prices": {},
    "offers": {
     "when you use the app rewards promo codes feedback support requests notification settings": "When you use the App: rewards, promo codes, feedback, support requests, notification settings.",
@@ -344,6 +326,22 @@
     "18. General",
     "19. Governing law",
     "20. Contact us",
+    "BOOK RIGHT NOW!",
+    ""
+   ]
+  },
+  "https://zamania.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://zamania.ae/privacy-policy",
+   "title": "USER AGREEMENT - Zamania park",
+   "h1": "Privacy Policy",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Privacy Policy",
+    "Definitions",
     "BOOK RIGHT NOW!",
     ""
    ]
@@ -1446,7 +1444,9 @@
   }
  },
  "social": {
-  "instagram": "https://www.instagram.com/zamania.ae"
+  "instagram": "https://www.instagram.com/zamania.ae",
+  "youtube": "https://www.youtube.com/@ZamaniaSportainmentPark",
+  "tiktok": "https://www.tiktok.com/@zamania.ae"
  },
  "allPaths": [
   "https://booking.zamania.ae",
@@ -1567,16 +1567,16 @@
  "logo": "https://zamania.ae/wp-content/uploads/2026/04/0_header_logo.png",
  "icon": "https://zamania.ae/wp-content/uploads/2026/04/cropped-Site_examplepdf_-_Pa-180x180.png",
  "sitemap": {
-  "https://zamania.ae/": "2026-12-21T10:10:06+00:00",
-  "https://zamania.ae/zamania-whatsapp/": "2026-12-23T08:08:22+00:00",
-  "https://zamania.ae/bestparty/": "2026-12-21T10:49:17+00:00",
-  "https://zamania.ae/kids-park/": "2026-12-18T10:11:02+00:00",
-  "https://zamania.ae/restaurant/": "2026-12-18T09:31:03+00:00",
-  "https://zamania.ae/workshops/": "2026-12-18T09:27:58+00:00",
-  "https://zamania.ae/ticketsandbooking/": "2026-12-18T09:24:52+00:00",
-  "https://zamania.ae/contacts/": "2026-12-18T09:22:28+00:00",
-  "https://zamania.ae/privacy-policy/": "2026-12-10T11:22:40+00:00",
-  "https://zamania.ae/privacy/": "2026-12-10T11:21:49+00:00"
+  "https://zamania.ae/": "2026-12-25T11:19:32+00:00",
+  "https://zamania.ae/ticketsandbooking/": "2026-12-25T12:50:17+00:00",
+  "https://zamania.ae/privacy/": "2026-12-25T12:13:34+00:00",
+  "https://zamania.ae/zamania-whatsapp/": "2026-12-25T12:08:45+00:00",
+  "https://zamania.ae/contacts/": "2026-12-25T12:01:58+00:00",
+  "https://zamania.ae/workshops/": "2026-12-25T12:01:27+00:00",
+  "https://zamania.ae/restaurant/": "2026-12-25T11:53:01+00:00",
+  "https://zamania.ae/kids-park/": "2026-12-25T11:44:16+00:00",
+  "https://zamania.ae/bestparty/": "2026-12-25T11:40:02+00:00",
+  "https://zamania.ae/privacy-policy/": "2026-12-10T11:22:40+00:00"
  },
  "knownUrls": [
   "https://zamania.ae/bestparty",

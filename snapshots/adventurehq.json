@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://adventurehq.ae": {
    "ok": true,
@@ -627,10 +627,61 @@
  ],
  "owner": "",
  "home": "https://adventurehq.ae/",
- "images": [],
+ "images": [
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/AdventureHQ-DSF-241226_Web-1980-x-723_1216x444.jpg?v=1798185658",
+   "alt": "ahq",
+   "w": 1216
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/AdventureHQ-DSF-241226_Web1250-x-600_800x384.jpg?v=1798185657",
+   "alt": "ahq",
+   "w": 800
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/1980X723_702454ac-2465-4814-b9f6-0565e28aeb23_1215x444.jpg?v=1793954860",
+   "alt": "ahq",
+   "w": 1215
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/1250X600_f3706e86-69ad-4404-b2fc-185e71414597_800x385.jpg?v=1793954880",
+   "alt": "ahq",
+   "w": 800
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/Desk_whiteduck-02_1215x444.jpg?v=1796629652",
+   "alt": "ahq",
+   "w": 1215
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/Mobile_whiteduck-01_800x385.jpg?v=1796629651",
+   "alt": "ahq",
+   "w": 800
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/Regatta_banner-02_1217x444.jpg?v=1792762838",
+   "alt": "ahq",
+   "w": 1216
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/Regatta_banner-01_800x385.jpg?v=1792762861",
+   "alt": "ahq",
+   "w": 800
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/desk_Fenix-01_1215x444_crop_center.jpg?v=1789453374",
+   "alt": "ahq",
+   "w": 1215
+  },
+  {
+   "src": "https://adventurehq.ae/cdn/shop/files/REV_Santini_new_web_banner_1215x361_crop_center.jpg?v=1740120763",
+   "alt": "ahq",
+   "w": 1215
+  }
+ ],
  "ogImage": "",
- "logo": "",
- "icon": "",
+ "logo": "https://adventurehq.ae/cdn/shop/files/AHQ_Dual_AE_cmyk_290x103_c547334e-0480-4a5c-9ecb-681f55fe736b_290x103.png?v=1658898757",
+ "icon": "https://cdn.pushowl.com/images/tr:cm-pad_resize,w-192,h-192,bg-FFFFFF00/adventure-hq/default-5973e269-4585-46e8-88e3-3487c48c6eab-pnglogo.png?ik-s=fca88dca79e598d69514e87552d4de8813279df9",
  "sitemap": null,
  "knownUrls": [
   "https://adventurehq.ae/account/login",

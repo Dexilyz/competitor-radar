@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,11 +20,365 @@
     "THE GAMES AWAIT"
    ]
   },
-  "https://playactivate.com/location/roosevelt-field/groups-parties": {
+  "https://playactivate.com/location/salt-lake-city/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/salt-lake-city/school-groups",
+   "title": "School Field Trips in Salt Lake City | Activate Games",
+   "h1": "",
+   "description": "Plan a school field trip to Activate Salt Lake City, UT. 11 interactive game rooms turn teamwork and problem-solving into active play.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/salt-lake-city/corporate-events": {
    "ok": false,
-   "url": "https://playactivate.com/location/roosevelt-field/groups-parties",
+   "url": "https://playactivate.com/location/salt-lake-city/corporate-events",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/roseville/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roseville/groups-parties",
    "status": 429,
    "error": null
+  },
+  "https://playactivate.com/location/roseville/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roseville/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/roseville/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roseville/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/roseville/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/roseville/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/raleigh/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/raleigh/groups-parties",
+   "title": "Groups & Parties in Raleigh | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate Raleigh, NC has a room for it: Press, Hoops and more, for birthdays, field trips and team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/raleigh/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/raleigh/birthday-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/raleigh/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/raleigh/school-groups",
+   "title": "School Field Trips in Raleigh | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "Bring your class to Activate Raleigh, NC. Press, Hoops and more get every student moving, competing and working together. Groups welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/raleigh/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/raleigh/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/raleigh/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/raleigh/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/raleigh/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/raleigh/sfe-holidays",
+   "title": "Holiday Parties in Raleigh | Activate Games",
+   "h1": "",
+   "description": "Book a holiday party for 20 or more players at Activate Raleigh, NC before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pembroke-pines/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pembroke-pines/groups-parties",
+   "title": "Groups & Parties in Pembroke Pines | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate Pembroke Pines, FL has 14 interactive game rooms for it: birthdays, field trips, team building and group bookings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pembroke-pines/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pembroke-pines/birthday-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/pembroke-pines/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pembroke-pines/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pembroke-pines/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pembroke-pines/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pointe-orlando/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pointe-orlando/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pointe-orlando/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pointe-orlando/birthday-parties",
+   "title": "Birthday Parties in Orlando | Activate Games",
+   "h1": "",
+   "description": "Birthday parties at Activate Orlando, FL: 12 active game rooms including Portals and Hoops. Book online or ask about large groups.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pointe-orlando/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pointe-orlando/school-groups",
+   "title": "School Field Trips in Orlando | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "School groups at Activate Orlando, FL: 12 game rooms including Portals and Hoops, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the rest.",
+    "NEED MORE INFORMATION?",
+    "School Group Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/pointe-orlando/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pointe-orlando/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodbridge/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodbridge/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodbridge/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodbridge/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodbridge/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodbridge/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/woodbridge/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/woodbridge/corporate-events",
+   "title": "Corporate Events in Woodbridge | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Take the team to Activate Woodbridge in New Jersey, NJ for Laser, Climb and more, plus a leaderboard they will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/woodbridge/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/woodbridge/sfe-fallplaypass",
+   "title": "Fall Play Pass in Woodbridge | Activate Games",
+   "h1": "",
+   "description": "Get the Fall Play Pass at Activate Woodbridge in New Jersey, NJ. Daily play Sunday through Friday, all month long for $139.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/woodbridge/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/woodbridge/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/corporate-events",
+   "title": "Corporate Events in Cherry Hill | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Team building at Activate Cherry Hill in New Jersey, NJ: active game rooms including Mega Laser and Press. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass",
+   "title": "Fall Play Pass in Cherry Hill | Activate Games",
+   "h1": "",
+   "description": "Get the Fall Play Pass at Activate Cherry Hill in New Jersey, NJ. Daily play Sunday through Friday, all month long for $139.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/louisville/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/louisville/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/louisville/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/louisville/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/louisville/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/louisville/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/louisville/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/louisville/corporate-events",
+   "title": "Corporate Events in Louisville | Activate Games",
+   "h1": "",
+   "description": "Host a corporate event at Activate Louisville, KY. Rooms like Scan and Grid make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/louisville/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/louisville/sfe-fallplaypass",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/louisville/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/louisville/sfe-holidays",
+   "title": "Holiday Parties in Louisville | Activate Games",
+   "h1": "You bring the party. We’ll bring the games.",
+   "description": "Book a holiday party for 20 or more players at Activate Louisville, KY before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "offer valid at participating locations only must book a group of 20 or more players and pa": {
+     "what": "Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h",
+     "when": "November 15"
+    }
+   },
+   "headings": [
+    "You bring the party. We’ll bring the games.",
+    "Everyone’s Invited",
+    "Birthday parties",
+    "Celebrations",
+    "Team building",
+    "Book a holiday party, get $50",
+    "How it works",
+    "Choose your package",
+    "Send your invites",
+    "Enter the game",
+    "Get the recap",
+    "Assemble Your Crew. We’ll Take Care of the Rest.",
+    "All-Star Package",
+    "Champion Package",
+    "A game. A workout. A party.",
+    "Lock in. Level up.",
+    "The event everyone’s talking about",
+    "Still on the fence?"
+   ]
+  },
+  "https://playactivate.com/location/lexington/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/lexington/groups-parties",
+   "status": 429,
+   "error": "blocked"
   },
   "https://playactivate.com/location/roosevelt-field/birthday-parties": {
    "ok": true,
@@ -56,18 +410,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/roosevelt-field/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roosevelt-field/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/roosevelt-field/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/roosevelt-field/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/roosevelt-field/sfe-holidays": {
    "ok": true,
@@ -115,30 +457,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/altamonte-springs/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/altamonte-springs/birthday-parties",
-   "status": 200,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/altamonte-springs/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/altamonte-springs/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/altamonte-springs/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/altamonte-springs/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/ottawa/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/ottawa/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/ottawa/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/ottawa/birthday-parties",
@@ -161,12 +479,6 @@
     "Book a Large Birthday Party"
    ]
   },
-  "https://playactivate.com/location/ottawa/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/ottawa/school-groups",
-   "status": 200,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/ottawa/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/ottawa/corporate-events",
@@ -187,24 +499,6 @@
     "Contact Information",
     "Book a Corporate Event"
    ]
-  },
-  "https://playactivate.com/location/saskatoon/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/saskatoon/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/westminster/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/westminster/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/westminster/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/westminster/birthday-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/westminster/school-groups": {
    "ok": true,
@@ -228,30 +522,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/sterling/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sterling/groups-parties",
-   "status": 200,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sterling/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sterling/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sterling/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sterling/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/sterling/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/sterling/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/st-louis/groups-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/st-louis/groups-parties",
@@ -263,12 +533,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/st-louis/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/st-louis/birthday-parties",
-   "status": 200,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/st-louis/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/st-louis/school-groups",
@@ -279,42 +543,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/st-louis/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/st-louis/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/st-louis/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/st-louis/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/st-louis/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/st-louis/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/tukwila-seattle/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tukwila-seattle/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/tukwila-seattle/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tukwila-seattle/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/tukwila-seattle/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/tukwila-seattle/school-groups",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/tukwila-seattle/corporate-events": {
    "ok": true,
@@ -365,24 +593,6 @@
     "Contact Information",
     "Book a Large Birthday Party"
    ]
-  },
-  "https://playactivate.com/location/scottsdale-paradise-valley/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/scottsdale-paradise-valley/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/salt-lake-city/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/salt-lake-city/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/salt-lake-city/birthday-parties": {
    "ok": true,
@@ -9295,7 +9505,46 @@
   "https://playactivate.com/location/scottsdale-paradise-valley/school-groups",
   "https://playactivate.com/location/scottsdale-paradise-valley/corporate-events",
   "https://playactivate.com/location/salt-lake-city/groups-parties",
-  "https://playactivate.com/location/salt-lake-city/birthday-parties"
+  "https://playactivate.com/location/salt-lake-city/birthday-parties",
+  "https://playactivate.com/location/salt-lake-city/school-groups",
+  "https://playactivate.com/location/salt-lake-city/corporate-events",
+  "https://playactivate.com/location/roseville/groups-parties",
+  "https://playactivate.com/location/roseville/birthday-parties",
+  "https://playactivate.com/location/roseville/school-groups",
+  "https://playactivate.com/location/roseville/corporate-events",
+  "https://playactivate.com/location/raleigh/groups-parties",
+  "https://playactivate.com/location/raleigh/birthday-parties",
+  "https://playactivate.com/location/raleigh/school-groups",
+  "https://playactivate.com/location/raleigh/corporate-events",
+  "https://playactivate.com/location/raleigh/sfe-fallplaypass",
+  "https://playactivate.com/location/raleigh/sfe-holidays",
+  "https://playactivate.com/location/pembroke-pines/groups-parties",
+  "https://playactivate.com/location/pembroke-pines/birthday-parties",
+  "https://playactivate.com/location/pembroke-pines/school-groups",
+  "https://playactivate.com/location/pembroke-pines/corporate-events",
+  "https://playactivate.com/location/pointe-orlando/groups-parties",
+  "https://playactivate.com/location/pointe-orlando/birthday-parties",
+  "https://playactivate.com/location/pointe-orlando/school-groups",
+  "https://playactivate.com/location/pointe-orlando/corporate-events",
+  "https://playactivate.com/location/woodbridge/groups-parties",
+  "https://playactivate.com/location/woodbridge/birthday-parties",
+  "https://playactivate.com/location/woodbridge/school-groups",
+  "https://playactivate.com/location/woodbridge/corporate-events",
+  "https://playactivate.com/location/woodbridge/sfe-fallplaypass",
+  "https://playactivate.com/location/woodbridge/sfe-holidays",
+  "https://playactivate.com/location/new-jersey-cherry-hill/groups-parties",
+  "https://playactivate.com/location/new-jersey-cherry-hill/birthday-parties",
+  "https://playactivate.com/location/new-jersey-cherry-hill/school-groups",
+  "https://playactivate.com/location/new-jersey-cherry-hill/corporate-events",
+  "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass",
+  "https://playactivate.com/location/new-jersey-cherry-hill/sfe-holidays",
+  "https://playactivate.com/location/louisville/groups-parties",
+  "https://playactivate.com/location/louisville/birthday-parties",
+  "https://playactivate.com/location/louisville/school-groups",
+  "https://playactivate.com/location/louisville/corporate-events",
+  "https://playactivate.com/location/louisville/sfe-fallplaypass",
+  "https://playactivate.com/location/louisville/sfe-holidays",
+  "https://playactivate.com/location/lexington/groups-parties"
  ],
  "seen": {
   "prices": [],

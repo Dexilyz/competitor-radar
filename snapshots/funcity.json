@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -42,6 +42,32 @@
     "Double Deal",
     "Funday Tuesday",
     "The Fun Journal",
+    "Download Our App Now",
+    "Receive the latest news from the Fun City",
+    "EXPLORE",
+    "PLAY",
+    "HELP",
+    "CONTACT"
+   ]
+  },
+  "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide": {
+   "ok": true,
+   "url": "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide",
+   "title": "Fun City: The Ultimate Game Zone for Kids",
+   "h1": "",
+   "description": "Funcity",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "the uae ministry of education calendar lists the winter break from to  with classes resumi": {
+     "what": "The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.",
+     "when": "14 December 2026"
+    }
+   },
+   "headings": [
+    "Your Shopping Cart",
+    "How can working parents keep kids busy during school holidays?",
+    "When are the UAE winter school holidays in 2026–27?",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -920,6 +946,7 @@
   "https://funcityarabia.com/en-ae/blogs/testing",
   "https://funcityarabia.com/en-ae/blogs/the-parents-guide-to-stress-free-playdates-at-fun-city",
   "https://funcityarabia.com/en-ae/blogs/whats-new",
+  "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide",
   "https://funcityarabia.com/en-ae/contact",
   "https://funcityarabia.com/en-ae/faq",
   "https://funcityarabia.com/en-ae/packages",
@@ -1051,7 +1078,8 @@
   "https://funcityarabia.com/en-ae/page/mombassador",
   "https://funcityarabia.com/en-ae/page/share-a-toy",
   "https://funcityarabia.com/en-ae/page/terms-and-conditions-and-privacy-policy",
-  "https://funcityarabia.com/en-ae/blogs/testing"
+  "https://funcityarabia.com/en-ae/blogs/testing",
+  "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide"
  ],
  "seen": {
   "prices": [

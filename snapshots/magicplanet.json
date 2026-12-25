@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T06:08:01.622Z",
+ "checkedAt": "2026-12-25T16:27:59.991Z",
  "pages": {
   "https://www.magicplanetmena.com/en-ae": {
    "ok": true,
@@ -517,28 +517,6 @@
     "Help and support"
    ]
   },
-  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
-   "title": "Magic Planet UAE Attractions & Yalla! Bowling",
-   "h1": "Explore Magic Planet",
-   "description": "Discover exciting attractions at Magic Planet UAE including Yalla! Bowling, trampolines, climbing walls, and fun indoor experiences for kids and families.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
-    "Explore Magic Planet",
-    "Yalla! Bowling Dubai & Sharjah",
-    "Highway 66",
-    "Air Park",
-    "Join the Fun",
-    "E-Wallet",
-    "Magic Planet",
-    "Explore",
-    "Help and support"
-   ]
-  },
   "https://www.magicplanetmena.com/en-ae/explore-magic-planet": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet",
@@ -555,6 +533,28 @@
     "Multi Player Skill Games",
     "Redemption Games",
     "Merchandising Games",
+    "Join the Fun",
+    "E-Wallet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/explore-magic-planet/attractions",
+   "title": "Magic Planet UAE Attractions & Yalla! Bowling",
+   "h1": "Explore Magic Planet",
+   "description": "Discover exciting attractions at Magic Planet UAE including Yalla! Bowling, trampolines, climbing walls, and fun indoor experiences for kids and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GAMES, RIDES, AND NONSTOP FUN AWAIT YOU !",
+    "Explore Magic Planet",
+    "Yalla! Bowling Dubai & Sharjah",
+    "Highway 66",
+    "Air Park",
     "Join the Fun",
     "E-Wallet",
     "Magic Planet",
@@ -596,17 +596,6 @@
     "Explore",
     "Help and support"
    ]
-  },
-  "https://www.magicplanetmena.com/en-ae/topup/select": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/topup/select",
-   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
-   "h1": "",
-   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
   },
   "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits": {
    "ok": true,
@@ -691,6 +680,17 @@
     "Help and support"
    ]
   },
+  "https://www.magicplanetmena.com/en-ae/topup/select": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/topup/select",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
   "https://www.magicplanetmena.com/en-ae/birthday-enquiry": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/birthday-enquiry",
@@ -702,53 +702,6 @@
    "dates": {},
    "headings": [
     "Birthday Enquiry",
-    "Magic Planet",
-    "Explore",
-    "Help and support"
-   ]
-  },
-  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league",
-   "title": "Magic Planet Cruis’n Blast UAE League | Arcade Competition",
-   "h1": "Cruise N Blast League",
-   "description": "Get ready for the Magic Planet UAE Cruis’n Blast League. Race on the exciting Cruis’n Blast arcade machines and register your interest to join the competition.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Cruise N Blast League",
-    "Coming Soon",
-    "League FAQs",
-    "What is the Magic Planet Cruis’n Blast League?",
-    "Who can participate in the league?",
-    "How can I join the Cruis’n Blast League?",
-    "Will there be prizes for the league winners?",
-    "المواقع المتاحة",
-    "Magic Planet",
-    "Explore",
-    "Help and support"
-   ]
-  },
-  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race",
-   "title": "Magic Planet UAE Daytona Race League | Arcade Competition",
-   "h1": "Dayatona Race",
-   "description": "Magic Planet UAE is hosting the Daytona Race League. Compete on legendary Daytona arcade machines, challenge racers.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Dayatona Race",
-    "Coming Soon",
-    "League FAQs",
-    "What is the Magic Planet Daytona Race League?",
-    "Who can participate in the league?",
-    "How can I join the Daytona Race League?",
-    "Will there be prizes for the league winners?",
-    "Available Locations",
-    "المواقع المتاحة",
     "Magic Planet",
     "Explore",
     "Help and support"
@@ -885,6 +838,53 @@
    "dates": {},
    "headings": [
     "Fazaa 20% Discount at Magic Planet",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/cruise-n-blast-league",
+   "title": "Magic Planet Cruis’n Blast UAE League | Arcade Competition",
+   "h1": "Cruise N Blast League",
+   "description": "Get ready for the Magic Planet UAE Cruis’n Blast League. Race on the exciting Cruis’n Blast arcade machines and register your interest to join the competition.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Cruise N Blast League",
+    "Coming Soon",
+    "League FAQs",
+    "What is the Magic Planet Cruis’n Blast League?",
+    "Who can participate in the league?",
+    "How can I join the Cruis’n Blast League?",
+    "Will there be prizes for the league winners?",
+    "المواقع المتاحة",
+    "Magic Planet",
+    "Explore",
+    "Help and support"
+   ]
+  },
+  "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/leagues-and-competitions/dyatona-race",
+   "title": "Magic Planet UAE Daytona Race League | Arcade Competition",
+   "h1": "Dayatona Race",
+   "description": "Magic Planet UAE is hosting the Daytona Race League. Compete on legendary Daytona arcade machines, challenge racers.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dayatona Race",
+    "Coming Soon",
+    "League FAQs",
+    "What is the Magic Planet Daytona Race League?",
+    "Who can participate in the league?",
+    "How can I join the Daytona Race League?",
+    "Will there be prizes for the league winners?",
+    "Available Locations",
+    "المواقع المتاحة",
     "Magic Planet",
     "Explore",
     "Help and support"

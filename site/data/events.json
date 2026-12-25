@@ -1,5 +1,318 @@
 [
  {
+  "id": "2fc634eadbd2",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Fun City published a new page: Fun City: The Ultimate Game Zone for Kids — The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.: 14 December 2026",
+   "ru": "Fun City выложил новую страницу «Fun City: The Ultimate Game Zone for Kids» — The UAE Ministry of Education calendar lists the winter break from to , with classes resuming on after the weekend. Confirm dates with your own school.: 14 December 2026"
+  },
+  "url": "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide",
+  "key": "https://funcityarabia.com/en-ae/blogs/winter-school-holidays-working-parents-guide",
+  "where": "Fun City: The Ultimate Game Zone for Kids",
+  "when": "14 December 2026",
+  "items": []
+ },
+ {
+  "id": "c572f83fb048",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Salt Lake City",
+   "ru": "Activate выложил новую страницу «School Field Trips in Salt Lake City»"
+  },
+  "url": "https://playactivate.com/location/salt-lake-city/school-groups",
+  "key": "https://playactivate.com/location/salt-lake-city/school-groups",
+  "where": "School Field Trips in Salt Lake City",
+  "items": []
+ },
+ {
+  "id": "dc31681a3528",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Raleigh",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Raleigh»"
+  },
+  "url": "https://playactivate.com/location/raleigh/groups-parties",
+  "key": "https://playactivate.com/location/raleigh/groups-parties",
+  "where": "Groups & Parties in Raleigh",
+  "items": []
+ },
+ {
+  "id": "8bf062ba9c37",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/raleigh/school-groups",
+  "key": "https://playactivate.com/location/raleigh/school-groups",
+  "where": "School Field Trips in Raleigh",
+  "items": []
+ },
+ {
+  "id": "c9893e33d672",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Holiday Parties in Raleigh",
+   "ru": "Activate выложил новую страницу «Holiday Parties in Raleigh»"
+  },
+  "url": "https://playactivate.com/location/raleigh/sfe-holidays",
+  "key": "https://playactivate.com/location/raleigh/sfe-holidays",
+  "where": "Holiday Parties in Raleigh",
+  "items": []
+ },
+ {
+  "id": "68c6a1b7b806",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Pembroke Pines",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Pembroke Pines»"
+  },
+  "url": "https://playactivate.com/location/pembroke-pines/groups-parties",
+  "key": "https://playactivate.com/location/pembroke-pines/groups-parties",
+  "where": "Groups & Parties in Pembroke Pines",
+  "items": []
+ },
+ {
+  "id": "521b26f6d408",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Orlando",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Orlando»"
+  },
+  "url": "https://playactivate.com/location/pointe-orlando/birthday-parties",
+  "key": "https://playactivate.com/location/pointe-orlando/birthday-parties",
+  "where": "Birthday Parties in Orlando",
+  "items": []
+ },
+ {
+  "id": "06efe9c6baae",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/woodbridge/corporate-events",
+  "key": "https://playactivate.com/location/woodbridge/corporate-events",
+  "where": "Corporate Events in Woodbridge",
+  "items": []
+ },
+ {
+  "id": "f81ee22ee329",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Fall Play Pass in Woodbridge",
+   "ru": "Activate выложил новую страницу «Fall Play Pass in Woodbridge»"
+  },
+  "url": "https://playactivate.com/location/woodbridge/sfe-fallplaypass",
+  "key": "https://playactivate.com/location/woodbridge/sfe-fallplaypass",
+  "where": "Fall Play Pass in Woodbridge",
+  "items": []
+ },
+ {
+  "id": "ee03e327e882",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Fall Play Pass in Cherry Hill",
+   "ru": "Activate выложил новую страницу «Fall Play Pass in Cherry Hill»"
+  },
+  "url": "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass",
+  "key": "https://playactivate.com/location/new-jersey-cherry-hill/sfe-fallplaypass",
+  "where": "Fall Play Pass in Cherry Hill",
+  "items": []
+ },
+ {
+  "id": "31a29a7a07dd",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Louisville",
+   "ru": "Activate выложил новую страницу «Corporate Events in Louisville»"
+  },
+  "url": "https://playactivate.com/location/louisville/corporate-events",
+  "key": "https://playactivate.com/location/louisville/corporate-events",
+  "where": "Corporate Events in Louisville",
+  "items": []
+ },
+ {
+  "id": "77665735dca4",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: You bring the party. We’ll bring the games. — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15",
+   "ru": "Activate выложил новую страницу «You bring the party. We’ll bring the games.» — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15"
+  },
+  "url": "https://playactivate.com/location/louisville/sfe-holidays",
+  "key": "https://playactivate.com/location/louisville/sfe-holidays",
+  "where": "Holiday Parties in Louisville",
+  "when": "November 15",
+  "items": []
+ },
+ {
+  "id": "53b21143e7c5",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Sun (2 days to prepare). — 27 Dec",
+   "ru": "Kids Zone: Ready from Sun (2 days to prepare). — 27 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from sun 2 days to prepare 27 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "27 Dec"
+ },
+ {
+  "id": "880d2426bf39",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids HQ: BEST PLACES FOR KIDS’ GROUP PLAYDATES — 25 December 2026",
+   "ru": "Kids HQ: BEST PLACES FOR KIDS’ GROUP PLAYDATES — 25 December 2026"
+  },
+  "url": "https://kidshq.ae",
+  "key": "https://kidshq.aebest places for kids group playdates 25 december 2026",
+  "where": "Best Kids Play Area for Kids In Al",
+  "when": "25 December 2026"
+ },
+ {
+  "id": "b04b57482403",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: BEST PLACES FOR KIDS’ GROUP PLAYDATES IN DUBAI — Entry: General Pass for two hours, including slime making 89 AED · ARCHIVES: December 20; ARCHIVES: November 20",
+   "ru": "Kids HQ выложил новую страницу «BEST PLACES FOR KIDS’ GROUP PLAYDATES IN DUBAI» — Entry: General Pass for two hours, including slime making 89 AED · ARCHIVES: December 20; ARCHIVES: November 20"
+  },
+  "url": "https://kidshq.ae/best-group-playdate-places-dubai",
+  "key": "https://kidshq.ae/best-group-playdate-places-dubai",
+  "where": "Best Group Playdate Places in Dubai for Kids",
+  "when": "December 20",
+  "items": [
+   {
+    "label": "Entry: General Pass for two hours, including slime making",
+    "prices": [
+     89
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d0fc35d5b9cb",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "kidshq",
+  "name": "Kids HQ",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids HQ published a new page: DAY: DECEMBER 25, 2026 — Book Now: DECEMBER 25, 2026; ARCHIVES: December 20",
+   "ru": "Kids HQ выложил новую страницу «DAY: DECEMBER 25, 2026» — Book Now: DECEMBER 25, 2026; ARCHIVES: December 20"
+  },
+  "url": "https://kidshq.ae/2026/12/25",
+  "key": "https://kidshq.ae/2026/12/25",
+  "where": "December 25, 2026",
+  "when": "DECEMBER 25, 2026",
+  "items": []
+ },
+ {
+  "id": "f187e27c2bf7",
+  "ts": "2026-12-25T16:27:59.991Z",
+  "competitor": "snowad",
+  "name": "Snow Abu Dhabi",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Snow Abu Dhabi added a price: 1 DAY WINTER CAMP — AED 229 (+1 more)",
+   "ru": "Snow Abu Dhabi: новая цена — 1 DAY WINTER CAMP: 229 AED (ещё 1)"
+  },
+  "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
+  "key": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park1 day winter camp,1 week winter camp",
+  "items": [
+   {
+    "label": "1 DAY WINTER CAMP",
+    "prices": [
+     229
+    ]
+   },
+   {
+    "label": "1 WEEK WINTER CAMP",
+    "prices": [
+     999
+    ]
+   }
+  ],
+  "where": "Snow Abu Dhabi 1"
+ },
+ {
   "id": "08fc7fb18515",
   "ts": "2026-12-24T06:08:01.622Z",
   "competitor": "activate",
