@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:47:18.314Z",
+ "checkedAt": "2026-12-26T05:32:26.244Z",
  "pages": {
   "https://www.blackbunny.ae": {
    "ok": true,
@@ -20,56 +20,995 @@
     "What the World Is Saying"
    ]
   },
-  "https://www.blackbunny.ae/sitemap.html": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/sitemap.html",
-   "status": 429,
-   "error": null
+  "https://www.blackbunny.ae/trampoline": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/trampoline",
+   "title": "Trampoline in Dubai | Black Bunny Dubai",
+   "h1": "Jump into Fun at Black Bunny Trampoline Park Dubai",
+   "description": "Jump, flip, and have fun at the best trampoline park in Dubai. A safe and exciting indoor experience for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Joy Defies Gravity Where Joy Defies Gravity Where Joy Defies Gravity Where Joy Defies Gravity Where Joy Defies Gravity",
+    "Jump into Fun at Black Bunny Trampoline Park Dubai",
+    "TIPS BEFORE YOU BOUNCE",
+    "DO's",
+    "DON’TS"
+   ]
   },
-  "https://www.blackbunny.ae/shop": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/shop",
-   "status": 429,
-   "error": null
+  "https://www.blackbunny.ae/bowling": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/bowling",
+   "title": "Bowling in Dubai | Black Bunny Dubai",
+   "h1": "Enjoy Family, Kids & Group Bowling at Black Bunny Dubai",
+   "description": "Enjoy classic indoor bowling in Dubai at Black Bunny with premium lanes, a lively atmosphere & fun for families, friends, kids.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where you Roll, Score & Conquer Where you Roll, Score & Conquer Where you Roll, Score & Conquer Where you Roll, Score & Conquer Where you Roll, Score & Conquer",
+    "Enjoy Family, Kids & Group Bowling at Black Bunny Dubai",
+    "Tips for Perfect Bowling",
+    "DO'S",
+    "DON’TS"
+   ]
   },
-  "https://www.blackbunny.ae/checkout": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/checkout",
-   "status": 0,
-   "error": "fetch failed"
+  "https://www.blackbunny.ae/arcade-games": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/arcade-games",
+   "title": "Arcade games in Dubai | Black Bunny",
+   "h1": "Play, Win & Have Fun at the Ultimate Arcade Games Zone in Dubai",
+   "description": "Play the best arcade games in Dubai with a mix of classic favorites & modern gaming experiences for kids, teens & adults. Nonstop entertainment under one roof. Start playing today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The Arcade, Reimagined. The Arcade, Reimagined. The Arcade, Reimagined. The Arcade, Reimagined. The Arcade, Reimagined.",
+    "Play, Win & Have Fun at the Ultimate Arcade Games Zone in Dubai",
+    "DO'S",
+    "DONT'S"
+   ]
   },
-  "https://www.blackbunny.ae/location": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/location",
-   "status": 429,
-   "error": null
+  "https://www.blackbunny.ae/wall-climbing": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/wall-climbing",
+   "title": "Wall Climbing Dubai | Black Bunny",
+   "h1": "Challenge Yourself at Black Bunny Wall Climbing Dubai",
+   "description": "Play the best arcade games in Dubai with a mix of classic favorites and modern gaming experiences for kids, teens & adults. Nonstop entertainment under one roof. Start playing today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Scale New Highs. Scale New Highs. Scale New Highs. Scale New Highs. Scale New Highs.",
+    "Challenge Yourself at Black Bunny Wall Climbing Dubai",
+    "Tips for Perfect Climbing",
+    "DO'S",
+    "DON’TS"
+   ]
+  },
+  "https://www.blackbunny.ae/vr-games": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/vr-games",
+   "title": "VR games in Dubai | Black Bunny",
+   "h1": "Step into a New World of Fun with Our Virtual Reality Games in Dubai",
+   "description": "Step into immersive VR games in Dubai at Black Bunny and explore next-level virtual reality experiences. Perfect for gamers, families, and group outings. Experience VR fun today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Fantasy Feels Real. Where Fantasy Feels Real. Where Fantasy Feels Real. Where Fantasy Feels Real. Where Fantasy Feels Real.",
+    "Step into a New World of Fun with Our Virtual Reality Games in Dubai",
+    "Top 5 Tips to Level-Up Your VR Experience",
+    "DO'S",
+    "DON’TS"
+   ]
+  },
+  "https://www.blackbunny.ae/soft-play-area": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/soft-play-area",
+   "title": "Soft play in Dubai | Black Bunny",
+   "h1": "Welcome to best Indoor Soft Play Area in Dubai at Black Bunny",
+   "description": "Explore a colorful and safe soft play area in Dubai designed especially for toddlers and young children. A perfect indoor space for learning, play, and smiles. Bring your little ones today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where tiny feet gets enormous fun Where tiny feet gets enormous fun Where tiny feet gets enormous fun Where tiny feet gets enormous fun Where tiny feet gets enormous fun",
+    "Welcome to best Indoor Soft Play Area in Dubai at Black Bunny",
+    "Tips for Maximum Kids Play Area Enjoyment",
+    "DO'S",
+    "DON’TS"
+   ]
+  },
+  "https://www.blackbunny.ae/go-karting": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/go-karting",
+   "title": "Go Karting in Dubai | Black Bunny",
+   "h1": "Experience the best Indoor Go-Karting in Dubai with Black Bunny",
+   "description": "Experience exciting indoor go karting in Dubai at Black Bunny with smooth tracks, safe racing, and high-speed fun for kids, teens, and groups. Race with us today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "The Ultimate Test of Nerve and Nerve. The Ultimate Test of Nerve and Nerve. The Ultimate Test of Nerve and Nerve. The Ultimate Test of Nerve and Nerve. The Ultimate Test of Nerve and Nerve.",
+    "Experience the best Indoor Go-Karting in Dubai with Black Bunny",
+    "Tips for maximum Go karting enjoyment",
+    "DO'S",
+    "DONT’S"
+   ]
+  },
+  "https://www.blackbunny.ae/salon-room": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/salon-room",
+   "title": "Kids Salon Room Dubai | Pamper & Play at Black Bunny",
+   "h1": "Black Bunny Kids Salon Room Dubai – Fun Makeovers for Little Stars",
+   "description": "Step into the Kids Salon Room at Black Bunny Dubai in Al Quoz! Glam up, sparkle & smile—book your pampering session today for a fun-filled makeover experience!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Style Squad, Assemble! Where Hair Gets Hilarious. Style Squad, Assemble! Where Hair Gets Hilarious. Style Squad, Assemble! Where Hair Gets Hilarious. Style Squad, Assemble! Where Hair Gets Hilarious. Style Squad, Assemble! Where Hair Gets Hilarious.",
+    "Black Bunny Kids Salon Room Dubai – Fun Makeovers for Little Stars",
+    "Welcome to the quirkiest salon in town",
+    "DO'S",
+    "DONT's"
+   ]
+  },
+  "https://www.blackbunny.ae/art-room": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/art-room",
+   "title": "Kids Art Room Dubai | Create & Explore at Black Bunny",
+   "h1": "Kids Art Room Dubai – Explore, Paint & Create at Black Bunny",
+   "description": "Let your kids paint, craft & dream at Black Bunny’s Art Room in Dubai! A vibrant space in Al Quoz for creativity & fun.Book now for a fun-filled play session!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Paint What’s In Your Heart Paint What’s In Your Heart Paint What’s In Your Heart Paint What’s In Your Heart Paint What’s In Your Heart",
+    "Kids Art Room Dubai – Explore, Paint & Create at Black Bunny",
+    "Calling all mini Monets and pocket-sized Picassos!",
+    "DO'S",
+    "DONT's"
+   ]
+  },
+  "https://www.blackbunny.ae/outer-space": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/outer-space",
+   "title": "Birthday Party in Dubai Outer Space | Unique Party Experience at Black Bunny",
+   "h1": "",
+   "description": "Enter the Outer Space room at Black Bunny Dubai! A one-of-a-kind party experience with cosmic decor, lights & fun. Book now for an unforgettable event!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
+    "Take your event out of this world",
+    "Featured Events in the Fest"
+   ]
+  },
+  "https://www.blackbunny.ae/candyland": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/candyland",
+   "title": "Candyland birthday party in Dubai | Black Bunny",
+   "h1": "Turn Your Birthday Celebration into a Colourful Candyland Experience",
+   "description": "Celebrate a colorful Candyland birthday party in Dubai with vibrant decor, themed games, sweet fun & exciting indoor activities kids love. Book a magical celebration today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
+    "Turn Your Birthday Celebration into a Colourful Candyland Experience",
+    "Turn your celebration into a sweet escape",
+    "Featured Events in the Fest"
+   ]
+  },
+  "https://www.blackbunny.ae/jungle-joy": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/jungle-joy",
+   "title": "Wonder Season birthday party in Dubai | Black Bunny",
+   "h1": "Explore the Wild Fun at Black Bunny Jungle Joy Dubai",
+   "description": "Make birthdays magical with a Wonder Season birthday party in Dubai, featuring themed games, seasonal attractions, and joyful indoor experiences. Celebrate something special today.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
+    "Explore the Wild Fun at Black Bunny Jungle Joy Dubai",
+    "Bring the wild side of fun to your party",
+    "Featured Events in the Fest"
+   ]
+  },
+  "https://www.blackbunny.ae/wonder-season": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/wonder-season",
+   "title": "Birthday Party in Dubai Wonder Season | Magical Party Room at Black Bunny",
+   "h1": "Experience the Magic of Wonder Season Dubai at Black Bunny",
+   "description": "Host your child’s dream Wonder Season party at Black Bunny Dubai! A fun, safe & magical venue in Al Quoz. Book your kids’ celebration now!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
+    "Experience the Magic of Wonder Season Dubai at Black Bunny",
+    "A wonderland made for every celebration.",
+    "Featured Events in the Fest"
+   ]
+  },
+  "https://www.blackbunny.ae/atlantis": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/atlantis",
+   "title": "Atlantis birthday party in Dubai | Black Bunny",
+   "h1": "",
+   "description": "Host an exciting Atlantis-themed birthday party in Dubai with immersive decor, underwater-inspired games, and engaging activities for kids. Dive into the celebration now.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
+    "Your undersea kingdom of fun.",
+    "Featured Events in the Fest"
+   ]
   },
   "https://www.blackbunny.ae/events": {
    "ok": true,
    "url": "https://www.blackbunny.ae/events",
    "title": "Event space in Dubai | Black Bunny",
+   "h1": "Join the Best Family Entertainment Events in Dubai",
    "description": "Discover a versatile indoor event space in Dubai for parties, celebrations, school events, and group gatherings with games and entertainment included. Book your event today.",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun.",
     "Join the Best Family Entertainment Events in Dubai",
     "Stay tuned for upcoming events!"
    ]
   },
+  "https://www.blackbunny.ae/who-we-are": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/who-we-are",
+   "title": "About Black Bunny | The Story of best Play Zone in Dubai",
+   "h1": "HI, I'M BLACK BUNNY",
+   "description": "Discover the story of Black Bunny Dubai in Al Quoz—our wild leap from India to the UAE! Join us in this exciting journey and book your experience today.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "i leapt into the city in 22 turning ordinary days into epic playtime may 20": {
+     "what": "I LEAPT INTO THE CITY IN 22, TURNING ORDINARY DAYS INTO EPIC PLAYTIME",
+     "when": "MAY 20"
+    },
+    "by 24 i was vibin in vadodara more games more giggles more chaos dec 20": {
+     "what": "BY 24, I WAS VIBIN' IN VADODARA MORE GAMES, MORE GIGGLES, MORE CHAOS!",
+     "when": "DEC 20"
+    }
+   },
+   "headings": [
+    "HI, I'M BLACK BUNNY",
+    "SURAT",
+    "VADODARA",
+    "DUBAI"
+   ]
+  },
+  "https://www.blackbunny.ae/contact-us": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/contact-us",
+   "title": "Contact Black Bunny Dubai | Reach Us in Al Quoz",
+   "h1": "Contact Black Bunny Dubai for Fun & Bookings",
+   "description": "Have questions or ready to book? Contact Black Bunny Dubai in Al Quoz today! Call, email or visit us — we're here to help make your visit unforgettable.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun. Minus the wait. Plus the fun.",
+    "Contact Black Bunny Dubai for Fun & Bookings",
+    "Reach out now!",
+    "Fill up and send your details"
+   ]
+  },
+  "https://www.blackbunny.ae/career": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/career",
+   "title": "Careers at Black Bunny Dubai | Join Our Fun squad in Al Quoz",
+   "h1": "Join the Black Bunny Dubai Team and Build a Fun Career!",
+   "description": "Passionate about fun and play? Join the team at Black Bunny Dubai in Al Quoz! Apply today for rewarding roles in entertainment and family fun.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Have the time of your life. Have the time of your life. Have the time of your life. Have the time of your life. Have the time of your life.",
+    "Join the Black Bunny Dubai Team and Build a Fun Career!",
+    "Why work with us?",
+    "Fill up and send your details"
+   ]
+  },
+  "https://www.blackbunny.ae/my-account": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/my-account",
+   "title": "My account - Black Bunny",
+   "h1": "My account",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "My account",
+    "Login"
+   ]
+  },
+  "https://www.blackbunny.ae/cart": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/cart",
+   "title": "Cart - Black Bunny",
+   "h1": "Cart",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Cart",
+    "Your cart is currently empty!",
+    "New in store"
+   ]
+  },
+  "https://www.blackbunny.ae/home": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/home",
+   "title": "Amusement Park in Dubai | Black Bunny Dubai",
+   "h1": "Dubai’s Ultimate Indoor Family Entertainment Game Zone",
+   "description": "Ultimate indoor family entertainment in Dubai. Explore arcade games, VR rides, trampolines, bowling, soft play, go-karting & more at Black Bunny Dubai.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Ongoing Offers",
+    "Our Rates",
+    "THE FUTURE OF FUN IS HERE! • THE FUTURE OF FUN IS HERE! • THE FUTURE OF FUN IS HERE! •",
+    "Black Bunny in Motion. Watch the Magic Happen.",
+    "Black Bunny Dubai is not just a place. It’s an experience Black Bunny Dubai is not just a place. It’s an experience Black Bunny Dubai is not just a place. It’s an experience",
+    "Dubai’s Ultimate Indoor Family Entertainment Game Zone",
+    "What the World Is Saying"
+   ]
+  },
+  "https://www.blackbunny.ae/my-account/lost-password": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/my-account/lost-password",
+   "title": "My account - Black Bunny",
+   "h1": "Lost password",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Lost password"
+   ]
+  },
   "https://www.blackbunny.ae/birthday-party-packages": {
    "ok": true,
    "url": "https://www.blackbunny.ae/birthday-party-packages",
    "title": "Birthday party in Dubai | Black Bunny",
+   "h1": "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
    "description": "Host an unforgettable birthday party in Dubai with fun-filled games, exciting themes, indoor activities, and joyful moments for kids of all ages. Celebrate with us today.",
    "prices": {},
    "offers": {},
+   "dates": {},
    "headings": [
     "Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made Where Memories Are Crafted, Not Simply Made",
     "Make Every Moment Special with the Perfect Birthday Party Venue in Dubai",
     "Let's Party Together!",
     "Featured Events in the Fest",
     "Throw a party that will be remembered for years to come!"
+   ]
+  },
+  "https://www.blackbunny.ae/journey": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/journey",
+   "title": "About Black Bunny | The Story of best Play Zone in Dubai",
+   "h1": "HI, I'M BLACK BUNNY",
+   "description": "Discover the story of Black Bunny Dubai in Al Quoz—our wild leap from India to the UAE! Join us in this exciting journey and book your experience today.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "i leapt into the city in 22 turning ordinary days into epic playtime may 20": {
+     "what": "I LEAPT INTO THE CITY IN 22, TURNING ORDINARY DAYS INTO EPIC PLAYTIME",
+     "when": "MAY 20"
+    },
+    "by 24 i was vibin in vadodara more games more giggles more chaos dec 20": {
+     "what": "BY 24, I WAS VIBIN' IN VADODARA MORE GAMES, MORE GIGGLES, MORE CHAOS!",
+     "when": "DEC 20"
+    }
+   },
+   "headings": [
+    "HI, I'M BLACK BUNNY",
+    "SURAT",
+    "VADODARA",
+    "DUBAI"
+   ]
+  },
+  "https://www.blackbunny.ae/franchise-enquiry": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/franchise-enquiry",
+   "title": "Franchise Enquiry - Black Bunny",
+   "h1": "BLACK BUNNY FRANCHISE OPPORTUNITY",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "BLACK BUNNY FRANCHISE OPPORTUNITY",
+    "A High-Impact Family Entertainment Opportunity in Dubai",
+    "SECTION 1: BASIC INFORMATION",
+    "SECTION 2: INTENT & SERIOUSNESS",
+    "SECTION 3: PREFERRED PARTNERSHIP STYLE",
+    "SECTION 4: FINANCIAL READINESS",
+    "SECTION 5: EXPERIENCE & CAPABILITY",
+    "SECTION 6: LOCATION & MARKET READINESS",
+    "SECTION 7: TIMELINE & DECISION DRIVERS",
+    "SECTION 8: SCALE & LONG-TERM VISION",
+    "SECTION 9: FINAL CONFIRMATION",
+    "What is the Black Bunny franchise opportunity?",
+    "Is this a single-unit or multi-unit franchise opportunity?",
+    "What is the typical investment range?",
+    "Do I need prior experience in entertainment or hospitality?",
+    "Will Black Bunny assist with site selection and planning?",
+    "How long does the franchise evaluation process take?",
+    "Is this form a binding commitment?",
+    "Will all applicants be contacted?",
+    "Can I apply for more than one city or territory?",
+    "1. Confidentiality",
+    "2. Non-Binding Application",
+    "3. Evaluation Rights",
+    "4. Financial Verification",
+    "5. Brand & Operational Standards",
+    "6. Market Exclusivity",
+    "7. Information Accuracy",
+    "8. Right to Modify Process",
+    "9. Governing Jurisdiction",
+    "10. Communication Consent",
+    "Closing Note",
+    "Contact Details",
+    "For Black Bunny Dubai"
+   ]
+  },
+  "https://www.blackbunny.ae/privacy-policy": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/privacy-policy",
+   "title": "Privacy Policy - Black Bunny",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.blackbunny.ae/terms-conditions": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/terms-conditions",
+   "title": "Terms & Conditions – Black Bunny Dubai Al Quoz",
+   "h1": "",
+   "description": "Review the Terms & Conditions for Black Bunny Dubai in Al Quoz. Understand your rights & responsibilities before enjoying our fun-filled play zone. Read now!",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.blackbunny.ae/safety-policy": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/safety-policy",
+   "title": "Safety Policy – Black Bunny Dubai Al Quoz",
+   "h1": "",
+   "description": "Explore how Black Bunny Dubai ensures a safe, clean & joyful experience in Al Quoz! From hygiene to supervision—your child’s well-being is our priority.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.blackbunny.ae/sitemap.html": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/sitemap.html",
+   "title": "XML Sitemap",
+   "h1": "XML Sitemap Index",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "XML Sitemap Index"
+   ]
+  },
+  "https://www.blackbunny.ae/shop": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/shop",
+   "title": "Shop - Black Bunny",
+   "h1": "Shop",
+   "description": "",
+   "prices": {
+    "bowling": {
+     "label": "Bowling",
+     "prices": [
+      65
+     ]
+    },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
+    "pool table": {
+     "label": "Pool Table",
+     "prices": [
+      49
+     ]
+    },
+    "recharge": {
+     "label": "Recharge",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "recharge  price range through 5": {
+     "label": "Recharge — Price range: through 5",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "soft play": {
+     "label": "Soft Play",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "soft play  price range through": {
+     "label": "Soft Play — Price range: through",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "trampoline park": {
+     "label": "Trampoline Park",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "trampoline park  price range through": {
+     "label": "Trampoline Park — Price range: through",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "wall climbing": {
+     "label": "Wall Climbing",
+     "prices": [
+      59
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Shop",
+    "Bowling",
+    "Go Kart",
+    "Pool Table",
+    "Recharge",
+    "Soft Play",
+    "Trampoline Park",
+    "Wall Climbing"
+   ]
+  },
+  "https://www.blackbunny.ae/sitemap-misc.html": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/sitemap-misc.html",
+   "title": "XML Sitemap",
+   "h1": "XML Sitemap",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "XML Sitemap"
+   ]
+  },
+  "https://www.blackbunny.ae/sitemap-pt-page-2026-01.html": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/sitemap-pt-page-2026-01.html",
+   "title": "XML Sitemap",
+   "h1": "XML Sitemap",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "XML Sitemap"
+   ]
+  },
+  "https://www.blackbunny.ae/sitemap-pt-page-2025-11.html": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/sitemap-pt-page-2025-11.html",
+   "title": "XML Sitemap",
+   "h1": "XML Sitemap",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "XML Sitemap"
+   ]
+  },
+  "https://www.blackbunny.ae/checkout": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/checkout",
+   "title": "Cart - Black Bunny",
+   "h1": "Cart",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Cart",
+    "Your cart is currently empty!",
+    "New in store"
+   ]
+  },
+  "https://www.blackbunny.ae/location": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/location",
+   "title": "Location - Black Bunny",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://www.blackbunny.ae/product/bowling": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/product/bowling",
+   "title": "Bowling - Black Bunny",
+   "h1": "Your Ultimate Frame Game!",
+   "description": "",
+   "prices": {
+    "your ultimate frame game": {
+     "label": "Your Ultimate Frame Game!",
+     "prices": [
+      65
+     ]
+    },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
+    "wall climbing": {
+     "label": "Wall Climbing",
+     "prices": [
+      59
+     ]
+    },
+    "recharge": {
+     "label": "Recharge",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "recharge  price range through 5": {
+     "label": "Recharge — Price range: through 5",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "soft play": {
+     "label": "Soft Play",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "soft play  price range through": {
+     "label": "Soft Play — Price range: through",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "1100 am  400 pm": {
+     "label": "11:00 AM – 4:00 PM",
+     "prices": [
+      45
+     ]
+    },
+    "1100 am  400 pm  person": {
+     "label": "11:00 AM – 4:00 PM — person",
+     "prices": [
+      40
+     ]
+    },
+    "400 pm  1000 pm": {
+     "label": "4:00 PM – 10:00 PM",
+     "prices": [
+      55
+     ]
+    },
+    "400 pm  1000 pm  person": {
+     "label": "4:00 PM – 10:00 PM — person",
+     "prices": [
+      40
+     ]
+    },
+    "all day": {
+     "label": "ALL DAY",
+     "prices": [
+      65
+     ]
+    },
+    "all day  person": {
+     "label": "ALL DAY — person",
+     "prices": [
+      50
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Your Ultimate Frame Game!",
+    "Do I need to book in advance?",
+    "Are shoes included in the price?",
+    "Can we play as a group?",
+    "Is bowling suitable for kids?",
+    "Can I host a birthday or team event here?",
+    "Related products",
+    "Go Kart",
+    "Wall Climbing",
+    "Recharge",
+    "Soft Play"
+   ]
+  },
+  "https://www.blackbunny.ae/product/go-kart": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/product/go-kart",
+   "title": "Go Kart - Black Bunny",
+   "h1": "Go Kart – Race Like You Own the Track!",
+   "description": "",
+   "prices": {
+    "go kart  race like you own the track": {
+     "label": "Go Kart – Race Like You Own the Track!",
+     "prices": [
+      49
+     ]
+    },
+    "wall climbing": {
+     "label": "Wall Climbing",
+     "prices": [
+      59
+     ]
+    },
+    "bowling": {
+     "label": "Bowling",
+     "prices": [
+      65
+     ]
+    },
+    "soft play": {
+     "label": "Soft Play",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "soft play  price range through": {
+     "label": "Soft Play — Price range: through",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "trampoline park": {
+     "label": "Trampoline Park",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "trampoline park  price range through": {
+     "label": "Trampoline Park — Price range: through",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Go Kart – Race Like You Own the Track!",
+    "Can two people ride in the same kart?",
+    "Do I need a license?",
+    "What happens if I crash or bump intentionally?",
+    "Can kids drive?",
+    "Related products",
+    "Wall Climbing",
+    "Bowling",
+    "Soft Play",
+    "Trampoline Park"
+   ]
+  },
+  "https://www.blackbunny.ae/product/pool-table": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/product/pool-table",
+   "title": "Pool Table - Black Bunny",
+   "h1": "Pool Table - Your Ticket to Tabletop Thrills",
+   "description": "",
+   "prices": {
+    "pool table  your ticket to tabletop thrills": {
+     "label": "Pool Table - Your Ticket to Tabletop Thrills",
+     "prices": [
+      49
+     ]
+    },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
+    "soft play": {
+     "label": "Soft Play",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "soft play  price range through": {
+     "label": "Soft Play — Price range: through",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "bowling": {
+     "label": "Bowling",
+     "prices": [
+      65
+     ]
+    },
+    "trampoline park": {
+     "label": "Trampoline Park",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "trampoline park  price range through": {
+     "label": "Trampoline Park — Price range: through",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "pool table": {
+     "label": "Pool Table",
+     "prices": [
+      49
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Pool Table - Your Ticket to Tabletop Thrills",
+    "Can we extend beyond 30 minutes?",
+    "Are kids allowed?",
+    "What if the cue stick breaks?",
+    "Can we bring our own cues?",
+    "Related products",
+    "Go Kart",
+    "Soft Play",
+    "Bowling",
+    "Trampoline Park"
+   ]
+  },
+  "https://www.blackbunny.ae/product-category/uncategorized": {
+   "ok": true,
+   "url": "https://www.blackbunny.ae/product-category/uncategorized",
+   "title": "Uncategorized Archives - Black Bunny",
+   "h1": "Uncategorized",
+   "description": "",
+   "prices": {
+    "bowling": {
+     "label": "Bowling",
+     "prices": [
+      65
+     ]
+    },
+    "go kart": {
+     "label": "Go Kart",
+     "prices": [
+      49
+     ]
+    },
+    "pool table": {
+     "label": "Pool Table",
+     "prices": [
+      49
+     ]
+    },
+    "recharge": {
+     "label": "Recharge",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "recharge  price range through 5": {
+     "label": "Recharge — Price range: through 5",
+     "prices": [
+      275,
+      4.97
+     ]
+    },
+    "soft play": {
+     "label": "Soft Play",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "soft play  price range through": {
+     "label": "Soft Play — Price range: through",
+     "prices": [
+      85,
+      160
+     ]
+    },
+    "trampoline park": {
+     "label": "Trampoline Park",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "trampoline park  price range through": {
+     "label": "Trampoline Park — Price range: through",
+     "prices": [
+      99,
+      189
+     ]
+    },
+    "wall climbing": {
+     "label": "Wall Climbing",
+     "prices": [
+      59
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Uncategorized",
+    "Bowling",
+    "Go Kart",
+    "Pool Table",
+    "Recharge",
+    "Soft Play",
+    "Trampoline Park",
+    "Wall Climbing"
    ]
   },
   "https://www.blackbunny.ae/product/trampoline": {
@@ -146,198 +1085,6 @@
     "Pool Table",
     "Soft Play"
    ]
-  },
-  "https://www.blackbunny.ae/trampoline": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/trampoline",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/bowling": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/bowling",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/arcade-games": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/arcade-games",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/wall-climbing": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/wall-climbing",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/vr-games": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/vr-games",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/soft-play-area": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/soft-play-area",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/go-karting": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/go-karting",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/salon-room": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/salon-room",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/art-room": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/art-room",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/outer-space": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/outer-space",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/candyland": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/candyland",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/jungle-joy": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/jungle-joy",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/wonder-season": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/wonder-season",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/atlantis": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/atlantis",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/who-we-are": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/who-we-are",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/contact-us": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/contact-us",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/career": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/career",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/my-account": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/my-account",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/cart": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/cart",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/home": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/home",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/journey": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/journey",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/franchise-enquiry": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/franchise-enquiry",
-   "status": 0,
-   "error": "fetch failed"
-  },
-  "https://www.blackbunny.ae/privacy-policy": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/privacy-policy",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/terms-conditions": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/terms-conditions",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/safety-policy": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/safety-policy",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/bowling": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/bowling",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/go-kart": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/go-kart",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/pool-table": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/pool-table",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/recharge": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/recharge",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/soft-play": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/soft-play",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/product/wall-climbing": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/product/wall-climbing",
-   "status": 429,
-   "error": null
-  },
-  "https://www.blackbunny.ae/linkedin.com/company/black-bunny-dubai": {
-   "ok": false,
-   "url": "https://www.blackbunny.ae/linkedin.com/company/black-bunny-dubai",
-   "status": 429,
-   "error": null
   }
  },
  "social": {
@@ -366,8 +1113,10 @@
   "https://www.blackbunny.ae/linkedin.com/company/black-bunny-dubai",
   "https://www.blackbunny.ae/location",
   "https://www.blackbunny.ae/my-account",
+  "https://www.blackbunny.ae/my-account/lost-password",
   "https://www.blackbunny.ae/outer-space",
   "https://www.blackbunny.ae/privacy-policy",
+  "https://www.blackbunny.ae/product-category/uncategorized",
   "https://www.blackbunny.ae/product/bowling",
   "https://www.blackbunny.ae/product/go-kart",
   "https://www.blackbunny.ae/product/pool-table",
@@ -378,6 +1127,9 @@
   "https://www.blackbunny.ae/safety-policy",
   "https://www.blackbunny.ae/salon-room",
   "https://www.blackbunny.ae/shop",
+  "https://www.blackbunny.ae/sitemap-misc.html",
+  "https://www.blackbunny.ae/sitemap-pt-page-2025-11.html",
+  "https://www.blackbunny.ae/sitemap-pt-page-2026-01.html",
   "https://www.blackbunny.ae/sitemap.html",
   "https://www.blackbunny.ae/soft-play-area",
   "https://www.blackbunny.ae/terms-conditions",
@@ -389,7 +1141,68 @@
  ],
  "owner": "WHIZLINK SPORTS & RECREATIONAL CLUB L.L.C",
  "home": "https://www.blackbunny.ae/",
- "images": [],
+ "images": [
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/left_fix.png",
+   "alt": "",
+   "w": 985
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/right_fix.png",
+   "alt": "",
+   "w": 687
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/happy-hour-bowling-2_3-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/ad-power-play-pass-3.jpg-1.jpeg",
+   "alt": "",
+   "w": 769
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-3-2-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-2-2-1.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/dxb_SPOOKY-FAMILY-PASS-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/THE-BLACKBUNNY-HALLOWEEN-PASSPORT-web.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/10/dxb_Halloween-fun-Pass-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/uploads/2026/08/back-to-school-ad_back-to-school-ad-1-2.jpg",
+   "alt": "",
+   "w": 1125
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/home_offers/4_gokart.jpg",
+   "alt": "",
+   "w": 800
+  },
+  {
+   "src": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/home_offers/5_soft.jpg",
+   "alt": "",
+   "w": 800
+  }
+ ],
  "ogImage": "",
  "logo": "https://www.blackbunny.ae/wp-content/themes/jan2025/images/Black_Bunny_Logo.svg",
  "icon": "https://www.blackbunny.ae/wp-content/uploads/2025/11/favicon-180x180.png",
@@ -465,7 +1278,12 @@
   "https://www.blackbunny.ae/sitemap.html",
   "https://www.blackbunny.ae/shop",
   "https://www.blackbunny.ae/checkout",
-  "https://www.blackbunny.ae/location"
+  "https://www.blackbunny.ae/location",
+  "https://www.blackbunny.ae/my-account/lost-password",
+  "https://www.blackbunny.ae/sitemap-misc.html",
+  "https://www.blackbunny.ae/sitemap-pt-page-2026-01.html",
+  "https://www.blackbunny.ae/sitemap-pt-page-2025-11.html",
+  "https://www.blackbunny.ae/product-category/uncategorized"
  ],
  "seen": {
   "prices": [
@@ -479,9 +1297,25 @@
    "price range through 5",
    "bowling",
    "wall climbing",
-   "soft play"
+   "soft play",
+   "recharge  price range through 5",
+   "soft play  price range through",
+   "trampoline park",
+   "trampoline park  price range through",
+   "your ultimate frame game",
+   "1100 am  400 pm",
+   "1100 am  400 pm  person",
+   "400 pm  1000 pm",
+   "400 pm  1000 pm  person",
+   "all day",
+   "all day  person",
+   "go kart  race like you own the track",
+   "pool table  your ticket to tabletop thrills"
   ],
   "offers": [],
-  "dates": []
+  "dates": [
+   "i leapt into the city in 22 turning ordinary days into epic playtime may 20",
+   "by 24 i was vibin in vadodara more games more giggles more chaos dec 20"
+  ]
  }
 }

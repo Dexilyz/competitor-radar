@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:47:18.314Z",
+ "checkedAt": "2026-12-26T05:32:26.244Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -18,6 +18,424 @@
     "Ways to Play",
     "Open Mode",
     "THE GAMES AWAIT"
+   ]
+  },
+  "https://playactivate.com/location/americandream/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/americandream/sfe-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/detroit/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/detroit/groups-parties",
+   "title": "Groups & Parties in Detroit | Activate Games",
+   "h1": "",
+   "description": "Group bookings at Activate Detroit, MI: game rooms like Mega Laser and Portals for birthdays, field trips and corporate team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/detroit/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/detroit/birthday-parties",
+   "title": "Birthday Parties in Detroit | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate Detroit, MI. Take on Mega Laser, Portals and more. We handle the games and the party space; you bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/detroit/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/detroit/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/detroit/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/detroit/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/detroit/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/detroit/sfe-fallplaypass",
+   "title": "Fall Play Pass in Detroit | Activate Games",
+   "h1": "Play all month for just $119",
+   "description": "Get the Fall Play Pass at Activate Detroit, MI. Daily play Sunday through Friday, all month long for $119.",
+   "prices": {},
+   "offers": {
+    "20 off party booking": "20% off party booking",
+    "you can play daily sunday  friday from now until september 30 you also get limitededition ": "You can play daily, Sunday – Friday from now until September 30. You also get limited-edition Activate swag and a 20% discount on group booking so you can invite everyone to the party."
+   },
+   "dates": {
+    "with the fall play pass youll also take home limitededition activate swag and earn a 20 di": {
+     "what": "With the Fall Play Pass, you’ll also take home limited-edition Activate swag and earn a 20% discount on group bookings scheduled in September or October. The pa",
+     "when": "September 30"
+    }
+   },
+   "headings": [
+    "Play all month for just $119",
+    "What You Get",
+    "Sunday-Friday daily play time through September 30",
+    "20% off party booking",
+    "Limited-edition Activate game dice",
+    "One of our best deals yet",
+    "What to expect at Activate",
+    "Choose your Own Adventure",
+    "Get your Gear",
+    "Sign your Waiver",
+    "Enter the Game",
+    "THE GAMES AWAIT. BOOK YOUR EXPERIENCE TODAY TO GET STARTED",
+    "Level up your after-school routine"
+   ]
+  },
+  "https://playactivate.com/location/detroit/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/detroit/sfe-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/university-park/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/university-park/groups-parties",
+   "title": "Groups & Parties in University Park | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate University Park in Dallas, TX has a room for it: Strike, Scan and more, for birthdays, field trips and team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/university-park/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/university-park/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/university-park/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/university-park/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/university-park/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/university-park/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/university-park/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/university-park/sfe-fallplaypass",
+   "title": "Fall Play Pass in University Park | Activate Games",
+   "h1": "Play all month for just $119",
+   "description": "Get the Fall Play Pass at Activate University Park in Dallas, TX. Daily play Sunday through Friday, all month long for $119.",
+   "prices": {},
+   "offers": {
+    "20 off party booking": "20% off party booking",
+    "you can play daily sunday  friday from now until september 30 you also get limitededition ": "You can play daily, Sunday – Friday from now until September 30. You also get limited-edition Activate swag and a 20% discount on group booking so you can invite everyone to the party."
+   },
+   "dates": {
+    "with the fall play pass youll also take home limitededition activate swag and earn a 20 di": {
+     "what": "With the Fall Play Pass, you’ll also take home limited-edition Activate swag and earn a 20% discount on group bookings scheduled in September or October. The pa",
+     "when": "September 30"
+    }
+   },
+   "headings": [
+    "Play all month for just $119",
+    "What You Get",
+    "Sunday-Friday daily play time through September 30",
+    "20% off party booking",
+    "Limited-edition Activate game dice",
+    "One of our best deals yet",
+    "What to expect at Activate",
+    "Choose your Own Adventure",
+    "Get your Gear",
+    "Sign your Waiver",
+    "Enter the Game",
+    "THE GAMES AWAIT. BOOK YOUR EXPERIENCE TODAY TO GET STARTED",
+    "Level up your after-school routine"
+   ]
+  },
+  "https://playactivate.com/location/university-park/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/university-park/sfe-holidays",
+   "title": "Holiday Parties in University Park | Activate Games",
+   "h1": "",
+   "description": "Book a holiday party for 20 or more players at Activate University Park in Dallas, TX before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/southlake/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/southlake/groups-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/southlake/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/southlake/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/southlake/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/southlake/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/southlake/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/southlake/corporate-events",
+   "title": "Corporate Events in Southlake | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Take the team to Activate Southlake in Dallas, TX for Strike, Hoops and more, plus a leaderboard they will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/southlake/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/southlake/sfe-fallplaypass",
+   "title": "Fall Play Pass in Southlake | Activate Games",
+   "h1": "",
+   "description": "Get the Fall Play Pass at Activate Southlake in Dallas, TX. Daily play Sunday through Friday, all month long for $119.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/southlake/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/southlake/sfe-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/plano/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/plano/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/plano/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/plano/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/plano/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/plano/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/plano/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/plano/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/plano/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/plano/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/plano/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/plano/sfe-holidays",
+   "title": "Holiday Parties in Plano | Activate Games",
+   "h1": "You bring the party. We’ll bring the games.",
+   "description": "Book a holiday party for 20 or more players at Activate Plano in Dallas, TX before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "offer valid at participating locations only must book a group of 20 or more players and pa": {
+     "what": "Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h",
+     "when": "November 15"
+    }
+   },
+   "headings": [
+    "You bring the party. We’ll bring the games.",
+    "Everyone’s Invited",
+    "Birthday parties",
+    "Celebrations",
+    "Team building",
+    "BOOK A HOLIDAY PARTY, GET $50",
+    "How it works",
+    "Choose your package",
+    "Send your invites",
+    "Enter the game",
+    "Get the recap",
+    "Assemble Your Crew. We’ll Take Care of the Rest.",
+    "All-Star Package",
+    "Champion Package",
+    "A game. A workout. A party.",
+    "Lock in. Level up.",
+    "The event everyone’s talking about",
+    "STILL ON THE FENCE?"
+   ]
+  },
+  "https://playactivate.com/location/culver-city/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/culver-city/groups-parties",
+   "title": "Groups & Parties in Culver City | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate Culver City, CA has a room for it: Scan, Hide and more, for birthdays, field trips and team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/culver-city/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/culver-city/birthday-parties",
+   "title": "Birthday Parties in Culver City | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Celebrate at Activate Culver City, CA. Let your guests loose on Scan, Hide and the rest while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "Birthday Party Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/culver-city/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/culver-city/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/culver-city/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/culver-city/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/columbus/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/columbus/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/columbus/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/columbus/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/columbus/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/columbus/school-groups",
+   "title": "School Field Trips in Columbus | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "School groups at Activate Columbus, OH: game rooms including Mega Grid and Strike, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/columbus/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/columbus/corporate-events",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/columbus/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/columbus/sfe-fallplaypass",
+   "title": "Fall Play Pass in Columbus | Activate Games",
+   "h1": "",
+   "description": "Get the Fall Play Pass at Activate Columbus, OH. Daily play Sunday through Friday, all month long for $119.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/columbus/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/columbus/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/strongsville/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/strongsville/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/strongsville/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/strongsville/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/strongsville/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/strongsville/school-groups",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/strongsville/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/strongsville/corporate-events",
+   "title": "Corporate Events in Cleveland | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Take the team to Activate Cleveland, OH for Pipes, Mega Laser and more, plus a leaderboard they will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
    ]
   },
   "https://playactivate.com/location/lexington/birthday-parties": {
@@ -40,12 +458,6 @@
     "Book a Large Birthday Party"
    ]
   },
-  "https://playactivate.com/location/lexington/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/lexington/school-groups",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/location/lexington/corporate-events": {
    "ok": true,
    "url": "https://playactivate.com/location/lexington/corporate-events",
@@ -56,18 +468,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/lexington/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/lexington/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/lexington/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/lexington/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/las-vegas-town-square/groups-parties": {
    "ok": true,
@@ -97,30 +497,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/las-vegas-town-square/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/las-vegas-town-square/school-groups",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/las-vegas-town-square/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/las-vegas-town-square/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/las-vegas-town-square/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/las-vegas-town-square/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/kansas-city/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/kansas-city/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/kansas-city/birthday-parties",
@@ -131,36 +507,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/kansas-city/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city/school-groups",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/kansas-city/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/kansas-city/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/kansas-city/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/kansas-city/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/fishers/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/fishers/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/fishers/birthday-parties": {
    "ok": true,
@@ -201,30 +547,6 @@
     "Book a School Group"
    ]
   },
-  "https://playactivate.com/location/fishers/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/fishers/corporate-events",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/fishers/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/fishers/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/fishers/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/fishers/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodlands/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodlands/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/woodlands/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/woodlands/birthday-parties",
@@ -256,30 +578,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/woodlands/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodlands/corporate-events",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/woodlands/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodlands/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/woodlands/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/woodlands/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/katy/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/katy/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/katy/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/katy/birthday-parties",
@@ -301,30 +599,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/katy/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/katy/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/katy/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/katy/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/katy/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/katy/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/americandream/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/americandream/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/americandream/birthday-parties": {
    "ok": true,
@@ -367,12 +641,6 @@
     "Contact Information",
     "Book a Corporate Event"
    ]
-  },
-  "https://playactivate.com/location/americandream/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/americandream/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/salt-lake-city/school-groups": {
    "ok": true,
@@ -9781,7 +10049,46 @@
   "https://playactivate.com/location/americandream/birthday-parties",
   "https://playactivate.com/location/americandream/school-groups",
   "https://playactivate.com/location/americandream/corporate-events",
-  "https://playactivate.com/location/americandream/sfe-fallplaypass"
+  "https://playactivate.com/location/americandream/sfe-fallplaypass",
+  "https://playactivate.com/location/americandream/sfe-holidays",
+  "https://playactivate.com/location/detroit/groups-parties",
+  "https://playactivate.com/location/detroit/birthday-parties",
+  "https://playactivate.com/location/detroit/school-groups",
+  "https://playactivate.com/location/detroit/corporate-events",
+  "https://playactivate.com/location/detroit/sfe-fallplaypass",
+  "https://playactivate.com/location/detroit/sfe-holidays",
+  "https://playactivate.com/location/university-park/groups-parties",
+  "https://playactivate.com/location/university-park/birthday-parties",
+  "https://playactivate.com/location/university-park/school-groups",
+  "https://playactivate.com/location/university-park/corporate-events",
+  "https://playactivate.com/location/university-park/sfe-fallplaypass",
+  "https://playactivate.com/location/university-park/sfe-holidays",
+  "https://playactivate.com/location/southlake/groups-parties",
+  "https://playactivate.com/location/southlake/birthday-parties",
+  "https://playactivate.com/location/southlake/school-groups",
+  "https://playactivate.com/location/southlake/corporate-events",
+  "https://playactivate.com/location/southlake/sfe-fallplaypass",
+  "https://playactivate.com/location/southlake/sfe-holidays",
+  "https://playactivate.com/location/plano/groups-parties",
+  "https://playactivate.com/location/plano/birthday-parties",
+  "https://playactivate.com/location/plano/school-groups",
+  "https://playactivate.com/location/plano/corporate-events",
+  "https://playactivate.com/location/plano/sfe-fallplaypass",
+  "https://playactivate.com/location/plano/sfe-holidays",
+  "https://playactivate.com/location/culver-city/groups-parties",
+  "https://playactivate.com/location/culver-city/birthday-parties",
+  "https://playactivate.com/location/culver-city/school-groups",
+  "https://playactivate.com/location/culver-city/corporate-events",
+  "https://playactivate.com/location/columbus/groups-parties",
+  "https://playactivate.com/location/columbus/birthday-parties",
+  "https://playactivate.com/location/columbus/school-groups",
+  "https://playactivate.com/location/columbus/corporate-events",
+  "https://playactivate.com/location/columbus/sfe-fallplaypass",
+  "https://playactivate.com/location/columbus/sfe-holidays",
+  "https://playactivate.com/location/strongsville/groups-parties",
+  "https://playactivate.com/location/strongsville/birthday-parties",
+  "https://playactivate.com/location/strongsville/school-groups",
+  "https://playactivate.com/location/strongsville/corporate-events"
  ],
  "seen": {
   "prices": [],
@@ -9790,7 +10097,9 @@
    "get 50 off at openingget 50 off at opening",
    "how do i apply a promo code",
    "give the gift of play get 20 off",
-   "be sure to head over to our lexington page and signup for our newsletter to receive 50 off"
+   "be sure to head over to our lexington page and signup for our newsletter to receive 50 off",
+   "20 off party booking",
+   "you can play daily sunday  friday from now until september 30 you also get limitededition "
   ],
   "dates": [
    "level up your gifts save 20 when you buy 50 in gift cards with code dec26 by  dec 25",
@@ -9912,7 +10221,8 @@
    "activate games is bringing an immersive gaming experience to louisville november 22 2019",
    "back to media september 28 2026",
    "partnership brings limitededition auntie annes version of activates scan game free pretzel",
-   "offer valid at participating locations only must book a group of 20 or more players and pa"
+   "offer valid at participating locations only must book a group of 20 or more players and pa",
+   "with the fall play pass youll also take home limitededition activate swag and earn a 20 di"
   ]
  }
 }

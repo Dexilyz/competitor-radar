@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:47:18.314Z",
+ "checkedAt": "2026-12-26T05:32:26.244Z",
  "pages": {
   "https://bounce.ae": {
    "ok": true,
@@ -19,7 +19,7 @@
    "dates": {},
    "headings": [
     "BOUNCE, THE OG TRAMPOLINE PARK",
-    "JUMP ON THESE OFFERS!",
+    "JUMPONTHESEOFFERS!",
     "SEASON OF THE SOCKS",
     "2 HOURS + ICEE",
     "DOUBLE DEAL 🇦🇪",
@@ -113,7 +113,6 @@
    "dates": {},
    "headings": [
     "OFFERS AND PRICING",
-    "JUMP ON THESE OFFERS!",
     "SEASON OF THE SOCKS",
     "2 HOURS + ICEE",
     "DOUBLE DEAL 🇦🇪",
@@ -123,9 +122,10 @@
     "1 HOUR PASS",
     "1 HOUR PASS - MINIBOUNCE ZONE",
     "MINIBOUNCE ZONE MULTI VISIT PASS",
-    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
+    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
+    "MINIBOUNCE TICKET PRICE",
     "READY FOR MORE? LET'S GET JUMPING!"
    ]
   },
@@ -133,15 +133,17 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events",
    "title": "Epic Parties, Big Fun & Nonstop Play for All | Bounce",
-   "h1": "PARTIES AND EVENTS WITH MORE VIBES",
+   "h1": "",
    "description": "Unleash the ultimate party vibes at BOUNCE! Nonstop jumping, laughter, and games in a high-energy space made for epic birthdays and unforgettable memories.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "PARTIES AND EVENTS WITH MORE VIBES",
     "UNFORGETTABLE BIRTHDAY PARTIES",
     "EPIC PARTIES MADE MINI",
+    "TEAM BUILDINGS THAT BRING IT",
+    "LADIES NIGHT VIBES",
+    "WHY BOUNCE IS THE PERFECT EVENT VENUE",
     "BRING ON THE ENERGY",
     "WE HOST IT ALL",
     "NO BORING BITS",
@@ -159,8 +161,6 @@
    "dates": {},
    "headings": [
     "موسم الجوارب: كل زوج يربح",
-    "كيف تشارك",
-    "كل زوج من الجوارب يربح",
     "وجدت ميدالية؟ استلم جائزتك فوراً.",
     "معلومات تهمك",
     "جوربنا ممتلئ. كل زوج يربح."
@@ -247,14 +247,12 @@
    "headings": [
     "KIDS ACTIVITIES FOR LITTLE ADVENTURERS",
     "PARENT-APPROVED, KID-LOVED",
-    "READY FOR MORE? LET'S GET JUMPING.",
-    "CHOOSE YOUR ADVENTURE",
+    "PLAY WITH A PURPOSE",
+    "SAFE, SUPERVISED, AND SERIOUSLY FUN",
+    "AWESOME HOSTS TO HELP YOU ALONG THE WAY",
+    "READYFORMORE?LET'SGETJUMPING.",
     "SMILES AND FUN VIBES",
-    "ALL THE FUN IN ONE PLACE",
-    "BIRTHDAY PARTIES",
-    "HOLIDAY CAMP",
-    "FREESTYLE ACADEMY",
-    "JUMP ON THESE MINIBOUNCE EVENTS & OFFERS!",
+    "JUMPONTHESEMINIBOUNCEEVENTS&OFFERS!",
     "1 HOUR + POPCORN 🍿",
     "MINIBUDDIES",
     "MULTI VISIT PASS",
@@ -276,7 +274,7 @@
    "ok": true,
    "url": "https://bounce.ae/gift-of-flight",
    "title": "Gift of Flight | Bounce UAE",
-   "h1": "JUMP TIME, NOW WITH GIFTS",
+   "h1": "",
    "description": "Enjoy 2 hours at BOUNCE this holiday and get a Gift Pack filled with goodies. Unlock even bigger gifts with Multi-Visit Passes. Get the Gift Of Flight now!",
    "prices": {
     " gift pack and a water bottle": {
@@ -307,7 +305,6 @@
    "offers": {},
    "dates": {},
    "headings": [
-    "JUMP TIME, NOW WITH GIFTS",
     "READY TO FLY?",
     "GIFT OF FLIGHT"
    ]
@@ -350,7 +347,11 @@
     "YOUR PRIVATE PARTY ROOM: CAKE CUTTING, SONGS AND SURPRISES",
     "INDOOR BIRTHDAY PARTY: FUN IN A SAFE, CONTAINED SPACE",
     "LOVED BY KIDS, APPROVED BY PARENTS",
+    "CAKE AND FREESTYLE VIBES",
+    "TAKE A BOUNCE BIRTHDAY PARTY TOUR",
+    "BIRTHDAY PARTY VENUES ACROSS THE UAE",
     "GET A CALL BACK",
+    "LOCK IN YOUR PARTY PACKAGE",
     "TERMS & CONDITIONS",
     "HAVE MORE QUESTIONS?"
    ]
@@ -383,12 +384,13 @@
    "ok": true,
    "url": "https://bounce.ae/parties-events/ladies-night",
    "title": "Ladies Fun Night | Games For Ladies Night | Bounce",
-   "h1": "",
+   "h1": "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
    "description": "It’s bounce o’clock, ladies! Join our monthly girls-only night of fun, flips, music, games and laughter in a trampoline-packed space built for fierce fun.",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
+    "LADIES NIGHT AT BOUNCE DFC, KHALIFA CITY & SHARJAH!",
     "WHY LADIES NIGHT AT BOUNCE ROCKS",
     "JUST FOR THE GIRLS",
     "ENERGY FOR DAYS",
@@ -406,27 +408,9 @@
    "description": "Join the Olympians from 14-29 November! Don't miss this once-in-a-lifetime opportunity to learn from the best Olympic athletes.",
    "prices": {},
    "offers": {},
-   "dates": {
-    "masterclass with legends at bounce 14th  29th november": {
-     "what": "MASTERCLASS WITH LEGENDS AT BOUNCE",
-     "when": "14TH - 29TH NOVEMBER"
-    }
-   },
+   "dates": {},
    "headings": [
     "MASTERCLASS WITH LEGENDS AT BOUNCE",
-    "14TH - 29TH NOVEMBER",
-    "MEET THE WORLD-CLASS GYMNASTS",
-    "LUCAS SANTOS",
-    "MELANIA RODRIGUEZ",
-    "PEDRO FERREIRA",
-    "PIERRE GOUZOU",
-    "ROBERT VILARASAU",
-    "SANTIAGO FERRARI",
-    "SAMUEL CASTRO ROA",
-    "WHY YOU DON'T WANT TO MISS THE BOUNCE WITH OLYMPIANS",
-    "TRAIN WITH LEGENDS",
-    "NEXT-LEVEL TRICKS",
-    "ONCE-IN-A-LIFETIME ENERGY",
     "FIND A MASTERCLASS NEAR YOU",
     "#TBT OLYMPIANS",
     "CHECK OUT THE PREVIOUS BOUNCE WITH OLYMPIANS",
@@ -450,6 +434,7 @@
     "TOTALLY UNFORGETTABLE",
     "TRUST FALLS? THEY TRUSTED US INSTEAD",
     "LET'S MAKE IT HAPPEN!",
+    "WORK HARD, BOUNCE HARDER",
     "GET A CALL BACK",
     "ENTER LIKE COLLEAGUES, LEAVE LIKE LEGENDS"
    ]
@@ -526,6 +511,7 @@
     "WINTER CAMP",
     "MID-TERM CAMPS",
     "MINIBOUNCE HOLIDAY CAMP",
+    "WHY OUR CAMPS ARE LEGENDARY",
     "STAY SOCIAL",
     "PROGRESS & DEVELOP",
     "COMPETITIVE FUN",
@@ -859,7 +845,6 @@
    "dates": {},
    "headings": [
     "OFFERS AND PRICING",
-    "JUMP ON THESE OFFERS!",
     "SEASON OF THE SOCKS",
     "2 HOURS + ICEE",
     "DOUBLE DEAL 🇦🇪",
@@ -893,7 +878,6 @@
     "HASSLE-FREE BOOKING",
     "BIRTHDAY PARTIES",
     "FREESTYLE ACADEMY",
-    "VENUE HIRE",
     "CAFE",
     "HAVE MORE QUESTIONS?",
     "GET BOUNCING AND LOREM || IPSUM DOLORS SIT AMET"
@@ -918,7 +902,6 @@
     "من الدخول إلى السكر العالي",
     "احجز حفلتك الأسطورية",
     "الشروط والأحكام",
-    "أجواء الحفلات",
     "اطلب مكالمة",
     "شو بيقولوا أبطال العيد؟",
     "عندك أسئلة أكثر؟",
@@ -960,6 +943,7 @@
     "MORE SAFETY, ALWAYS",
     "BUILDING MORE CONFIDENCE",
     "MORE TIME OUT FOR MUM",
+    "LITTLE FEET ALL OVER ABU DHABI",
     "MINIBOUNCE DALMA MALL",
     "MINIBOUNCE REEM MALL",
     "PARENTS, SIT BACK AND CHILL",
@@ -998,6 +982,27 @@
     "HAVE A QUESTION? ||GET IN TOUCH!"
    ]
   },
+  "https://bounce.ae/cafe": {
+   "ok": true,
+   "url": "https://bounce.ae/cafe",
+   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
+   "h1": "",
+   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "OUR TASTY TREATS",
+    "COFFEE",
+    "PIZZA",
+    "TORNADO TWIST",
+    "ICE CREAM",
+    "SLUSHIES",
+    "CHICKEN TENDERS",
+    "PLANNING AN EVENT OR PARTY?",
+    "LET'S GET JUMPING!"
+   ]
+  },
   "https://bounce.ae/ar/gift-of-flight": {
    "ok": true,
    "url": "https://bounce.ae/ar/gift-of-flight",
@@ -1009,34 +1014,8 @@
    "dates": {},
    "headings": [
     "وقتك في القفز يجـيكم بهدايا هالشهر!",
-    "لمسة إضافية… إذا تبغى متعة أكثر",
     "GIFT OF FLIGHT",
     "جاهز تطير؟"
-   ]
-  },
-  "https://bounce.ae/cafe": {
-   "ok": true,
-   "url": "https://bounce.ae/cafe",
-   "title": "Relax & Refuel at the BOUNCE Cafe with a View | Bounce",
-   "h1": "REFUEL AT THE BOUNCE CAFE",
-   "description": "Recharge with fresh food, fun vibes, and great views at the BOUNCE Café your perfect post-jump hangout for tasty treats and chill moments.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "REFUEL AT THE BOUNCE CAFE",
-    "COFFEE",
-    "PIZZA",
-    "TORNADO TWIST",
-    "ICE CREAM",
-    "SLUSHIES",
-    "CHICKEN TENDERS",
-    "SALADS",
-    "MOZZARELLA STICKS",
-    "MATCHA",
-    "FRESH FROM THE CAFE",
-    "PLANNING AN EVENT OR PARTY?",
-    "LET'S GET JUMPING!"
    ]
   },
   "https://bounce.ae/book-now/motor-city-dubai": {

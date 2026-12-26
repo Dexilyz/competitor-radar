@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:47:18.314Z",
+ "checkedAt": "2026-12-26T05:32:26.244Z",
  "pages": {
   "https://www.skidxb.com/en-ae/snow-abu-dhabi": {
    "ok": true,
@@ -9,16 +9,7 @@
    "description": "Enjoy the snow and embark on a magical journey with Snow Abu Dhabi. You can watch live shows or get an adrenaline rush on our rides. Click here for more.",
    "prices": {},
    "offers": {},
-   "dates": {
-    "meet santa tickets are officially on sale from  1425 dec": {
-     "what": "Meet Santa tickets are officially on sale from !",
-     "when": "14-25 Dec"
-    },
-    "meet santa from grab limitedtime passes now 14 to 25 december": {
-     "what": "Meet Santa from Grab limited-time Passes now!",
-     "when": "14 to 25 December."
-    }
-   },
+   "dates": {},
    "headings": [
     "WELCOME TO A WORLD OF SNOW!",
     "ADVENTURE AWAITS!",
@@ -308,47 +299,6 @@
     "Enter your booking reference"
    ]
   },
-  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas": {
-   "ok": true,
-   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas",
-   "title": "Visit Our Winter Wonderland - 12th to 25th December | Snow Abu Dhabi",
-   "h1": "BEGIN YOUR ADVENTURE",
-   "description": "Beat the heat this festive season and visit Snow Abu Dhabi's Winter Wonderland. Choose and book your pass online through the website today.",
-   "prices": {
-    "meet santa": {
-     "label": "MEET SANTA",
-     "prices": [
-      99
-     ]
-    },
-    "meet santa  snow park": {
-     "label": "MEET SANTA & SNOW PARK",
-     "prices": [
-      199
-     ]
-    },
-    "meet santa  snow premium": {
-     "label": "MEET SANTA & SNOW PREMIUM",
-     "prices": [
-      249
-     ]
-    }
-   },
-   "offers": {
-    "unlimited snow park rides and attractions": "Unlimited Snow Park rides and attractions"
-   },
-   "dates": {
-    "meet santa from 14 to 25 december": {
-     "what": "Meet Santa from",
-     "when": "14 to 25 December."
-    }
-   },
-   "headings": [
-    "BEGIN YOUR ADVENTURE",
-    "WINTER WONDERLAND",
-    "Meet Santa from 14 to 25 December."
-   ]
-  },
   "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park": {
    "ok": true,
    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/snow-park",
@@ -437,6 +387,47 @@
     "FLIGHT OF THE SNOWY OWL",
     "DRIFT'S DOWNHILL RUN"
    ]
+  },
+  "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas": {
+   "ok": true,
+   "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi/passes-packages/christmas",
+   "title": "Visit Our Winter Wonderland - 12th to 25th December | Snow Abu Dhabi",
+   "h1": "BEGIN YOUR ADVENTURE",
+   "description": "Beat the heat this festive season and visit Snow Abu Dhabi's Winter Wonderland. Choose and book your pass online through the website today.",
+   "prices": {
+    "meet santa": {
+     "label": "MEET SANTA",
+     "prices": [
+      99
+     ]
+    },
+    "meet santa  snow park": {
+     "label": "MEET SANTA & SNOW PARK",
+     "prices": [
+      199
+     ]
+    },
+    "meet santa  snow premium": {
+     "label": "MEET SANTA & SNOW PREMIUM",
+     "prices": [
+      249
+     ]
+    }
+   },
+   "offers": {
+    "unlimited snow park rides and attractions": "Unlimited Snow Park rides and attractions"
+   },
+   "dates": {
+    "meet santa from 14 to 25 december": {
+     "what": "Meet Santa from",
+     "when": "14 to 25 December."
+    }
+   },
+   "headings": [
+    "BEGIN YOUR ADVENTURE",
+    "WINTER WONDERLAND",
+    "Meet Santa from 14 to 25 December."
+   ]
   }
  },
  "social": {
@@ -474,11 +465,6 @@
  "owner": "",
  "home": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
  "images": [
-  {
-   "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/vector-(2)936c227c-087a-4122-aebe-f65a7deedabd.png?sfvrsn=1ce25d11_1",
-   "alt": "",
-   "w": 512
-  },
   {
    "src": "https://snowabudhabi.maf.ae/images/snowabudhabilibraries/default-album/facebook460b131a-b24e-4e0a-b0fc-70518377697c.png?sfvrsn=4d8612f5_1",
    "alt": "snow-ab-dhabi-facebook",

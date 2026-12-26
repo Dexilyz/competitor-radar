@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:47:18.314Z",
+ "checkedAt": "2026-12-26T05:32:26.244Z",
  "pages": {
   "https://orangewheels.com/en": {
    "ok": true,
@@ -753,38 +753,9 @@
     "Register Now",
     "FOLLOW US"
    ]
-  },
-  "https://orangewheels.com/en/pages/parenting": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/pages/parenting",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com/en/promotions/parenting": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/promotions/parenting",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com/en/pages/pages/winter-camp": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/pages/pages/winter-camp",
-   "status": 403,
-   "error": null
-  },
-  "https://orangewheels.com/en/promotions/pages/winter-camp": {
-   "ok": false,
-   "url": "https://orangewheels.com/en/promotions/pages/winter-camp",
-   "status": 403,
-   "error": null
   }
  },
- "social": {
-  "youtube": "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
-  "facebook": "https://facebook.com/orangewheelsuae",
-  "instagram": "https://instagram.com/orangewheelsuae",
-  "tiktok": "https://www.tiktok.com/@orangewheelsuae"
- },
+ "social": {},
  "allPaths": [
   "https://orangewheels.com",
   "https://orangewheels.com/about",
