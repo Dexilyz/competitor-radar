@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T12:35:52.479Z",
+ "checkedAt": "2026-12-26T20:50:21.687Z",
  "pages": {
   "https://funcityarabia.com/en-ae": {
    "ok": true,
@@ -153,10 +153,10 @@
     "Play, Explore, Laugh, Repeat!",
     "Our Exciting Atrractions",
     "Play Area",
-    "Kiddie Rides",
+    "Video Games",
     "Redemption & Novelty games",
     "Big Rides",
-    "Video Games",
+    "Kiddie Rides",
     "Balls & Walls",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
@@ -450,27 +450,20 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/en-ae/attractions/kiddie-rides": {
+  "https://funcityarabia.com/en-ae/attractions/video-games": {
    "ok": true,
-   "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
-   "title": "Kiddie Rides & Indoor Rides for Kids in UAE | Fun City",
+   "url": "https://funcityarabia.com/en-ae/attractions/video-games",
+   "title": "Video Games & Arcade Gaming Zone in UAE | Fun City",
    "h1": "",
-   "description": "Discover exciting kiddie rides for toddlers and young children at Fun City UAE. Enjoy colourful indoor rides designed for little adventurers.",
-   "prices": {
-    "with funday tuesday enjoy kiddie rides for just each": {
-     "label": "With Funday Tuesday, enjoy kiddie rides for just each!",
-     "prices": [
-      1
-     ]
-    }
-   },
+   "description": "Discover exciting video games and arcade gaming experiences at Fun City UAE. Challenge your skills and enjoy interactive gaming fun with friends and family.",
+   "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
     "Your Shopping Cart",
-    "Kiddie Rides",
-    "Big Fun for Little Ones at Fun City!",
-    "Kiddie Rides Available At",
+    "Video Games",
+    "Turn That Game Mode On!",
+    "Video Games Available At",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -530,20 +523,27 @@
     "CONTACT"
    ]
   },
-  "https://funcityarabia.com/en-ae/attractions/video-games": {
+  "https://funcityarabia.com/en-ae/attractions/kiddie-rides": {
    "ok": true,
-   "url": "https://funcityarabia.com/en-ae/attractions/video-games",
-   "title": "Video Games & Arcade Gaming Zone in UAE | Fun City",
+   "url": "https://funcityarabia.com/en-ae/attractions/kiddie-rides",
+   "title": "Kiddie Rides & Indoor Rides for Kids in UAE | Fun City",
    "h1": "",
-   "description": "Discover exciting video games and arcade gaming experiences at Fun City UAE. Challenge your skills and enjoy interactive gaming fun with friends and family.",
-   "prices": {},
+   "description": "Discover exciting kiddie rides for toddlers and young children at Fun City UAE. Enjoy colourful indoor rides designed for little adventurers.",
+   "prices": {
+    "with funday tuesday enjoy kiddie rides for just each": {
+     "label": "With Funday Tuesday, enjoy kiddie rides for just each!",
+     "prices": [
+      1
+     ]
+    }
+   },
    "offers": {},
    "dates": {},
    "headings": [
     "Your Shopping Cart",
-    "Video Games",
-    "Turn That Game Mode On!",
-    "Video Games Available At",
+    "Kiddie Rides",
+    "Big Fun for Little Ones at Fun City!",
+    "Kiddie Rides Available At",
     "Download Our App Now",
     "Receive the latest news from the Fun City",
     "EXPLORE",
@@ -990,8 +990,8 @@
    "w": 1700
   },
   {
-   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
-   "alt": "Kiddie Rides",
+   "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
+   "alt": "Video Games",
    "w": 1700
   },
   {
@@ -1005,8 +1005,8 @@
    "w": 1700
   },
   {
-   "src": "https://ik.imagekit.io/funcity/lml-cms/media/attractions_video_game_Q-caFLeOs.jpg",
-   "alt": "Video Games",
+   "src": "https://ik.imagekit.io/3olumvfrg/undefined/staging/media/attractions_kiddie_ride_NxBK_31Ab.jpg",
+   "alt": "Kiddie Rides",
    "w": 1700
   },
   {

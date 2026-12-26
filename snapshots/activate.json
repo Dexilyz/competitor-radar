@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T12:35:52.479Z",
+ "checkedAt": "2026-12-26T20:50:21.687Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,11 +20,393 @@
     "THE GAMES AWAIT"
    ]
   },
-  "https://playactivate.com/location/strongsville/sfe-fallplaypass": {
+  "https://playactivate.com/location/mallofamerica/birthday-parties": {
    "ok": false,
-   "url": "https://playactivate.com/location/strongsville/sfe-fallplaypass",
+   "url": "https://playactivate.com/location/mallofamerica/birthday-parties",
    "status": 429,
    "error": null
+  },
+  "https://playactivate.com/location/mallofamerica/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/mallofamerica/school-groups",
+   "title": "School Field Trips in Bloomington | Activate Games",
+   "h1": "",
+   "description": "School groups at Activate Bloomington, MN: 14 game rooms including Portals and Hoops, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/mallofamerica/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/mallofamerica/corporate-events",
+   "title": "Corporate Events in Bloomington | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Team building at Activate Bloomington, MN: 14 active game rooms including Portals and Hoops. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/baltimorewhitemarsh/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/baltimorewhitemarsh/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/baltimorewhitemarsh/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/baltimorewhitemarsh/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/baltimorewhitemarsh/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/baltimorewhitemarsh/school-groups",
+   "title": "School Field Trips in Baltimore | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "School groups at Activate Baltimore, MD: game rooms including Press and Hoops, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the rest.",
+    "NEED MORE INFORMATION?",
+    "School Group Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/baltimorewhitemarsh/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/baltimorewhitemarsh/corporate-events",
+   "title": "Corporate Events in Baltimore | Activate Games",
+   "h1": "",
+   "description": "Team building at Activate Baltimore, MD: active game rooms including Press and Hoops. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/domain/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/domain/groups-parties",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/domain/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/domain/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/domain/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/domain/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/domain/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/domain/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/domain/sfe-fallplaypass": {
+   "ok": true,
+   "url": "https://playactivate.com/location/domain/sfe-fallplaypass",
+   "title": "Fall Play Pass in Austin | Activate Games",
+   "h1": "",
+   "description": "Get the Fall Play Pass at Activate Austin, TX. Daily play Sunday through Friday, all month long for $139.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/domain/sfe-holidays": {
+   "ok": true,
+   "url": "https://playactivate.com/location/domain/sfe-holidays",
+   "title": "Holiday Parties in Austin | Activate Games",
+   "h1": "",
+   "description": "Book a holiday party for 20 or more players at Activate Austin, TX before November 15 and get a $50 gift card.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/aurora/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/aurora/groups-parties",
+   "title": "Groups & Parties in Aurora | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Plan your group event at Activate Aurora, CO. 14 active game rooms including Hide and Control, for parties, classes and company outings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/aurora/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/aurora/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/aurora/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/aurora/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/aurora/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/aurora/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/buckhead/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/buckhead/groups-parties",
+   "title": "Groups & Parties in Buckhead | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Group bookings at Activate Buckhead in Atlanta, GA: game rooms like Strike and Hoops for birthdays, field trips and corporate team building.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/buckhead/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/buckhead/birthday-parties",
+   "title": "Birthday Parties in Buckhead | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Book a birthday party at Activate Buckhead in Atlanta, GA. Take on Strike, Hoops and more. We handle the games and the party space; you bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/buckhead/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/buckhead/school-groups",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/buckhead/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/buckhead/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/buckhead/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/buckhead/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/buckhead/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/buckhead/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/alpharetta/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/alpharetta/birthday-parties",
+   "title": "Birthday Parties in Alpharetta | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Birthday parties at Activate Alpharetta in Atlanta, GA: game rooms like Control and Scan, a party space, and none of the setup. Book online.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party in Alpharetta"
+   ]
+  },
+  "https://playactivate.com/location/alpharetta/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/alpharetta/school-groups",
+   "title": "School Field Trips in Alpharetta | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "School groups at Activate Alpharetta in Atlanta, GA: game rooms including Control and Scan, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the fun.",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/alpharetta/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/alpharetta/corporate-events",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/alpharetta/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/alpharetta/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/alpharetta/sfe-fallplaypass": {
+   "ok": false,
+   "url": "https://playactivate.com/location/alpharetta/sfe-fallplaypass",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/alpharetta/sfe-holidays": {
+   "ok": false,
+   "url": "https://playactivate.com/location/alpharetta/sfe-holidays",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/winnipeg-west/groups-and-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-west/groups-and-parties",
+   "title": "Groups & Parties in Winnipeg West | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Plan your group event at Activate Winnipeg West in Winnipeg, MB. 12 active game rooms including Mega Laser and Press, for parties, classes and company outings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "People love us"
+   ]
+  },
+  "https://playactivate.com/location/winnipeg-west/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-west/groups-parties",
+   "title": "Groups & Parties in Winnipeg West | Activate Games",
+   "h1": "",
+   "description": "Plan your group event at Activate Winnipeg West in Winnipeg, MB. 12 active game rooms including Mega Laser and Press, for parties, classes and company outings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/winnipeg-west/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-west/birthday-parties",
+   "title": "Birthday Parties in Winnipeg West | Activate Games",
+   "h1": "Level-up your next birthday",
+   "description": "Birthday parties at Activate Winnipeg West in Winnipeg, MB: 12 active game rooms including Mega Laser and Press. Book online or ask about large groups.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Level-up your next birthday",
+    "Party planning alone? Not at Activate.",
+    "We’re the cheat code for birthday party fun.",
+    "Birthday Party Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Guests",
+    "Contact Information",
+    "Book a Large Birthday Party"
+   ]
+  },
+  "https://playactivate.com/location/winnipeg-west/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/winnipeg-west/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/winnipeg-west/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/winnipeg-west/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/winnipeg-east/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/winnipeg-east/groups-parties",
+   "title": "Groups & Parties in Winnipeg East | Activate Games",
+   "h1": "GROUPS & PARTIES",
+   "description": "Whatever the occasion, Activate Winnipeg East in Winnipeg, MB has 12 interactive game rooms for it: birthdays, field trips, team building and group bookings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "GROUPS & PARTIES",
+    "Level-up your next birthday",
+    "Nothing teaches students like play",
+    "It's game over for traditional workshops and retreats",
+    "Book a Large Group"
+   ]
+  },
+  "https://playactivate.com/location/winnipeg-east/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/winnipeg-east/birthday-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/winnipeg-east/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/winnipeg-east/school-groups",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/winnipeg-east/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/winnipeg-east/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/toronto-stockyards/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/toronto-stockyards/groups-parties",
+   "status": 429,
+   "error": "blocked"
   },
   "https://playactivate.com/location/strongsville/sfe-holidays": {
    "ok": true,
@@ -37,30 +419,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/cincinnati/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/cincinnati/groups-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/cincinnati/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/cincinnati/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/cincinnati/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/cincinnati/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/cincinnati/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/cincinnati/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/cincinnati/sfe-fallplaypass": {
    "ok": true,
    "url": "https://playactivate.com/location/cincinnati/sfe-fallplaypass",
@@ -72,12 +430,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/cincinnati/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/cincinnati/sfe-holidays",
-   "status": 429,
-   "error": null
-  },
   "https://playactivate.com/location/river-north/groups-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/river-north/groups-parties",
@@ -88,24 +440,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/river-north/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/river-north/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/river-north/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/river-north/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/river-north/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/river-north/corporate-events",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/river-north/sfe-fallplaypass": {
    "ok": true,
@@ -145,24 +479,6 @@
     "It's game over for traditional workshops and retreats",
     "Book a Large Group"
    ]
-  },
-  "https://playactivate.com/location/oakbrook/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oakbrook/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/oakbrook/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oakbrook/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/oakbrook/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/oakbrook/corporate-events",
-   "status": 429,
-   "error": null
   },
   "https://playactivate.com/location/oakbrook/sfe-fallplaypass": {
    "ok": true,
@@ -232,12 +548,6 @@
     "Still on the fence?"
    ]
   },
-  "https://playactivate.com/location/naperville/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/naperville/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/naperville/birthday-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/naperville/birthday-parties",
@@ -269,36 +579,6 @@
    "dates": {},
    "headings": []
   },
-  "https://playactivate.com/location/naperville/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/naperville/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/naperville/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/naperville/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/naperville/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/naperville/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/charlotte/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/charlotte/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/charlotte/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/charlotte/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/charlotte/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/charlotte/school-groups",
@@ -320,30 +600,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/charlotte/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/charlotte/sfe-fallplaypass",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/charlotte/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/charlotte/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/boston-south-bay/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/boston-south-bay/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/boston-south-bay/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/boston-south-bay/birthday-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/boston-south-bay/school-groups": {
    "ok": true,
@@ -375,18 +631,6 @@
     "Contact Information",
     "Book a Corporate Event"
    ]
-  },
-  "https://playactivate.com/location/boston-south-bay/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/boston-south-bay/sfe-fallplaypass",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/boston-south-bay/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/boston-south-bay/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/mallofamerica/groups-parties": {
    "ok": true,
@@ -10362,7 +10606,46 @@
   "https://playactivate.com/location/boston-south-bay/corporate-events",
   "https://playactivate.com/location/boston-south-bay/sfe-fallplaypass",
   "https://playactivate.com/location/boston-south-bay/sfe-holidays",
-  "https://playactivate.com/location/mallofamerica/groups-parties"
+  "https://playactivate.com/location/mallofamerica/groups-parties",
+  "https://playactivate.com/location/mallofamerica/birthday-parties",
+  "https://playactivate.com/location/mallofamerica/school-groups",
+  "https://playactivate.com/location/mallofamerica/corporate-events",
+  "https://playactivate.com/location/baltimorewhitemarsh/groups-parties",
+  "https://playactivate.com/location/baltimorewhitemarsh/birthday-parties",
+  "https://playactivate.com/location/baltimorewhitemarsh/school-groups",
+  "https://playactivate.com/location/baltimorewhitemarsh/corporate-events",
+  "https://playactivate.com/location/domain/groups-parties",
+  "https://playactivate.com/location/domain/birthday-parties",
+  "https://playactivate.com/location/domain/school-groups",
+  "https://playactivate.com/location/domain/corporate-events",
+  "https://playactivate.com/location/domain/sfe-fallplaypass",
+  "https://playactivate.com/location/domain/sfe-holidays",
+  "https://playactivate.com/location/aurora/groups-parties",
+  "https://playactivate.com/location/aurora/birthday-parties",
+  "https://playactivate.com/location/aurora/school-groups",
+  "https://playactivate.com/location/aurora/corporate-events",
+  "https://playactivate.com/location/buckhead/groups-parties",
+  "https://playactivate.com/location/buckhead/birthday-parties",
+  "https://playactivate.com/location/buckhead/school-groups",
+  "https://playactivate.com/location/buckhead/corporate-events",
+  "https://playactivate.com/location/buckhead/sfe-fallplaypass",
+  "https://playactivate.com/location/buckhead/sfe-holidays",
+  "https://playactivate.com/location/alpharetta/birthday-parties",
+  "https://playactivate.com/location/alpharetta/school-groups",
+  "https://playactivate.com/location/alpharetta/corporate-events",
+  "https://playactivate.com/location/alpharetta/groups-parties",
+  "https://playactivate.com/location/alpharetta/sfe-fallplaypass",
+  "https://playactivate.com/location/alpharetta/sfe-holidays",
+  "https://playactivate.com/location/winnipeg-west/groups-and-parties",
+  "https://playactivate.com/location/winnipeg-west/groups-parties",
+  "https://playactivate.com/location/winnipeg-west/birthday-parties",
+  "https://playactivate.com/location/winnipeg-west/school-groups",
+  "https://playactivate.com/location/winnipeg-west/corporate-events",
+  "https://playactivate.com/location/winnipeg-east/groups-parties",
+  "https://playactivate.com/location/winnipeg-east/birthday-parties",
+  "https://playactivate.com/location/winnipeg-east/school-groups",
+  "https://playactivate.com/location/winnipeg-east/corporate-events",
+  "https://playactivate.com/location/toronto-stockyards/groups-parties"
  ],
  "seen": {
   "prices": [],

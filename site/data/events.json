@@ -1,5 +1,1334 @@
 [
  {
+  "id": "d03ae5b5738f",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Adventure HQ: Backpack Buying Guide — June 8, 2026",
+   "ru": "Adventure HQ: Backpack Buying Guide — June 8, 2026"
+  },
+  "url": "https://adventurehq.ae",
+  "key": "https://adventurehq.aebackpack buying guide june 8 2026",
+  "where": "Adventure HQ",
+  "when": "June 8, 2026"
+ },
+ {
+  "id": "3cf49b1170ad",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Adventure HQ: How to Choose a Perfect Skateboard? — July 5, 2024",
+   "ru": "Adventure HQ: How to Choose a Perfect Skateboard? — July 5, 2024"
+  },
+  "url": "https://adventurehq.ae",
+  "key": "https://adventurehq.aehow to choose a perfect skateboard july 5 2024",
+  "where": "Adventure HQ",
+  "when": "July 5, 2024"
+ },
+ {
+  "id": "9ab2c0046d69",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "adventurehq",
+  "name": "Adventure HQ",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Adventure HQ: How To Train Yourself For Kayaking — July 5, 2024",
+   "ru": "Adventure HQ: How To Train Yourself For Kayaking — July 5, 2024"
+  },
+  "url": "https://adventurehq.ae",
+  "key": "https://adventurehq.aehow to train yourself for kayaking july 5 2024",
+  "where": "Adventure HQ",
+  "when": "July 5, 2024"
+ },
+ {
+  "id": "be0ee3a1b899",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Bloomington",
+   "ru": "Activate выложил новую страницу «School Field Trips in Bloomington»"
+  },
+  "url": "https://playactivate.com/location/mallofamerica/school-groups",
+  "key": "https://playactivate.com/location/mallofamerica/school-groups",
+  "where": "School Field Trips in Bloomington",
+  "items": []
+ },
+ {
+  "id": "9aa0f91fc6f7",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/mallofamerica/corporate-events",
+  "key": "https://playactivate.com/location/mallofamerica/corporate-events",
+  "where": "Corporate Events in Bloomington",
+  "items": []
+ },
+ {
+  "id": "e32457b6a2f8",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/baltimorewhitemarsh/school-groups",
+  "key": "https://playactivate.com/location/baltimorewhitemarsh/school-groups",
+  "where": "School Field Trips in Baltimore",
+  "items": []
+ },
+ {
+  "id": "8341c13f97fd",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Baltimore",
+   "ru": "Activate выложил новую страницу «Corporate Events in Baltimore»"
+  },
+  "url": "https://playactivate.com/location/baltimorewhitemarsh/corporate-events",
+  "key": "https://playactivate.com/location/baltimorewhitemarsh/corporate-events",
+  "where": "Corporate Events in Baltimore",
+  "items": []
+ },
+ {
+  "id": "d4064dea80de",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Fall Play Pass in Austin",
+   "ru": "Activate выложил новую страницу «Fall Play Pass in Austin»"
+  },
+  "url": "https://playactivate.com/location/domain/sfe-fallplaypass",
+  "key": "https://playactivate.com/location/domain/sfe-fallplaypass",
+  "where": "Fall Play Pass in Austin",
+  "items": []
+ },
+ {
+  "id": "4eee7e58e0b0",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Holiday Parties in Austin",
+   "ru": "Activate выложил новую страницу «Holiday Parties in Austin»"
+  },
+  "url": "https://playactivate.com/location/domain/sfe-holidays",
+  "key": "https://playactivate.com/location/domain/sfe-holidays",
+  "where": "Holiday Parties in Austin",
+  "items": []
+ },
+ {
+  "id": "f1bba396632d",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: GROUPS & PARTIES",
+   "ru": "Activate выложил новую страницу «GROUPS & PARTIES»"
+  },
+  "url": "https://playactivate.com/location/aurora/groups-parties",
+  "key": "https://playactivate.com/location/aurora/groups-parties",
+  "where": "Groups & Parties in Aurora",
+  "items": []
+ },
+ {
+  "id": "7cb090690eb5",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Level-up your next birthday",
+   "ru": "Activate выложил новую страницу «Level-up your next birthday»"
+  },
+  "url": "https://playactivate.com/location/buckhead/birthday-parties",
+  "key": "https://playactivate.com/location/buckhead/birthday-parties",
+  "where": "Birthday Parties in Buckhead",
+  "items": []
+ },
+ {
+  "id": "6365095abbfb",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Winnipeg West",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Winnipeg West»"
+  },
+  "url": "https://playactivate.com/location/winnipeg-west/groups-parties",
+  "key": "https://playactivate.com/location/winnipeg-west/groups-parties",
+  "where": "Groups & Parties in Winnipeg West",
+  "items": []
+ },
+ {
+  "id": "8948e46c9f33",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: INDOOR PLAY AREAS IN ABU DHABI WITH LOCATIONS, PRICES AND AN AGE GUIDE FOR PARENTS — INDOOR PLAY AREAS IN ABU DHABI WITH LOCATIONS, PRICES AND AN AGE GUIDE FOR PARENTS: 22 OCTOBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «INDOOR PLAY AREAS IN ABU DHABI WITH LOCATIONS, PRICES AND AN AGE GUIDE FOR PARENTS» — INDOOR PLAY AREAS IN ABU DHABI WITH LOCATIONS, PRICES AND AN AGE GUIDE FOR PARENTS: 22 OCTOBER 2026"
+  },
+  "url": "https://popinandplay.com/best-indoor-play-areas-in-abu-dhabi",
+  "key": "https://popinandplay.com/best-indoor-play-areas-in-abu-dhabi",
+  "where": "Indoor Play Areas in Abu Dhabi: Prices, Ages and Locations",
+  "when": "22 OCTOBER 2026",
+  "items": []
+ },
+ {
+  "id": "c247901e0dfc",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: SHOPPING AND PLAY, FINDING CONVENIENT INDOOR PLAY AREAS ACROSS THE MAJOR MALLS OF ABU DHABI — SHOPPING AND PLAY, FINDING CONVENIENT INDOOR PLAY AREAS ACROSS THE MAJOR MALLS OF ABU DHABI: 22 OCTOBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «SHOPPING AND PLAY, FINDING CONVENIENT INDOOR PLAY AREAS ACROSS THE MAJOR MALLS OF ABU DHABI» — SHOPPING AND PLAY, FINDING CONVENIENT INDOOR PLAY AREAS ACROSS THE MAJOR MALLS OF ABU DHABI: 22 OCTOBER 2026"
+  },
+  "url": "https://popinandplay.com/kids-play-areas-in-abu-dhabi-malls",
+  "key": "https://popinandplay.com/kids-play-areas-in-abu-dhabi-malls",
+  "where": "Kids Play Areas in Abu Dhabi Malls: Shop and Play Guide",
+  "when": "22 OCTOBER 2026",
+  "items": []
+ },
+ {
+  "id": "4f8c2383e74e",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: WEEKEND VIBES: FINDING ENGAGING INDOOR KIDS ENTERTAINMENT IN ABU DHABI WHEN IT IS TOO HOT OUTSIDE — teamLab Phenomena Abu Dhabi charges for children aged 4 to 12. 50 AED · WEEKEND VIBES: FINDING ENGAGING INDOOR KIDS ENTERTAINMENT IN ABU DHABI WHEN IT IS TOO HOT OUTSIDE: 27 OCTOBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «WEEKEND VIBES: FINDING ENGAGING INDOOR KIDS ENTERTAINMENT IN ABU DHABI WHEN IT IS TOO HOT OUTSIDE» — teamLab Phenomena Abu Dhabi charges for children aged 4 to 12. 50 AED · WEEKEND VIBES: FINDING ENGAGING INDOOR KIDS ENTERTAINMENT IN ABU DHABI WHEN IT IS TOO HOT OUTSIDE: 27 OCTOBER 2026"
+  },
+  "url": "https://popinandplay.com/kids-entertainment-abu-dhabi",
+  "key": "https://popinandplay.com/kids-entertainment-abu-dhabi",
+  "where": "Indoor Kids Entertainment Abu Dhabi Weekend Guide",
+  "when": "27 OCTOBER 2026",
+  "items": [
+   {
+    "label": "teamLab Phenomena Abu Dhabi charges for children aged 4 to 12.",
+    "prices": [
+     50
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b96d81adef03",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: FUN THINGS KIDS CAN DO DURING A FAMILY DAY OUT IN ABU DHABI — FUN THINGS KIDS CAN DO DURING A FAMILY DAY OUT IN ABU DHABI: 27 OCTOBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «FUN THINGS KIDS CAN DO DURING A FAMILY DAY OUT IN ABU DHABI» — FUN THINGS KIDS CAN DO DURING A FAMILY DAY OUT IN ABU DHABI: 27 OCTOBER 2026"
+  },
+  "url": "https://popinandplay.com/family-day-out-abu-dhabi",
+  "key": "https://popinandplay.com/family-day-out-abu-dhabi",
+  "where": "Fun Things Kids Can Do During a Family Day Out in Abu Dhabi",
+  "when": "27 OCTOBER 2026",
+  "items": []
+ },
+ {
+  "id": "8388e6e8ceca",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: FROM SOFT PLAY TO CREATIVE BUILDING: INDOOR FUN FOR KIDS IN ABU DHABI — POP Tots and POP Builder: for the first hour, for each extra hour 69 AED, POP Adventure (WTC only): at peak times 75 AED, Builder + Adventure: for one hour, at peak 89 AED · FROM SOFT PLAY TO CREATIVE BUILDING: INDOOR FUN FOR KIDS IN ABU DHABI: 2 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «FROM SOFT PLAY TO CREATIVE BUILDING: INDOOR FUN FOR KIDS IN ABU DHABI» — POP Tots and POP Builder: for the first hour, for each extra hour 69 AED, POP Adventure (WTC only): at peak times 75 AED, Builder + Adventure: for one hour, at peak 89 AED · FROM SOFT PLAY TO CREATIVE BUILDING: INDOOR FUN FOR KIDS IN ABU DHABI: 2 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/kids-soft-play-abu-dhabi",
+  "key": "https://popinandplay.com/kids-soft-play-abu-dhabi",
+  "where": "Kids Soft Play Area Abu Dhabi: Play & Building Fun",
+  "when": "2 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "POP Tots and POP Builder: for the first hour, for each extra hour",
+    "prices": [
+     69,
+     59
+    ]
+   },
+   {
+    "label": "POP Adventure (WTC only): at peak times",
+    "prices": [
+     75
+    ]
+   },
+   {
+    "label": "Builder + Adventure: for one hour, at peak",
+    "prices": [
+     89,
+     110
+    ]
+   }
+  ]
+ },
+ {
+  "id": "df2ad589ebec",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: EXCITING HANDS-ON ACTIVITIES FOR KIDS TO ENJOY IN ABU DHABI — EXCITING HANDS-ON ACTIVITIES FOR KIDS TO ENJOY IN ABU DHABI: 3 NOVEMBER 2026; The Children’s Museum on Saadiyat Island runs rotating interactive exhibitions. The current show, A Board Game Adventure, opened on for ages 4 to 12 and uses 24: 18 July 2026",
+   "ru": "Pop In and Play выложил новую страницу «EXCITING HANDS-ON ACTIVITIES FOR KIDS TO ENJOY IN ABU DHABI» — EXCITING HANDS-ON ACTIVITIES FOR KIDS TO ENJOY IN ABU DHABI: 3 NOVEMBER 2026; The Children’s Museum on Saadiyat Island runs rotating interactive exhibitions. The current show, A Board Game Adventure, opened on for ages 4 to 12 and uses 24: 18 July 2026"
+  },
+  "url": "https://popinandplay.com/creative-activities-for-kids-abu-dhabi",
+  "key": "https://popinandplay.com/creative-activities-for-kids-abu-dhabi",
+  "where": "Creative Activities for Kids Abu Dhabi",
+  "when": "3 NOVEMBER 2026",
+  "items": []
+ },
+ {
+  "id": "db534f527111",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: TOP 5 REASONS TO VISITING AN INDOOR CHILDREN PLAY AREA IN ABU DHABI — TOP 5 REASONS TO VISITING AN INDOOR CHILDREN PLAY AREA IN ABU DHABI: 4 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «TOP 5 REASONS TO VISITING AN INDOOR CHILDREN PLAY AREA IN ABU DHABI» — TOP 5 REASONS TO VISITING AN INDOOR CHILDREN PLAY AREA IN ABU DHABI: 4 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/children-play-area-abu-dhabi",
+  "key": "https://popinandplay.com/children-play-area-abu-dhabi",
+  "where": "Reasons to Visit an Indoor Children Play Area in Abu Dhabi",
+  "when": "4 NOVEMBER 2026",
+  "items": []
+ },
+ {
+  "id": "100fdab5c023",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: KIDS PLAY AREA OPENING HOURS IN ABU DHABI FOR WEEKDAYS AND WEEKENDS — POP Tots Area: for the first hour, for each additional hour. 69 AED, POP Builder Area: for the first hour, for each additional hour. 69 AED, POP Adventure (WTC only): at peak price. 75 AED · KIDS PLAY AREA OPENING HOURS IN ABU DHABI FOR WEEKDAYS AND WEEKENDS: 7 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «KIDS PLAY AREA OPENING HOURS IN ABU DHABI FOR WEEKDAYS AND WEEKENDS» — POP Tots Area: for the first hour, for each additional hour. 69 AED, POP Builder Area: for the first hour, for each additional hour. 69 AED, POP Adventure (WTC only): at peak price. 75 AED · KIDS PLAY AREA OPENING HOURS IN ABU DHABI FOR WEEKDAYS AND WEEKENDS: 7 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/kids-play-area-opening-hours-abu-dhabi",
+  "key": "https://popinandplay.com/kids-play-area-opening-hours-abu-dhabi",
+  "where": "Kids Play Area Opening Hours Abu Dhabi: Weekday & Weekend",
+  "when": "7 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "POP Tots Area: for the first hour, for each additional hour.",
+    "prices": [
+     69,
+     59
+    ]
+   },
+   {
+    "label": "POP Builder Area: for the first hour, for each additional hour.",
+    "prices": [
+     69,
+     59
+    ]
+   },
+   {
+    "label": "POP Adventure (WTC only): at peak price.",
+    "prices": [
+     75
+    ]
+   },
+   {
+    "label": "Builder + Adventure: for one hour, for the peak package.",
+    "prices": [
+     89,
+     110
+    ]
+   }
+  ]
+ },
+ {
+  "id": "349bc2b8a974",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: SCHOOL TRIPS IN ABU DHABI: EDUCATIONAL VISIT OPTIONS, PRICING & HOW TO BOOK A GROUP — Natural History Museum Abu Dhabi: free for visitors under 18, adults pay . 70 AED, Louvre Abu Dhabi, self-led format 25 students 125 AED, Louvre Abu Dhabi, guided format 25 students 375 AED · SCHOOL TRIPS IN ABU DHABI: EDUCATIONAL VISIT OPTIONS, PRICING & HOW TO BOOK A GROUP: 9 NOVEMBER 2026; Term 1 after mid-term Good weather; avoid exam weeks and National Day: 19 Oct to 11 Dec 2026",
+   "ru": "Pop In and Play выложил новую страницу «SCHOOL TRIPS IN ABU DHABI: EDUCATIONAL VISIT OPTIONS, PRICING & HOW TO BOOK A GROUP» — Natural History Museum Abu Dhabi: free for visitors under 18, adults pay . 70 AED, Louvre Abu Dhabi, self-led format 25 students 125 AED, Louvre Abu Dhabi, guided format 25 students 375 AED · SCHOOL TRIPS IN ABU DHABI: EDUCATIONAL VISIT OPTIONS, PRICING & HOW TO BOOK A GROUP: 9 NOVEMBER 2026; Term 1 after mid-term Good weather; avoid exam weeks and National Day: 19 Oct to 11 Dec 2026"
+  },
+  "url": "https://popinandplay.com/school-trips-in-abu-dhabi-guide",
+  "key": "https://popinandplay.com/school-trips-in-abu-dhabi-guide",
+  "where": "School Trips Abu Dhabi: Venues, Prices & Booking Guide 2026",
+  "when": "9 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "Natural History Museum Abu Dhabi: free for visitors under 18, adults pay .",
+    "prices": [
+     70
+    ]
+   },
+   {
+    "label": "Louvre Abu Dhabi, self-led format 25 students",
+    "prices": [
+     125,
+     5
+    ]
+   },
+   {
+    "label": "Louvre Abu Dhabi, guided format 25 students",
+    "prices": [
+     375,
+     15
+    ]
+   },
+   {
+    "label": "Packaged tour operator day trip From Per student +",
+    "prices": [
+     99
+    ]
+   },
+   {
+    "label": "Overseas school trip 0+ Per student 0+",
+    "prices": [
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9a5f4044e098",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: SOFT PLAY NEAR ME: HOW TO FIND THE BEST SOFT PLAY CENTRE IN ABU DHABI — Expect to 80 for the first hour; extra hours usually cost less. 59 AED, Soft play 1 to 8 Padded frames, slides, ball pits to 80 first hour 59 AED, Toddler sensory zone 0 to 3 Low frames, sensory toys to 80 first hour 59 AED · SOFT PLAY NEAR ME: HOW TO FIND THE BEST SOFT PLAY CENTRE IN ABU DHABI: 12 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «SOFT PLAY NEAR ME: HOW TO FIND THE BEST SOFT PLAY CENTRE IN ABU DHABI» — Expect to 80 for the first hour; extra hours usually cost less. 59 AED, Soft play 1 to 8 Padded frames, slides, ball pits to 80 first hour 59 AED, Toddler sensory zone 0 to 3 Low frames, sensory toys to 80 first hour 59 AED · SOFT PLAY NEAR ME: HOW TO FIND THE BEST SOFT PLAY CENTRE IN ABU DHABI: 12 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/soft-play-near-me",
+  "key": "https://popinandplay.com/soft-play-near-me",
+  "where": "Soft Play Near Me: Best Soft Play Centres in Abu Dhabi",
+  "when": "12 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "Expect to 80 for the first hour; extra hours usually cost less.",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Soft play 1 to 8 Padded frames, slides, ball pits to 80 first hour",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Toddler sensory zone 0 to 3 Low frames, sensory toys to 80 first hour",
+    "prices": [
+     59
+    ]
+   },
+   {
+    "label": "Brick-building play 2+ Building zones, creative play first hour",
+    "prices": [
+     69
+    ]
+   },
+   {
+    "label": "Trampoline park Walking age+ Jumping, dodgeball to 90 first hour",
+    "prices": [
+     80
+    ]
+   },
+   {
+    "label": "Role-play city 2 to 16 Career role play to 255 day ticket",
+    "prices": [
+     115
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3ca58b9e838c",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: WHAT TO ASK BEFORE BOOKING A KIDS PARTY VENUE: 10 QUESTIONS — 5% VAT (if not included) 5% 96 AED, Weekend surcharge 10% to 20% to 384 192 AED, 3 extra guests above the cap to 150 each to 450 75 AED · WHAT TO ASK BEFORE BOOKING A KIDS PARTY VENUE: 10 QUESTIONS: 12 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «WHAT TO ASK BEFORE BOOKING A KIDS PARTY VENUE: 10 QUESTIONS» — 5% VAT (if not included) 5% 96 AED, Weekend surcharge 10% to 20% to 384 192 AED, 3 extra guests above the cap to 150 each to 450 75 AED · WHAT TO ASK BEFORE BOOKING A KIDS PARTY VENUE: 10 QUESTIONS: 12 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/kids-birthday-party-places",
+  "key": "https://popinandplay.com/kids-birthday-party-places",
+  "where": "Kids Birthday Party Places: 10 Questions to Ask Before Booking",
+  "when": "12 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "5% VAT (if not included) 5%",
+    "prices": [
+     96
+    ]
+   },
+   {
+    "label": "Weekend surcharge 10% to 20% to 384",
+    "prices": [
+     192
+    ]
+   },
+   {
+    "label": "3 extra guests above the cap to 150 each to 450",
+    "prices": [
+     75,
+     225
+    ]
+   },
+   {
+    "label": "Outside cake plating fee to 50 to 150",
+    "prices": [
+     50,
+     150
+    ]
+   },
+   {
+    "label": "Goodie bags (15) to 30 each to 450",
+    "prices": [
+     20,
+     300
+    ]
+   },
+   {
+    "label": "Which Hidden Costs Push a Party Quote Up? — Total added to 1,530",
+    "prices": [
+     863
+    ]
+   }
+  ]
+ },
+ {
+  "id": "83720170bd40",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: THINGS TO DO IN YAS MALL WITH KIDS: PLAY, EAT & EXPLORE — Toddlers (0 to 4): Pop in & Play’s younger zone, for the first hour. 69 AED, All-day soft play: Leo & Loona, tickets from , ages 0 to 12. 159 AED, Role-play: KidZania, ages 2 to 16, entry from . 105 AED · THINGS TO DO IN YAS MALL WITH KIDS: PLAY, EAT & EXPLORE: 12 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «THINGS TO DO IN YAS MALL WITH KIDS: PLAY, EAT & EXPLORE» — Toddlers (0 to 4): Pop in & Play’s younger zone, for the first hour. 69 AED, All-day soft play: Leo & Loona, tickets from , ages 0 to 12. 159 AED, Role-play: KidZania, ages 2 to 16, entry from . 105 AED · THINGS TO DO IN YAS MALL WITH KIDS: PLAY, EAT & EXPLORE: 12 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/things-to-do-in-yas-mall",
+  "key": "https://popinandplay.com/things-to-do-in-yas-mall",
+  "where": "Things to Do in Yas Mall With Kids: Play, Eat & Explore",
+  "when": "12 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "Toddlers (0 to 4): Pop in & Play’s younger zone, for the first hour.",
+    "prices": [
+     69
+    ]
+   },
+   {
+    "label": "All-day soft play: Leo & Loona, tickets from , ages 0 to 12.",
+    "prices": [
+     159
+    ]
+   },
+   {
+    "label": "Role-play: KidZania, ages 2 to 16, entry from .",
+    "prices": [
+     105
+    ]
+   },
+   {
+    "label": "Burning energy: Air Maniax, one-hour passes from .",
+    "prices": [
+     85
+    ]
+   },
+   {
+    "label": "KidZania Yas Mall 2 to 105 Career role-play",
+    "prices": [
+     16
+    ]
+   },
+   {
+    "label": "Air Maniax Ground floor 2+ /hour Inflatables, obstacle courses",
+    "prices": [
+     85
+    ]
+   }
+  ]
+ },
+ {
+  "id": "57c64742ed5b",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: DAY PLAY EXPLAINED: SUPERVISED PLAY PACKAGES FOR BUSY PARENTS — Cost: from for 4 hours, which saves against walk-in play. 80 AED, Walk-in POP Builder first hour, each extra 69 AED, Day Play (weekday) From per hour, 4-hour minimum From 20 AED · DAY PLAY EXPLAINED: SUPERVISED PLAY PACKAGES FOR BUSY PARENTS: 12 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «DAY PLAY EXPLAINED: SUPERVISED PLAY PACKAGES FOR BUSY PARENTS» — Cost: from for 4 hours, which saves against walk-in play. 80 AED, Walk-in POP Builder first hour, each extra 69 AED, Day Play (weekday) From per hour, 4-hour minimum From 20 AED · DAY PLAY EXPLAINED: SUPERVISED PLAY PACKAGES FOR BUSY PARENTS: 12 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/supervised-play-area-abu-dhabi",
+  "key": "https://popinandplay.com/supervised-play-area-abu-dhabi",
+  "where": "Day Play Explained: Supervised Play Area Abu Dhabi Guide",
+  "when": "12 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "Cost: from for 4 hours, which saves against walk-in play.",
+    "prices": [
+     80,
+     166
+    ]
+   },
+   {
+    "label": "Walk-in POP Builder first hour, each extra",
+    "prices": [
+     69,
+     59,
+     246
+    ]
+   },
+   {
+    "label": "Day Play (weekday) From per hour, 4-hour minimum From",
+    "prices": [
+     20,
+     80
+    ]
+   },
+   {
+    "label": "Visits per week Day Play at Walk-in at",
+    "prices": [
+     80,
+     246
+    ]
+   },
+   {
+    "label": "1 (4 sessions)",
+    "prices": [
+     320,
+     984
+    ]
+   },
+   {
+    "label": "2 (8 sessions) 8",
+    "prices": [
+     640,
+     1.96
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c7e48d0c5995",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: INDOOR BIRTHDAY PARTY GAMES FOR KIDS (AGES 5–10) — INDOOR BIRTHDAY PARTY GAMES FOR KIDS (AGES 5–10): 18 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «INDOOR BIRTHDAY PARTY GAMES FOR KIDS (AGES 5–10)» — INDOOR BIRTHDAY PARTY GAMES FOR KIDS (AGES 5–10): 18 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/birthday-party-games-ideas",
+  "key": "https://popinandplay.com/birthday-party-games-ideas",
+  "where": "Birthday Party Games Ideas",
+  "when": "18 NOVEMBER 2026",
+  "items": []
+ },
+ {
+  "id": "63b631fc249a",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "popinandplay",
+  "name": "Pop In and Play",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Pop In and Play published a new page: HOW TO PLAN A KIDS BIRTHDAY PARTY IN ABU DHABI: STEP-BY-STEP TIMELINE — Party package (12 x ) 1,536 128 AED · HOW TO PLAN A KIDS BIRTHDAY PARTY IN ABU DHABI: STEP-BY-STEP TIMELINE: 24 NOVEMBER 2026",
+   "ru": "Pop In and Play выложил новую страницу «HOW TO PLAN A KIDS BIRTHDAY PARTY IN ABU DHABI: STEP-BY-STEP TIMELINE» — Party package (12 x ) 1,536 128 AED · HOW TO PLAN A KIDS BIRTHDAY PARTY IN ABU DHABI: STEP-BY-STEP TIMELINE: 24 NOVEMBER 2026"
+  },
+  "url": "https://popinandplay.com/how-to-plan-kids-birthday-party",
+  "key": "https://popinandplay.com/how-to-plan-kids-birthday-party",
+  "where": "How to plan kids' birthday party? Birthday Party: 6",
+  "when": "24 NOVEMBER 2026",
+  "items": [
+   {
+    "label": "Party package (12 x ) 1,536",
+    "prices": [
+     128
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8d664f4e7aa4",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Farewell Party Venue Dubai: A Small Gathering Guide — Farewell Party Venue Dubai: A Small Gathering Guide: December 21, 2026",
+   "ru": "The Hood выложил новую страницу «Farewell Party Venue Dubai: A Small Gathering Guide» — Farewell Party Venue Dubai: A Small Gathering Guide: December 21, 2026"
+  },
+  "url": "https://thehood.ae/blog/farewell-party-venue-dubai",
+  "key": "https://thehood.ae/blog/farewell-party-venue-dubai",
+  "where": "Farewell Party Venue in Dubai: A Small Gathering Guide",
+  "when": "December 21, 2026",
+  "items": []
+ },
+ {
+  "id": "f2b420d08c9e",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Select date.: December 20; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Select date.: December 20; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/list",
+  "key": "https://thehood.ae/events/list",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 20",
+  "items": []
+ },
+ {
+  "id": "11dc15e389be",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — This Month: December 20",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — This Month: December 20"
+  },
+  "url": "https://thehood.ae/events/month",
+  "key": "https://thehood.ae/events/month",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 20",
+  "items": []
+ },
+ {
+  "id": "fde2ffb9ec67",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 26, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 26, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/today",
+  "key": "https://thehood.ae/events/today",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 26, 2026",
+  "items": []
+ },
+ {
+  "id": "1f77e3a0b8a9",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 4, 2026; Full Term: The Complete Pregnancy & Birth Workshop 🤍: December 4",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 4, 2026; Full Term: The Complete Pregnancy & Birth Workshop 🤍: December 4"
+  },
+  "url": "https://thehood.ae/events/2026-12-04",
+  "key": "https://thehood.ae/events/2026-12-04",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 4, 2026",
+  "items": []
+ },
+ {
+  "id": "e249fc8136b1",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 5, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 5, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-05",
+  "key": "https://thehood.ae/events/2026-12-05",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 5, 2026",
+  "items": []
+ },
+ {
+  "id": "d54ad08f9a51",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 6, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 6, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-06",
+  "key": "https://thehood.ae/events/2026-12-06",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 6, 2026",
+  "items": []
+ },
+ {
+  "id": "bbc9c7cdb3d3",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 7, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 7, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-07",
+  "key": "https://thehood.ae/events/2026-12-07",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 7, 2026",
+  "items": []
+ },
+ {
+  "id": "90a75461226a",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 8, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 8, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-08",
+  "key": "https://thehood.ae/events/2026-12-08",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 8, 2026",
+  "items": []
+ },
+ {
+  "id": "771a5b2561bb",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 9, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 9, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-09",
+  "key": "https://thehood.ae/events/2026-12-09",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 9, 2026",
+  "items": []
+ },
+ {
+  "id": "6d8152150e7e",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 10, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 10, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-10",
+  "key": "https://thehood.ae/events/2026-12-10",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 10, 2026",
+  "items": []
+ },
+ {
+  "id": "21d7327d16f9",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 11, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 11, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-11",
+  "key": "https://thehood.ae/events/2026-12-11",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 11, 2026",
+  "items": []
+ },
+ {
+  "id": "083c76d84e39",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 12, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 12, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-12",
+  "key": "https://thehood.ae/events/2026-12-12",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 12, 2026",
+  "items": []
+ },
+ {
+  "id": "a338053f8bda",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 13, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 13, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-13",
+  "key": "https://thehood.ae/events/2026-12-13",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 13, 2026",
+  "items": []
+ },
+ {
+  "id": "ec5fa229288f",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 14, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 14, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-14",
+  "key": "https://thehood.ae/events/2026-12-14",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 14, 2026",
+  "items": []
+ },
+ {
+  "id": "c1e941c07322",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 15, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 15, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-15",
+  "key": "https://thehood.ae/events/2026-12-15",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 15, 2026",
+  "items": []
+ },
+ {
+  "id": "39589dcd2e02",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 16, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 16, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-16",
+  "key": "https://thehood.ae/events/2026-12-16",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 16, 2026",
+  "items": []
+ },
+ {
+  "id": "f618a038fec5",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 17, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 17, 2026; Art Workshop: Drawing & Creative Expression 🎨: December 5"
+  },
+  "url": "https://thehood.ae/events/2026-12-17",
+  "key": "https://thehood.ae/events/2026-12-17",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 17, 2026",
+  "items": []
+ },
+ {
+  "id": "04593d04ff75",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 18, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 18, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-18",
+  "key": "https://thehood.ae/events/2026-12-18",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 18, 2026",
+  "items": []
+ },
+ {
+  "id": "bc8f728ab369",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Understanding Birth Options: Vaginal Birth, C-Sections and VBAC — 🎟️ One-time ticket 35 AED · Understanding Birth Options: Vaginal Birth, C-Sections and VBAC: December 18; 📅 Date: Friday: 18 December 2026",
+   "ru": "The Hood выложил новую страницу «Understanding Birth Options: Vaginal Birth, C-Sections and VBAC» — 🎟️ One-time ticket 35 AED · Understanding Birth Options: Vaginal Birth, C-Sections and VBAC: December 18; 📅 Date: Friday: 18 December 2026"
+  },
+  "url": "https://thehood.ae/event/understanding-birth-options-vaginal-birth-c-sections-and-vbac",
+  "key": "https://thehood.ae/event/understanding-birth-options-vaginal-birth-c-sections-and-vbac",
+  "where": "Understanding Birth Options: Vaginal Birth, C",
+  "when": "December 18",
+  "items": [
+   {
+    "label": "🎟️ One-time ticket",
+    "prices": [
+     35
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e0a31ede63ae",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 19, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 19, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-19",
+  "key": "https://thehood.ae/events/2026-12-19",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 19, 2026",
+  "items": []
+ },
+ {
+  "id": "2cb4d62fdae5",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 20, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 20, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-20",
+  "key": "https://thehood.ae/events/2026-12-20",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 20, 2026",
+  "items": []
+ },
+ {
+  "id": "3f6bf74abaf1",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 21, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 21, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-21",
+  "key": "https://thehood.ae/events/2026-12-21",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 21, 2026",
+  "items": []
+ },
+ {
+  "id": "24851760d613",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 22, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 22, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-22",
+  "key": "https://thehood.ae/events/2026-12-22",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 22, 2026",
+  "items": []
+ },
+ {
+  "id": "d8233cce33af",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 23, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 23, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-23",
+  "key": "https://thehood.ae/events/2026-12-23",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 23, 2026",
+  "items": []
+ },
+ {
+  "id": "589956c03449",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 24, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 24, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-24",
+  "key": "https://thehood.ae/events/2026-12-24",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 24, 2026",
+  "items": []
+ },
+ {
+  "id": "892d9a2e3259",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 25, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 25, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-25",
+  "key": "https://thehood.ae/events/2026-12-25",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 25, 2026",
+  "items": []
+ },
+ {
+  "id": "715779530011",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026; 🌿 Paddington Park Pop-Up at The Hood🌿: December 12, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026; 🌿 Paddington Park Pop-Up at The Hood🌿: December 12, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-27",
+  "key": "https://thehood.ae/events/2026-12-27",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 18, 2026",
+  "items": []
+ },
+ {
+  "id": "5d693ef0a3b2",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 28, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 28, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-28",
+  "key": "https://thehood.ae/events/2026-12-28",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 28, 2026",
+  "items": []
+ },
+ {
+  "id": "3a947bb8cb75",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 29, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 29, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-29",
+  "key": "https://thehood.ae/events/2026-12-29",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 29, 2026",
+  "items": []
+ },
+ {
+  "id": "5ab12e23e9af",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 30, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 30, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-30",
+  "key": "https://thehood.ae/events/2026-12-30",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 30, 2026",
+  "items": []
+ },
+ {
+  "id": "eb8a65930a3f",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: December 31, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: December 31, 2026; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2026-12-31",
+  "key": "https://thehood.ae/events/2026-12-31",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "December 31, 2026",
+  "items": []
+ },
+ {
+  "id": "2f290f3681be",
+  "ts": "2026-12-26T20:50:21.687Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: Family Events & Workshops in Dubai — Event Views Navigation: January 1, 2027; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026",
+   "ru": "The Hood выложил новую страницу «Family Events & Workshops in Dubai» — Event Views Navigation: January 1, 2027; Full Term: The Complete Pregnancy and Birth Workshop: December 18, 2026"
+  },
+  "url": "https://thehood.ae/events/2027-01-01",
+  "key": "https://thehood.ae/events/2027-01-01",
+  "where": "Family, Pregnancy Events & Parenting Workshops in Dubai 2026",
+  "when": "January 1, 2027",
+  "items": []
+ },
+ {
   "id": "b35e3f4bc757",
   "ts": "2026-12-26T12:35:52.479Z",
   "competitor": "activate",

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T12:35:52.479Z",
+ "checkedAt": "2026-12-26T20:50:21.687Z",
  "pages": {
   "https://gogovillage.ae": {
    "ok": true,
@@ -72,16 +72,16 @@
    "ok": true,
    "url": "https://gogovillage.ae/summer-camp",
    "title": "Kids Summer Camp in Dubai | Themed Activities & Workshops",
-   "h1": "",
+   "h1": "Summer Camp",
    "description": "Looking for the best summer camp in Dubai for kids? Enjoy themed activities, creative workshops, group games, and indoor fun at Gogo Village in a safe environment",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
     "Summer Camp",
-    "Summer Camp in Dubai",
-    "(Ages 3–9)",
-    "8 Weeks of Themed Summer Camp Activities",
+    "SUMMER CAMP IN DUBAI",
+    "(AGES 3–9)",
+    "8 WEEKS OF THEMED SUMMER CAMP ACTIVITIES",
     "Weekly Themes",
     "Workshops & Learning Sessions",
     "Group Games & Social Play",
@@ -89,179 +89,28 @@
     "Creative Sessions",
     "Structured Play",
     "Daily Schedule (9 AM – 2 PM)",
-    "Why Parents Choose Our Summer Camp IN DUBAI",
+    "WHY PARENTS CHOOSE OUR SUMMER CAMP IN DUBAI",
     "REAL-WORLD LEARNING EXPERIENCE",
-    "Book Your Summer Camp in Dubai Today",
-    "Frequently Asked Question (FAQs)",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "BOOK YOUR SUMMER CAMP IN DUBAI TODAY"
    ]
   },
   "https://gogovillage.ae/kids-birthday-packages": {
    "ok": true,
    "url": "https://gogovillage.ae/kids-birthday-packages",
    "title": "Kids Indoor Birthday Party Venues in Dubai | Gogo Village",
-   "h1": "",
+   "h1": "KIDS BIRTHDAY PARTY IN DUBAI",
    "description": "Celebrate your child’s special day at Gogo Village with kids indoor birthday party packages in Dubai, including themed parties, interactive play areas, decorations, and exciting add-ons.",
-   "prices": {
-    "weekday": {
-     "label": "Weekday",
-     "prices": [
-      100
-     ]
-    },
-    "weekend": {
-     "label": "Weekend",
-     "prices": [
-      120
-     ]
-    },
-    "extra kids meal ": {
-     "label": "Extra kids meal: .",
-     "prices": [
-      50
-     ]
-    },
-    "nonrefundable deposit required": {
-     "label": "non-refundable deposit required.",
-     "prices": [
-      750
-     ]
-    },
-    "grip socks required  if purchased": {
-     "label": "Grip socks required ( if purchased).",
-     "prices": [
-      10
-     ]
-    },
-    "face painting 15 kids": {
-     "label": "Face Painting (15 kids)",
-     "prices": [
-      400
-     ]
-    },
-    "extra face painting per kid": {
-     "label": "Extra Face Painting (per kid)",
-     "prices": [
-      25
-     ]
-    },
-    "goodie bags starts at": {
-     "label": "Goodie Bags Starts at",
-     "prices": [
-      30
-     ]
-    },
-    "customised piñata": {
-     "label": "Customised Piñata",
-     "prices": [
-      200
-     ]
-    },
-    "clown show": {
-     "label": "Clown Show",
-     "prices": [
-      700
-     ]
-    },
-    "magic show": {
-     "label": "Magic Show",
-     "prices": [
-      700
-     ]
-    },
-    "mini science experiment": {
-     "label": "Mini Science Experiment",
-     "prices": [
-      700
-     ]
-    },
-    "welcome board": {
-     "label": "Welcome Board",
-     "prices": [
-      250
-     ]
-    },
-    "popcorn machine 1 hr": {
-     "label": "Popcorn Machine (1 hr)",
-     "prices": [
-      400
-     ]
-    },
-    "cotton candy machine": {
-     "label": "Cotton Candy Machine",
-     "prices": [
-      400
-     ]
-    },
-    "character appearance": {
-     "label": "Character Appearance",
-     "prices": [
-      300
-     ]
-    },
-    "snow  bubble machine": {
-     "label": "Snow / Bubble Machine",
-     "prices": [
-      350
-     ]
-    },
-    "cutout character": {
-     "label": "Cut-out Character",
-     "prices": [
-      300
-     ]
-    },
-    "welcome board  balloons": {
-     "label": "Welcome Board + Balloons",
-     "prices": [
-      500
-     ]
-    },
-    "photography 1 hour": {
-     "label": "Photography (1 hour)",
-     "prices": [
-      350
-     ]
-    },
-    "corkage fee": {
-     "label": "Corkage Fee",
-     "prices": [
-      100
-     ]
-    },
-    "extra decoration starts at": {
-     "label": "Extra Decoration Starts at",
-     "prices": [
-      500
-     ]
-    },
-    "yes we have budgetfriendly options starting from per child": {
-     "label": "Yes, we have budget-friendly options starting from per child.",
-     "prices": [
-      100
-     ]
-    }
-   },
+   "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "Kids Birthday Party in Dubai",
-    "How It Works",
+    "KIDS BIRTHDAY PARTY IN DUBAI",
+    "HOW IT WORKS",
     "01 / Choose your date.",
     "02 / Pick Your Birthday Party Package.",
     "03 / Customize Your Celebration.",
     "04 / Arrive & celebrate — we manage the flow",
-    "BIRTHDAY PARTY PACKAGES IN DUBAI",
-    "Add ons & T&C",
-    "WHY CHOOSE GOGO VILLAGE",
-    "Some Our Previous Celebration",
-    "Frequently Asked Question (FAQs)",
-    "Book Your Kids Birthday Party in Dubai Today",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
+    "BIRTHDAY PARTY PACKAGES IN DUBAI"
    ]
   },
   "https://gogovillage.ae/outdoor-birthday-party": {
@@ -270,17 +119,147 @@
    "title": "Kids Outdoor Birthday Party Packages in Dubai | Gogo Village",
    "h1": "",
    "description": "Outdoor birthday party in Dubai with themed décor, bouncy castles, games and full setup. Stress-free kids party setup at your chosen location by Gogo Village.",
-   "prices": {},
+   "prices": {
+    "deliverysetup fee dubai": {
+     "label": "Delivery/Setup fee (Dubai)",
+     "prices": [
+      300
+     ]
+    },
+    "weekdays 0": {
+     "label": "Weekdays 0",
+     "prices": [
+      1.9
+     ]
+    },
+    "weekends 0": {
+     "label": "Weekends 0",
+     "prices": [
+      2.1
+     ]
+    },
+    "additional kid": {
+     "label": "Additional kid",
+     "prices": [
+      50
+     ]
+    },
+    "clown show 20 minutes": {
+     "label": "Clown show (20 minutes)",
+     "prices": [
+      600
+     ]
+    },
+    "magic show 30 minutes": {
+     "label": "Magic show (30 minutes)",
+     "prices": [
+      700
+     ]
+    },
+    "science experiment 30 minutes": {
+     "label": "Science experiment (30 minutes)",
+     "prices": [
+      700
+     ]
+    },
+    "messy play corner 3 trays": {
+     "label": "Messy Play corner (3 trays)",
+     "prices": [
+      600
+     ]
+    },
+    "snow  bubble machine": {
+     "label": "Snow / Bubble Machine",
+     "prices": [
+      600
+     ]
+    },
+    "disco light  smoke machine": {
+     "label": "Disco light / smoke machine",
+     "prices": [
+      300
+     ]
+    },
+    "bouncy castle ball pit": {
+     "label": "Bouncy castle (Ball pit)",
+     "prices": [
+      400
+     ]
+    },
+    "bouncy castle water 0": {
+     "label": "Bouncy castle (Water) 0",
+     "prices": [
+      1.6
+     ]
+    },
+    "bubble house 2 hours 0": {
+     "label": "Bubble House (2 hours) 0",
+     "prices": [
+      1.6
+     ]
+    },
+    "football soap pitch 2 hours 0": {
+     "label": "Football soap pitch (2 hours) 0",
+     "prices": [
+      1.2
+     ]
+    },
+    "electric light car 1 hour 0": {
+     "label": "Electric light car (1 hour) 0",
+     "prices": [
+      1
+     ]
+    },
+    "photography 1 hour": {
+     "label": "Photography (1 hour)",
+     "prices": [
+      600
+     ]
+    },
+    "additional kids attendant per hour": {
+     "label": "Additional kids attendant (per hour)",
+     "prices": [
+      600
+     ]
+    },
+    "additional decoration": {
+     "label": "Additional decoration",
+     "prices": [
+      80
+     ]
+    },
+    "character appearance 20 minutes": {
+     "label": "Character appearance (20 minutes)",
+     "prices": [
+      500
+     ]
+    },
+    "goodie bags starts from ": {
+     "label": "Goodie Bags (starts from) +",
+     "prices": [
+      40
+     ]
+    }
+   },
    "offers": {},
    "dates": {},
    "headings": [
-    "OUTDOOR BIRTHDAY PARTY",
+    "Outdoor Birthday Party",
     "Perfect for",
-    "HOW IT WORKS",
+    "How It Works",
     "01/ Choose your date & location",
     "02/ Select your setup & package",
     "03/ We bring the fun & manage rest",
-    "OUTDOOR PARTY PACKAGES"
+    "Outdoor Party Packages",
+    "Silver Package",
+    "Gold Package",
+    "Platinum Package",
+    "Diamond Package",
+    "Add ons & T&C",
+    "Add-Ons",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
    ]
   },
   "https://gogovillage.ae/events": {
@@ -477,242 +456,6 @@
     "Book Your Child’s Spot",
     "Related Posts",
     "Leave a Reply Cancel reply",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/eid-al-adha": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/eid-al-adha",
-   "title": "Eid Al Adha -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "join gogo villages eid creative play pass on with 1 creative workshop art  craft free popc": {
-     "what": "Join Gogo Village’s Eid Creative Play Pass on with 1 creative workshop, art & craft, free popcorn, and 1 hour of indoor play for kids in Dubai.",
-     "when": "27 & 28 May"
-    },
-    "enjoy a funfilled eid al adha holiday at gogo village with 4 hours of indoor play arts  cr": {
-     "what": "Enjoy a fun-filled Eid Al Adha holiday at Gogo Village with 4 hours of indoor play, arts & crafts, face painting, and popcorn for kids in Dubai from",
-     "when": "25–31 May."
-    }
-   },
-   "headings": [
-    "Category: Eid Al Adha",
-    "Eid Creative Play Pass at Gogo Village",
-    "Eid Al Adha 4 Hour Fun Pass at Gogo Village",
-    "Eid Al Adha Activities for Kids in Dubai at Gogo Village",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/spring-break": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/spring-break",
-   "title": "Spring Break -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "join bloom  boom arts spring camp 2026 at gogo village from  a creative spring camp in dub": {
-     "what": "Join Bloom & Boom Arts Spring Camp 2026 at Gogo Village from . A creative spring camp in Dubai where kids explore painting, candle making, soap design, plant di",
-     "when": "March 9–22"
-    }
-   },
-   "headings": [
-    "Category: Spring Break",
-    "Why Spring Camps Are Helpful for Children During School Holidays",
-    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
-    "Bloom & Boom Arts: Spring Camp 2026 in Dubai | Creative Camp for Kids",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/indoor-play-area": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/indoor-play-area",
-   "title": "Indoor Play Area -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Indoor Play Area",
-    "Play-Based Learning Improves Problem-Solving",
-    "Why Indoor Play is Important for Child Development",
-    "Things to Do in Dubai During Eid Al Adha with Kids (2026 Guide)",
-    "🏡 Top Indoor Activities in Dubai for Kids (2026 Guide)",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/indoor-playground": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/indoor-playground",
-   "title": "Indoor Playground -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Indoor Playground",
-    "Play-Based Learning Improves Problem-Solving",
-    "Why Indoor Play is Important for Child Development",
-    "Best Eid Al Adha Activities for Kids in Dubai (Indoor & Outdoor Ideas)",
-    "🏡 Top Indoor Activities in Dubai for Kids (2026 Guide)",
-    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/kids-christmas-party": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/kids-christmas-party",
-   "title": "Kids Christmas Party -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Kids Christmas Party",
-    "Christmas Party in Dubai 2026 – A Magical Festive Celebration at Gogo Village",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/kids-soft-play-area": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/kids-soft-play-area",
-   "title": "Kids Soft Play Area -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Kids Soft Play Area",
-    "Why Indoor Play is Important for Child Development",
-    "Best Eid Al Adha Activities for Kids in Dubai (Indoor & Outdoor Ideas)",
-    "How to Choose the Right Summer Camp in Dubai for Your Child",
-    "Why Spring Camps Are Helpful for Children During School Holidays",
-    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/ramadan": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/ramadan",
-   "title": "Ramadan -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Ramadan",
-    "Ramadan Activities for Kids in Dubai: Fun, Play, and Learning for Ramadan 2026🌙",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/school-trip-dubai": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/school-trip-dubai",
-   "title": "School Trip Dubai -",
-   "h1": "Category: School Trip Dubai",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: School Trip Dubai",
-    "Benefits of School Trips for Children",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
-   ]
-  },
-  "https://gogovillage.ae/category/summer-camp": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/summer-camp",
-   "title": "Summer Camp -",
-   "h1": "Category: Summer Camp",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Summer Camp",
-    "Play-Based Learning Improves Problem-Solving",
-    "How Arts, Crafts, and Play Help Kids Learn During Summer",
-    "Benefits of Summer Camps for Child Development During School Holidays",
-    "How to Choose the Right Summer Camp in Dubai for Your Child",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
-   ]
-  },
-  "https://gogovillage.ae/category/uncategorized": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/uncategorized",
-   "title": "Uncategorized -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Uncategorized",
-    "Top Birthday Party Themes for Kids in Dubai",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/winter-camp": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/winter-camp",
-   "title": "Winter Camp -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Winter Camp",
-    "Winter Camp in Dubai 2026: Three Weeks of Fun, Creativity and Learning at Gogo Village",
-    "Our Address",
-    "Navigation",
-    "Connect With us"
-   ]
-  },
-  "https://gogovillage.ae/category/workshop": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/workshop",
-   "title": "Workshop -",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "Category: Workshop",
-    "Benefits of Creative Workshops for Kids",
     "Our Address",
     "Navigation",
     "Connect With us"
@@ -1893,121 +1636,6 @@
     "CONNECT WITH US"
    ]
   },
-  "https://gogovillage.ae/gogo-summer-camp-dubai-2026/summer-camp-dubai-2026": {
-   "ok": true,
-   "url": "https://gogovillage.ae/gogo-summer-camp-dubai-2026/summer-camp-dubai-2026",
-   "title": "Gogo Summer Camp Dubai for Kids | Gogo Village",
-   "h1": "Gogo Summer Camp Dubai",
-   "description": "Join Gogo Village Summer Camp in Dubai for kids aged 3–9 years. Enjoy weekly themes, workshops, indoor play, arts and crafts, fun activities, and lunch from 6 July to 28 August.",
-   "prices": {
-    "price  day": {
-     "label": "Price: — Day",
-     "prices": [
-      150
-     ]
-    },
-    "price  week": {
-     "label": "Price: — Week",
-     "prices": [
-      550
-     ]
-    },
-    "price  month": {
-     "label": "Price: — Month",
-     "prices": [
-      1800
-     ]
-    }
-   },
-   "offers": {},
-   "dates": {
-    "gogo summer camp dubai june 3 2026": {
-     "what": "Gogo Summer Camp Dubai",
-     "when": "June 3, 2026"
-    },
-    "camp dates 6 july  28 august": {
-     "what": "Camp Dates",
-     "when": "6 July – 28 August"
-    },
-    "week 1 super warriors 6  10 july": {
-     "what": "Week 1: Super Warriors",
-     "when": "6 – 10 July"
-    },
-    "week 2 bon appétit 13  17 july": {
-     "what": "Week 2: Bon Appétit",
-     "when": "13 – 17 July"
-    },
-    "week 3 gogo campers 20  24 july": {
-     "what": "Week 3: Gogo Campers",
-     "when": "20 – 24 July"
-    },
-    "week 4 fashionista 27  31 july": {
-     "what": "Week 4: Fashionista",
-     "when": "27 – 31 July"
-    },
-    "week 5 nostalgic time traveller 3  7 august": {
-     "what": "Week 5: Nostalgic Time Traveller",
-     "when": "3 – 7 August"
-    },
-    "week 6 little picasso 10  14 august": {
-     "what": "Week 6: Little Picasso",
-     "when": "10 – 14 August"
-    },
-    "week 7 builder blocks 17  21 august": {
-     "what": "Week 7: Builder Blocks",
-     "when": "17 – 21 August"
-    },
-    "week 8 waterworld 24  28 august": {
-     "what": "Week 8: Waterworld",
-     "when": "24 – 28 August"
-    },
-    "christmas party at gogo village  2026 december 7 2026": {
-     "what": "Christmas Party at Gogo Village – 2026",
-     "when": "December 7, 2026"
-    },
-    "gogo winter camp dubai 2026  three weeks of winter adventures december 4 2026": {
-     "what": "Gogo Winter Camp Dubai 2026 – Three Weeks of Winter Adventures",
-     "when": "December 4, 2026"
-    },
-    "kids halloween party at gogo village october 2 2026": {
-     "what": "Kids Halloween Party at Gogo Village",
-     "when": "October 2, 2026"
-    },
-    "nandini bagit says august 4 2026": {
-     "what": "Nandini Bagit says:",
-     "when": "August 4, 2026"
-    },
-    "gogovilagegmailcom says august 8 2026": {
-     "what": "gogovilage@gmail.com says:",
-     "when": "August 8, 2026"
-    }
-   },
-   "headings": [
-    "Gogo Summer Camp Dubai",
-    "Creative Fun, Play & Learning for Kids",
-    "Summer Camp Details",
-    "Why Choose Gogo Village Summer Camp?",
-    "Weekly Themes & Daily Activities",
-    "Week 1: Super Warriors",
-    "Week 2: Bon Appétit",
-    "Week 3: Gogo Campers",
-    "Week 4: Fashionista",
-    "Week 5: Nostalgic Time Traveller",
-    "Week 6: Little Picasso",
-    "Week 7: Builder Blocks",
-    "Week 8: Waterworld",
-    "What Your Child Will Enjoy",
-    "Learning Through Play",
-    "A Safe Indoor Summer Camp in Dubai",
-    "Book Your Child’s Spot",
-    "Related Posts",
-    "2 Responses",
-    "Leave a Reply",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
-   ]
-  },
   "https://gogovillage.ae/eid-al-adha-2026-dubai-things-to-do-with-kids": {
    "ok": true,
    "url": "https://gogovillage.ae/eid-al-adha-2026-dubai-things-to-do-with-kids",
@@ -2178,6 +1806,453 @@
     "CONNECT WITH US"
    ]
   },
+  "https://gogovillage.ae/category/events": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/events",
+   "title": "Events -",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "headings": [
+    "Category: Events",
+    "Christmas Party at Gogo Village – 2026",
+    "Gogo Winter Camp Dubai 2026 – Three Weeks of Winter Adventures",
+    "Kids Halloween Party at Gogo Village",
+    "Toddlers Halloween Party 2026 at Gogo Village",
+    "Super Mario Game Quest at Gogo Village",
+    "Back-to-School Friendship Carnival at Gogo Village",
+    "Puppy Rescue Adventure Day at Gogo Village",
+    "Adventure Day in Madagascar at Gogo Village",
+    "Gogo Summer Camp Dubai",
+    "Eid Creative Play Pass at Gogo Village",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/category/eid-al-adha": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/eid-al-adha",
+   "title": "Eid Al Adha -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "join gogo villages eid creative play pass on with 1 creative workshop art  craft free popc": {
+     "what": "Join Gogo Village’s Eid Creative Play Pass on with 1 creative workshop, art & craft, free popcorn, and 1 hour of indoor play for kids in Dubai.",
+     "when": "27 & 28 May"
+    },
+    "enjoy a funfilled eid al adha holiday at gogo village with 4 hours of indoor play arts  cr": {
+     "what": "Enjoy a fun-filled Eid Al Adha holiday at Gogo Village with 4 hours of indoor play, arts & crafts, face painting, and popcorn for kids in Dubai from",
+     "when": "25–31 May."
+    }
+   },
+   "headings": [
+    "Category: Eid Al Adha",
+    "Eid Creative Play Pass at Gogo Village",
+    "Eid Al Adha 4 Hour Fun Pass at Gogo Village",
+    "Eid Al Adha Activities for Kids in Dubai at Gogo Village",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/spring-break": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/spring-break",
+   "title": "Spring Break -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "join bloom  boom arts spring camp 2026 at gogo village from  a creative spring camp in dub": {
+     "what": "Join Bloom & Boom Arts Spring Camp 2026 at Gogo Village from . A creative spring camp in Dubai where kids explore painting, candle making, soap design, plant di",
+     "when": "March 9–22"
+    }
+   },
+   "headings": [
+    "Category: Spring Break",
+    "Why Spring Camps Are Helpful for Children During School Holidays",
+    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
+    "Bloom & Boom Arts: Spring Camp 2026 in Dubai | Creative Camp for Kids",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/halloween-party-dubai-toddlers": {
+   "ok": false,
+   "url": "https://gogovillage.ae/halloween-party-dubai-toddlers",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/birthday-party-checklist-parents-dubai": {
+   "ok": false,
+   "url": "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/eid-al-adha-fun-pass": {
+   "ok": false,
+   "url": "https://gogovillage.ae/eid-al-adha-fun-pass",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/indoor-vs-outdoor-birthday-party-dubai": {
+   "ok": false,
+   "url": "https://gogovillage.ae/indoor-vs-outdoor-birthday-party-dubai",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/carrot-day-kids-event-dubai": {
+   "ok": false,
+   "url": "https://gogovillage.ae/carrot-day-kids-event-dubai",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/happy-easter-event-2026-in-dubai-easter-activities-for-kids-at-gogo-village": {
+   "ok": false,
+   "url": "https://gogovillage.ae/happy-easter-event-2026-in-dubai-easter-activities-for-kids-at-gogo-village",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/benefits-of-summer-camps-for-child-development-during-school-holidays": {
+   "ok": false,
+   "url": "https://gogovillage.ae/benefits-of-summer-camps-for-child-development-during-school-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/how-to-choose-the-right-summer-camp-in-dubai-for-your-child": {
+   "ok": false,
+   "url": "https://gogovillage.ae/how-to-choose-the-right-summer-camp-in-dubai-for-your-child",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/why-spring-camps-are-helpful-for-children-during-school-holidays": {
+   "ok": false,
+   "url": "https://gogovillage.ae/why-spring-camps-are-helpful-for-children-during-school-holidays",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/bloom-boom-arts-spring-camp-2026-in-dubai-creative-camp-for-kids": {
+   "ok": false,
+   "url": "https://gogovillage.ae/bloom-boom-arts-spring-camp-2026-in-dubai-creative-camp-for-kids",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/international-womens-day-event-2026-in-dubai-gogo-village": {
+   "ok": false,
+   "url": "https://gogovillage.ae/international-womens-day-event-2026-in-dubai-gogo-village",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/valentines-day-event-for-kids-in-dubai-fun-at-al-barsha-pond-park": {
+   "ok": false,
+   "url": "https://gogovillage.ae/valentines-day-event-for-kids-in-dubai-fun-at-al-barsha-pond-park",
+   "status": 429,
+   "error": null
+  },
+  "https://gogovillage.ae/category/indoor-play-area": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/indoor-play-area",
+   "title": "Indoor Play Area -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Indoor Play Area",
+    "Play-Based Learning Improves Problem-Solving",
+    "Why Indoor Play is Important for Child Development",
+    "Things to Do in Dubai During Eid Al Adha with Kids (2026 Guide)",
+    "🏡 Top Indoor Activities in Dubai for Kids (2026 Guide)",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/indoor-playground": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/indoor-playground",
+   "title": "Indoor Playground -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Indoor Playground",
+    "Play-Based Learning Improves Problem-Solving",
+    "Why Indoor Play is Important for Child Development",
+    "Best Eid Al Adha Activities for Kids in Dubai (Indoor & Outdoor Ideas)",
+    "🏡 Top Indoor Activities in Dubai for Kids (2026 Guide)",
+    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/kids-christmas-party": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/kids-christmas-party",
+   "title": "Kids Christmas Party -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Kids Christmas Party",
+    "Christmas Party in Dubai 2026 – A Magical Festive Celebration at Gogo Village",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/kids-soft-play-area": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/kids-soft-play-area",
+   "title": "Kids Soft Play Area -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Kids Soft Play Area",
+    "Why Indoor Play is Important for Child Development",
+    "Best Eid Al Adha Activities for Kids in Dubai (Indoor & Outdoor Ideas)",
+    "How to Choose the Right Summer Camp in Dubai for Your Child",
+    "Why Spring Camps Are Helpful for Children During School Holidays",
+    "10 Activities to Do With Your Kids During Spring Break in UAE (2026 Guide for Parents)",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/ramadan": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/ramadan",
+   "title": "Ramadan -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Ramadan",
+    "Ramadan Activities for Kids in Dubai: Fun, Play, and Learning for Ramadan 2026🌙",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/school-trip-dubai": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/school-trip-dubai",
+   "title": "School Trip Dubai -",
+   "h1": "Category: School Trip Dubai",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: School Trip Dubai",
+    "Benefits of School Trips for Children",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/category/summer-camp": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/summer-camp",
+   "title": "Summer Camp -",
+   "h1": "Category: Summer Camp",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Summer Camp",
+    "Play-Based Learning Improves Problem-Solving",
+    "How Arts, Crafts, and Play Help Kids Learn During Summer",
+    "Benefits of Summer Camps for Child Development During School Holidays",
+    "How to Choose the Right Summer Camp in Dubai for Your Child",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
+  "https://gogovillage.ae/category/uncategorized": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/uncategorized",
+   "title": "Uncategorized -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Uncategorized",
+    "Top Birthday Party Themes for Kids in Dubai",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/winter-camp": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/winter-camp",
+   "title": "Winter Camp -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Winter Camp",
+    "Winter Camp in Dubai 2026: Three Weeks of Fun, Creativity and Learning at Gogo Village",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/category/workshop": {
+   "ok": true,
+   "url": "https://gogovillage.ae/category/workshop",
+   "title": "Workshop -",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Category: Workshop",
+    "Benefits of Creative Workshops for Kids",
+    "Our Address",
+    "Navigation",
+    "Connect With us"
+   ]
+  },
+  "https://gogovillage.ae/gogo-summer-camp-dubai-2026/summer-camp-dubai-2026": {
+   "ok": true,
+   "url": "https://gogovillage.ae/gogo-summer-camp-dubai-2026/summer-camp-dubai-2026",
+   "title": "Gogo Summer Camp Dubai for Kids | Gogo Village",
+   "h1": "Gogo Summer Camp Dubai",
+   "description": "Join Gogo Village Summer Camp in Dubai for kids aged 3–9 years. Enjoy weekly themes, workshops, indoor play, arts and crafts, fun activities, and lunch from 6 July to 28 August.",
+   "prices": {
+    "price  day": {
+     "label": "Price: — Day",
+     "prices": [
+      150
+     ]
+    },
+    "price  week": {
+     "label": "Price: — Week",
+     "prices": [
+      550
+     ]
+    },
+    "price  month": {
+     "label": "Price: — Month",
+     "prices": [
+      1800
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {
+    "gogo summer camp dubai june 3 2026": {
+     "what": "Gogo Summer Camp Dubai",
+     "when": "June 3, 2026"
+    },
+    "camp dates 6 july  28 august": {
+     "what": "Camp Dates",
+     "when": "6 July – 28 August"
+    },
+    "week 1 super warriors 6  10 july": {
+     "what": "Week 1: Super Warriors",
+     "when": "6 – 10 July"
+    },
+    "week 2 bon appétit 13  17 july": {
+     "what": "Week 2: Bon Appétit",
+     "when": "13 – 17 July"
+    },
+    "week 3 gogo campers 20  24 july": {
+     "what": "Week 3: Gogo Campers",
+     "when": "20 – 24 July"
+    },
+    "week 4 fashionista 27  31 july": {
+     "what": "Week 4: Fashionista",
+     "when": "27 – 31 July"
+    },
+    "week 5 nostalgic time traveller 3  7 august": {
+     "what": "Week 5: Nostalgic Time Traveller",
+     "when": "3 – 7 August"
+    },
+    "week 6 little picasso 10  14 august": {
+     "what": "Week 6: Little Picasso",
+     "when": "10 – 14 August"
+    },
+    "week 7 builder blocks 17  21 august": {
+     "what": "Week 7: Builder Blocks",
+     "when": "17 – 21 August"
+    },
+    "week 8 waterworld 24  28 august": {
+     "what": "Week 8: Waterworld",
+     "when": "24 – 28 August"
+    },
+    "christmas party at gogo village  2026 december 7 2026": {
+     "what": "Christmas Party at Gogo Village – 2026",
+     "when": "December 7, 2026"
+    },
+    "gogo winter camp dubai 2026  three weeks of winter adventures december 4 2026": {
+     "what": "Gogo Winter Camp Dubai 2026 – Three Weeks of Winter Adventures",
+     "when": "December 4, 2026"
+    },
+    "kids halloween party at gogo village october 2 2026": {
+     "what": "Kids Halloween Party at Gogo Village",
+     "when": "October 2, 2026"
+    },
+    "nandini bagit says august 4 2026": {
+     "what": "Nandini Bagit says:",
+     "when": "August 4, 2026"
+    },
+    "gogovilagegmailcom says august 8 2026": {
+     "what": "gogovilage@gmail.com says:",
+     "when": "August 8, 2026"
+    }
+   },
+   "headings": [
+    "Gogo Summer Camp Dubai",
+    "Creative Fun, Play & Learning for Kids",
+    "Summer Camp Details",
+    "Why Choose Gogo Village Summer Camp?",
+    "Weekly Themes & Daily Activities",
+    "Week 1: Super Warriors",
+    "Week 2: Bon Appétit",
+    "Week 3: Gogo Campers",
+    "Week 4: Fashionista",
+    "Week 5: Nostalgic Time Traveller",
+    "Week 6: Little Picasso",
+    "Week 7: Builder Blocks",
+    "Week 8: Waterworld",
+    "What Your Child Will Enjoy",
+    "Learning Through Play",
+    "A Safe Indoor Summer Camp in Dubai",
+    "Book Your Child’s Spot",
+    "Related Posts",
+    "2 Responses",
+    "Leave a Reply",
+    "OUR ADDRESS",
+    "NAVIGATION",
+    "CONNECT WITH US"
+   ]
+  },
   "https://gogovillage.ae/tag/eid-al-adha-2026": {
    "ok": true,
    "url": "https://gogovillage.ae/tag/eid-al-adha-2026",
@@ -2207,30 +2282,6 @@
    "headings": [
     "Tag: Eid Al Adha Dubai",
     "Things to Do in Dubai During Eid Al Adha with Kids (2026 Guide)",
-    "OUR ADDRESS",
-    "NAVIGATION",
-    "CONNECT WITH US"
-   ]
-  },
-  "https://gogovillage.ae/category/events": {
-   "ok": true,
-   "url": "https://gogovillage.ae/category/events",
-   "title": "Events -",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "headings": [
-    "Category: Events",
-    "Christmas Party at Gogo Village – 2026",
-    "Gogo Winter Camp Dubai 2026 – Three Weeks of Winter Adventures",
-    "Kids Halloween Party at Gogo Village",
-    "Toddlers Halloween Party 2026 at Gogo Village",
-    "Super Mario Game Quest at Gogo Village",
-    "Back-to-School Friendship Carnival at Gogo Village",
-    "Puppy Rescue Adventure Day at Gogo Village",
-    "Adventure Day in Madagascar at Gogo Village",
-    "Gogo Summer Camp Dubai",
-    "Eid Creative Play Pass at Gogo Village",
     "OUR ADDRESS",
     "NAVIGATION",
     "CONNECT WITH US"
@@ -2310,11 +2361,6 @@
   "https://gogovillage.ae/super-mario-game-quest-dubai",
   "https://gogovillage.ae/tag/eid-al-adha-2026",
   "https://gogovillage.ae/tag/eid-al-adha-dubai",
-  "https://gogovillage.ae/tag/eid-al-adha-uae",
-  "https://gogovillage.ae/tag/eid-holiday-dubai",
-  "https://gogovillage.ae/tag/indoor-play-area-dubai",
-  "https://gogovillage.ae/tag/kids-activities-dubai",
-  "https://gogovillage.ae/tag/things-to-do-with-kids-dubai",
   "https://gogovillage.ae/terms-and-conditions",
   "https://gogovillage.ae/toddlers-access",
   "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village",
@@ -2328,6 +2374,132 @@
   "https://gogovillage.ae/workshop",
   "https://gogovillage.ae/wp-content/uploads/2026/11/Gogo_Indoor_Birthday_Package.pdf"
  ],
+ "owner": "",
+ "home": "https://gogovillage.ae/",
+ "images": [
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/12/Gogo_Winter_Camp_2000x647.webp",
+   "alt": "Gogo_Winter_Camp_2000x647",
+   "w": 2000
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
+   "alt": "Mommy Wellness at Gogo Village",
+   "w": 2204
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-30-at-12.56.42-PM.jpeg",
+   "alt": "WhatsApp Image 2026-03-30 at 12.56.42 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.53-PM.jpeg",
+   "alt": "WhatsApp Image 2026-04-01 at 3.57.53 PM",
+   "w": 1600
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
+   "alt": "Villagers Access",
+   "w": 1278
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/birthday-cake-with-party-accessories-confetti-blue-background_11zon-1536x1024.webp",
+   "alt": "Kids Birthday Party",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
+   "alt": "Kids Workshop",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg",
+   "alt": "Cafe",
+   "w": 1280
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
+   "alt": "Toddlers Access",
+   "w": 1276
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg",
+   "alt": "Cars themed outdoor kids birthday party in Dubai with custom decorations and character-inspired setup.",
+   "w": 956
+  },
+  {
+   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
+   "alt": "truck-theme-kids-birthday-party-dubai-gogo-village",
+   "w": 1600
+  }
+ ],
+ "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
+ "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
+ "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
+ "sitemap": {
+  "https://gogovillage.ae/christmas-kids-party-dubai-2026/": "2026-12-07T09:54:48+00:00",
+  "https://gogovillage.ae/kids-christmas-party-dubai-2026/": "2026-12-07T09:07:56+00:00",
+  "https://gogovillage.ae/gogo-winter-camp-dubai-2026/": "2026-12-04T12:25:16+00:00",
+  "https://gogovillage.ae/winter-camp-in-dubai-2026/": "2026-12-04T10:23:37+00:00",
+  "https://gogovillage.ae/kids-halloween-party-at-gogo-village/": "2026-10-02T13:40:44+00:00",
+  "https://gogovillage.ae/halloween-party-at-gogo-village/": "2026-10-02T13:10:51+00:00",
+  "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village/": "2026-10-02T08:25:04+00:00",
+  "https://gogovillage.ae/halloween-party-dubai-toddlers/": "2026-10-02T07:45:41+00:00",
+  "https://gogovillage.ae/super-mario-game-quest-dubai/": "2026-08-15T13:50:09+00:00",
+  "https://gogovillage.ae/back-to-school-friendship-carnival-dubai/": "2026-08-08T09:27:02+00:00",
+  "https://gogovillage.ae/puppy-rescue-adventure-day-dubai/": "2026-07-30T10:07:02+00:00",
+  "https://gogovillage.ae/adventure-day-in-madagascar-dubai/": "2026-07-21T07:07:00+00:00",
+  "https://gogovillage.ae/benefits-of-school-trips-for-children/": "2026-06-27T11:07:30+00:00",
+  "https://gogovillage.ae/birthday-party-checklist-parents-dubai/": "2026-06-12T09:45:42+00:00",
+  "https://gogovillage.ae/best-kids-birthday-party-themes-in-dubai/": "2026-06-11T13:52:47+00:00",
+  "https://gogovillage.ae/play-based-learning-improves-problem-solving/": "2026-06-09T13:54:55+00:00",
+  "https://gogovillage.ae/arts-crafts-play-help-kids-learn-during-summer/": "2026-06-03T12:29:05+00:00",
+  "https://gogovillage.ae/gogo-summer-camp-dubai-2026/": "2026-06-03T08:20:08+00:00",
+  "https://gogovillage.ae/eid-al-adha-2026-dubai-things-to-do-with-kids/": "2026-05-21T08:34:56+00:00",
+  "https://gogovillage.ae/eid-al-adha-activities-kids-dubai-2026/": "2026-05-21T08:13:51+00:00",
+  "https://gogovillage.ae/eid-creative-play-pass-at-gogo-village/": "2026-05-15T12:49:04+00:00",
+  "https://gogovillage.ae/eid-al-adha-fun-pass/": "2026-05-15T12:34:18+00:00",
+  "https://gogovillage.ae/eid-al-adha-activities-kids-dubai/": "2026-05-15T11:42:10+00:00",
+  "https://gogovillage.ae/benefits-of-creative-workshops-for-kids/": "2026-05-13T11:36:33+00:00",
+  "https://gogovillage.ae/why-indoor-play-is-important-for-child-development/": "2026-05-12T07:14:52+00:00",
+  "https://gogovillage.ae/indoor-vs-outdoor-birthday-party-dubai/": "2026-05-11T07:15:21+00:00",
+  "https://gogovillage.ae/top-indoor-activities-in-dubai-for-kids-2026-guide/": "2026-04-16T07:38:48+00:00",
+  "https://gogovillage.ae/earth-day-activities-kids-dubai/": "2026-04-10T12:21:36+00:00",
+  "https://gogovillage.ae/carrot-day-kids-event-dubai/": "2026-03-31T08:32:50+00:00",
+  "https://gogovillage.ae/happy-easter-event-2026-in-dubai-easter-activities-for-kids-at-gogo-village/": "2026-03-27T09:43:27+00:00",
+  "https://gogovillage.ae/benefits-of-summer-camps-for-child-development-during-school-holidays/": "2026-03-23T08:49:21+00:00",
+  "https://gogovillage.ae/ramadan-activities-for-kids-in-dubai-fun-play-and-learning-for-ramadan-2026%f0%9f%8c%99/": "2026-03-17T06:20:22+00:00",
+  "https://gogovillage.ae/how-to-choose-the-right-summer-camp-in-dubai-for-your-child/": "2026-03-07T11:42:19+00:00",
+  "https://gogovillage.ae/why-spring-camps-are-helpful-for-children-during-school-holidays/": "2026-03-06T11:08:14+00:00",
+  "https://gogovillage.ae/10-activities-to-do-with-your-kids-during-spring-break-in-uae-2026-guide-for-parents/": "2026-03-05T06:15:36+00:00",
+  "https://gogovillage.ae/bloom-boom-arts-spring-camp-2026-in-dubai-creative-camp-for-kids/": "2026-03-05T06:12:30+00:00",
+  "https://gogovillage.ae/international-womens-day-event-2026-in-dubai-gogo-village/": "2026-02-24T08:44:34+00:00",
+  "https://gogovillage.ae/valentines-day-event-for-kids-in-dubai-fun-at-al-barsha-pond-park/": "2026-02-23T08:02:08+00:00",
+  "https://gogovillage.ae/unraveling-the-secrets-to-hosting-a-standard-birthday-party-for-kids-a-professional-guide/": "2026-02-23T07:39:20+00:00",
+  "https://gogovillage.ae/": "2026-12-04T11:17:08+00:00",
+  "https://gogovillage.ae/blog/": "2026-12-04T11:13:06+00:00",
+  "https://gogovillage.ae/toddlers-access/": "2026-11-18T07:37:20+00:00",
+  "https://gogovillage.ae/events/": "2026-06-16T12:07:56+00:00",
+  "https://gogovillage.ae/ice-skating/": "2026-06-16T12:06:30+00:00",
+  "https://gogovillage.ae/kids-birthday-packages/": "2026-06-16T11:54:08+00:00",
+  "https://gogovillage.ae/lava-dance/": "2026-06-16T11:45:11+00:00",
+  "https://gogovillage.ae/outdoor-birthday-party/": "2026-06-16T11:42:06+00:00",
+  "https://gogovillage.ae/summer-camp/": "2026-06-16T11:39:17+00:00",
+  "https://gogovillage.ae/workshop/": "2026-06-16T11:37:33+00:00",
+  "https://gogovillage.ae/villagers-access/": "2026-06-16T11:36:03+00:00",
+  "https://gogovillage.ae/school-trip/": "2026-06-16T11:32:27+00:00",
+  "https://gogovillage.ae/hello-theme-6/": "2026-04-14T12:39:16+00:00",
+  "https://gogovillage.ae/contact-us/": "2026-04-01T06:34:02+00:00",
+  "https://gogovillage.ae/terms-and-conditions/": "2026-03-19T12:11:39+00:00",
+  "https://gogovillage.ae/elementor-hf/footer/": "2026-12-05T06:53:36+00:00",
+  "https://gogovillage.ae/elementor-hf/header-1/": "2026-05-23T09:37:22+00:00",
+  "https://gogovillage.ae/elementor-hf/self-header/": "2026-02-21T07:36:29+00:00"
+ },
  "knownUrls": [
   "https://gogovillage.ae/birthday-party-checklist-parents-dubai",
   "https://gogovillage.ae/blog",
@@ -2617,130 +2789,5 @@
    "on  children can enjoy a creative workshop art  craft free popcorn and 1 hour of indoor pl",
    "event dates 27  28 may"
   ]
- },
- "images": [
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.52-PM.jpeg",
-   "alt": "WhatsApp Image 2026-04-01 at 3.57.52 PM",
-   "w": 1600
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/12/Gogo_Winter_Camp_2000x647.webp",
-   "alt": "Gogo_Winter_Camp_2000x647",
-   "w": 2000
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/11/Mommy-Wellness-at-Gogo-Village.webp",
-   "alt": "Mommy Wellness at Gogo Village",
-   "w": 2204
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-30-at-12.56.42-PM.jpeg",
-   "alt": "WhatsApp Image 2026-03-30 at 12.56.42 PM",
-   "w": 1600
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-01-at-3.57.53-PM.jpeg",
-   "alt": "WhatsApp Image 2026-04-01 at 3.57.53 PM",
-   "w": 1600
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-17-at-9.58.11-AM-e1771827657719.jpeg",
-   "alt": "Villagers Access",
-   "w": 1278
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/birthday-cake-with-party-accessories-confetti-blue-background_11zon-1536x1024.webp",
-   "alt": "Kids Birthday Party",
-   "w": 1280
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/teacher-telling-his-pupils-about-sculpting-clay-figures_11zon-1536x1024.webp",
-   "alt": "Kids Workshop",
-   "w": 1280
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/Enhanced-WhatsApp-Image-2026-02-08-at-2.15.49-PM-e1771827514173-1536x1018.jpeg",
-   "alt": "Cafe",
-   "w": 1280
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/toddlers-access-e1771827609423.jpeg",
-   "alt": "Toddlers Access",
-   "w": 1276
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/enhanced-WhatsApp-Image-2025-06-26-at-1.13.13-PM-e1771225714406.jpeg",
-   "alt": "Cars themed outdoor kids birthday party in Dubai with custom decorations and character-inspired setup.",
-   "w": 956
-  },
-  {
-   "src": "https://gogovillage.ae/wp-content/uploads/2026/02/jpg.02-2130-scaled.jpg",
-   "alt": "truck-theme-kids-birthday-party-dubai-gogo-village",
-   "w": 1600
-  }
- ],
- "ogImage": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo.jpeg",
- "logo": "https://gogovillage.ae/wp-content/uploads/2026/01/gogo-village-logo_edited.svg",
- "icon": "https://gogovillage.ae/wp-content/uploads/2026/03/cropped-image-1-180x180.png",
- "home": "https://gogovillage.ae/",
- "sitemap": {
-  "https://gogovillage.ae/christmas-kids-party-dubai-2026/": "2026-12-07T09:54:48+00:00",
-  "https://gogovillage.ae/kids-christmas-party-dubai-2026/": "2026-12-07T09:07:56+00:00",
-  "https://gogovillage.ae/gogo-winter-camp-dubai-2026/": "2026-12-04T12:25:16+00:00",
-  "https://gogovillage.ae/winter-camp-in-dubai-2026/": "2026-12-04T10:23:37+00:00",
-  "https://gogovillage.ae/kids-halloween-party-at-gogo-village/": "2026-10-02T13:40:44+00:00",
-  "https://gogovillage.ae/halloween-party-at-gogo-village/": "2026-10-02T13:10:51+00:00",
-  "https://gogovillage.ae/toddlers-halloween-party-2026-at-gogo-village/": "2026-10-02T08:25:04+00:00",
-  "https://gogovillage.ae/halloween-party-dubai-toddlers/": "2026-10-02T07:45:41+00:00",
-  "https://gogovillage.ae/super-mario-game-quest-dubai/": "2026-08-15T13:50:09+00:00",
-  "https://gogovillage.ae/back-to-school-friendship-carnival-dubai/": "2026-08-08T09:27:02+00:00",
-  "https://gogovillage.ae/puppy-rescue-adventure-day-dubai/": "2026-07-30T10:07:02+00:00",
-  "https://gogovillage.ae/adventure-day-in-madagascar-dubai/": "2026-07-21T07:07:00+00:00",
-  "https://gogovillage.ae/benefits-of-school-trips-for-children/": "2026-06-27T11:07:30+00:00",
-  "https://gogovillage.ae/birthday-party-checklist-parents-dubai/": "2026-06-12T09:45:42+00:00",
-  "https://gogovillage.ae/best-kids-birthday-party-themes-in-dubai/": "2026-06-11T13:52:47+00:00",
-  "https://gogovillage.ae/play-based-learning-improves-problem-solving/": "2026-06-09T13:54:55+00:00",
-  "https://gogovillage.ae/arts-crafts-play-help-kids-learn-during-summer/": "2026-06-03T12:29:05+00:00",
-  "https://gogovillage.ae/gogo-summer-camp-dubai-2026/": "2026-06-03T08:20:08+00:00",
-  "https://gogovillage.ae/eid-al-adha-2026-dubai-things-to-do-with-kids/": "2026-05-21T08:34:56+00:00",
-  "https://gogovillage.ae/eid-al-adha-activities-kids-dubai-2026/": "2026-05-21T08:13:51+00:00",
-  "https://gogovillage.ae/eid-creative-play-pass-at-gogo-village/": "2026-05-15T12:49:04+00:00",
-  "https://gogovillage.ae/eid-al-adha-fun-pass/": "2026-05-15T12:34:18+00:00",
-  "https://gogovillage.ae/eid-al-adha-activities-kids-dubai/": "2026-05-15T11:42:10+00:00",
-  "https://gogovillage.ae/benefits-of-creative-workshops-for-kids/": "2026-05-13T11:36:33+00:00",
-  "https://gogovillage.ae/why-indoor-play-is-important-for-child-development/": "2026-05-12T07:14:52+00:00",
-  "https://gogovillage.ae/indoor-vs-outdoor-birthday-party-dubai/": "2026-05-11T07:15:21+00:00",
-  "https://gogovillage.ae/top-indoor-activities-in-dubai-for-kids-2026-guide/": "2026-04-16T07:38:48+00:00",
-  "https://gogovillage.ae/earth-day-activities-kids-dubai/": "2026-04-10T12:21:36+00:00",
-  "https://gogovillage.ae/carrot-day-kids-event-dubai/": "2026-03-31T08:32:50+00:00",
-  "https://gogovillage.ae/happy-easter-event-2026-in-dubai-easter-activities-for-kids-at-gogo-village/": "2026-03-27T09:43:27+00:00",
-  "https://gogovillage.ae/benefits-of-summer-camps-for-child-development-during-school-holidays/": "2026-03-23T08:49:21+00:00",
-  "https://gogovillage.ae/ramadan-activities-for-kids-in-dubai-fun-play-and-learning-for-ramadan-2026%f0%9f%8c%99/": "2026-03-17T06:20:22+00:00",
-  "https://gogovillage.ae/how-to-choose-the-right-summer-camp-in-dubai-for-your-child/": "2026-03-07T11:42:19+00:00",
-  "https://gogovillage.ae/why-spring-camps-are-helpful-for-children-during-school-holidays/": "2026-03-06T11:08:14+00:00",
-  "https://gogovillage.ae/10-activities-to-do-with-your-kids-during-spring-break-in-uae-2026-guide-for-parents/": "2026-03-05T06:15:36+00:00",
-  "https://gogovillage.ae/bloom-boom-arts-spring-camp-2026-in-dubai-creative-camp-for-kids/": "2026-03-05T06:12:30+00:00",
-  "https://gogovillage.ae/international-womens-day-event-2026-in-dubai-gogo-village/": "2026-02-24T08:44:34+00:00",
-  "https://gogovillage.ae/valentines-day-event-for-kids-in-dubai-fun-at-al-barsha-pond-park/": "2026-02-23T08:02:08+00:00",
-  "https://gogovillage.ae/unraveling-the-secrets-to-hosting-a-standard-birthday-party-for-kids-a-professional-guide/": "2026-02-23T07:39:20+00:00",
-  "https://gogovillage.ae/": "2026-12-04T11:17:08+00:00",
-  "https://gogovillage.ae/blog/": "2026-12-04T11:13:06+00:00",
-  "https://gogovillage.ae/toddlers-access/": "2026-11-18T07:37:20+00:00",
-  "https://gogovillage.ae/events/": "2026-06-16T12:07:56+00:00",
-  "https://gogovillage.ae/ice-skating/": "2026-06-16T12:06:30+00:00",
-  "https://gogovillage.ae/kids-birthday-packages/": "2026-06-16T11:54:08+00:00",
-  "https://gogovillage.ae/lava-dance/": "2026-06-16T11:45:11+00:00",
-  "https://gogovillage.ae/outdoor-birthday-party/": "2026-06-16T11:42:06+00:00",
-  "https://gogovillage.ae/summer-camp/": "2026-06-16T11:39:17+00:00",
-  "https://gogovillage.ae/workshop/": "2026-06-16T11:37:33+00:00",
-  "https://gogovillage.ae/villagers-access/": "2026-06-16T11:36:03+00:00",
-  "https://gogovillage.ae/school-trip/": "2026-06-16T11:32:27+00:00",
-  "https://gogovillage.ae/hello-theme-6/": "2026-04-14T12:39:16+00:00",
-  "https://gogovillage.ae/contact-us/": "2026-04-01T06:34:02+00:00",
-  "https://gogovillage.ae/terms-and-conditions/": "2026-03-19T12:11:39+00:00",
-  "https://gogovillage.ae/elementor-hf/footer/": "2026-12-05T06:53:36+00:00",
-  "https://gogovillage.ae/elementor-hf/header-1/": "2026-05-23T09:37:22+00:00",
-  "https://gogovillage.ae/elementor-hf/self-header/": "2026-02-21T07:36:29+00:00"
  }
 }

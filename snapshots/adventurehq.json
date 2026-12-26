@@ -1,116 +1,72 @@
 {
- "checkedAt": "2026-12-26T12:35:52.479Z",
+ "checkedAt": "2026-12-26T20:50:21.687Z",
  "pages": {
   "https://adventurehq.ae": {
    "ok": true,
    "url": "https://adventurehq.ae",
    "title": "Adventure HQ - Outdoor Gear, Equipment, and Experiences",
-   "h1": "",
+   "h1": "Adventure HQ",
    "description": "Shop online at Adventure HQ UAE. We offer a wide range of outdoor gear, equipment, & unforgettable experiences. Find everything you need for your next adventure. Visit now!",
    "prices": {},
    "offers": {},
-   "dates": {},
+   "dates": {
+    "backpack buying guide june 8 2026": {
+     "what": "Backpack Buying Guide",
+     "when": "June 8, 2026"
+    },
+    "how to choose a perfect skateboard july 5 2024": {
+     "what": "How to Choose a Perfect Skateboard?",
+     "when": "July 5, 2024"
+    },
+    "how to train yourself for kayaking july 5 2024": {
+     "what": "How To Train Yourself For Kayaking",
+     "when": "July 5, 2024"
+    }
+   },
    "headings": [
-    "Added To Cart",
-    "",
+    "Adventure HQ",
+    "Slideshow",
     "Shop By Brand",
     "Trespass - Made for the Outdoors",
-    "Trespass Mens Ski Jacket Joseph, Black",
-    "Trespass Straiton II Men's Snow Boots - Black",
-    "Trespass Unisex Packaway Waterproof Trousers Qikpac, Black",
-    "TRESPASS Unify Unisex Super Soft Long Sleeve Thermal Baselayer Top, Navy",
-    "Trespass Briar Kids Waterproof Jacket, Black",
-    "Trespass Kids Waterproof Snow Boots Strachan II, Navy",
-    "Trespass Qikpac Unisex Packaway Waterproof Jacket, Moss",
-    "Trespass 33 Litre Rucksack Trek 33, Ash X",
-    "Trespass Unisex Water Resistant Snow Boots DoDo, Black",
-    "TRESPASS Douglas Men's Ski Gloves, Black",
-    "Trespass Mens Ultra Reflective Active Jacket Zig, Silver Reflective",
-    "TRESPASS Wise360 Unisex Quick Dry 1/2 Zip Long Sleeve Thermal Top, Black",
-    "Trespass Mens Finley Mid Waterproof Hiking Boots, Coffee",
-    "Trespass Kids Waterproof Trousers Qikpac, Black",
-    "Trespass Miran Active Hybrid Gilet Women's Insulated Vest - Miran - Active Hybrid Gilet",
-    "Trespass Trek 66 Litre Hiking Rucksack - Ash",
-    "Trespass 33 Litre Rucksack Trek 33, Electric Blue",
-    "Trespass Kian Kids' Softshell Jacket - Black",
     "Regatta - Made for the Outdoors",
-    "Regatta Men's Evander Waterproof Insulated Jacket, Dark Khaki Black",
-    "DARE 2B Kids' Pow III Insulated Ski Pants, Navy",
-    "Regatta Men's Samaris III Walking Boots, Black Granite",
-    "Regatta Men's Maltrek Waterproof Insulated Jacket, Burnt Henna",
-    "DARE 2B Kids' Pow II Baselayer Set, Black",
-    "DARE 2B Women's Acute Waterproof Ski Gloves, Black",
-    "DARE 2B Men's Assimilate VI Stretch Midlayer, Abbeystone",
-    "Regatta Kids' Pack It Waterproof Packaway Jacket, Cabaret Pink",
-    "Regatta Women's Marizion Quilted Gilet, Black",
-    "DARE 2B Men's Altitude Guard 3 Layer Ski Pants, Black",
-    "DARE 2B Kids' Chill Ski Jacket, Navy",
-    "Regatta Men's Edgepoint IV Low Walking Shoes, Granite",
-    "Regatta Kids' Hooded Marizion Padded Jacket, Navy Powder Lilac",
-    "DARE 2B Men's In The Zone III Legging, Charcoal Grey Marl",
-    "DARE 2B Men's Power Up IV Jersey, Navy",
-    "DARE 2B Men's In The Zone II Long Sleeved Base Layer Top, Charcoal Grey Marl",
-    "Regatta Men's Hadfield Full Zip Fleece, Dark Khaki",
-    "DARE 2B Kids' FreeHand Half Zip Fleece, Dusky Blue",
-    "Regatta Geo Softshell Trouser Men's Waterproof Hiking Pants - Ash",
-    "DARE 2B Men's Baseplate III Ski Pants, Dusky Blue",
-    "DARE 2B Kids' Rodeo Snowsuit, Huckleberry",
-    "DARE 2B Men's Speed III Ski Jacket, Dusky Blue",
-    "DARE 2B Men's Apex 3 Layer Jacket, Dark Cumin",
-    "DARE 2B Men's Lightweight Cycle Gloves, Black",
-    "REGATTA Men's Aldthorn Gilet, Navy Blue",
-    "Regatta Kids' Hooded Marizion Padded Jacket, Golden Cypress Aviator Blue",
-    "Regatta Boys Trekktain 3 in 1 II Jacket, Aviator Blue Golden Cypress",
-    "Regatta Women's Samaris III Walking Boots, Black Aqua",
-    "Regatta Kids' Pack It Waterproof Packaway Jacket, Midnight",
-    "DARE 2B Men's Pedal It Out II Jersey, Charcoal",
-    "REGATTA Women's Highton Waterproof Overtrousers, Black",
-    "REGATTA Blackfell IV 45L Backpack, Black",
-    "DARE 2B Men's Ultra Bibbed Cycling Shorts, Black",
-    "Regatta Men's Geo Softshell Trouser, Navy",
-    "DARE 2B Men's Ultra Cycling Shorts, Black",
-    "DARE 2B Men's Pedal It Out II Jersey, Arabian Spice",
-    "DARE 2B Men's Power Up IV Jersey, Arabian Spice"
+    "Garmin - Explore Without Limits",
+    "EcoFlow - Stay Powered, Stay Ready.",
+    "Find Your Perfect Ride",
+    "Outdoor Travel Deals",
+    "Expert Advice",
+    "Search"
    ]
   },
   "https://adventurehq.ae/pages/adventurezone": {
    "ok": true,
    "url": "https://adventurehq.ae/pages/adventurezone",
-   "title": "adventurezone — Adventure HQ",
-   "h1": "",
+   "title": "adventurezone – Adventure HQ",
+   "h1": "Best Kids Activities in Dubai - Adventure Zone",
    "description": "",
    "prices": {},
    "offers": {},
    "dates": {},
    "headings": [
-    "Added To Cart",
-    "",
+    "Slideshow",
     "Adventure Activities",
     "Climbing Pinnacle",
     "High Ropes",
     "Low Ropes",
     "Themed Funwalls",
     "Trampoline Park",
-    "Ninja Course",
-    "Trampoline",
-    "Soft Play Area",
     "Best Kids Activities in Dubai - Adventure Zone",
     "Kids' Birthday Packages",
     "The Experience",
     "Customer Reviews",
-    "Categories",
-    "Adventure Zone",
-    "Let us Help You",
-    "Sign up For Newsletter",
-    "Added to your cart:"
+    "Search"
    ]
   }
  },
  "social": {
   "facebook": "https://www.facebook.com/AdventureHQme",
   "instagram": "https://www.instagram.com/adventurehq",
-  "tiktok": "https://www.tiktok.com/@adventurehqae",
-  "youtube": "https://www.youtube.com/user/AdventureHQ"
+  "youtube": "https://www.youtube.com/user/AdventureHQ",
+  "tiktok": "https://www.tiktok.com/@adventurehqae"
  },
  "allPaths": [
   "https://adventurehq.ae",
@@ -629,59 +585,24 @@
  "home": "https://adventurehq.ae/",
  "images": [
   {
-   "src": "https://adventurehq.ae/cdn/shop/files/AdventureHQ-DSF-241226_Web-1980-x-723_1216x444.jpg?v=1798185658",
-   "alt": "ahq",
-   "w": 1216
+   "src": "https://adventurehq.ae/cdn/shop/files/AdventureHQ-DSF-241226_Web-1980-x-723.jpg?v=1798185658&width=1600",
+   "alt": "",
+   "w": 1280
   },
   {
-   "src": "https://adventurehq.ae/cdn/shop/files/AdventureHQ-DSF-241226_Web1250-x-600_800x384.jpg?v=1798185657",
-   "alt": "ahq",
-   "w": 800
+   "src": "https://adventurehq.ae/cdn/shop/files/cannondale-_218x84_0dc96202-514b-4536-9d7e-c73590382ea7.png?v=1711432577&width=1600",
+   "alt": "",
+   "w": 727
   },
   {
-   "src": "https://adventurehq.ae/cdn/shop/files/1980X723_702454ac-2465-4814-b9f6-0565e28aeb23_1215x444.jpg?v=1793954860",
-   "alt": "ahq",
-   "w": 1215
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/1250X600_f3706e86-69ad-4404-b2fc-185e71414597_800x385.jpg?v=1793954880",
-   "alt": "ahq",
-   "w": 800
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/Desk_whiteduck-02_1215x444.jpg?v=1796629652",
-   "alt": "ahq",
-   "w": 1215
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/Mobile_whiteduck-01_800x385.jpg?v=1796629651",
-   "alt": "ahq",
-   "w": 800
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/Regatta_banner-02_1217x444.jpg?v=1792762838",
-   "alt": "ahq",
-   "w": 1216
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/Regatta_banner-01_800x385.jpg?v=1792762861",
-   "alt": "ahq",
-   "w": 800
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/desk_Fenix-01_1215x444_crop_center.jpg?v=1789453374",
-   "alt": "ahq",
-   "w": 1215
-  },
-  {
-   "src": "https://adventurehq.ae/cdn/shop/files/REV_Santini_new_web_banner_1215x361_crop_center.jpg?v=1740120763",
-   "alt": "ahq",
-   "w": 1215
+   "src": "https://adventurehq.ae/cdn/shop/files/desk_Fenix-01.jpg?v=1789453374&width=1600",
+   "alt": "",
+   "w": 1280
   }
  ],
  "ogImage": "",
- "logo": "https://adventurehq.ae/cdn/shop/files/AHQ_Dual_AE_cmyk_290x103_c547334e-0480-4a5c-9ecb-681f55fe736b_290x103.png?v=1658898757",
- "icon": "https://cdn.pushowl.com/images/tr:cm-pad_resize,w-192,h-192,bg-FFFFFF00/adventure-hq/default-5973e269-4585-46e8-88e3-3487c48c6eab-pnglogo.png?ik-s=fca88dca79e598d69514e87552d4de8813279df9",
+ "logo": "https://adventurehq.ae/cdn/shop/t/256/assets/ahq-logo.webp?v=3606567237810162481798300870",
+ "icon": "https://adventurehq.ae/cdn/shop/t/256/assets/ahq-icon-180.png?v=64758108140282035611798300870",
  "sitemap": null,
  "knownUrls": [
   "https://adventurehq.ae/account/login",
@@ -1227,6 +1148,10 @@
   "offers": [
    "garmin payday sale  upto 40 off"
   ],
-  "dates": []
+  "dates": [
+   "backpack buying guide june 8 2026",
+   "how to choose a perfect skateboard july 5 2024",
+   "how to train yourself for kayaking july 5 2024"
+  ]
  }
 }
