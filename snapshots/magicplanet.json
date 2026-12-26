@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T05:32:26.244Z",
+ "checkedAt": "2026-12-26T12:35:52.479Z",
  "pages": {
   "https://www.magicplanetmena.com/en-ae": {
    "ok": true,
@@ -597,17 +597,6 @@
     "Help and support"
    ]
   },
-  "https://www.magicplanetmena.com/en-ae/topup/select": {
-   "ok": true,
-   "url": "https://www.magicplanetmena.com/en-ae/topup/select",
-   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
-   "h1": "",
-   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
   "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits": {
    "ok": true,
    "url": "https://www.magicplanetmena.com/en-ae/groups-and-parties/school-visits",
@@ -690,6 +679,17 @@
     "Explore",
     "Help and support"
    ]
+  },
+  "https://www.magicplanetmena.com/en-ae/topup/select": {
+   "ok": true,
+   "url": "https://www.magicplanetmena.com/en-ae/topup/select",
+   "title": "Magic Planet Indoor Games & Attractions | Magic Planet UAE",
+   "h1": "",
+   "description": "Enjoy exciting arcade games, bowling, and family entertainment at Magic Planet UAE. Discover fun-filled indoor attractions for kids, teens, and families.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://www.magicplanetmena.com/en-ae/offers-and-promotions/magic-planet-outdoor": {
    "ok": true,
@@ -899,7 +899,9 @@
    "prices": {},
    "offers": {},
    "dates": {},
-   "headings": []
+   "headings": [
+    "Add card number"
+   ]
   },
   "https://www.magicplanetmena.com/en-ae/explore-magic-planet/games/redemption-games": {
    "ok": true,

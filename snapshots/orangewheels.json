@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T05:32:26.244Z",
+ "checkedAt": "2026-12-26T12:35:52.479Z",
  "pages": {
   "https://orangewheels.com/en": {
    "ok": true,
@@ -64,13 +64,13 @@
     "Cake cutting ceremony",
     "One complimentary adult access per child",
     "Themed Parties",
-    "Princess Fantasy",
     "Under the Sea",
     "Jungle Safari",
     "Space Odyssey",
     "Carnival Extravaganza",
     "Paw Patrol",
     "Superhero Adventure",
+    "Princess Fantasy",
     "What Our Guests Are Saying",
     "Plan Your Party Today!",
     "Frequently Asked Questions",
@@ -369,20 +369,20 @@
     }
    },
    "offers": {
-    "15 discount on ultra birthday party package": "15% Discount on Ultra Birthday Party Package",
-    "10 discount on everything else": "10% Discount on Everything Else"
+    "10 discount on everything else": "10% Discount on Everything Else",
+    "15 discount on ultra birthday party package": "15% Discount on Ultra Birthday Party Package"
    },
    "dates": {},
    "headings": [
     "Unlock a World of Play with Orange Club Membership Plan",
     "Become a Member for Just AED 739/Month",
-    "Daily Access: 2 hours Stay N Play",
-    "15% Discount on Ultra Birthday Party Package",
     "10% Discount on Everything Else",
     "Access to All Orange Wheels locations in the UAE (except Global Village branch)",
     "Exclusive Discounts for Orange Club members",
     "Access to Tinker Tots AM (A Developmental Program for Toddler-Guardian Engagement)",
     "Access to 5PM Club (Daily Afterschool Programme for Curious Young Minds)",
+    "Daily Access: 2 hours Stay N Play",
+    "15% Discount on Ultra Birthday Party Package",
     "Why Orange Wheels Stands Out?",
     "Bringing the Outdoors Indoors",
     "Safe and Clean Environment",
@@ -753,9 +753,38 @@
     "Register Now",
     "FOLLOW US"
    ]
+  },
+  "https://orangewheels.com/en/promotions/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/parenting",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/pages/winter-camp",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/promotions/pages/winter-camp": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/promotions/pages/winter-camp",
+   "status": 403,
+   "error": null
+  },
+  "https://orangewheels.com/en/pages/parenting": {
+   "ok": false,
+   "url": "https://orangewheels.com/en/pages/parenting",
+   "status": 403,
+   "error": null
   }
  },
- "social": {},
+ "social": {
+  "youtube": "https://www.youtube.com/s/player/e03ac44d/www-widgetapi.vflset/www-widgetapi.js",
+  "facebook": "https://facebook.com/orangewheelsuae",
+  "instagram": "https://instagram.com/orangewheelsuae",
+  "tiktok": "https://www.tiktok.com/@orangewheelsuae"
+ },
  "allPaths": [
   "https://orangewheels.com",
   "https://orangewheels.com/about",
