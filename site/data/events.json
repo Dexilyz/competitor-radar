@@ -1,5 +1,226 @@
 [
  {
+  "id": "d00c636a65ec",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Stock Yards",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Stock Yards»"
+  },
+  "url": "https://playactivate.com/location/toronto-stockyards/birthday-parties",
+  "key": "https://playactivate.com/location/toronto-stockyards/birthday-parties",
+  "where": "Birthday Parties in Stock Yards",
+  "items": []
+ },
+ {
+  "id": "17e0126d02ff",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/toronto-stockyards/corporate-events",
+  "key": "https://playactivate.com/location/toronto-stockyards/corporate-events",
+  "where": "Corporate Events in Stock Yards",
+  "items": []
+ },
+ {
+  "id": "3113d7e41ccb",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Regina",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Regina»"
+  },
+  "url": "https://playactivate.com/location/regina/groups-parties",
+  "key": "https://playactivate.com/location/regina/groups-parties",
+  "where": "Groups & Parties in Regina",
+  "items": []
+ },
+ {
+  "id": "604c9edab0a7",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Pickering",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Pickering»"
+  },
+  "url": "https://playactivate.com/location/pickering/birthday-parties",
+  "key": "https://playactivate.com/location/pickering/birthday-parties",
+  "where": "Birthday Parties in Pickering",
+  "items": []
+ },
+ {
+  "id": "ffd3f5df5d8f",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Mississauga",
+   "ru": "Activate выложил новую страницу «School Field Trips in Mississauga»"
+  },
+  "url": "https://playactivate.com/location/mississauga/school-groups",
+  "key": "https://playactivate.com/location/mississauga/school-groups",
+  "where": "School Field Trips in Mississauga",
+  "items": []
+ },
+ {
+  "id": "d5a4f9e3c3fd",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Mississauga",
+   "ru": "Activate выложил новую страницу «Corporate Events in Mississauga»"
+  },
+  "url": "https://playactivate.com/location/mississauga/corporate-events",
+  "key": "https://playactivate.com/location/mississauga/corporate-events",
+  "where": "Corporate Events in Mississauga",
+  "items": []
+ },
+ {
+  "id": "92dced3d7231",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Langley",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Langley»"
+  },
+  "url": "https://playactivate.com/location/langley/groups-parties",
+  "key": "https://playactivate.com/location/langley/groups-parties",
+  "where": "Groups & Parties in Langley",
+  "items": []
+ },
+ {
+  "id": "05c8c2e77dcf",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/langley/school-groups",
+  "key": "https://playactivate.com/location/langley/school-groups",
+  "where": "School Field Trips in Langley",
+  "items": []
+ },
+ {
+  "id": "ae93bb2bda5f",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Halifax",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Halifax»"
+  },
+  "url": "https://playactivate.com/location/halifax/birthday-parties",
+  "key": "https://playactivate.com/location/halifax/birthday-parties",
+  "where": "Birthday Parties in Halifax",
+  "items": []
+ },
+ {
+  "id": "3faea8679389",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Halifax",
+   "ru": "Activate выложил новую страницу «School Field Trips in Halifax»"
+  },
+  "url": "https://playactivate.com/location/halifax/school-groups",
+  "key": "https://playactivate.com/location/halifax/school-groups",
+  "where": "School Field Trips in Halifax",
+  "items": []
+ },
+ {
+  "id": "6f01ad2b0713",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Edmonton West",
+   "ru": "Activate выложил новую страницу «School Field Trips in Edmonton West»"
+  },
+  "url": "https://playactivate.com/location/edmonton-west/school-groups",
+  "key": "https://playactivate.com/location/edmonton-west/school-groups",
+  "where": "School Field Trips in Edmonton West",
+  "items": []
+ },
+ {
+  "id": "e226e66d0a81",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Edmonton West",
+   "ru": "Activate выложил новую страницу «Corporate Events in Edmonton West»"
+  },
+  "url": "https://playactivate.com/location/edmonton-west/corporate-events",
+  "key": "https://playactivate.com/location/edmonton-west/corporate-events",
+  "where": "Corporate Events in Edmonton West",
+  "items": []
+ },
+ {
+  "id": "442ae7f8baf4",
+  "ts": "2026-12-27T02:42:01.914Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Tue (2 days to prepare). — 29 Dec",
+   "ru": "Kids Zone: Ready from Tue (2 days to prepare). — 29 Dec"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from tue 2 days to prepare 29 dec",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "29 Dec"
+ },
+ {
   "id": "d03ae5b5738f",
   "ts": "2026-12-26T20:50:21.687Z",
   "competitor": "adventurehq",

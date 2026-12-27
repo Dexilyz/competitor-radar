@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T20:50:21.687Z",
+ "checkedAt": "2026-12-27T02:42:01.914Z",
  "pages": {
   "https://playactivate.com": {
    "ok": true,
@@ -20,11 +20,365 @@
     "THE GAMES AWAIT"
    ]
   },
-  "https://playactivate.com/location/mallofamerica/birthday-parties": {
+  "https://playactivate.com/location/toronto-stockyards/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/toronto-stockyards/birthday-parties",
+   "title": "Birthday Parties in Stock Yards | Activate Games",
+   "h1": "",
+   "description": "Book a birthday party at Activate Stock Yards in Toronto, ON. 18 interactive game rooms, one party space, and a team that runs it. You just bring the cake.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/toronto-stockyards/school-groups": {
    "ok": false,
-   "url": "https://playactivate.com/location/mallofamerica/birthday-parties",
+   "url": "https://playactivate.com/location/toronto-stockyards/school-groups",
    "status": 429,
    "error": null
+  },
+  "https://playactivate.com/location/toronto-stockyards/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/toronto-stockyards/corporate-events",
+   "title": "Corporate Events in Stock Yards | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Host a corporate event at Activate Stock Yards in Toronto, ON. 18 interactive game rooms make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/eglinton-town-centre/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/eglinton-town-centre/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/eglinton-town-centre/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/eglinton-town-centre/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/eglinton-town-centre/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/eglinton-town-centre/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/eglinton-town-centre/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/eglinton-town-centre/corporate-events",
+   "title": "Corporate Events in Eglinton | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Host a corporate event at Activate Eglinton in Toronto, ON. 13 interactive game rooms make team building hands-on. No trust falls required.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/regina/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/regina/groups-parties",
+   "title": "Groups & Parties in Regina | Activate Games",
+   "h1": "",
+   "description": "Plan your group event at Activate Regina, SK. 12 active game rooms including Portals and Grid, for parties, classes and company outings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/regina/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/regina/birthday-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/regina/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/regina/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/regina/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/regina/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pickering/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pickering/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pickering/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pickering/birthday-parties",
+   "title": "Birthday Parties in Pickering | Activate Games",
+   "h1": "",
+   "description": "Celebrate at Activate Pickering, ON. Turn 11 interactive game rooms loose on your guests while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/pickering/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/pickering/school-groups",
+   "status": 200,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/pickering/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/pickering/corporate-events",
+   "title": "Corporate Events in Pickering | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Take the team to Activate Pickering, ON. 11 interactive challenges, real scores, and a leaderboard your colleagues will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/mississauga/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/mississauga/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/mississauga/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/mississauga/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/mississauga/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/mississauga/school-groups",
+   "title": "School Field Trips in Mississauga | Activate Games",
+   "h1": "",
+   "description": "School groups at Activate Mississauga, ON: 9 game rooms including Hoops and Mega Grid, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/mississauga/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/mississauga/corporate-events",
+   "title": "Corporate Events in Mississauga | Activate Games",
+   "h1": "",
+   "description": "Team building at Activate Mississauga, ON: 9 active game rooms including Hoops and Mega Grid. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/london-ontario/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/london-ontario/groups-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/london-ontario/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/london-ontario/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/london-ontario/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/london-ontario/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/london-ontario/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/london-ontario/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/langley/groups-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/langley/groups-parties",
+   "title": "Groups & Parties in Langley | Activate Games",
+   "h1": "",
+   "description": "Whatever the occasion, Activate Langley, BC has 13 interactive game rooms for it: birthdays, field trips, team building and group bookings.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/langley/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/langley/birthday-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/langley/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/langley/school-groups",
+   "title": "School Field Trips in Langley | Activate Games",
+   "h1": "Nothing teaches students like play",
+   "description": "Bring your class to Activate Langley, BC. 13 interactive rooms get every student moving, competing and working together. Group bookings welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Nothing teaches students like play",
+    "We handle the games. You handle the rest.",
+    "Need more information?",
+    "School Group Comparison",
+    "What do players say?",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Students",
+    "Contact Information",
+    "Book a School Group"
+   ]
+  },
+  "https://playactivate.com/location/langley/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/langley/corporate-events",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/halifax/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/halifax/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/halifax/birthday-parties": {
+   "ok": true,
+   "url": "https://playactivate.com/location/halifax/birthday-parties",
+   "title": "Birthday Parties in Halifax | Activate Games",
+   "h1": "",
+   "description": "Celebrate at Activate Halifax, NS. Turn 10 interactive game rooms loose on your guests while we handle setup, scores and the party space.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/halifax/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/halifax/school-groups",
+   "title": "School Field Trips in Halifax | Activate Games",
+   "h1": "",
+   "description": "Bring your class to Activate Halifax, NS. 10 interactive rooms get every student moving, competing and working together. Group bookings welcome.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/halifax/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/halifax/corporate-events",
+   "title": "Corporate Events in Halifax | Activate Games",
+   "h1": "It's game over for traditional workshops and retreats",
+   "description": "Take the team to Activate Halifax, NS. 10 interactive challenges, real scores, and a leaderboard your colleagues will argue about for weeks.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "It's game over for traditional workshops and retreats",
+    "Event planning without the extra work",
+    "Say goodbye to boring trust exercises",
+    "Activate vs. Alternatives",
+    "What do we need?",
+    "Date & Time",
+    "Estimated Players",
+    "Contact Information",
+    "Book a Corporate Event"
+   ]
+  },
+  "https://playactivate.com/location/edmonton-west/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-west/groups-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/edmonton-west/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-west/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/edmonton-west/school-groups": {
+   "ok": true,
+   "url": "https://playactivate.com/location/edmonton-west/school-groups",
+   "title": "School Field Trips in Edmonton West | Activate Games",
+   "h1": "",
+   "description": "School groups at Activate Edmonton West in Edmonton, AB: 10 game rooms including Hide and Control, built for active problem-solving. Ask about group rates.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/edmonton-west/corporate-events": {
+   "ok": true,
+   "url": "https://playactivate.com/location/edmonton-west/corporate-events",
+   "title": "Corporate Events in Edmonton West | Activate Games",
+   "h1": "",
+   "description": "Team building at Activate Edmonton West in Edmonton, AB: 10 active game rooms including Hide and Control. Let the games handle the icebreaking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://playactivate.com/location/edmonton-south/groups-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-south/groups-parties",
+   "status": 429,
+   "error": null
+  },
+  "https://playactivate.com/location/edmonton-south/birthday-parties": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-south/birthday-parties",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/edmonton-south/school-groups": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-south/school-groups",
+   "status": 429,
+   "error": "blocked"
+  },
+  "https://playactivate.com/location/edmonton-south/corporate-events": {
+   "ok": false,
+   "url": "https://playactivate.com/location/edmonton-south/corporate-events",
+   "status": 429,
+   "error": "blocked"
   },
   "https://playactivate.com/location/mallofamerica/school-groups": {
    "ok": true,
@@ -58,18 +412,6 @@
     "Book a Corporate Event"
    ]
   },
-  "https://playactivate.com/location/baltimorewhitemarsh/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/baltimorewhitemarsh/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/baltimorewhitemarsh/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/baltimorewhitemarsh/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/baltimorewhitemarsh/school-groups": {
    "ok": true,
    "url": "https://playactivate.com/location/baltimorewhitemarsh/school-groups",
@@ -102,30 +444,6 @@
    "offers": {},
    "dates": {},
    "headings": []
-  },
-  "https://playactivate.com/location/domain/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/domain/groups-parties",
-   "status": 200,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/domain/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/domain/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/domain/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/domain/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/domain/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/domain/corporate-events",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/domain/sfe-fallplaypass": {
    "ok": true,
@@ -166,24 +484,6 @@
     "Book a Large Group"
    ]
   },
-  "https://playactivate.com/location/aurora/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/aurora/birthday-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/aurora/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/aurora/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/aurora/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/aurora/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/buckhead/groups-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/buckhead/groups-parties",
@@ -220,30 +520,6 @@
     "Contact Information",
     "Book a Large Birthday Party"
    ]
-  },
-  "https://playactivate.com/location/buckhead/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buckhead/school-groups",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/buckhead/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buckhead/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/buckhead/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buckhead/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/buckhead/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/buckhead/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/alpharetta/birthday-parties": {
    "ok": true,
@@ -283,30 +559,6 @@
     "Contact Information",
     "Book a School Group"
    ]
-  },
-  "https://playactivate.com/location/alpharetta/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/alpharetta/corporate-events",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/alpharetta/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/alpharetta/groups-parties",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/alpharetta/sfe-fallplaypass": {
-   "ok": false,
-   "url": "https://playactivate.com/location/alpharetta/sfe-fallplaypass",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/alpharetta/sfe-holidays": {
-   "ok": false,
-   "url": "https://playactivate.com/location/alpharetta/sfe-holidays",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/winnipeg-west/groups-and-parties": {
    "ok": true,
@@ -355,18 +607,6 @@
     "Book a Large Birthday Party"
    ]
   },
-  "https://playactivate.com/location/winnipeg-west/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/winnipeg-west/school-groups",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/winnipeg-west/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/winnipeg-west/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
   "https://playactivate.com/location/winnipeg-east/groups-parties": {
    "ok": true,
    "url": "https://playactivate.com/location/winnipeg-east/groups-parties",
@@ -383,30 +623,6 @@
     "It's game over for traditional workshops and retreats",
     "Book a Large Group"
    ]
-  },
-  "https://playactivate.com/location/winnipeg-east/birthday-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/winnipeg-east/birthday-parties",
-   "status": 429,
-   "error": null
-  },
-  "https://playactivate.com/location/winnipeg-east/school-groups": {
-   "ok": false,
-   "url": "https://playactivate.com/location/winnipeg-east/school-groups",
-   "status": 200,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/winnipeg-east/corporate-events": {
-   "ok": false,
-   "url": "https://playactivate.com/location/winnipeg-east/corporate-events",
-   "status": 429,
-   "error": "blocked"
-  },
-  "https://playactivate.com/location/toronto-stockyards/groups-parties": {
-   "ok": false,
-   "url": "https://playactivate.com/location/toronto-stockyards/groups-parties",
-   "status": 429,
-   "error": "blocked"
   },
   "https://playactivate.com/location/strongsville/sfe-holidays": {
    "ok": true,
@@ -10645,7 +10861,46 @@
   "https://playactivate.com/location/winnipeg-east/birthday-parties",
   "https://playactivate.com/location/winnipeg-east/school-groups",
   "https://playactivate.com/location/winnipeg-east/corporate-events",
-  "https://playactivate.com/location/toronto-stockyards/groups-parties"
+  "https://playactivate.com/location/toronto-stockyards/groups-parties",
+  "https://playactivate.com/location/toronto-stockyards/birthday-parties",
+  "https://playactivate.com/location/toronto-stockyards/school-groups",
+  "https://playactivate.com/location/toronto-stockyards/corporate-events",
+  "https://playactivate.com/location/eglinton-town-centre/groups-parties",
+  "https://playactivate.com/location/eglinton-town-centre/birthday-parties",
+  "https://playactivate.com/location/eglinton-town-centre/school-groups",
+  "https://playactivate.com/location/eglinton-town-centre/corporate-events",
+  "https://playactivate.com/location/regina/groups-parties",
+  "https://playactivate.com/location/regina/birthday-parties",
+  "https://playactivate.com/location/regina/school-groups",
+  "https://playactivate.com/location/regina/corporate-events",
+  "https://playactivate.com/location/pickering/groups-parties",
+  "https://playactivate.com/location/pickering/birthday-parties",
+  "https://playactivate.com/location/pickering/school-groups",
+  "https://playactivate.com/location/pickering/corporate-events",
+  "https://playactivate.com/location/mississauga/groups-parties",
+  "https://playactivate.com/location/mississauga/birthday-parties",
+  "https://playactivate.com/location/mississauga/school-groups",
+  "https://playactivate.com/location/mississauga/corporate-events",
+  "https://playactivate.com/location/london-ontario/groups-parties",
+  "https://playactivate.com/location/london-ontario/birthday-parties",
+  "https://playactivate.com/location/london-ontario/school-groups",
+  "https://playactivate.com/location/london-ontario/corporate-events",
+  "https://playactivate.com/location/langley/groups-parties",
+  "https://playactivate.com/location/langley/birthday-parties",
+  "https://playactivate.com/location/langley/school-groups",
+  "https://playactivate.com/location/langley/corporate-events",
+  "https://playactivate.com/location/halifax/groups-parties",
+  "https://playactivate.com/location/halifax/birthday-parties",
+  "https://playactivate.com/location/halifax/school-groups",
+  "https://playactivate.com/location/halifax/corporate-events",
+  "https://playactivate.com/location/edmonton-west/groups-parties",
+  "https://playactivate.com/location/edmonton-west/birthday-parties",
+  "https://playactivate.com/location/edmonton-west/school-groups",
+  "https://playactivate.com/location/edmonton-west/corporate-events",
+  "https://playactivate.com/location/edmonton-south/groups-parties",
+  "https://playactivate.com/location/edmonton-south/birthday-parties",
+  "https://playactivate.com/location/edmonton-south/school-groups",
+  "https://playactivate.com/location/edmonton-south/corporate-events"
  ],
  "seen": {
   "prices": [],

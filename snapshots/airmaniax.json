@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T20:50:21.687Z",
+ "checkedAt": "2026-12-27T02:42:01.914Z",
  "pages": {
   "https://airmaniax.com": {
    "ok": true,
@@ -142,6 +142,12 @@
     "Visit Us"
    ]
   },
+  "https://airmaniax.com/team-building-private-hire": {
+   "ok": false,
+   "url": "https://airmaniax.com/team-building-private-hire",
+   "status": 429,
+   "error": null
+  },
   "https://airmaniax.com/special-offers": {
    "ok": true,
    "url": "https://airmaniax.com/special-offers",
@@ -180,6 +186,12 @@
     "Get In Touch",
     "Visit Us"
    ]
+  },
+  "https://airmaniax.com/whats-included-in-every-al-quoz-party-from-jump-access-to-zip-zag-rides": {
+   "ok": false,
+   "url": "https://airmaniax.com/whats-included-in-every-al-quoz-party-from-jump-access-to-zip-zag-rides",
+   "status": 429,
+   "error": null
   },
   "https://airmaniax.com/arabian-center-dubai/birthday-form": {
    "ok": true,
@@ -264,12 +276,6 @@
     "Unforgettable Birthdays",
     "BIRTHDAY PARTY TERMS AND CONDITIONS"
    ]
-  },
-  "https://airmaniax.com/whats-included-in-every-al-quoz-party-from-jump-access-to-zip-zag-rides": {
-   "ok": false,
-   "url": "https://airmaniax.com/whats-included-in-every-al-quoz-party-from-jump-access-to-zip-zag-rides",
-   "status": 429,
-   "error": null
   },
   "https://airmaniax.com/nad-al-sheba-dubai/birthday-form": {
    "ok": false,
@@ -424,12 +430,6 @@
   "https://airmaniax.com/motor-city/en/birthday": {
    "ok": false,
    "url": "https://airmaniax.com/motor-city/en/birthday",
-   "status": 429,
-   "error": null
-  },
-  "https://airmaniax.com/team-building-private-hire": {
-   "ok": false,
-   "url": "https://airmaniax.com/team-building-private-hire",
    "status": 429,
    "error": null
   },

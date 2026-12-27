@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T20:50:21.687Z",
+ "checkedAt": "2026-12-27T02:42:01.914Z",
  "pages": {
   "https://locobear.ae": {
    "ok": true,
@@ -93,44 +93,13 @@
   "https://locobear.ae/bowling-in-dubai": {
    "ok": true,
    "url": "https://locobear.ae/bowling-in-dubai",
-   "title": "Bowling alley in Dubai - Al Quoz Lanes & Prices | Loco Bear",
-   "h1": "Bowling Alley in Dubai",
-   "description": "Enjoy bowling at Loco Bear in Al Quoz, Dubai. Hit our neon-lit lanes, play arcade games and enjoy great food - perfect for friends, families and group outings. Check bowling prices and book your lane.",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
    "prices": {},
    "offers": {},
    "dates": {},
-   "headings": [
-    "Bowling Alley in Dubai",
-    "WHAT IS BOWLING AT LOCO BEAR?",
-    "WAYS TO BOWL AT LOCO BEAR",
-    "Standard Bowling",
-    "Group Bowling",
-    "Hyper Bowling",
-    "Bumper Bowling",
-    "BOWLING PRICING",
-    "BOWLING",
-    "BOWLING (GROUP)",
-    "HYPER BOWLING",
-    "Best Offers",
-    "WHY BOWL AT LOCO BEAR",
-    "Food & Drinks to Your Lane",
-    "Bowling Plus 8 More Activities",
-    "Other Activities",
-    "WALL CLIMBING",
-    "SOFT PLAY",
-    "SLIME UNIVERSE",
-    "LASER TAG",
-    "VR EXPERIENCE",
-    "ARCADE GAMES",
-    "DARTS",
-    "TRAMPOLINE",
-    "What Guests Say",
-    "Bowling gallery",
-    "Ready to Bowl?",
-    "GROUP EXPERIENCES",
-    "BOWLING FAQS",
-    "Feeling FOMO?"
-   ]
+   "headings": []
   },
   "https://locobear.ae/slime-universe": {
    "ok": true,
@@ -418,9 +387,9 @@
    "dates": {},
    "headings": []
   },
-  "https://locobear.ae/darts": {
+  "https://locobear.ae/author/sujit": {
    "ok": true,
-   "url": "https://locobear.ae/darts",
+   "url": "https://locobear.ae/author/sujit",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
@@ -429,9 +398,9 @@
    "dates": {},
    "headings": []
   },
-  "https://locobear.ae/author/sujit": {
+  "https://locobear.ae/darts": {
    "ok": true,
-   "url": "https://locobear.ae/author/sujit",
+   "url": "https://locobear.ae/darts",
    "title": "One moment, please...",
    "h1": "",
    "description": "",
