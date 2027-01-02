@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T02:42:01.914Z",
+ "checkedAt": "2027-01-02T20:04:35.191Z",
  "pages": {
   "https://locobear.ae": {
    "ok": true,
@@ -9,7 +9,12 @@
    "description": "Experience one of Dubai’s largest indoor entertainment parks with arcade games, bowling, laser tag, VR experiences, trampoline park, wall climbing, soft play, and more - for all ages at Loco Bear Dubai.",
    "prices": {},
    "offers": {},
-   "dates": {},
+   "dates": {
+    "sun  1000 am  1000 pm dec 31": {
+     "what": "Sun : 10:00 AM - 10:00 PM",
+     "when": "Dec 31"
+    }
+   },
    "headings": [
     "GO LOCO WINTER CAMP",
     "GO WILD GO LOCO",
@@ -34,6 +39,17 @@
     "FAQ",
     "Feeling FOMO?"
    ]
+  },
+  "https://locobear.ae/spring-camp-dubai": {
+   "ok": true,
+   "url": "https://locobear.ae/spring-camp-dubai",
+   "title": "One moment, please...",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://locobear.ae/games": {
    "ok": true,
@@ -2402,6 +2418,7 @@
   "https://locobear.ae/softplay/school-trips",
   "https://locobear.ae/softplay/team-building",
   "https://locobear.ae/softplay/venue-privatization",
+  "https://locobear.ae/spring-camp-dubai",
   "https://locobear.ae/summer-camp",
   "https://locobear.ae/team-building",
   "https://locobear.ae/termsandconditions",
@@ -2609,7 +2626,8 @@
   "https://locobear.ae/vr-games/venue-privatization",
   "https://locobear.ae/vr-games/birthday-party",
   "https://locobear.ae/vr-games/team-building",
-  "https://locobear.ae/vr-games/school-trips"
+  "https://locobear.ae/vr-games/school-trips",
+  "https://locobear.ae/spring-camp-dubai"
  ],
  "seen": {
   "prices": [
@@ -2646,7 +2664,8 @@
    "dates timings  ages at a glance 29 june  28 august 2026",
    "halfterm camp dates timings  ages 1216 october 2026",
    "winter camp dates timings  ages 14 dec  1 jan 2026",
-   "package durations range from hours depending on the package chosen junior adventure runs f"
+   "package durations range from hours depending on the package chosen junior adventure runs f",
+   "sun  1000 am  1000 pm dec 31"
   ]
  }
 }

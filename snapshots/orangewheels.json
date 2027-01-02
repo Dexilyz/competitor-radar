@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T02:42:01.914Z",
+ "checkedAt": "2027-01-02T20:04:35.191Z",
  "pages": {
   "https://orangewheels.com/en": {
    "ok": true,
@@ -64,13 +64,13 @@
     "Cake cutting ceremony",
     "One complimentary adult access per child",
     "Themed Parties",
-    "Superhero Adventure",
-    "Princess Fantasy",
     "Under the Sea",
     "Jungle Safari",
     "Space Odyssey",
     "Carnival Extravaganza",
     "Paw Patrol",
+    "Superhero Adventure",
+    "Princess Fantasy",
     "What Our Guests Are Saying",
     "Plan Your Party Today!",
     "Frequently Asked Questions",
@@ -80,20 +80,20 @@
   "https://orangewheels.com/membership": {
    "ok": true,
    "url": "https://orangewheels.com/membership",
-   "title": "Orange Club Membership | AED 739/Month | Orange Wheels",
+   "title": "Orange Club Membership | AED 799/Month | Orange Wheels",
    "h1": "",
-   "description": "Join Orange Club for AED 739/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
+   "description": "Join Orange Club for AED 799/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
    "prices": {
     "become a member for just month": {
      "label": "Become a Member for Just /Month",
      "prices": [
-      739
+      799
      ]
     },
     "join orange club today for just month": {
      "label": "Join Orange Club Today for Just /Month.",
      "prices": [
-      739
+      799
      ]
     }
    },
@@ -104,14 +104,14 @@
    "dates": {},
    "headings": [
     "Unlock a World of Play with Orange Club Membership Plan",
-    "Become a Member for Just AED 739/Month",
-    "Daily Access: 2 hours Stay N Play",
+    "Become a Member for Just AED 799/Month",
     "15% Discount on Ultra Birthday Party Package",
     "10% Discount on Everything Else",
     "Access to All Orange Wheels locations in the UAE (except Global Village branch)",
     "Exclusive Discounts for Orange Club members",
     "Access to Tinker Tots AM (A Developmental Program for Toddler-Guardian Engagement)",
     "Access to 5PM Club (Daily Afterschool Programme for Curious Young Minds)",
+    "Daily Access: 2 hours Stay N Play",
     "Why Orange Wheels Stands Out?",
     "Bringing the Outdoors Indoors",
     "Safe and Clean Environment",
@@ -351,20 +351,20 @@
   "https://orangewheels.com/en/membership": {
    "ok": true,
    "url": "https://orangewheels.com/en/membership",
-   "title": "Orange Club Membership | AED 739/Month | Orange Wheels",
+   "title": "Orange Club Membership | AED 799/Month | Orange Wheels",
    "h1": "",
-   "description": "Join Orange Club for AED 739/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
+   "description": "Join Orange Club for AED 799/month — daily 2-hour play sessions, 15% off parties, and 10% off retail. Visit any of our locations across the UAE.",
    "prices": {
     "become a member for just month": {
      "label": "Become a Member for Just /Month",
      "prices": [
-      739
+      799
      ]
     },
     "join orange club today for just month": {
      "label": "Join Orange Club Today for Just /Month.",
      "prices": [
-      739
+      799
      ]
     }
    },
@@ -375,7 +375,7 @@
    "dates": {},
    "headings": [
     "Unlock a World of Play with Orange Club Membership Plan",
-    "Become a Member for Just AED 739/Month",
+    "Become a Member for Just AED 799/Month",
     "Daily Access: 2 hours Stay N Play",
     "15% Discount on Ultra Birthday Party Package",
     "10% Discount on Everything Else",
@@ -579,8 +579,8 @@
    "h1": "",
    "description": "Orange Wheels is the best indoor play area in UAE, offering a unique blend of play, discovery, and creativity through edutainment activities",
    "prices": {
-    " under 18 months": {
-     "label": "👶 (Under 18 months)",
+    " under 17 months": {
+     "label": "👶 (Under 17 months)",
      "prices": [
       32.5
      ]
@@ -588,7 +588,7 @@
     " 18 months  above": {
      "label": "🧒 (18 months & above)",
      "prices": [
-      62.5
+      67.5
      ]
     }
    },
@@ -860,7 +860,8 @@
    "13 adcb touchpoints offer customers  for 1 touchpoint",
    " 1 mile",
    " under 18 months",
-   " 18 months  above"
+   " 18 months  above",
+   " under 17 months"
   ],
   "offers": [
    "15 discount on ultra birthday party package",

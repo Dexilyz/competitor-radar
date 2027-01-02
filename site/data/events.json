@@ -1,5 +1,684 @@
 [
  {
+  "id": "8009835a7725",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "funcity",
+  "name": "Fun City",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Fun City published a new page: Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays",
+   "ru": "Fun City выложил новую страницу «Working Parents’ Guide to Keeping Kids Engaged During the UAE Winter School Holidays»"
+  },
+  "url": "https://funcityarabia.com/en-ae/blogs/working-parents-guide-to-keeping-kids-engaged-during-the-uae-winter-school-holidays",
+  "key": "https://funcityarabia.com/en-ae/blogs/working-parents-guide-to-keeping-kids-engaged-during-the-uae-winter-school-holidays",
+  "where": "Fun City: The Ultimate Game Zone for Kids",
+  "items": []
+ },
+ {
+  "id": "f55b2f5d5716",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "bounce",
+  "name": "Bounce",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Bounce: All BOUNCE UAE venues, Monday to Sunday . — 14 December 2026",
+   "ru": "Bounce: All BOUNCE UAE venues, Monday to Sunday . — 14 December 2026"
+  },
+  "url": "https://bounce.ae/season-of-the-socks",
+  "key": "https://bounce.ae/season-of-the-socksall bounce uae venues monday to sunday  14 december 2026",
+  "where": "Season of the Socks",
+  "when": "14 December 2026"
+ },
+ {
+  "id": "5ede059a36e1",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: GROUPS & PARTIES",
+   "ru": "Activate выложил новую страницу «GROUPS & PARTIES»"
+  },
+  "url": "https://playactivate.com/location/coquitlam/groups-parties",
+  "key": "https://playactivate.com/location/coquitlam/groups-parties",
+  "where": "Groups & Parties in Coquitlam",
+  "items": []
+ },
+ {
+  "id": "e314ad311826",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Cambridge",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Cambridge»"
+  },
+  "url": "https://playactivate.com/location/cambridge/groups-parties",
+  "key": "https://playactivate.com/location/cambridge/groups-parties",
+  "where": "Groups & Parties in Cambridge",
+  "items": []
+ },
+ {
+  "id": "19233d98d867",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Nothing teaches students like play",
+   "ru": "Activate выложил новую страницу «Nothing teaches students like play»"
+  },
+  "url": "https://playactivate.com/location/cambridge/school-groups",
+  "key": "https://playactivate.com/location/cambridge/school-groups",
+  "where": "School Field Trips in Cambridge",
+  "items": []
+ },
+ {
+  "id": "fa673114783c",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Calgary South West",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Calgary South West»"
+  },
+  "url": "https://playactivate.com/location/calgary-south-west/birthday-parties",
+  "key": "https://playactivate.com/location/calgary-south-west/birthday-parties",
+  "where": "Birthday Parties in Calgary South West",
+  "items": []
+ },
+ {
+  "id": "4b2eb65ff114",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: School Field Trips in Calgary South West",
+   "ru": "Activate выложил новую страницу «School Field Trips in Calgary South West»"
+  },
+  "url": "https://playactivate.com/location/calgary-south-west/school-groups",
+  "key": "https://playactivate.com/location/calgary-south-west/school-groups",
+  "where": "School Field Trips in Calgary South West",
+  "items": []
+ },
+ {
+  "id": "5a66b87462de",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Corporate Events in Calgary North",
+   "ru": "Activate выложил новую страницу «Corporate Events in Calgary North»"
+  },
+  "url": "https://playactivate.com/location/calgary-north/corporate-events",
+  "key": "https://playactivate.com/location/calgary-north/corporate-events",
+  "where": "Corporate Events in Calgary North",
+  "items": []
+ },
+ {
+  "id": "434ec03b9053",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Groups & Parties in Burlington",
+   "ru": "Activate выложил новую страницу «Groups & Parties in Burlington»"
+  },
+  "url": "https://playactivate.com/location/burlington/groups-parties",
+  "key": "https://playactivate.com/location/burlington/groups-parties",
+  "where": "Groups & Parties in Burlington",
+  "items": []
+ },
+ {
+  "id": "39efb06e5297",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Birthday Parties in Birmingham",
+   "ru": "Activate выложил новую страницу «Birthday Parties in Birmingham»"
+  },
+  "url": "https://playactivate.com/location/birmingham/birthday-parties",
+  "key": "https://playactivate.com/location/birmingham/birthday-parties",
+  "where": "Birthday Parties in Birmingham",
+  "items": []
+ },
+ {
+  "id": "f9d8edab2b6f",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: It's game over for traditional workshops and retreats",
+   "ru": "Activate выложил новую страницу «It's game over for traditional workshops and retreats»"
+  },
+  "url": "https://playactivate.com/location/birmingham/corporate-events",
+  "key": "https://playactivate.com/location/birmingham/corporate-events",
+  "where": "Corporate Events in Birmingham",
+  "items": []
+ },
+ {
+  "id": "636ccf1a7ecf",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: You bring the party. We’ll bring the games. — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15; I went here for the & we all had an amazing time! Definitely good exercise & mental stimulation. I felt like a big kid again. I’ll be coming back here soon!: 4th of July",
+   "ru": "Activate выложил новую страницу «You bring the party. We’ll bring the games.» — Offer valid at participating locations only. Must book a group of 20 or more players and pay in full by to qualify. All gift cards delivered electronically to h: November 15; I went here for the & we all had an amazing time! Definitely good exercise & mental stimulation. I felt like a big kid again. I’ll be coming back here soon!: 4th of July"
+  },
+  "url": "https://playactivate.com/location/birmingham/sfe-holidays",
+  "key": "https://playactivate.com/location/birmingham/sfe-holidays",
+  "where": "Holiday Parties in Birmingham",
+  "when": "November 15",
+  "items": []
+ },
+ {
+  "id": "4c4dc732ce67",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "activate",
+  "name": "Activate",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Activate published a new page: Tu amènes la gang. On fournit les jeux.",
+   "ru": "Activate выложил новую страницу «Tu amènes la gang. On fournit les jeux.»"
+  },
+  "url": "https://playactivate.com/fr-ca/promotions/sf-participating-locations",
+  "key": "https://playactivate.com/fr-ca/promotions/sf-participating-locations",
+  "where": "Participating Locations",
+  "items": []
+ },
+ {
+  "id": "c01df5c59b45",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "houseofhype",
+  "name": "House of Hype",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "House of Hype: On , the operating hours are from 11 am to 9 pm, with the last entry is at 8:00 PM. — December 31st",
+   "ru": "House of Hype: On , the operating hours are from 11 am to 9 pm, with the last entry is at 8:00 PM. — December 31st"
+  },
+  "url": "https://www.house-of-hype.com",
+  "key": "https://www.house-of-hype.comon  the operating hours are from 11 am to 9 pm with the last entry is at 800 pm december 3",
+  "where": "Best Dubai Attractions",
+  "when": "December 31st"
+ },
+ {
+  "id": "680af0adc06f",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Boo Boo Laand published a new page: Screen-Free Activities: Daily Plan for Dubai Parents — More from the Blog: DECEMBER 22, 2026; Where Can Busy Parents Find Safe Places for Kids in Dubai?: DECEMBER 14, 2026",
+   "ru": "Boo Boo Laand выложил новую страницу «Screen-Free Activities: Daily Plan for Dubai Parents» — More from the Blog: DECEMBER 22, 2026; Where Can Busy Parents Find Safe Places for Kids in Dubai?: DECEMBER 14, 2026"
+  },
+  "url": "https://www.booboolaand.com/parenting-tips/screen-free-activities-for-kids-dubai",
+  "key": "https://www.booboolaand.com/parenting-tips/screen-free-activities-for-kids-dubai",
+  "where": "Screen",
+  "when": "DECEMBER 22, 2026",
+  "items": []
+ },
+ {
+  "id": "177070e5973b",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "booboolaand",
+  "name": "Boo Boo Laand",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Boo Boo Laand: PARENTING TIPS — DECEMBER 29, 2026",
+   "ru": "Boo Boo Laand: PARENTING TIPS — DECEMBER 29, 2026"
+  },
+  "url": "https://www.booboolaand.com/blogs",
+  "key": "https://www.booboolaand.com/blogsparenting tips december 29 2026",
+  "where": "Blogs",
+  "when": "DECEMBER 29, 2026"
+ },
+ {
+  "id": "282dc3397e5c",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidoos",
+  "name": "Kidoos",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kidoos published a new page: DF Party Packages — Ready-to-Celebrate — Starting price from /kid 80 AED, WEEKDAYS — Starting price from /kid 89 AED, Build Your Own — Starting price from /kid 117 AED",
+   "ru": "Kidoos выложил новую страницу «DF Party Packages» — Ready-to-Celebrate — Starting price from /kid 80 AED, WEEKDAYS — Starting price from /kid 89 AED, Build Your Own — Starting price from /kid 117 AED"
+  },
+  "url": "https://www.kidoos-uae.com/df-party-packages-1",
+  "key": "https://www.kidoos-uae.com/df-party-packages-1",
+  "where": "DF Party Packages",
+  "items": [
+   {
+    "label": "Ready-to-Celebrate — Starting price from /kid",
+    "prices": [
+     80
+    ]
+   },
+   {
+    "label": "WEEKDAYS — Starting price from /kid",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Build Your Own — Starting price from /kid",
+    "prices": [
+     117
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a37886d1230e",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidoos",
+  "name": "Kidoos",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kidoos published a new page: DM Party Packages — Ready-to-Celebrate — Starting price from /kid 80 AED, WEEKDAYS — Starting price from /kid 89 AED, Build Your Own — Starting price from /kid 117 AED",
+   "ru": "Kidoos выложил новую страницу «DM Party Packages» — Ready-to-Celebrate — Starting price from /kid 80 AED, WEEKDAYS — Starting price from /kid 89 AED, Build Your Own — Starting price from /kid 117 AED"
+  },
+  "url": "https://www.kidoos-uae.com/dm-party-packages-1",
+  "key": "https://www.kidoos-uae.com/dm-party-packages-1",
+  "where": "DM Party Packages",
+  "items": [
+   {
+    "label": "Ready-to-Celebrate — Starting price from /kid",
+    "prices": [
+     80
+    ]
+   },
+   {
+    "label": "WEEKDAYS — Starting price from /kid",
+    "prices": [
+     89
+    ]
+   },
+   {
+    "label": "Build Your Own — Starting price from /kid",
+    "prices": [
+     117
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b661652746a3",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Loco Bear: Sun : 10:00 AM - 10:00 PM — Dec 31",
+   "ru": "Loco Bear: Sun : 10:00 AM - 10:00 PM — Dec 31"
+  },
+  "url": "https://locobear.ae",
+  "key": "https://locobear.aesun  1000 am  1000 pm dec 31",
+  "where": "Indoor Entertainment & Adventure Park in Dubai",
+  "when": "Dec 31"
+ },
+ {
+  "id": "bd6100fae6d4",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "locobear",
+  "name": "Loco Bear",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Loco Bear published a new page: One moment, please...",
+   "ru": "Loco Bear выложил новую страницу «One moment, please...»"
+  },
+  "url": "https://locobear.ae/spring-camp-dubai",
+  "key": "https://locobear.ae/spring-camp-dubai",
+  "where": "One moment, please...",
+  "items": []
+ },
+ {
+  "id": "693439ac2e48",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: Birthday party add-ons — 30 minutes of tricks, with the children on stage 600 AED, 25 minutes, and yes, they can stand inside a bubble 850 AED, 25 minutes of juggling and laughs 850 AED",
+   "ru": "Kids Zone выложил новую страницу «Birthday party add-ons» — 30 minutes of tricks, with the children on stage 600 AED, 25 minutes, and yes, they can stand inside a bubble 850 AED, 25 minutes of juggling and laughs 850 AED"
+  },
+  "url": "https://www.kidszone.ae/birthday-party-add-ons",
+  "key": "https://www.kidszone.ae/birthday-party-add-ons",
+  "where": "Birthday Party Add",
+  "items": [
+   {
+    "label": "30 minutes of tricks, with the children on stage",
+    "prices": [
+     600
+    ]
+   },
+   {
+    "label": "25 minutes, and yes, they can stand inside a bubble",
+    "prices": [
+     850
+    ]
+   },
+   {
+    "label": "25 minutes of juggling and laughs",
+    "prices": [
+     850
+    ]
+   },
+   {
+    "label": "20 minutes of dancing, hugs and photos",
+    "prices": [
+     450
+    ]
+   },
+   {
+    "label": "A surprise entrance for little heroes",
+    "prices": [
+     900
+    ]
+   },
+   {
+    "label": "8 clues, 8 challenges, and a crown for the birthday child. Ages 6 to 10",
+    "prices": [
+     250
+    ]
+   }
+  ]
+ },
+ {
+  "id": "42fd9fa8881f",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "Kids Zone published a new page: How to Choose the Best Messy Play for Toddlers: A Checklist",
+   "ru": "Kids Zone выложил новую страницу «How to Choose the Best Messy Play for Toddlers: A Checklist»"
+  },
+  "url": "https://www.kidszone.ae/blog/how-to-choose-the-best-messy-play-for-toddlers-a-checklist",
+  "key": "https://www.kidszone.ae/blog/how-to-choose-the-best-messy-play-for-toddlers-a-checklist",
+  "where": "How to Choose the Best Messy Play for Toddlers: A Checklist",
+  "items": []
+ },
+ {
+  "id": "c36af5f27cca",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Google review, 26 — December 20",
+   "ru": "Kids Zone: Google review, 26 — December 20"
+  },
+  "url": "https://www.kidszone.ae/kids-play-zone-dubai",
+  "key": "https://www.kidszone.ae/kids-play-zone-dubaigoogle review 26 december 20",
+  "where": "Indoor Playground & Play Area near Dubai Mall",
+  "when": "December 20"
+ },
+ {
+  "id": "4774e574e39a",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "kidszone",
+  "name": "Kids Zone",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Kids Zone: Ready from Mon (2 days to prepare). — 4 Jan",
+   "ru": "Kids Zone: Ready from Mon (2 days to prepare). — 4 Jan"
+  },
+  "url": "https://www.kidszone.ae/shop/deluxe-surprise-bag",
+  "key": "https://www.kidszone.ae/shop/deluxe-surprise-bagready from mon 2 days to prepare 4 jan",
+  "where": "Deluxe Goodie Bags Dubai",
+  "when": "4 Jan"
+ },
+ {
+  "id": "e6aa635c1c06",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/boundaries-with-connection-back-to-routine-after-the-holidays-online",
+   "ru": "The Hood выложил новую страницу «/event/boundaries-with-connection-back-to-routine-after-the-holidays-online»"
+  },
+  "url": "https://thehood.ae/event/boundaries-with-connection-back-to-routine-after-the-holidays-online",
+  "key": "https://thehood.ae/event/boundaries-with-connection-back-to-routine-after-the-holidays-online",
+  "where": "/event/boundaries-with-connection-back-to-routine-after-the-holidays-online",
+  "items": []
+ },
+ {
+  "id": "58e36e760fb1",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/beyond-the-feed-where-motherhood-meets-support",
+   "ru": "The Hood выложил новую страницу «/event/beyond-the-feed-where-motherhood-meets-support»"
+  },
+  "url": "https://thehood.ae/event/beyond-the-feed-where-motherhood-meets-support",
+  "key": "https://thehood.ae/event/beyond-the-feed-where-motherhood-meets-support",
+  "where": "/event/beyond-the-feed-where-motherhood-meets-support",
+  "items": []
+ },
+ {
+  "id": "69f18a007692",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "thehood",
+  "name": "The Hood",
+  "own": false,
+  "type": "new_page",
+  "importance": 65,
+  "title": {
+   "en": "The Hood published a new page: /event/launching-the-hope-hormone-optimisation-performance-energy",
+   "ru": "The Hood выложил новую страницу «/event/launching-the-hope-hormone-optimisation-performance-energy»"
+  },
+  "url": "https://thehood.ae/event/launching-the-hope-hormone-optimisation-performance-energy",
+  "key": "https://thehood.ae/event/launching-the-hope-hormone-optimisation-performance-energy",
+  "where": "/event/launching-the-hope-hormone-optimisation-performance-energy",
+  "items": []
+ },
+ {
+  "id": "afd91edc479c",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Abracadabra: Four magical experiences. One unforgettable winter. — 28 NOVEMBER 2026",
+   "ru": "Abracadabra: Four magical experiences. One unforgettable winter. — 28 NOVEMBER 2026"
+  },
+  "url": "https://www.abracadabra.ae/tickets",
+  "key": "https://www.abracadabra.ae/ticketsfour magical experiences one unforgettable winter 28 november 2026",
+  "where": "Abracadabra",
+  "when": "28 NOVEMBER 2026"
+ },
+ {
+  "id": "d0c8baad33c8",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "abracadabra",
+  "name": "Abracadabra",
+  "own": false,
+  "type": "dated",
+  "importance": 85,
+  "title": {
+   "en": "Abracadabra: Four magical experiences. One unforgettable winter. — 15 JANUARY 2027",
+   "ru": "Abracadabra: Four magical experiences. One unforgettable winter. — 15 JANUARY 2027"
+  },
+  "url": "https://www.abracadabra.ae/tickets",
+  "key": "https://www.abracadabra.ae/ticketsfour magical experiences one unforgettable winter 15 january 2027",
+  "where": "Abracadabra",
+  "when": "15 JANUARY 2027"
+ },
+ {
+  "id": "f420c2d4e560",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "orangewheels",
+  "name": "Orange Wheels",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Orange Wheels raised a price: Become a Member for Just /Month AED 739 → 799 and 1 more",
+   "ru": "Orange Wheels поднял цену: Become a Member for Just /Month 739 → 799 AED и ещё 1"
+  },
+  "url": "https://orangewheels.com/membership",
+  "key": "https://orangewheels.com/membership[{\"label\":\"Become a Member for Just /Month\",\"from\":739,\"to\":799},{\"label\":\"Join Orange Club Today for Just /Month.\",\"from\":739,\"to\":799}]",
+  "changes": [
+   {
+    "label": "Become a Member for Just /Month",
+    "from": 739,
+    "to": 799
+   },
+   {
+    "label": "Join Orange Club Today for Just /Month.",
+    "from": 739,
+    "to": 799
+   }
+  ],
+  "where": "Orange Club Membership"
+ },
+ {
+  "id": "4c033afaa629",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "orangewheels",
+  "name": "Orange Wheels",
+  "own": false,
+  "type": "price_change",
+  "importance": 100,
+  "title": {
+   "en": "Orange Wheels raised a price: 🧒 (18 months & above) AED 62.50 → 67.50",
+   "ru": "Orange Wheels поднял цену: 🧒 (18 months & above) 62.50 → 67.50 AED"
+  },
+  "url": "https://orangewheels.com/promotions/half-price-tuesday",
+  "key": "https://orangewheels.com/promotions/half-price-tuesday[{\"label\":\"🧒 (18 months & above)\",\"from\":62.5,\"to\":67.5}]",
+  "changes": [
+   {
+    "label": "🧒 (18 months & above)",
+    "from": 62.5,
+    "to": 67.5
+   }
+  ],
+  "where": "Orange Wheels"
+ },
+ {
+  "id": "5ab6bfdd0c6c",
+  "ts": "2027-01-02T20:04:35.191Z",
+  "competitor": "orangewheels",
+  "name": "Orange Wheels",
+  "own": false,
+  "type": "new_offer",
+  "importance": 70,
+  "title": {
+   "en": "Orange Wheels added a price: 👶 (Under 17 months) — AED 32.50",
+   "ru": "Orange Wheels: новая цена — 👶 (Under 17 months): 32.50 AED"
+  },
+  "url": "https://orangewheels.com/promotions/half-price-tuesday",
+  "key": "https://orangewheels.com/promotions/half-price-tuesday under 17 months",
+  "items": [
+   {
+    "label": "👶 (Under 17 months)",
+    "prices": [
+     32.5
+    ]
+   }
+  ],
+  "where": "Orange Wheels"
+ },
+ {
+  "id": "0cb58d0de36c",
+  "ts": "2026-12-30T11:59:47.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "mall_news",
+  "importance": 70,
+  "title": {
+   "en": "Ibn Battuta Mall is getting 38 new openings, including a Roxy Cinemas - AhlanLive",
+   "ru": "Ibn Battuta Mall is getting 38 new openings, including a Roxy Cinemas - AhlanLive"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RUzlpVndtVlYwdE9hQy1HS3EtWXVya2o5d0M4bHNmX2RmUVg3Y0pEN3Y4LVBsVlc2NGt2Y2gyYTM4NWpwYXJlaTZJUEZkWjBxLUd1Z1RWRlRTYUxfSTJGdUVFMA?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RUzlpVndtVlYwdE9hQy1HS3EtWXVya2o5d0M4bHNmX2RmUVg3Y0pEN3Y4LVBsVlc2NGt2Y2gyYTM4NWpwYXJlaTZJUEZkWjBxLUd1Z1RWRlRTYUxfSTJGdUVFMA?oc=5",
+  "source": "AhlanLive",
+  "lang": "en"
+ },
+ {
+  "id": "e2f55084c61b",
+  "ts": "2026-12-30T08:00:00.000Z",
+  "competitor": "_market",
+  "name": "Market",
+  "own": false,
+  "type": "market",
+  "importance": 72,
+  "title": {
+   "en": "5 reasons Yas Island Abu Dhabi is the ultimate family holiday upgrade - Metro.co.uk",
+   "ru": "5 reasons Yas Island Abu Dhabi is the ultimate family holiday upgrade - Metro.co.uk"
+  },
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnRsSnkzUmVPUG1TcUdaQjdtRUJEazNJRXhNZFJtUWNGOHhGY1NNNUdOY0F5bnpMSHItUEpJSzlaNlBTYjMxNWp6TjNCRnd1cjVkX1lQNXNNUlA2LUdYN25PZVlZVGh3emgyb21LT3l6TDM4U28wbmtyc2JfdkE2QUw5TFBGaEI0djEtYXFEWjNFYmJhME5OSWFHV01RdFFaR203T2FR0gGrAUFVX3lxTE9DMThCS1RFMzFpSDA4QWxNZHZvVTJPX3NtTkNfOW1EaTRqclZkQnNPNlZlenhqMUNHSld0aGQ4ZzM1Y2Vqd0wteDRKa0c4MXQteDBZQUhhNE5Ba2VsMTdYOTRBZjFiZmVCM2JDYnhoV1FFbm5sTjVLM0dnNlRoTkViSWJoYXlwODhLcW1LbDVQZF9TMFlZOEhDWm1BQlN3UF9ib1BjdGxXN2VUSQ?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnRsSnkzUmVPUG1TcUdaQjdtRUJEazNJRXhNZFJtUWNGOHhGY1NNNUdOY0F5bnpMSHItUEpJSzlaNlBTYjMxNWp6TjNCRnd1cjVkX1lQNXNNUlA2LUdYN25PZVlZVGh3emgyb21LT3l6TDM4U28wbmtyc2JfdkE2QUw5TFBGaEI0djEtYXFEWjNFYmJhME5OSWFHV01RdFFaR203T2FR0gGrAUFVX3lxTE9DMThCS1RFMzFpSDA4QWxNZHZvVTJPX3NtTkNfOW1EaTRqclZkQnNPNlZlenhqMUNHSld0aGQ4ZzM1Y2Vqd0wteDRKa0c4MXQteDBZQUhhNE5Ba2VsMTdYOTRBZjFiZmVCM2JDYnhoV1FFbm5sTjVLM0dnNlRoTkViSWJoYXlwODhLcW1LbDVQZF9TMFlZOEhDWm1BQlN3UF9ib1BjdGxXN2VUSQ?oc=5",
+  "source": "Metro.co.uk",
+  "lang": "en"
+ },
+ {
   "id": "d00c636a65ec",
   "ts": "2026-12-27T02:42:01.914Z",
   "competitor": "activate",
@@ -15496,6 +16175,23 @@
   "url": "https://thewaltdisneycompany.com/news/disney-announces-abu-dhabi-theme-park/",
   "key": "node/14492303916",
   "where": "Abu Dhabi"
+ },
+ {
+  "id": "113129d46eff",
+  "ts": "2026-12-18T07:16:56.000Z",
+  "competitor": "explorers",
+  "name": "Explorers",
+  "own": false,
+  "type": "news_opening",
+  "importance": 80,
+  "title": {
+   "en": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business",
+   "ru": "Ski Dubai, Snow Abu Dhabi and Explorers launch winter camps starting from Dhs229 - Gulf Business"
+  },
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ09fZW00RFVZdzUwV3V0R3Z6Y3hKdWxQaHN2SzNyZ09oeUtmQ0tOOXhXa0dfYlN6RHlhSE45b2RlY2pHZTJGcWtuUmdCdUpuSUZQS1VwaVpsei01czdHLVZHRDUzVVlqRURnV1k5MXM1VjNyeHR0NHJfajdGZXcyblhyRXFaQ1ZhcEdMYTZlV0V6TWVtQ25YcXh3TExiSnhFZmtxS2w1Njh5T1ZGRXpzelNTbERqWWE2Z3c?oc=5",
+  "key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ09fZW00RFVZdzUwV3V0R3Z6Y3hKdWxQaHN2SzNyZ09oeUtmQ0tOOXhXa0dfYlN6RHlhSE45b2RlY2pHZTJGcWtuUmdCdUpuSUZQS1VwaVpsei01czdHLVZHRDUzVVlqRURnV1k5MXM1VjNyeHR0NHJfajdGZXcyblhyRXFaQ1ZhcEdMYTZlV0V6TWVtQ25YcXh3TExiSnhFZmtxS2w1Njh5T1ZGRXpzelNTbERqWWE2Z3c?oc=5",
+  "source": "Gulf Business",
+  "lang": "en"
  },
  {
   "id": "560ee49ab6fe",

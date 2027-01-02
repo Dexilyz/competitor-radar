@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T02:42:01.914Z",
+ "checkedAt": "2027-01-02T20:04:35.191Z",
  "pages": {
   "https://airmaniax.com": {
    "ok": true,
@@ -1544,29 +1544,6 @@
   "https://airmaniax.com/yas-mall-abu-dhabi/en/team",
   "https://airmaniax.com/zip-zag-ride-grid-maniax-what-makes-yas-mall-party-activities-unique"
  ],
- "owner": "",
- "home": "https://airmaniax.com/",
- "images": [
-  {
-   "src": "https://airmaniax.com/wp-content/uploads/2025/10/team-building-private-hire-bg.jpg",
-   "alt": "img",
-   "w": 1600
-  },
-  {
-   "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC09955-scaled.jpg",
-   "alt": "img",
-   "w": 2560
-  },
-  {
-   "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC07721-scaled-1.webp",
-   "alt": "img",
-   "w": 1600
-  }
- ],
- "ogImage": "",
- "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
- "icon": "",
- "sitemap": null,
  "knownUrls": [
   "https://airmaniax.com/abu-dhabi-party",
   "https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi",
@@ -1738,5 +1715,27 @@
   "dates": [
    "awesome camps 14th december  1st january"
   ]
- }
+ },
+ "images": [
+  {
+   "src": "https://airmaniax.com/wp-content/uploads/2025/10/team-building-private-hire-bg.jpg",
+   "alt": "img",
+   "w": 1600
+  },
+  {
+   "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC09955-scaled.jpg",
+   "alt": "img",
+   "w": 2560
+  },
+  {
+   "src": "https://airmaniax.com/wp-content/uploads/2025/10/DSC07721-scaled-1.webp",
+   "alt": "img",
+   "w": 1600
+  }
+ ],
+ "ogImage": "",
+ "logo": "https://airmaniax.com/wp-content/themes/custom/images/logo-airmanix.png",
+ "icon": "",
+ "home": "https://airmaniax.com/",
+ "sitemap": null
 }

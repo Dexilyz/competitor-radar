@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T02:42:01.914Z",
+ "checkedAt": "2027-01-02T20:04:35.191Z",
  "pages": {
   "https://dubai.kidzania.com/en-ae": {
    "ok": true,
@@ -36,12 +36,7 @@
    "offers": {
     "choose a day ticket or an annual pass to save money on multiple visits": "Choose a day ticket or an annual pass to save money on multiple visits."
    },
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -121,12 +116,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -169,12 +159,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -238,12 +223,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -433,12 +413,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -491,12 +466,7 @@
    "offers": {
     "free entry for teachers": "Free entry for teachers"
    },
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -508,6 +478,28 @@
     "For the lessons you can’t teach",
     "Follow us on Social Media"
    ]
+  },
+  "https://dubai.kidzania.com/files/8032": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8032",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/files/4482": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/4482",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/birthday-parties": {
    "ok": true,
@@ -542,12 +534,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -590,12 +577,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -609,50 +591,6 @@
     "An interactive city, run by kids",
     "Follow us on Social Media"
    ]
-  },
-  "https://dubai.kidzania.com/files/8032": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/8032",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://dubai.kidzania.com/files/4482": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/4482",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://dubai.kidzania.com/files/8025": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/8025",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
-  },
-  "https://dubai.kidzania.com/files/7952": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/7952",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/ticket-prices": {
    "ok": true,
@@ -716,12 +654,7 @@
     "annual pass price aed 1999": "Annual Pass Price AED 1999",
     "15 discount on dubai ice rink tickets day session": "15% discount on Dubai Ice Rink tickets (day session)"
    },
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -735,6 +668,28 @@
     "Annual Pass",
     "Follow us on Social Media"
    ]
+  },
+  "https://dubai.kidzania.com/files/8025": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/8025",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
+  },
+  "https://dubai.kidzania.com/files/7952": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/7952",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/kidzos-redemption": {
    "ok": true,
@@ -769,12 +724,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -817,12 +767,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -1033,26 +978,6 @@
     "تابعونا"
    ]
   },
-  "https://dubai.kidzania.com/files/3615": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/files/3615",
-   "title": "",
-   "h1": "",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {
-    "extra black condensed 2010": {
-     "what": "Extra Black Condensed",
-     "when": "2.0-1.0"
-    },
-    "19000199 2010": {
-     "what": "19.000199",
-     "when": "2.0-1.0"
-    }
-   },
-   "headings": []
-  },
   "https://dubai.kidzania.com/ar-ae/coming-soon/index": {
    "ok": true,
    "url": "https://dubai.kidzania.com/ar-ae/coming-soon/index",
@@ -1079,6 +1004,26 @@
     "نشكرك على طلبك",
     "البحث عن موقع كيدزانيا"
    ]
+  },
+  "https://dubai.kidzania.com/files/3615": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/files/3615",
+   "title": "",
+   "h1": "",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {
+    "extra black condensed 2010": {
+     "what": "Extra Black Condensed",
+     "when": "2.0-1.0"
+    },
+    "19000199 2010": {
+     "what": "19.000199",
+     "when": "2.0-1.0"
+    }
+   },
+   "headings": []
   },
   "https://dubai.kidzania.com/en-ae/pages/cookie-policy": {
    "ok": true,
@@ -1113,12 +1058,7 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
@@ -1166,6 +1106,22 @@
     "Opening Times",
     "Move on, nothing to see here!",
     "Follow us on Social Media"
+   ]
+  },
+  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204": {
+   "ok": true,
+   "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
+   "title": "",
+   "h1": "تابع المسيرة، ما من شيء لتراه هنا!",
+   "description": "",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "أسعار التذاكر",
+    "أوقات العمل",
+    "تابع المسيرة، ما من شيء لتراه هنا!",
+    "تابعونا"
    ]
   },
   "https://dubai.kidzania.com/ar-ae/pages/cookie-policy": {
@@ -1218,34 +1174,13 @@
     }
    },
    "offers": {},
-   "dates": {
-    "last entry 10pm 31 december": {
-     "what": "Last entry 10PM",
-     "when": "31 December"
-    }
-   },
+   "dates": {},
    "headings": [
     "Ticket Prices",
     "Opening Times",
     "Book Now",
     "Cookie Details",
     "Follow us on Social Media"
-   ]
-  },
-  "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204": {
-   "ok": true,
-   "url": "https://dubai.kidzania.com/ar-ae/franchise/hosted-files/3204",
-   "title": "",
-   "h1": "تابع المسيرة، ما من شيء لتراه هنا!",
-   "description": "",
-   "prices": {},
-   "offers": {},
-   "dates": {},
-   "headings": [
-    "أسعار التذاكر",
-    "أوقات العمل",
-    "تابع المسيرة، ما من شيء لتراه هنا!",
-    "تابعونا"
    ]
   },
   "https://dubai.kidzania.com/ar-ae/pages/cookie-details": {

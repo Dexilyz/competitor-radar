@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T02:42:01.914Z",
+ "checkedAt": "2027-01-02T20:04:35.191Z",
  "pages": {
   "https://www.kidoos-uae.com": {
    "ok": true,
@@ -23,6 +23,200 @@
     "“Nice play area for kids, suitable for different children ages starting from 8 months. My baby enjoyed playing there. Prices are good for unlimited playtime, but I think the unlimited timing is for specific age group. They have a small cafe inside. I will definitely visit it again!”",
     "\"A truly wonderful place, highly suitable for children from 8 months up to 12 years old. It offers a wide variety of games that cater to different age groups. The staff are highly respectful and cooperative with the children, showing continuous care and close attention to them throughout their time at the venue.\"",
     "\"It was excellent, honestly. The place was very clean, and I'm currently seeing them have dance programs for children and they give out sweets to kids. It was very enjoyable, I highly recommend it, and the entire staff was excellent in their dealings.\""
+   ]
+  },
+  "https://www.kidoos-uae.com/parties-1": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/parties-1",
+   "title": "Abu Dhabi’s Best Birthday Party Destination — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover and celebrate fun-filled kids' parties at Kidoos Entertainment in Abu Dhabi. Customize your celebration with packages, add-ons, and easy online pay booking.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "How Would You Like to Plan Your Party?",
+    "NEW!"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-ready-to-celebrate-we",
+   "title": "DF Party Booking Exclusive WE | Book Your Perfect Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at Deerfields and Dalma Malls with Kidoos Entertainment. Create memorable events with expert planning.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Ready-to-Celebrate on Weekends",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-ready-to-celebrate-wd",
+   "title": "DF Party Booking Exclusive WD | Book Fun Parties Now — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at DF Party Booking by Kidoos Entertainment. Celebrate with tailored parties and events for children at Deerfields and Dalma Malls.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Ready-to-Celebrate on Weekdays",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-build-your-own-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-build-your-own-wd",
+   "title": "DF Party Booking Popup WD | Book Your Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore Kidoos Entertainment's DF Party Booking Popup WD for fun-filled parties at Deerfields and Dalma Malls. Easy booking for kids' celebrations and events.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Build Your Own Weekdays",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-build-your-own-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-build-your-own-we",
+   "title": "DF Party Booking Popup WE | Book Your Party Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover fun-filled children’s parties at Deerfields and Dalma Malls. Book your event easily with our online booking popup for memorable celebrations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch Build Your Own Weekends",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/df-party-packages-1": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/df-party-packages-1",
+   "title": "DF Party Packages | Book Memorable Kids Parties Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover engaging kids party packages at Kidoos Entertainment, available at Deerfields and Dalma Mall locations, including workshops and group trips.",
+   "prices": {
+    "readytocelebrate  starting price from kid": {
+     "label": "Ready-to-Celebrate — Starting price from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekdays  starting price from kid": {
+     "label": "WEEKDAYS — Starting price from /kid",
+     "prices": [
+      89
+     ]
+    },
+    "build your own  starting price from kid": {
+     "label": "Build Your Own — Starting price from /kid",
+     "prices": [
+      117
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Deerfields Mall Branch",
+    "Ready-to-Celebrate",
+    "Build Your Own"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-party-packages-1": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-party-packages-1",
+   "title": "DM Party Packages | Book Unforgettable Kids Parties — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore DM Party Packages at Kidoos Entertainment for fun-filled kids' parties, workshops, and school trips at Deerfields and Dalma Mall locations.",
+   "prices": {
+    "readytocelebrate  starting price from kid": {
+     "label": "Ready-to-Celebrate — Starting price from /kid",
+     "prices": [
+      80
+     ]
+    },
+    "weekdays  starting price from kid": {
+     "label": "WEEKDAYS — Starting price from /kid",
+     "prices": [
+      89
+     ]
+    },
+    "build your own  starting price from kid": {
+     "label": "Build Your Own — Starting price from /kid",
+     "prices": [
+      117
+     ]
+    }
+   },
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch",
+    "Ready-to-Celebrate",
+    "Build Your Own"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-ready-to-celebrate-we",
+   "title": "DF Party Booking Exclusive WE | Book Your Perfect Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at Deerfields and Dalma Malls with Kidoos Entertainment. Create memorable events with expert planning.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Ready-to-Celebrate on Weekends",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-ready-to-celebrate-wd",
+   "title": "DF Party Booking Exclusive WD | Book Fun Parties Now — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover exclusive kids' party bookings at DF Party Booking by Kidoos Entertainment. Celebrate with tailored parties and events for children at Deerfields and Dalma Malls.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Ready-to-Celebrate on Weekdays",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-build-your-own-wd": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-build-your-own-wd",
+   "title": "DF Party Booking Popup WD | Book Your Party Today — Kidoos Entertainment",
+   "h1": "",
+   "description": "Explore Kidoos Entertainment's DF Party Booking Popup WD for fun-filled parties at Deerfields and Dalma Malls. Easy booking for kids' celebrations and events.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Build Your Own Weekdays",
+    "Need Help?"
+   ]
+  },
+  "https://www.kidoos-uae.com/dm-build-your-own-we": {
+   "ok": true,
+   "url": "https://www.kidoos-uae.com/dm-build-your-own-we",
+   "title": "DF Party Booking Popup WE | Book Your Party Today! — Kidoos Entertainment",
+   "h1": "",
+   "description": "Discover fun-filled children’s parties at Deerfields and Dalma Malls. Book your event easily with our online booking popup for memorable celebrations.",
+   "prices": {},
+   "offers": {},
+   "dates": {},
+   "headings": [
+    "Dalma Mall Branch Build Your Own Weekends",
+    "Need Help?"
    ]
   },
   "https://www.kidoos-uae.com/cart": {
@@ -92,7 +286,7 @@
    "dates": {},
    "headings": [
     "One Place for Play, Learning & Discovery",
-    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
+    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
     "Visit Us"
    ]
   },
@@ -209,7 +403,7 @@
    "dates": {},
    "headings": [
     "One Place for Play, Learning & Discovery",
-    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
+    "Experience #alldayfun at Deerfields Branch!Experience #alldayfun at Deerfields Branch! Experience #alldayfun at Deerfields Branch!",
     "Visit Us"
    ]
   },
@@ -782,17 +976,27 @@
   "https://www.kidoos-uae.com/contact-us",
   "https://www.kidoos-uae.com/dalma-mall",
   "https://www.kidoos-uae.com/deerfields-mall",
+  "https://www.kidoos-uae.com/df-build-your-own-wd",
+  "https://www.kidoos-uae.com/df-build-your-own-we",
   "https://www.kidoos-uae.com/df-party-exclusive-wd",
   "https://www.kidoos-uae.com/df-party-exclusive-we",
   "https://www.kidoos-uae.com/df-party-packages",
+  "https://www.kidoos-uae.com/df-party-packages-1",
   "https://www.kidoos-uae.com/df-party-popup-wd",
   "https://www.kidoos-uae.com/df-party-popup-we",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-wd",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-we",
   "https://www.kidoos-uae.com/dfschooltrip",
+  "https://www.kidoos-uae.com/dm-build-your-own-wd",
+  "https://www.kidoos-uae.com/dm-build-your-own-we",
   "https://www.kidoos-uae.com/dm-party-exclusive-wd",
   "https://www.kidoos-uae.com/dm-party-exclusive-we",
   "https://www.kidoos-uae.com/dm-party-packages",
+  "https://www.kidoos-uae.com/dm-party-packages-1",
   "https://www.kidoos-uae.com/dm-party-popup-wd",
   "https://www.kidoos-uae.com/dm-party-popup-we",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-wd",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-we",
   "https://www.kidoos-uae.com/dmschooltrip",
   "https://www.kidoos-uae.com/faqs",
   "https://www.kidoos-uae.com/home",
@@ -801,6 +1005,7 @@
   "https://www.kidoos-uae.com/outdoor-party-wd",
   "https://www.kidoos-uae.com/outdoor-party-we",
   "https://www.kidoos-uae.com/parties",
+  "https://www.kidoos-uae.com/parties-1",
   "https://www.kidoos-uae.com/partners",
   "https://www.kidoos-uae.com/prices-and-offers",
   "https://www.kidoos-uae.com/rules-of-play",
@@ -862,6 +1067,17 @@
   "https://www.kidoos-uae.com/outdoor-party-wd": "2026-01-02",
   "https://www.kidoos-uae.com/outdoor-party-we": "2026-01-02",
   "https://www.kidoos-uae.com/outdoor-parties": "2026-01-05",
+  "https://www.kidoos-uae.com/parties-1": "2026-12-27",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-we": "2026-12-27",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-wd": "2026-12-27",
+  "https://www.kidoos-uae.com/df-build-your-own-wd": "2026-12-27",
+  "https://www.kidoos-uae.com/df-build-your-own-we": "2026-12-27",
+  "https://www.kidoos-uae.com/df-party-packages-1": "2026-12-27",
+  "https://www.kidoos-uae.com/dm-party-packages-1": "2026-12-27",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-we": "2026-12-27",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-wd": "2026-12-27",
+  "https://www.kidoos-uae.com/dm-build-your-own-wd": "2026-12-27",
+  "https://www.kidoos-uae.com/dm-build-your-own-we": "2026-12-27",
   "https://www.kidoos-uae.com/store": ""
  },
  "knownUrls": [
@@ -907,7 +1123,18 @@
   "https://www.kidoos-uae.com/dfschooltrip",
   "https://www.kidoos-uae.com/dmschooltrip",
   "https://www.kidoos-uae.com/store",
-  "https://www.kidoos-uae.com/search"
+  "https://www.kidoos-uae.com/search",
+  "https://www.kidoos-uae.com/parties-1",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-we",
+  "https://www.kidoos-uae.com/df-ready-to-celebrate-wd",
+  "https://www.kidoos-uae.com/df-build-your-own-wd",
+  "https://www.kidoos-uae.com/df-build-your-own-we",
+  "https://www.kidoos-uae.com/df-party-packages-1",
+  "https://www.kidoos-uae.com/dm-party-packages-1",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-we",
+  "https://www.kidoos-uae.com/dm-ready-to-celebrate-wd",
+  "https://www.kidoos-uae.com/dm-build-your-own-wd",
+  "https://www.kidoos-uae.com/dm-build-your-own-we"
  ],
  "seen": {
   "prices": [
@@ -915,7 +1142,9 @@
    "weekends booking from kid",
    "popup starter  starting price from kid",
    "weekdays  starting price from kid",
-   "exclusive starter  starting price from kid"
+   "exclusive starter  starting price from kid",
+   "readytocelebrate  starting price from kid",
+   "build your own  starting price from kid"
   ],
   "offers": [
    "special offers",
